@@ -1325,6 +1325,93 @@
       ],
       "mistake": "*Je lave mes mains*. French says *je me lave les mains*. The *me* already says whose hands they are.",
       "lesson": "unit-11/grammar/doing-things-to-yourself"
+    },
+    {
+      "slug": "y-and-en",
+      "title": "Y and en: “there”, “of it” and set phrases",
+      "summary": "Two tiny words that stand for something already named.",
+      "group": "How French sentences work",
+      "body": [
+        {
+          "text": "*Y* and *en* save you from repeating words. They go before the verb."
+        },
+        {
+          "table": {
+            "headers": [
+              "Word",
+              "Stands for",
+              "Example"
+            ],
+            "rows": [
+              [
+                "y",
+                "a place, or à + a thing",
+                "Tu vas à Paris ? Oui, j’y vais."
+              ],
+              [
+                "en",
+                "de + a thing, or an amount",
+                "Tu veux du pain ? Oui, j’en veux."
+              ]
+            ]
+          }
+        },
+        {
+          "examples": [
+            {
+              "fr": "Il y en a trois.",
+              "en": "There are three of them.",
+              "literal": "It there of them has three."
+            },
+            {
+              "fr": "J’y pense.",
+              "en": "I’m thinking about it."
+            }
+          ]
+        },
+        {
+          "heading": "Inside set phrases"
+        },
+        {
+          "text": "In some phrases *y* and *en* no longer stand for anything you can point to. Learn the whole block."
+        },
+        {
+          "table": {
+            "headers": [
+              "French",
+              "Real meaning"
+            ],
+            "rows": [
+              [
+                "il y a",
+                "there is, there are"
+              ],
+              [
+                "ça y est",
+                "it’s done"
+              ],
+              [
+                "on y va",
+                "let’s go"
+              ],
+              [
+                "en avoir marre",
+                "to be fed up"
+              ],
+              [
+                "s’en aller",
+                "to leave"
+              ],
+              [
+                "en vouloir à",
+                "to be angry with"
+              ]
+            ]
+          }
+        }
+      ],
+      "mistake": "Leaving out *en* with a number. “I have two” is *j’en ai deux*, not *j’ai deux*.",
+      "lesson": "unit-18/grammar/y-and-en-for-ideas"
     }
   ]
 }
