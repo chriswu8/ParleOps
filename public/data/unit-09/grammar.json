@@ -204,6 +204,9 @@
           "fr": "On y va !",
           "en": "Let’s go!"
         }
+      ],
+      "articles": [
+        "y-and-en"
       ]
     },
     {
@@ -228,6 +231,9 @@
           "en": "Do you know Adélaïde?",
           "audio": "audio/08.01/07.mp3"
         }
+      ],
+      "articles": [
+        "savoir-or-connaitre"
       ]
     },
     {
@@ -382,6 +388,9 @@
           "fr": "Nous espérons revenir.",
           "en": "We hope to come back."
         }
+      ],
+      "articles": [
+        "verbs-with-a-and-de"
       ]
     },
     {
@@ -403,6 +412,9 @@
           "fr": "Je laisse ma valise ici.",
           "en": "I’m leaving my suitcase here."
         }
+      ],
+      "articles": [
+        "four-ways-to-leave"
       ]
     },
     {
@@ -424,6 +436,9 @@
           "fr": "Ne me quitte pas !",
           "en": "Don’t leave me!"
         }
+      ],
+      "articles": [
+        "small-words-before-the-verb"
       ]
     }
   ],
@@ -449,6 +464,9 @@
           "en": "We’re going to travel next year.",
           "audio": "audio/06.03/03.mp3"
         }
+      ],
+      "articles": [
+        "nasal-vowels"
       ]
     },
     {

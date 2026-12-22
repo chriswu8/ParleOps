@@ -3516,6 +3516,9 @@
     {
       "title": "Verbs followed by à or de",
       "extra": true,
+      "articles": [
+        "verbs-with-a-and-de"
+      ],
       "words": [
         {
           "forms": [
@@ -4061,6 +4064,9 @@
     {
       "title": "More verbs followed by à or de",
       "extra": true,
+      "articles": [
+        "verbs-with-a-and-de"
+      ],
       "words": [
         {
           "forms": [
