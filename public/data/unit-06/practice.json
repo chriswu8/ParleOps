@@ -1,0 +1,102 @@
+{
+  "exercises": [
+    {
+      "type": "listen",
+      "title": "Listen and identify",
+      "instructions": "Play each sentence, then choose what you heard or what it means.",
+      "items": [
+        {
+          "fr": "Il est cinq heures et quart.",
+          "en": "It’s quarter past five.",
+          "answer": "5:15",
+          "choices": [
+            "5:15",
+            "5:30",
+            "4:45"
+          ],
+          "audio": "audio/04.07/01-question.mp3"
+        },
+        {
+          "fr": "Il est six heures moins le quart.",
+          "en": "It’s quarter to six.",
+          "answer": "5:45",
+          "choices": [
+            "6:15",
+            "5:45",
+            "6:45"
+          ],
+          "audio": "audio/04.07/01-answer.mp3"
+        },
+        {
+          "fr": "Il est neuf heures vingt.",
+          "en": "It’s twenty past nine.",
+          "answer": "9:20",
+          "choices": [
+            "9:05",
+            "8:40",
+            "9:20"
+          ],
+          "audio": "audio/04.07/06-question.mp3"
+        },
+        {
+          "fr": "Il est midi et demi.",
+          "en": "It’s half past twelve.",
+          "answer": "12:30",
+          "choices": [
+            "12:00",
+            "12:30",
+            "2:30"
+          ],
+          "audio": "audio/04.07/03-answer.mp3"
+        },
+        {
+          "fr": "Il est dix heures moins dix.",
+          "en": "It’s ten to ten.",
+          "answer": "9:50",
+          "choices": [
+            "10:10",
+            "9:50",
+            "10:50"
+          ],
+          "audio": "audio/04.07/06-answer.mp3"
+        },
+        {
+          "fr": "Il va faire mauvais demain.",
+          "en": "The weather is going to be bad tomorrow.",
+          "answer": "Bad weather tomorrow",
+          "choices": [
+            "Nice weather tomorrow",
+            "Bad weather today",
+            "Bad weather tomorrow"
+          ],
+          "choiceLang": "en",
+          "audio": "audio/08.13/09.mp3"
+        },
+        {
+          "fr": "Je vais arriver cet après-midi.",
+          "en": "I’m going to arrive this afternoon.",
+          "answer": "I’m going to arrive this afternoon.",
+          "choices": [
+            "I’m going to arrive this morning.",
+            "I’m going to arrive this afternoon.",
+            "I’m going to leave this afternoon."
+          ],
+          "choiceLang": "en",
+          "audio": "audio/06.03/01.mp3"
+        },
+        {
+          "fr": "Nous conduisons lentement quand il neige.",
+          "en": "We drive slowly when it snows.",
+          "answer": "We drive slowly when it snows.",
+          "choices": [
+            "We drive slowly when it rains.",
+            "We don’t drive when it snows.",
+            "We drive slowly when it snows."
+          ],
+          "choiceLang": "en",
+          "audio": "audio/08.06/06.mp3"
+        }
+      ]
+    }
+  ]
+}
