@@ -21,7 +21,7 @@ Work from the top. Each item should land as several small commits.
 - [x] Unit 15: On m’a dit que...
 - [x] Unit 16: Aux nouvelles
 - [x] Unit 17: Quand tout sera prêt
-- [ ] Unit 18: Je me fais couper les cheveux
+- [x] Unit 18: Je me fais couper les cheveux
 - [ ] Unit 19: À mon avis
 - [ ] Unit 20: Il était une fois
 - [ ] Unit 21: Le mot juste

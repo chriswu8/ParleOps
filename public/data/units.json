@@ -124,7 +124,7 @@
       "number": 18,
       "title": "Je me fais couper les cheveux",
       "summary": "Have things done for you, and talk about health and hobbies.",
-      "ready": false
+      "ready": true
     },
     {
       "id": "unit-19",
