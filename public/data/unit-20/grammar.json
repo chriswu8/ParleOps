@@ -66,6 +66,75 @@
           "en": "She chose the blue dress."
         }
       ]
+    },
+    {
+      "title": "2. Story forms that look different",
+      "body": [
+        "The most common verbs are irregular. Many look like the past participle: eu gives il eut, voulu gives il voulut. These are the ones to know on sight."
+      ],
+      "table": {
+        "headers": [
+          "Verb",
+          "il, elle",
+          "ils, elles"
+        ],
+        "rows": [
+          [
+            "être",
+            "fut",
+            "furent"
+          ],
+          [
+            "avoir",
+            "eut",
+            "eurent"
+          ],
+          [
+            "faire",
+            "fit",
+            "firent"
+          ],
+          [
+            "venir",
+            "vint",
+            "vinrent"
+          ],
+          [
+            "voir",
+            "vit",
+            "virent"
+          ],
+          [
+            "prendre",
+            "prit",
+            "prirent"
+          ],
+          [
+            "dire",
+            "dit",
+            "dirent"
+          ],
+          [
+            "naître, mourir",
+            "naquit, mourut",
+            "naquirent, moururent"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "fr": "Il fut roi pendant dix ans.",
+          "en": "He was king for ten years."
+        },
+        {
+          "fr": "Elle vint le lendemain.",
+          "en": "She came the next day."
+        },
+        {
+          "fr": "Ils virent une lumière.",
+          "en": "They saw a light."
+        }
+      ]
     }
   ],
   "expressions": []
