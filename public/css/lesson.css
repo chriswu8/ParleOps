@@ -1,0 +1,216 @@
+.unit-label {
+  margin: 0;
+  color: var(--accent);
+  font-weight: 600;
+}
+
+.tabs {
+  display: flex;
+  gap: 1.25rem;
+  margin-bottom: 1.5rem;
+  border-bottom: 1px solid var(--line);
+  overflow-x: auto;
+}
+
+.tabs a {
+  padding: 0.6rem 0;
+  color: var(--muted);
+  text-decoration: none;
+  white-space: nowrap;
+  border-bottom: 3px solid transparent;
+}
+
+.tabs a[aria-current] {
+  color: var(--text);
+  font-weight: 600;
+  border-color: var(--accent);
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-bottom: 1rem;
+}
+
+/* Read Aloud buttons */
+.play {
+  flex: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  color: var(--accent);
+}
+
+.play:not(.button) {
+  width: 2.5rem;
+  height: 2.5rem;
+  border: 1px solid var(--line);
+  border-radius: 50%;
+  background: var(--surface);
+}
+
+.play:hover {
+  background: var(--tint);
+}
+
+.play.is-playing {
+  background: var(--accent);
+  color: var(--on-accent);
+}
+
+.play-icon {
+  width: 0.8rem;
+  height: 0.9rem;
+  background: currentColor;
+  clip-path: polygon(0 0, 100% 50%, 0 100%);
+}
+
+.is-playing .play-icon {
+  clip-path: inset(10% 5%);
+}
+
+.fr {
+  font-size: 1.1rem;
+}
+
+.en,
+.say,
+.gender {
+  color: var(--muted);
+}
+
+.ipa {
+  font-family: 'Segoe UI', 'Noto Sans', 'Lucida Sans Unicode', sans-serif;
+}
+
+/* Dialogue */
+.line {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.9rem;
+  padding: 0.8rem 0.5rem;
+  border-bottom: 1px solid var(--line);
+}
+
+.line.is-active {
+  background: var(--tint);
+}
+
+.line-body {
+  flex: 1;
+}
+
+.line-body p {
+  margin: 0;
+}
+
+.speaker {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--accent);
+}
+
+.guide {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.1rem 1.25rem;
+  font-size: 0.9rem;
+}
+
+.guide-entry {
+  display: inline-flex;
+  flex-wrap: wrap;
+  gap: 0 0.4rem;
+}
+
+.guide-word {
+  font-weight: 600;
+}
+
+/* Vocabulary */
+.word {
+  padding: 1rem 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.word-form {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.2rem 0.6rem;
+  margin-bottom: 0.35rem;
+}
+
+.word-form .fr {
+  font-size: 1.2rem;
+  font-weight: 600;
+}
+
+.star {
+  margin-left: -0.5rem;
+  color: var(--accent);
+  font-weight: 700;
+}
+
+.meaning {
+  margin: 0.25rem 0 0.5rem 3.1rem;
+}
+
+.examples {
+  margin-left: 3.1rem;
+}
+
+.example {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.3rem 0;
+}
+
+.example .fr,
+.example .en {
+  display: block;
+}
+
+.example .fr {
+  font-size: 1rem;
+}
+
+.example .en {
+  font-size: 0.9rem;
+}
+
+/* Grammar */
+.point {
+  padding: 1.25rem 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.point .examples {
+  margin-left: 0;
+}
+
+.table-wrap {
+  overflow-x: auto;
+  margin-bottom: 0.75rem;
+}
+
+table {
+  border-collapse: collapse;
+}
+
+th,
+td {
+  padding: 0.4rem 1.25rem 0.4rem 0;
+  border-bottom: 1px solid var(--line);
+  text-align: left;
+}
+
+@media (max-width: 30rem) {
+  .examples,
+  .meaning {
+    margin-left: 0;
+  }
+}
