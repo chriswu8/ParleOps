@@ -3908,6 +3908,201 @@
           ]
         }
       ]
+    },
+    {
+      "title": "How often, back then",
+      "extra": true,
+      "words": [
+        {
+          "forms": [
+            {
+              "fr": "de temps en temps",
+              "ipa": "də tɑ̃z‿ɑ̃ tɑ̃",
+              "say": "duh tah(n)-zah(n) TAH(N)"
+            }
+          ],
+          "en": "from time to time",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "De temps en temps, on allait à la mer.",
+              "en": "From time to time, we went to the sea."
+            },
+            {
+              "fr": "Je le vois de temps en temps.",
+              "en": "I see him from time to time."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "de temps à autre",
+              "ipa": "də tɑ̃ a otʁ",
+              "say": "duh tah(n) ah OHTR"
+            }
+          ],
+          "en": "now and then",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Il venait de temps à autre.",
+              "en": "He came now and then."
+            },
+            {
+              "fr": "J’y pense de temps à autre.",
+              "en": "I think about it now and then."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "par moments",
+              "ipa": "paʁ mɔmɑ̃",
+              "say": "par moh-MAH(N)"
+            }
+          ],
+          "en": "at times",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Par moments, j’étais triste.",
+              "en": "At times, I was sad."
+            },
+            {
+              "fr": "Il pleut par moments.",
+              "en": "It rains at times."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "normalement",
+              "ipa": "nɔʁmalmɑ̃",
+              "say": "nor-mahl-MAH(N)"
+            }
+          ],
+          "en": "normally",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Normalement, on mangeait à midi.",
+              "en": "Normally, we ate at noon."
+            },
+            {
+              "fr": "Normalement, il est là.",
+              "en": "Normally, he’s here."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "à ce moment-là",
+              "ipa": "a sə mɔmɑ̃la",
+              "say": "ah suh moh-mah(n)-LAH"
+            }
+          ],
+          "en": "at that moment",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "À ce moment-là, je dormais.",
+              "en": "At that moment, I was sleeping."
+            },
+            {
+              "fr": "Il est arrivé à ce moment-là.",
+              "en": "He arrived at that moment."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "à cette époque-là",
+              "ipa": "a sɛt epɔkla",
+              "say": "ah set ay-poh-KLAH"
+            }
+          ],
+          "en": "in those days",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "À cette époque-là, on n’avait pas de voiture.",
+              "en": "In those days, we didn’t have a car."
+            },
+            {
+              "fr": "J’étais jeune à cette époque-là.",
+              "en": "I was young in those days."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "auparavant",
+              "ipa": "opaʁavɑ̃",
+              "say": "oh-pah-rah-VAH(N)"
+            }
+          ],
+          "en": "previously",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Auparavant, il habitait à Nice.",
+              "en": "Previously, he lived in Nice."
+            },
+            {
+              "fr": "un an auparavant",
+              "en": "a year earlier"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "désormais",
+              "ipa": "dezɔʁmɛ",
+              "say": "day-zor-MEH"
+            }
+          ],
+          "en": "from now on, from then on",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Désormais, elle habitait seule.",
+              "en": "From then on, she lived alone."
+            },
+            {
+              "fr": "Désormais, je me lève tôt.",
+              "en": "From now on, I get up early."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "de bonne heure",
+              "ipa": "də bɔn œʁ",
+              "say": "duh bun UHR"
+            }
+          ],
+          "en": "early",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "On se levait de bonne heure.",
+              "en": "We used to get up early."
+            },
+            {
+              "fr": "Il est parti de bonne heure.",
+              "en": "He left early."
+            }
+          ]
+        }
+      ]
     }
   ]
 }
