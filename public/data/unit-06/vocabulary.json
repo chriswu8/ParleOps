@@ -297,6 +297,143 @@
           ]
         }
       ]
+    },
+    {
+      "title": "Weather",
+      "words": [
+        {
+          "forms": [
+            {
+              "fr": "il fait beau",
+              "ipa": "il fɛ bo",
+              "say": "eel feh BOH"
+            }
+          ],
+          "en": "the weather is nice",
+          "inDialogue": true,
+          "examples": [
+            {
+              "fr": "Aujourd’hui, il fait beau, mais il fait frais.",
+              "en": "Today it’s nice out, but it’s cool.",
+              "audio": "audio/06.13/02.mp3"
+            },
+            {
+              "fr": "Il fait beau ce matin.",
+              "en": "It’s nice out this morning."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "il fait mauvais",
+              "ipa": "il fɛ movɛ",
+              "say": "eel feh moh-VEH"
+            }
+          ],
+          "en": "the weather is bad",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Il va faire mauvais demain.",
+              "en": "The weather is going to be bad tomorrow.",
+              "audio": "audio/08.13/09.mp3"
+            },
+            {
+              "fr": "Il fait mauvais aujourd’hui.",
+              "en": "The weather is bad today."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "il fait froid",
+              "ipa": "il fɛ fʁwa",
+              "say": "eel feh FRWAH"
+            }
+          ],
+          "en": "it’s cold",
+          "inDialogue": true,
+          "examples": [
+            {
+              "fr": "Il fait froid. Je couvre les enfants.",
+              "en": "It’s cold. I’m covering the children.",
+              "audio": "audio/08.05/14.mp3"
+            },
+            {
+              "fr": "Il fait froid en hiver.",
+              "en": "It’s cold in winter."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "il fait chaud",
+              "ipa": "il fɛ ʃo",
+              "say": "eel feh SHOH"
+            }
+          ],
+          "en": "it’s hot",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Quels vêtements portez-vous quand il fait chaud ?",
+              "en": "What clothes do you wear when it’s hot?",
+              "audio": "audio/06.14/04-question.mp3"
+            },
+            {
+              "fr": "Il fait chaud en été.",
+              "en": "It’s hot in summer."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "il pleut",
+              "ipa": "il plø",
+              "say": "eel PLUH"
+            }
+          ],
+          "en": "it’s raining",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Que mettez-vous quand il pleut ?",
+              "en": "What do you wear when it rains?",
+              "audio": "audio/07.04/04.mp3"
+            },
+            {
+              "fr": "Il pleut beaucoup à Paris.",
+              "en": "It rains a lot in Paris."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "il neige",
+              "ipa": "il nɛʒ",
+              "say": "eel NEZH"
+            }
+          ],
+          "en": "it’s snowing",
+          "inDialogue": true,
+          "examples": [
+            {
+              "fr": "Nous conduisons lentement quand il neige.",
+              "en": "We drive slowly when it snows.",
+              "audio": "audio/08.06/06.mp3"
+            },
+            {
+              "fr": "Il neige à Montréal.",
+              "en": "It’s snowing in Montréal."
+            }
+          ]
+        }
+      ]
     }
   ]
 }
