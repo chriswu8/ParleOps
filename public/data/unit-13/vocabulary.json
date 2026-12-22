@@ -271,6 +271,137 @@
           ]
         }
       ]
+    },
+    {
+      "title": "It is necessary, it is possible",
+      "words": [
+        {
+          "forms": [
+            {
+              "fr": "il faut que",
+              "ipa": "il fo kə",
+              "say": "eel FOH kuh"
+            }
+          ],
+          "en": "it is necessary that, have to",
+          "inDialogue": true,
+          "examples": [
+            {
+              "fr": "Il faut que je parte.",
+              "en": "I have to leave."
+            },
+            {
+              "fr": "Il faut que tu viennes samedi.",
+              "en": "You have to come on Saturday."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "il est possible que",
+              "ipa": "il ɛ pɔsibl kə",
+              "say": "eel eh poh-SEEBL kuh"
+            }
+          ],
+          "en": "it is possible that",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Il est possible qu’il pleuve.",
+              "en": "It might rain."
+            },
+            {
+              "fr": "Il est possible que je sois en retard.",
+              "en": "I might be late."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "il vaut mieux que",
+              "ipa": "il vo mjø kə",
+              "say": "eel voh MYUH kuh"
+            }
+          ],
+          "en": "it is better that",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Il vaut mieux que vous restiez.",
+              "en": "It’s better if you stay."
+            },
+            {
+              "fr": "Il vaut mieux que tu dormes.",
+              "en": "It’s better if you sleep."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "avant que",
+              "ipa": "avɑ̃ kə",
+              "say": "ah-VAH(N) kuh"
+            }
+          ],
+          "en": "before",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Rentrons avant qu’il pleuve.",
+              "en": "Let’s go home before it rains."
+            },
+            {
+              "fr": "Appelle-moi avant que je parte.",
+              "en": "Call me before I leave."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "pour que",
+              "ipa": "puʁ kə",
+              "say": "POOR kuh"
+            }
+          ],
+          "en": "so that",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Je parle lentement pour que tu comprennes.",
+              "en": "I speak slowly so that you understand."
+            },
+            {
+              "fr": "Ouvre la porte pour que le chat sorte.",
+              "en": "Open the door so that the cat can go out."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "bien que",
+              "ipa": "bjɛ̃ kə",
+              "say": "BYEH(N) kuh"
+            }
+          ],
+          "en": "although",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Bien qu’il soit tard, on reste.",
+              "en": "Although it’s late, we’re staying."
+            },
+            {
+              "fr": "Il sort bien qu’il fasse froid.",
+              "en": "He’s going out although it’s cold."
+            }
+          ]
+        }
+      ]
     }
   ]
 }
