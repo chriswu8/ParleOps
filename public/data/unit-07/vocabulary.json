@@ -981,6 +981,262 @@
           ]
         }
       ]
+    },
+    {
+      "title": "Jobs: helping and teaching",
+      "extra": true,
+      "words": [
+        {
+          "forms": [
+            {
+              "fr": "l’infirmier",
+              "ipa": "lɛ̃fiʁmje",
+              "say": "leh(n)-feer-MYAY",
+              "gender": "m."
+            },
+            {
+              "fr": "l’infirmière",
+              "ipa": "lɛ̃fiʁmjɛʁ",
+              "say": "leh(n)-feer-MYEHR",
+              "gender": "f."
+            }
+          ],
+          "en": "the nurse",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "L’infirmier travaille la nuit.",
+              "en": "The nurse works at night."
+            },
+            {
+              "fr": "Elle est infirmière.",
+              "en": "She’s a nurse."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le psychologue",
+              "ipa": "lə psikɔlɔɡ",
+              "say": "luh psee-koh-LUG",
+              "gender": "m."
+            },
+            {
+              "fr": "la psychologue",
+              "ipa": "la psikɔlɔɡ",
+              "say": "lah psee-koh-LUG",
+              "gender": "f."
+            }
+          ],
+          "en": "the psychologist",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Mon oncle est psychologue.",
+              "en": "My uncle is a psychologist."
+            },
+            {
+              "fr": "La psychologue écoute bien.",
+              "en": "The psychologist listens well."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le vétérinaire",
+              "ipa": "lə veteʁinɛʁ",
+              "say": "luh vay-tay-ree-NEHR",
+              "gender": "m."
+            },
+            {
+              "fr": "la vétérinaire",
+              "ipa": "la veteʁinɛʁ",
+              "say": "lah vay-tay-ree-NEHR",
+              "gender": "f."
+            }
+          ],
+          "en": "the veterinarian",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Le vétérinaire aime les chats.",
+              "en": "The veterinarian likes cats."
+            },
+            {
+              "fr": "Elle est vétérinaire.",
+              "en": "She’s a veterinarian."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "l’assistant social",
+              "ipa": "lasistɑ̃ sɔsjal",
+              "say": "lah-seess-tah(n) soh-SYAHL",
+              "gender": "m."
+            },
+            {
+              "fr": "l’assistante sociale",
+              "ipa": "lasistɑ̃t sɔsjal",
+              "say": "lah-seess-tah(n)t soh-SYAHL",
+              "gender": "f."
+            }
+          ],
+          "en": "the social worker",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "L’assistant social aide les familles.",
+              "en": "The social worker helps families."
+            },
+            {
+              "fr": "Elle est assistante sociale.",
+              "en": "She’s a social worker."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "l’instituteur",
+              "ipa": "lɛ̃stitytœʁ",
+              "say": "leh(n)ss-tee-tew-TUHR",
+              "gender": "m."
+            },
+            {
+              "fr": "l’institutrice",
+              "ipa": "lɛ̃stitytʁis",
+              "say": "leh(n)ss-tee-tew-TREESS",
+              "gender": "f."
+            }
+          ],
+          "en": "the elementary school teacher",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "L’instituteur est patient.",
+              "en": "The teacher is patient."
+            },
+            {
+              "fr": "Ma tante est institutrice.",
+              "en": "My aunt is an elementary school teacher."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le pompier",
+              "ipa": "lə pɔ̃pje",
+              "say": "luh poh(n)-PYAY",
+              "gender": "m."
+            }
+          ],
+          "en": "the firefighter",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Le pompier est courageux.",
+              "en": "The firefighter is brave."
+            },
+            {
+              "fr": "Mon frère est pompier.",
+              "en": "My brother is a firefighter."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "l’agent de police",
+              "ipa": "laʒɑ̃ də pɔlis",
+              "say": "lah-zhah(n) duh poh-LEESS",
+              "gender": "m."
+            }
+          ],
+          "en": "the police officer",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "L’agent de police arrive.",
+              "en": "The police officer is coming."
+            },
+            {
+              "fr": "Il est agent de police.",
+              "en": "He’s a police officer."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le soldat",
+              "ipa": "lə sɔlda",
+              "say": "luh sul-DAH",
+              "gender": "m."
+            }
+          ],
+          "en": "the soldier",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Son grand-père est un ancien soldat.",
+              "en": "Her grandfather is a former soldier."
+            },
+            {
+              "fr": "Le soldat rentre chez lui.",
+              "en": "The soldier is going home."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le militaire",
+              "ipa": "lə militɛʁ",
+              "say": "luh mee-lee-TEHR",
+              "gender": "m."
+            }
+          ],
+          "en": "the serviceman",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Son père est militaire.",
+              "en": "His father is in the military."
+            },
+            {
+              "fr": "Les militaires partent demain.",
+              "en": "The servicemen leave tomorrow."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le marin",
+              "ipa": "lə maʁɛ̃",
+              "say": "luh mah-REH(N)",
+              "gender": "m."
+            }
+          ],
+          "en": "the sailor",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Le marin aime la mer.",
+              "en": "The sailor loves the sea."
+            },
+            {
+              "fr": "Mon cousin est marin.",
+              "en": "My cousin is a sailor."
+            }
+          ]
+        }
+      ]
     }
   ]
 }
