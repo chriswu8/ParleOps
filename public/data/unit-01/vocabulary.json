@@ -899,6 +899,276 @@
           ]
         }
       ]
+    },
+    {
+      "title": "More people and things",
+      "extra": true,
+      "words": [
+        {
+          "forms": [
+            {
+              "fr": "le garçon",
+              "ipa": "lə ɡaʁsɔ̃",
+              "say": "luh gar-SOH(N)",
+              "gender": "m."
+            }
+          ],
+          "en": "the boy",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Le garçon est petit.",
+              "en": "The boy is short."
+            },
+            {
+              "fr": "Un garçon parle.",
+              "en": "A boy is speaking."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la jeune fille",
+              "ipa": "la ʒœn fij",
+              "say": "lah zhuhn FEE-yuh",
+              "gender": "f."
+            }
+          ],
+          "en": "the girl",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "La jeune fille est française.",
+              "en": "The girl is French."
+            },
+            {
+              "fr": "C’est une jeune fille polie.",
+              "en": "She’s a polite girl."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le cours",
+              "ipa": "lə kuʁ",
+              "say": "luh KOOR",
+              "gender": "m."
+            }
+          ],
+          "en": "the class, the course",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Le cours est intéressant.",
+              "en": "The class is interesting."
+            },
+            {
+              "fr": "J’aime le cours de français.",
+              "en": "I like the French class."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le téléphone",
+              "ipa": "lə telefɔn",
+              "say": "luh tay-lay-FUN",
+              "gender": "m."
+            }
+          ],
+          "en": "the telephone",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Le téléphone sonne.",
+              "en": "The phone is ringing."
+            },
+            {
+              "fr": "C’est le téléphone de Marc.",
+              "en": "It’s Marc’s phone."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la boutique",
+              "ipa": "la butik",
+              "say": "lah boo-TEEK",
+              "gender": "f."
+            }
+          ],
+          "en": "the shop",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "La boutique est jolie.",
+              "en": "The shop is pretty."
+            },
+            {
+              "fr": "C’est une petite boutique.",
+              "en": "It’s a small shop."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la langue",
+              "ipa": "la lɑ̃ɡ",
+              "say": "lah LAH(N)G",
+              "gender": "f."
+            }
+          ],
+          "en": "the language, the tongue",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Le français est une belle langue.",
+              "en": "French is a beautiful language."
+            },
+            {
+              "fr": "Quelle langue parlez-vous ?",
+              "en": "What language do you speak?"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la nuit",
+              "ipa": "la nɥi",
+              "say": "lah NWEE",
+              "gender": "f."
+            }
+          ],
+          "en": "the night",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "La nuit est belle.",
+              "en": "The night is beautiful."
+            },
+            {
+              "fr": "Bonne nuit !",
+              "en": "Good night!"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la fois",
+              "ipa": "la fwa",
+              "say": "lah FWAH",
+              "gender": "f."
+            }
+          ],
+          "en": "the time, the occasion",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "C’est la première fois.",
+              "en": "It’s the first time."
+            },
+            {
+              "fr": "Encore une fois !",
+              "en": "One more time!"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "l’île",
+              "ipa": "lil",
+              "say": "LEEL",
+              "gender": "f."
+            }
+          ],
+          "en": "the island",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Montréal est une île.",
+              "en": "Montréal is an island."
+            },
+            {
+              "fr": "L’île est loin.",
+              "en": "The island is far away."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "l’usine",
+              "ipa": "lyzin",
+              "say": "lew-ZEEN",
+              "gender": "f."
+            }
+          ],
+          "en": "the factory",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "L’usine est grande.",
+              "en": "The factory is big."
+            },
+            {
+              "fr": "Elle travaille à l’usine.",
+              "en": "She works at the factory."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la chaleur",
+              "ipa": "la ʃalœʁ",
+              "say": "lah shah-LUHR",
+              "gender": "f."
+            }
+          ],
+          "en": "the heat",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "J’aime la chaleur.",
+              "en": "I like the heat."
+            },
+            {
+              "fr": "Quelle chaleur !",
+              "en": "It’s so hot!"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la forêt",
+              "ipa": "la fɔʁɛ",
+              "say": "lah foh-REH",
+              "gender": "f."
+            }
+          ],
+          "en": "the forest",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "La forêt est verte.",
+              "en": "The forest is green."
+            },
+            {
+              "fr": "Nous marchons dans la forêt.",
+              "en": "We’re walking in the forest."
+            }
+          ]
+        }
+      ]
     }
   ]
 }
