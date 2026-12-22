@@ -524,6 +524,101 @@
           ]
         }
       ]
+    },
+    {
+      "title": "Question words",
+      "words": [
+        {
+          "forms": [
+            {
+              "fr": "où",
+              "ipa": "u",
+              "say": "OO"
+            }
+          ],
+          "en": "where",
+          "inDialogue": true,
+          "examples": [
+            {
+              "fr": "Où êtes-vous ?",
+              "en": "Where are you?"
+            },
+            {
+              "fr": "Où allez-vous aller ?",
+              "en": "Where are you going to go?",
+              "audio": "audio/06.03/05.mp3"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "comment",
+              "ipa": "kɔmɑ̃",
+              "say": "koh-MAH(N)"
+            }
+          ],
+          "en": "how",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Comment est le professeur de maths ?",
+              "en": "What is the math teacher like?",
+              "audio": "audio/03.12/05.mp3"
+            },
+            {
+              "fr": "Comment vont les enfants ?",
+              "en": "How are the children?",
+              "audio": "audio/06.01/06.mp3"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "pourquoi",
+              "ipa": "puʁkwa",
+              "say": "poor-KWAH"
+            }
+          ],
+          "en": "why",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Pourquoi Marie-Laure est-elle contente ?",
+              "en": "Why is Marie-Laure happy?",
+              "audio": "audio/03.12/03.mp3"
+            },
+            {
+              "fr": "Pourquoi tu es en retard ?",
+              "en": "Why are you late?"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "qui",
+              "ipa": "ki",
+              "say": "KEE"
+            }
+          ],
+          "en": "who",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Qui est-ce ?",
+              "en": "Who is it?",
+              "audio": "audio/03.11/06.mp3"
+            },
+            {
+              "fr": "Qui est-ce que tu invites ?",
+              "en": "Who are you inviting?",
+              "audio": "audio/03.11/03.mp3"
+            }
+          ]
+        }
+      ]
     }
   ]
 }
