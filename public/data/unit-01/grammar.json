@@ -360,6 +360,27 @@
           "en": "Georges is at the train station."
         }
       ]
+    },
+    {
+      "title": "H is always silent",
+      "body": [
+        "Never pronounce the letter h. Most words act as if it were not there, so le becomes l’ and you link: l’hôtel, les hommes.",
+        "A few words refuse the link. You say le homard and les haricots with a small gap. Dictionaries mark these words with an asterisk."
+      ],
+      "examples": [
+        {
+          "fr": "L’hôtel est grand.",
+          "en": "The hotel is big."
+        },
+        {
+          "fr": "Les hommes parlent.",
+          "en": "The men are talking."
+        },
+        {
+          "fr": "Les haricots sont verts.",
+          "en": "The beans are green."
+        }
+      ]
     }
   ]
 }
