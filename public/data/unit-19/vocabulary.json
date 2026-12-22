@@ -961,6 +961,245 @@
           ]
         }
       ]
+    },
+    {
+      "title": "Idioms about food and drink",
+      "extra": true,
+      "words": [
+        {
+          "forms": [
+            {
+              "fr": "en faire tout un fromage",
+              "ipa": "ɑ̃ fɛʁ tut ɛ̃ fʁɔmaʒ",
+              "say": "ah(n) fehr toot eh(n) froh-MAHZH"
+            }
+          ],
+          "en": "to make a big deal of it",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "N’en fais pas tout un fromage !",
+              "en": "Don’t make a big deal of it!"
+            },
+            {
+              "fr": "Il en a fait tout un fromage.",
+              "en": "He made a big fuss about it."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "raconter des salades",
+              "ipa": "ʁakɔ̃te de salad",
+              "say": "rah-koh(n)-tay day sah-LAHD"
+            }
+          ],
+          "en": "to tell tall tales",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Arrête de raconter des salades !",
+              "en": "Stop telling tall tales!"
+            },
+            {
+              "fr": "Il raconte des salades.",
+              "en": "He’s making things up."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "tomber dans les pommes",
+              "ipa": "tɔ̃be dɑ̃ le pɔm",
+              "say": "toh(n)-bay dah(n) lay PUM"
+            }
+          ],
+          "en": "to faint",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Elle est tombée dans les pommes.",
+              "en": "She fainted."
+            },
+            {
+              "fr": "J’ai failli tomber dans les pommes.",
+              "en": "I almost fainted."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "être dans le pétrin",
+              "ipa": "ɛtʁ dɑ̃ lə petʁɛ̃",
+              "say": "etr dah(n) luh pay-TREH(N)"
+            }
+          ],
+          "en": "to be in a jam",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "On est dans le pétrin !",
+              "en": "We’re in a jam!"
+            },
+            {
+              "fr": "Il est encore dans le pétrin.",
+              "en": "He’s in trouble again."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "mettre de l’eau dans son vin",
+              "ipa": "mɛtʁ də lo dɑ̃ sɔ̃ vɛ̃",
+              "say": "metr duh loh dah(n) soh(n) VEH(N)"
+            }
+          ],
+          "en": "to compromise",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Il faut mettre de l’eau dans son vin.",
+              "en": "You have to compromise."
+            },
+            {
+              "fr": "Il a mis de l’eau dans son vin.",
+              "en": "He toned it down."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la cerise sur le gâteau",
+              "ipa": "la səʁiz syʁ lə ɡato",
+              "say": "lah suh-reez sewr luh gah-TOH",
+              "gender": "f."
+            }
+          ],
+          "en": "the icing on the cake",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Et la cerise sur le gâteau, c’est gratuit !",
+              "en": "And the icing on the cake, it’s free!"
+            },
+            {
+              "fr": "C’est la cerise sur le gâteau.",
+              "en": "It’s the icing on the cake."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "ce n’est pas la mer à boire",
+              "ipa": "sə nɛ pa la mɛʁ a bwaʁ",
+              "say": "suh neh pah lah mehr ah BWAR"
+            }
+          ],
+          "en": "it’s not that hard",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Essaie, ce n’est pas la mer à boire.",
+              "en": "Try, it’s not that hard."
+            },
+            {
+              "fr": "Dix pages, ce n’est pas la mer à boire.",
+              "en": "Ten pages, that’s no big deal."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "c’est du gâteau",
+              "ipa": "sɛ dy ɡato",
+              "say": "seh dew gah-TOH"
+            }
+          ],
+          "en": "it’s a piece of cake",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Cet exercice, c’est du gâteau.",
+              "en": "This exercise is a piece of cake."
+            },
+            {
+              "fr": "Pour elle, c’est du gâteau.",
+              "en": "For her it’s a piece of cake."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "avoir du pain sur la planche",
+              "ipa": "avwaʁ dy pɛ̃ syʁ la plɑ̃ʃ",
+              "say": "ah-vwar dew peh(n) sewr lah PLAH(N)SH"
+            }
+          ],
+          "en": "to have a lot to do",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "J’ai du pain sur la planche.",
+              "en": "I have a lot on my plate."
+            },
+            {
+              "fr": "On a du pain sur la planche ce mois-ci.",
+              "en": "We have our work cut out this month."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "une faim de loup",
+              "ipa": "yn fɛ̃ də lu",
+              "say": "ewn feh(n) duh LOO",
+              "gender": "f."
+            }
+          ],
+          "en": "a huge appetite",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "J’ai une faim de loup !",
+              "en": "I’m starving!"
+            },
+            {
+              "fr": "Les enfants ont une faim de loup.",
+              "en": "The children are starving."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "c’est la fin des haricots",
+              "ipa": "sɛ la fɛ̃ de aʁiko",
+              "say": "seh lah feh(n) day ah-ree-KOH"
+            }
+          ],
+          "en": "it’s all over, that’s the last straw",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Plus de café ? C’est la fin des haricots !",
+              "en": "No more coffee? That’s the end!"
+            },
+            {
+              "fr": "Si on perd, c’est la fin des haricots.",
+              "en": "If we lose, it’s all over."
+            }
+          ]
+        }
+      ]
     }
   ]
 }
