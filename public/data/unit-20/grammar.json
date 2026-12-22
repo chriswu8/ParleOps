@@ -200,6 +200,31 @@
           "en": "Not knowing what to do, I waited."
         }
       ]
+    },
+    {
+      "title": "6. Verb first: turning the order around",
+      "body": [
+        "After words someone says, the verb comes before the person: dit-il, demanda Marc. Add a t between two vowels: demanda-t-elle.",
+        "Peut-être, sans doute, à peine and ainsi at the start of a sentence do the same in careful French. With que you keep normal order: Peut-être qu’il viendra."
+      ],
+      "examples": [
+        {
+          "fr": "« Entrez », dit-il.",
+          "en": "“Come in,” he said."
+        },
+        {
+          "fr": "« Pourquoi ? » demanda-t-elle.",
+          "en": "“Why?” she asked."
+        },
+        {
+          "fr": "Peut-être viendra-t-il.",
+          "en": "Perhaps he will come."
+        },
+        {
+          "fr": "Peut-être qu’il viendra.",
+          "en": "Maybe he’ll come."
+        }
+      ]
     }
   ],
   "expressions": []
