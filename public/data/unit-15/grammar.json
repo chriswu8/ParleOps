@@ -231,5 +231,27 @@
       ]
     }
   ],
-  "expressions": []
+  "expressions": [
+    {
+      "title": "Yes and no have many shades",
+      "body": [
+        "Tout à fait is a firm yes. Ouais is casual. Mais non ! is warm and means “of course not”. Pas vraiment is a soft no.",
+        "Say si, not oui, when someone says you did not do something and you did."
+      ],
+      "examples": [
+        {
+          "fr": "Mais oui, bien sûr !",
+          "en": "Yes, of course!"
+        },
+        {
+          "fr": "Pas vraiment, non.",
+          "en": "Not really, no."
+        },
+        {
+          "fr": "Tu n’aimes pas ça ? Si !",
+          "en": "You don’t like it? Yes, I do!"
+        }
+      ]
+    }
+  ]
 }
