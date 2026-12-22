@@ -1,0 +1,165 @@
+{
+  "categories": [
+    {
+      "title": "Getting ready",
+      "words": [
+        {
+          "forms": [
+            {
+              "fr": "emballer",
+              "ipa": "ɑ̃bale",
+              "say": "ah(n)-bah-LAY"
+            }
+          ],
+          "en": "to wrap",
+          "inDialogue": true,
+          "examples": [
+            {
+              "fr": "J’emballe le cadeau.",
+              "en": "I’m wrapping the present."
+            },
+            {
+              "fr": "Tout est emballé.",
+              "en": "Everything is wrapped."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le cadeau",
+              "ipa": "lə kado",
+              "say": "luh kah-DOH",
+              "gender": "m."
+            }
+          ],
+          "en": "the present",
+          "inDialogue": true,
+          "examples": [
+            {
+              "fr": "un cadeau pour Mamie",
+              "en": "a present for Grandma"
+            },
+            {
+              "fr": "Merci pour ce beau cadeau !",
+              "en": "Thank you for this lovely present!"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la bougie",
+              "ipa": "la buʒi",
+              "say": "lah boo-ZHEE",
+              "gender": "f."
+            }
+          ],
+          "en": "the candle",
+          "inDialogue": true,
+          "examples": [
+            {
+              "fr": "Souffle les bougies !",
+              "en": "Blow out the candles!"
+            },
+            {
+              "fr": "une bougie parfumée",
+              "en": "a scented candle"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "allumer",
+              "ipa": "alyme",
+              "say": "ah-lew-MAY"
+            }
+          ],
+          "en": "to light, to turn on",
+          "inDialogue": true,
+          "examples": [
+            {
+              "fr": "Allume la lumière.",
+              "en": "Turn on the light."
+            },
+            {
+              "fr": "J’ai allumé le feu.",
+              "en": "I lit the fire."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "l’invité",
+              "ipa": "lɛ̃vite",
+              "say": "leh(n)-vee-TAY",
+              "gender": "m."
+            },
+            {
+              "fr": "l’invitée",
+              "ipa": "lɛ̃vite",
+              "say": "leh(n)-vee-TAY",
+              "gender": "f."
+            }
+          ],
+          "en": "the guest",
+          "inDialogue": true,
+          "examples": [
+            {
+              "fr": "Les invités arrivent.",
+              "en": "The guests are arriving."
+            },
+            {
+              "fr": "Elle est notre invitée.",
+              "en": "She is our guest."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "décorer",
+              "ipa": "dekɔʁe",
+              "say": "day-koh-RAY"
+            }
+          ],
+          "en": "to decorate",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "On décore le sapin.",
+              "en": "We’re decorating the tree."
+            },
+            {
+              "fr": "La maison est bien décorée.",
+              "en": "The house is nicely decorated."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "mettre la table",
+              "ipa": "mɛtʁ la tabl",
+              "say": "metr lah TAHBL"
+            }
+          ],
+          "en": "to set the table",
+          "inDialogue": true,
+          "examples": [
+            {
+              "fr": "Tu peux mettre la table ?",
+              "en": "Can you set the table?"
+            },
+            {
+              "fr": "J’ai déjà mis la table.",
+              "en": "I’ve already set the table."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
