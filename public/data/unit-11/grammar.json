@@ -215,6 +215,23 @@
           "audio": "audio/14.02/06.mp3"
         }
       ]
+    },
+    {
+      "title": "É or è? Mangé and mangeais",
+      "body": [
+        "J’ai mangé ends in a closed “ay”, with the lips spread. Je mangeais ends in an open “eh”, with the jaw lower.",
+        "Not every French speaker makes this difference, but it helps you hear which past is meant."
+      ],
+      "examples": [
+        {
+          "fr": "J’ai mangé à midi.",
+          "en": "I ate at noon."
+        },
+        {
+          "fr": "D’habitude, je mangeais à midi.",
+          "en": "Usually, I ate at noon."
+        }
+      ]
     }
   ]
 }
