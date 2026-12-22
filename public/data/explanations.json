@@ -1,1 +1,680 @@
-{}
+{
+  "etre-aux-anges": {
+    "headword": "être aux anges",
+    "literal": "to be at the angels",
+    "words": [
+      {
+        "word": "être",
+        "en": "to be"
+      },
+      {
+        "word": "aux",
+        "en": "at the (à + les)"
+      },
+      {
+        "word": "anges",
+        "en": "angels"
+      }
+    ],
+    "picture": {
+      "literal": "👼☁️",
+      "meaning": "🎉😄"
+    },
+    "meaning": "To be extremely happy. Picture someone so happy that they feel they are up in heaven with the angels. English uses the moon for the same feeling.",
+    "usage": "Use it for big, happy news: a job, a baby, a trip, a win. It is too strong for small pleasures like a good sandwich.",
+    "scene": {
+      "situation": "A woman has just been offered her dream job.",
+      "lines": [
+        {
+          "speaker": "A",
+          "fr": "Est-ce qu’elle a obtenu le poste ?",
+          "en": "Did she get the job?",
+          "voice": "female"
+        },
+        {
+          "speaker": "B",
+          "fr": "Oui ! Elle est aux anges !",
+          "en": "Yes! She’s over the moon!",
+          "voice": "male"
+        }
+      ],
+      "why": "Getting a dream job is a big, happy moment, so a strong expression fits."
+    },
+    "example": {
+      "fr": "Mes parents sont aux anges : ils vont être grands-parents.",
+      "en": "My parents are over the moon: they’re going to be grandparents."
+    },
+    "mistake": "Say *aux*, not *à les*. French always joins *à* + *les* into *aux*. Only *être* changes with the person: *je suis*, *tu es*, *elle est*.",
+    "articles": [
+      "literal-and-natural",
+      "au-aux-du-des"
+    ]
+  },
+  "mettre-la-main-a-la-pate": {
+    "headword": "mettre la main à la pâte",
+    "literal": "to put the hand to the dough",
+    "words": [
+      {
+        "word": "mettre",
+        "en": "to put"
+      },
+      {
+        "word": "la",
+        "en": "the"
+      },
+      {
+        "word": "main",
+        "en": "hand"
+      },
+      {
+        "word": "à",
+        "en": "to, at"
+      },
+      {
+        "word": "la",
+        "en": "the"
+      },
+      {
+        "word": "pâte",
+        "en": "dough"
+      }
+    ],
+    "picture": {
+      "literal": "✋🥣",
+      "meaning": "🤝🧹"
+    },
+    "meaning": "To join in and do your share of the work. The picture is a baker who puts their hands in the dough instead of watching.",
+    "usage": "Use it when a group has practical work to do and everyone helps: cooking, moving, cleaning.",
+    "scene": {
+      "situation": "A family is getting a big dinner ready.",
+      "lines": [
+        {
+          "speaker": "A",
+          "fr": "On mange bientôt ?",
+          "en": "Are we eating soon?",
+          "voice": "female"
+        },
+        {
+          "speaker": "B",
+          "fr": "Oui, si tout le monde met la main à la pâte !",
+          "en": "Yes, if everyone pitches in!",
+          "voice": "male"
+        }
+      ],
+      "why": "Dinner will be ready sooner if everybody helps, not only the cook."
+    },
+    "example": {
+      "fr": "J’ai mis la main à la pâte pour le déménagement.",
+      "en": "I pitched in for the move."
+    },
+    "mistake": "*Pâte* (dough) is not *pâté* (the meat spread) or *pâtes* (pasta).",
+    "articles": [
+      "learn-an-idiom"
+    ]
+  },
+  "jeter-l-argent-par-les-fenetres": {
+    "headword": "jeter l’argent par les fenêtres",
+    "literal": "to throw the money through the windows",
+    "words": [
+      {
+        "word": "jeter",
+        "en": "to throw"
+      },
+      {
+        "word": "l’",
+        "en": "the"
+      },
+      {
+        "word": "argent",
+        "en": "money"
+      },
+      {
+        "word": "par",
+        "en": "through"
+      },
+      {
+        "word": "les",
+        "en": "the"
+      },
+      {
+        "word": "fenêtres",
+        "en": "windows"
+      }
+    ],
+    "picture": {
+      "literal": "💶🪟",
+      "meaning": "🛍️😬"
+    },
+    "meaning": "To waste money. If you threw cash out of the window, it would be gone for nothing.",
+    "usage": "Use it to criticize spending that seems silly. It can sound harsh if you say it straight to someone.",
+    "scene": {
+      "situation": "A friend has bought a third pair of the same shoes.",
+      "lines": [
+        {
+          "speaker": "A",
+          "fr": "J’ai acheté les mêmes chaussures en vert !",
+          "en": "I bought the same shoes in green!",
+          "voice": "female"
+        },
+        {
+          "speaker": "B",
+          "fr": "Encore ? Tu jettes l’argent par les fenêtres !",
+          "en": "Again? You’re throwing your money away!",
+          "voice": "male"
+        }
+      ],
+      "why": "He thinks the third pair is a waste."
+    },
+    "example": {
+      "fr": "Acheter ce gadget, c’est jeter l’argent par les fenêtres.",
+      "en": "Buying this gadget is throwing money away."
+    },
+    "mistake": "Say *les fenêtres*, in the plural, and *par* (through), not *de*.",
+    "articles": [
+      "learn-an-idiom"
+    ]
+  },
+  "etre-fauche": {
+    "headword": "être fauché",
+    "literal": "to be mown down, to be cut",
+    "words": [
+      {
+        "word": "être",
+        "en": "to be"
+      },
+      {
+        "word": "fauché",
+        "en": "mown, cut"
+      }
+    ],
+    "picture": {
+      "literal": "🌾✂️",
+      "meaning": "👛🕸️"
+    },
+    "meaning": "To have no money left. *Faucher* means to cut grass or wheat. A field that has been cut is bare, and so is your wallet.",
+    "usage": "Say it with friends about yourself. It often means “broke until payday”, not truly poor.",
+    "register": "casual",
+    "scene": {
+      "situation": "It is the end of the month.",
+      "lines": [
+        {
+          "speaker": "A",
+          "fr": "On va au restaurant ce soir ?",
+          "en": "Shall we go to a restaurant tonight?",
+          "voice": "female"
+        },
+        {
+          "speaker": "B",
+          "fr": "Je ne peux pas, je suis fauché.",
+          "en": "I can’t, I’m broke.",
+          "voice": "male"
+        }
+      ],
+      "why": "He has spent his pay and must wait for the next one."
+    },
+    "example": {
+      "fr": "Les étudiants sont souvent fauchés.",
+      "en": "Students are often broke."
+    },
+    "mistake": "Add an e for a woman: *je suis fauchée*. It sounds the same.",
+    "articles": [
+      "casual-or-careful"
+    ]
+  },
+  "pour-une-bouchee-de-pain": {
+    "headword": "pour une bouchée de pain",
+    "literal": "for a mouthful of bread",
+    "words": [
+      {
+        "word": "pour",
+        "en": "for"
+      },
+      {
+        "word": "une",
+        "en": "a"
+      },
+      {
+        "word": "bouchée",
+        "en": "mouthful"
+      },
+      {
+        "word": "de",
+        "en": "of"
+      },
+      {
+        "word": "pain",
+        "en": "bread"
+      }
+    ],
+    "picture": {
+      "literal": "🥖👄",
+      "meaning": "🏷️🤩"
+    },
+    "meaning": "For a very low price. A bite of bread costs almost nothing.",
+    "usage": "Use it with *acheter*, *avoir* or *vendre* when the price is surprisingly low.",
+    "scene": {
+      "situation": "A man shows off a table from a flea market.",
+      "lines": [
+        {
+          "speaker": "A",
+          "fr": "Elle est belle, cette table ! Elle était chère ?",
+          "en": "That’s a lovely table! Was it expensive?",
+          "voice": "female"
+        },
+        {
+          "speaker": "B",
+          "fr": "Non, je l’ai eue pour une bouchée de pain.",
+          "en": "No, I got it for next to nothing.",
+          "voice": "male"
+        }
+      ],
+      "why": "The table looks expensive, but he paid very little."
+    },
+    "example": {
+      "fr": "Ils ont vendu la voiture pour une bouchée de pain.",
+      "en": "They sold the car for next to nothing."
+    },
+    "mistake": "It is about price only. For something easy, say *C’est du gâteau*.",
+    "articles": [
+      "learn-an-idiom"
+    ]
+  },
+  "l-argent-ne-fait-pas-le-bonheur": {
+    "headword": "l’argent ne fait pas le bonheur",
+    "literal": "money does not make happiness",
+    "words": [
+      {
+        "word": "l’",
+        "en": "the"
+      },
+      {
+        "word": "argent",
+        "en": "money"
+      },
+      {
+        "word": "ne",
+        "en": "not (first part)"
+      },
+      {
+        "word": "fait",
+        "en": "make"
+      },
+      {
+        "word": "pas",
+        "en": "not (second part)"
+      },
+      {
+        "word": "le",
+        "en": "the"
+      },
+      {
+        "word": "bonheur",
+        "en": "happiness"
+      }
+    ],
+    "picture": {
+      "literal": "💰❌",
+      "meaning": "❤️🙂"
+    },
+    "meaning": "Being rich does not make you happy. This proverb means just what the words say.",
+    "usage": "Say it to comfort someone, or as a joke when you have no money.",
+    "scene": {
+      "situation": "A friend dreams about winning the lottery.",
+      "lines": [
+        {
+          "speaker": "A",
+          "fr": "Avec un million, je serais heureuse !",
+          "en": "With a million, I’d be happy!",
+          "voice": "female"
+        },
+        {
+          "speaker": "B",
+          "fr": "L’argent ne fait pas le bonheur.",
+          "en": "Money can’t buy happiness.",
+          "voice": "male"
+        }
+      ],
+      "why": "He reminds her that other things matter more."
+    },
+    "example": {
+      "fr": "Il est riche mais triste. L’argent ne fait pas le bonheur.",
+      "en": "He’s rich but sad. Money can’t buy happiness."
+    },
+    "mistake": "French needs *l’* before *argent* and *le* before *bonheur*. English drops both.",
+    "articles": [
+      "words-built-from-words"
+    ]
+  },
+  "faire-le-pont": {
+    "headword": "faire le pont",
+    "literal": "to make the bridge",
+    "words": [
+      {
+        "word": "faire",
+        "en": "to make, to do"
+      },
+      {
+        "word": "le",
+        "en": "the"
+      },
+      {
+        "word": "pont",
+        "en": "bridge"
+      }
+    ],
+    "picture": {
+      "literal": "🌉",
+      "meaning": "📅🏖️"
+    },
+    "meaning": "To take an extra day off between a holiday and the weekend. That day is a bridge that joins the two.",
+    "usage": "Use it around public holidays. If Thursday is a holiday, many people take Friday off too.",
+    "scene": {
+      "situation": "Thursday is a holiday.",
+      "lines": [
+        {
+          "speaker": "A",
+          "fr": "Tu travailles vendredi ?",
+          "en": "Are you working on Friday?",
+          "voice": "female"
+        },
+        {
+          "speaker": "B",
+          "fr": "Non, je fais le pont !",
+          "en": "No, I’m taking the long weekend!",
+          "voice": "male"
+        }
+      ],
+      "why": "Friday sits between the holiday and the weekend, so he takes it off."
+    },
+    "example": {
+      "fr": "Au bureau, tout le monde fait le pont.",
+      "en": "Everyone at the office is taking the extra day."
+    },
+    "mistake": "It is not any day off. For that, say *prendre un jour de congé*.",
+    "articles": [
+      "faire-makes-and-does"
+    ]
+  },
+  "mettre-la-charrue-avant-les-boeufs": {
+    "headword": "mettre la charrue avant les bœufs",
+    "literal": "to put the plow before the oxen",
+    "words": [
+      {
+        "word": "mettre",
+        "en": "to put"
+      },
+      {
+        "word": "la",
+        "en": "the"
+      },
+      {
+        "word": "charrue",
+        "en": "plow"
+      },
+      {
+        "word": "avant",
+        "en": "before"
+      },
+      {
+        "word": "les",
+        "en": "the"
+      },
+      {
+        "word": "bœufs",
+        "en": "oxen"
+      }
+    ],
+    "picture": {
+      "literal": "🐂⬅️🚜",
+      "meaning": "🔀🤦"
+    },
+    "meaning": "To do things in the wrong order. Oxen pull a plow, so they must be in front of it.",
+    "usage": "Use it when someone rushes ahead and skips a first step.",
+    "scene": {
+      "situation": "A friend is choosing curtains for a house they have not bought.",
+      "lines": [
+        {
+          "speaker": "A",
+          "fr": "J’ai choisi les rideaux de la maison !",
+          "en": "I’ve chosen the curtains for the house!",
+          "voice": "female"
+        },
+        {
+          "speaker": "B",
+          "fr": "Ne mets pas la charrue avant les bœufs. Tu n’as pas signé !",
+          "en": "Don’t put the cart before the horse. You haven’t signed!",
+          "voice": "male"
+        }
+      ],
+      "why": "Buying the house comes first. The curtains can wait."
+    },
+    "example": {
+      "fr": "Acheter le cadre avant la photo, c’est mettre la charrue avant les bœufs.",
+      "en": "Buying the frame before the photo is putting the cart before the horse."
+    },
+    "mistake": "*Bœufs* sounds like BUH. The f and s are silent in the plural.",
+    "articles": [
+      "learn-an-idiom"
+    ]
+  },
+  "connaitre-comme-sa-poche": {
+    "headword": "connaître comme sa poche",
+    "literal": "to know like one’s pocket",
+    "words": [
+      {
+        "word": "connaître",
+        "en": "to know"
+      },
+      {
+        "word": "comme",
+        "en": "like, as"
+      },
+      {
+        "word": "sa",
+        "en": "one’s (his, her)"
+      },
+      {
+        "word": "poche",
+        "en": "pocket"
+      }
+    ],
+    "picture": {
+      "literal": "👖👌",
+      "meaning": "🗺️😎"
+    },
+    "meaning": "To know a place very well, as well as what is in your own pocket.",
+    "usage": "Use it for places: a town, a neighborhood, a building.",
+    "scene": {
+      "situation": "Two friends are lost in a new city.",
+      "lines": [
+        {
+          "speaker": "A",
+          "fr": "On est perdus ?",
+          "en": "Are we lost?",
+          "voice": "female"
+        },
+        {
+          "speaker": "B",
+          "fr": "Mais non, je connais ce quartier comme ma poche.",
+          "en": "Of course not, I know this neighborhood like the back of my hand.",
+          "voice": "male"
+        }
+      ],
+      "why": "He knows every street, so there is no reason to worry."
+    },
+    "example": {
+      "fr": "Tu connais Paris comme ta poche !",
+      "en": "You know Paris inside out!"
+    },
+    "mistake": "Change the small word with the person: *ma poche*, *ta poche*, *sa poche*.",
+    "articles": [
+      "learn-an-idiom"
+    ]
+  },
+  "prendre-son-temps": {
+    "headword": "prendre son temps",
+    "literal": "to take one’s time",
+    "words": [
+      {
+        "word": "prendre",
+        "en": "to take"
+      },
+      {
+        "word": "son",
+        "en": "one’s (his, her)"
+      },
+      {
+        "word": "temps",
+        "en": "time"
+      }
+    ],
+    "picture": {
+      "literal": "⏳✋",
+      "meaning": "🐢🙂"
+    },
+    "meaning": "Not to hurry. It works just like the English.",
+    "usage": "Use it to be kind when someone is slow, or to describe someone who does not rush.",
+    "scene": {
+      "situation": "A guest is still putting on their shoes.",
+      "lines": [
+        {
+          "speaker": "A",
+          "fr": "Désolée, j’arrive !",
+          "en": "Sorry, I’m coming!",
+          "voice": "female"
+        },
+        {
+          "speaker": "B",
+          "fr": "Prends ton temps, on n’est pas pressés.",
+          "en": "Take your time, we’re in no hurry.",
+          "voice": "male"
+        }
+      ],
+      "why": "He is telling her that waiting is fine."
+    },
+    "example": {
+      "fr": "Prenez votre temps, madame.",
+      "en": "Take your time, ma’am."
+    },
+    "mistake": "Match the owner: *je prends mon temps*, *vous prenez votre temps*. The p and s in *temps* are silent.",
+    "articles": [
+      "learn-an-idiom"
+    ]
+  },
+  "mettre-les-points-sur-les-i": {
+    "headword": "mettre les points sur les i",
+    "literal": "to put the dots on the i’s",
+    "words": [
+      {
+        "word": "mettre",
+        "en": "to put"
+      },
+      {
+        "word": "les",
+        "en": "the"
+      },
+      {
+        "word": "points",
+        "en": "dots"
+      },
+      {
+        "word": "sur",
+        "en": "on"
+      },
+      {
+        "word": "les",
+        "en": "the"
+      },
+      {
+        "word": "i",
+        "en": "letter i"
+      }
+    ],
+    "picture": {
+      "literal": "ℹ️✍️",
+      "meaning": "☝️😠"
+    },
+    "meaning": "To make something perfectly clear, often because someone did not listen.",
+    "usage": "It often sounds annoyed. English “dot the i’s and cross the t’s” is different: it means to be careful with details.",
+    "scene": {
+      "situation": "A roommate has eaten someone’s food again.",
+      "lines": [
+        {
+          "speaker": "A",
+          "fr": "Encore mon yaourt !",
+          "en": "My yogurt again!",
+          "voice": "female"
+        },
+        {
+          "speaker": "B",
+          "fr": "Il faut mettre les points sur les i avec lui.",
+          "en": "You need to spell it out for him.",
+          "voice": "male"
+        }
+      ],
+      "why": "Hinting did not work, so it is time to be very clear."
+    },
+    "example": {
+      "fr": "La patronne a mis les points sur les i.",
+      "en": "The boss made things very clear."
+    },
+    "mistake": "Say the letter i as “ee”.",
+    "articles": [
+      "learn-an-idiom"
+    ]
+  },
+  "tourner-autour-du-pot": {
+    "headword": "tourner autour du pot",
+    "literal": "to turn around the pot",
+    "words": [
+      {
+        "word": "tourner",
+        "en": "to turn"
+      },
+      {
+        "word": "autour",
+        "en": "around"
+      },
+      {
+        "word": "du",
+        "en": "of the (de + le)"
+      },
+      {
+        "word": "pot",
+        "en": "pot"
+      }
+    ],
+    "picture": {
+      "literal": "🍯🔄",
+      "meaning": "🗣️❓"
+    },
+    "meaning": "To talk without saying the main thing. You circle around it instead of going to it.",
+    "usage": "Use it when someone hesitates to ask or admit something.",
+    "scene": {
+      "situation": "A teenager is unusually nice to his mother.",
+      "lines": [
+        {
+          "speaker": "A",
+          "fr": "Arrête de tourner autour du pot. Qu’est-ce que tu veux ?",
+          "en": "Stop beating around the bush. What do you want?",
+          "voice": "female"
+        },
+        {
+          "speaker": "B",
+          "fr": "Euh... les clés de la voiture ?",
+          "en": "Um... the car keys?",
+          "voice": "male"
+        }
+      ],
+      "why": "He was being nice instead of asking for the keys."
+    },
+    "example": {
+      "fr": "Ne tourne pas autour du pot, dis-moi la vérité.",
+      "en": "Don’t beat around the bush, tell me the truth."
+    },
+    "mistake": "*Du* is *de* + *le*: *autour de* + *le pot*. The t in *pot* is silent.",
+    "articles": [
+      "au-aux-du-des"
+    ]
+  }
+}
