@@ -160,6 +160,54 @@
           "audio": "audio/01.06/03-answer.mp3"
         }
       ]
+    },
+    {
+      "title": "5. Describing words that go first",
+      "body": [
+        "A few short, common words come before the noun: petit, grand, beau, bon, nouveau, vieux and jeune.",
+        "Three of them have an extra masculine form before a vowel sound: un bel appartement, un nouvel ami, un vieil hôtel. They sound just like the feminine forms."
+      ],
+      "table": {
+        "headers": [
+          "Before a consonant",
+          "Before a vowel",
+          "Feminine"
+        ],
+        "rows": [
+          [
+            "beau",
+            "bel",
+            "belle"
+          ],
+          [
+            "nouveau",
+            "nouvel",
+            "nouvelle"
+          ],
+          [
+            "vieux",
+            "vieil",
+            "vieille"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "fr": "la belle maison",
+          "en": "the beautiful house",
+          "audio": "audio/01.05/03.mp3"
+        },
+        {
+          "fr": "le bel appartement",
+          "en": "the beautiful apartment",
+          "audio": "audio/01.06/06-question.mp3"
+        },
+        {
+          "fr": "Le vieil hôtel est excellent.",
+          "en": "The old hotel is excellent.",
+          "audio": "audio/02.02/05.mp3"
+        }
+      ]
     }
   ],
   "expressions": []
