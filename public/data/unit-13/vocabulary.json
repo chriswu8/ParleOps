@@ -2602,6 +2602,192 @@
           ]
         }
       ]
+    },
+    {
+      "title": "Inviting, accepting and refusing",
+      "extra": true,
+      "words": [
+        {
+          "forms": [
+            {
+              "fr": "être libre",
+              "ipa": "ɛtʁ libʁ",
+              "say": "etr LEEBR"
+            }
+          ],
+          "en": "to be free",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Tu es libre samedi ?",
+              "en": "Are you free on Saturday?"
+            },
+            {
+              "fr": "Êtes-vous libre ce soir ?",
+              "en": "Are you free tonight?"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "avec plaisir",
+              "ipa": "avɛk plɛziʁ",
+              "say": "ah-vek pleh-ZEER"
+            }
+          ],
+          "en": "with pleasure",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Oui, avec plaisir !",
+              "en": "Yes, with pleasure!"
+            },
+            {
+              "fr": "Je viendrai avec plaisir.",
+              "en": "I’ll be glad to come."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "volontiers",
+              "ipa": "vɔlɔ̃tje",
+              "say": "voh-loh(n)-TYAY"
+            }
+          ],
+          "en": "gladly",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Un café ? Volontiers !",
+              "en": "A coffee? Gladly!"
+            },
+            {
+              "fr": "Je t’aiderais volontiers.",
+              "en": "I would gladly help you."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "j’aimerais bien",
+              "ipa": "ʒɛmʁɛ bjɛ̃",
+              "say": "zhem-reh BYEH(N)"
+            }
+          ],
+          "en": "I’d like to",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Oui, j’aimerais bien !",
+              "en": "Yes, I’d like that!"
+            },
+            {
+              "fr": "J’aimerais bien venir.",
+              "en": "I’d like to come."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "être occupé",
+              "ipa": "ɛtʁ ɔkype",
+              "say": "etr oh-kew-PAY"
+            },
+            {
+              "fr": "être occupée",
+              "ipa": "ɛtʁ ɔkype",
+              "say": "etr oh-kew-PAY"
+            }
+          ],
+          "en": "to be busy",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Désolé, je suis occupé.",
+              "en": "Sorry, I’m busy. (a man speaking)",
+              "voice": "male"
+            },
+            {
+              "fr": "Elle est occupée ce soir.",
+              "en": "She’s busy tonight."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "être pris",
+              "ipa": "ɛtʁ pʁi",
+              "say": "etr PREE"
+            },
+            {
+              "fr": "être prise",
+              "ipa": "ɛtʁ pʁiz",
+              "say": "etr PREEZ"
+            }
+          ],
+          "en": "to have other plans",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Je suis pris samedi.",
+              "en": "I have other plans on Saturday. (a man speaking)",
+              "voice": "male"
+            },
+            {
+              "fr": "Elle est prise ce soir-là.",
+              "en": "She has plans that evening."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "c’est dommage",
+              "ipa": "sɛ dɔmaʒ",
+              "say": "seh doh-MAHZH"
+            }
+          ],
+          "en": "that’s too bad",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Tu ne viens pas ? C’est dommage.",
+              "en": "You’re not coming? That’s too bad."
+            },
+            {
+              "fr": "C’est dommage qu’il pleuve.",
+              "en": "It’s too bad it’s raining."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "venir chercher",
+              "ipa": "vəniʁ ʃɛʁʃe",
+              "say": "vuh-neer shehr-SHAY"
+            }
+          ],
+          "en": "to come and pick up",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Je viendrai te chercher à sept heures.",
+              "en": "I’ll come pick you up at seven."
+            },
+            {
+              "fr": "Tu peux venir me chercher ?",
+              "en": "Can you come and get me?"
+            }
+          ]
+        }
+      ]
     }
   ]
 }
