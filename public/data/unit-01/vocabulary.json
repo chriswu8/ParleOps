@@ -1923,6 +1923,387 @@
           ]
         }
       ]
+    },
+    {
+      "title": "More nationalities",
+      "extra": true,
+      "words": [
+        {
+          "forms": [
+            {
+              "fr": "allemand",
+              "ipa": "almɑ̃",
+              "say": "ahl-MAH(N)"
+            },
+            {
+              "fr": "allemande",
+              "ipa": "almɑ̃d",
+              "say": "ahl-MAH(N)D"
+            }
+          ],
+          "en": "German",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Il est allemand.",
+              "en": "He’s German."
+            },
+            {
+              "fr": "une voiture allemande",
+              "en": "a German car"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "belge",
+              "ipa": "bɛlʒ",
+              "say": "BELZH"
+            }
+          ],
+          "en": "Belgian",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "J’adore le chocolat belge.",
+              "en": "I love Belgian chocolate."
+            },
+            {
+              "fr": "Elle est belge.",
+              "en": "She’s Belgian."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "chinois",
+              "ipa": "ʃinwa",
+              "say": "shee-NWAH"
+            },
+            {
+              "fr": "chinoise",
+              "ipa": "ʃinwaz",
+              "say": "shee-NWAHZ"
+            }
+          ],
+          "en": "Chinese",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "un restaurant chinois",
+              "en": "a Chinese restaurant"
+            },
+            {
+              "fr": "Mon amie est chinoise.",
+              "en": "My friend is Chinese."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "espagnol",
+              "ipa": "ɛspaɲɔl",
+              "say": "ess-pah-NYUL"
+            },
+            {
+              "fr": "espagnole",
+              "ipa": "ɛspaɲɔl",
+              "say": "ess-pah-NYUL"
+            }
+          ],
+          "en": "Spanish",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Il parle espagnol.",
+              "en": "He speaks Spanish."
+            },
+            {
+              "fr": "Elle est espagnole.",
+              "en": "She’s Spanish."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "haïtien",
+              "ipa": "aitjɛ̃",
+              "say": "ah-ee-TYEH(N)"
+            },
+            {
+              "fr": "haïtienne",
+              "ipa": "aitjɛn",
+              "say": "ah-ee-TYEN"
+            }
+          ],
+          "en": "Haitian",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Le médecin est haïtien.",
+              "en": "The doctor is Haitian."
+            },
+            {
+              "fr": "la cuisine haïtienne",
+              "en": "Haitian cooking"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "israélien",
+              "ipa": "isʁaeljɛ̃",
+              "say": "eess-rah-ay-LYEH(N)"
+            },
+            {
+              "fr": "israélienne",
+              "ipa": "isʁaeljɛn",
+              "say": "eess-rah-ay-LYEN"
+            }
+          ],
+          "en": "Israeli",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "un écrivain israélien",
+              "en": "an Israeli writer"
+            },
+            {
+              "fr": "Elle est israélienne.",
+              "en": "She’s Israeli."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "italien",
+              "ipa": "italjɛ̃",
+              "say": "ee-tah-LYEH(N)"
+            },
+            {
+              "fr": "italienne",
+              "ipa": "italjɛn",
+              "say": "ee-tah-LYEN"
+            }
+          ],
+          "en": "Italian",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "J’aime le café italien.",
+              "en": "I like Italian coffee."
+            },
+            {
+              "fr": "Ma voisine est italienne.",
+              "en": "My neighbor is Italian."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "japonais",
+              "ipa": "ʒapɔnɛ",
+              "say": "zhah-poh-NEH"
+            },
+            {
+              "fr": "japonaise",
+              "ipa": "ʒapɔnɛz",
+              "say": "zhah-poh-NEZ"
+            }
+          ],
+          "en": "Japanese",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "un film japonais",
+              "en": "a Japanese movie"
+            },
+            {
+              "fr": "une étudiante japonaise",
+              "en": "a Japanese student"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "libanais",
+              "ipa": "libanɛ",
+              "say": "lee-bah-NEH"
+            },
+            {
+              "fr": "libanaise",
+              "ipa": "libanɛz",
+              "say": "lee-bah-NEZ"
+            }
+          ],
+          "en": "Lebanese",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "un restaurant libanais",
+              "en": "a Lebanese restaurant"
+            },
+            {
+              "fr": "Elle est libanaise.",
+              "en": "She’s Lebanese."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "marocain",
+              "ipa": "maʁɔkɛ̃",
+              "say": "mah-roh-KEH(N)"
+            },
+            {
+              "fr": "marocaine",
+              "ipa": "maʁɔkɛn",
+              "say": "mah-roh-KEN"
+            }
+          ],
+          "en": "Moroccan",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Le thé marocain est délicieux.",
+              "en": "Moroccan tea is delicious."
+            },
+            {
+              "fr": "Elle est marocaine.",
+              "en": "She’s Moroccan."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "mexicain",
+              "ipa": "mɛksikɛ̃",
+              "say": "mek-see-KEH(N)"
+            },
+            {
+              "fr": "mexicaine",
+              "ipa": "mɛksikɛn",
+              "say": "mek-see-KEN"
+            }
+          ],
+          "en": "Mexican",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Il est mexicain.",
+              "en": "He’s Mexican."
+            },
+            {
+              "fr": "la cuisine mexicaine",
+              "en": "Mexican cooking"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "russe",
+              "ipa": "ʁys",
+              "say": "REWSS"
+            }
+          ],
+          "en": "Russian",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "un roman russe",
+              "en": "a Russian novel"
+            },
+            {
+              "fr": "Ils sont russes.",
+              "en": "They’re Russian."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "sénégalais",
+              "ipa": "seneɡalɛ",
+              "say": "say-nay-gah-LEH"
+            },
+            {
+              "fr": "sénégalaise",
+              "ipa": "seneɡalɛz",
+              "say": "say-nay-gah-LEZ"
+            }
+          ],
+          "en": "Senegalese",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Un chanteur sénégalais arrive.",
+              "en": "A Senegalese singer is arriving."
+            },
+            {
+              "fr": "Elle est sénégalaise.",
+              "en": "She’s Senegalese."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "suisse",
+              "ipa": "sɥis",
+              "say": "SWEESS"
+            }
+          ],
+          "en": "Swiss",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "J’aime le fromage suisse.",
+              "en": "I like Swiss cheese."
+            },
+            {
+              "fr": "Il est suisse.",
+              "en": "He’s Swiss."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "vietnamien",
+              "ipa": "vjɛtnamjɛ̃",
+              "say": "vyet-nah-MYEH(N)"
+            },
+            {
+              "fr": "vietnamienne",
+              "ipa": "vjɛtnamjɛn",
+              "say": "vyet-nah-MYEN"
+            }
+          ],
+          "en": "Vietnamese",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "un restaurant vietnamien",
+              "en": "a Vietnamese restaurant"
+            },
+            {
+              "fr": "Elle est vietnamienne.",
+              "en": "She’s Vietnamese."
+            }
+          ]
+        }
+      ]
     }
   ]
 }
