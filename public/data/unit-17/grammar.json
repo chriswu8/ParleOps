@@ -95,6 +95,9 @@
           "fr": "Je doute qu’elle ait compris.",
           "en": "I doubt she understood."
         }
+      ],
+      "articles": [
+        "subjunctive"
       ]
     },
     {
@@ -221,6 +224,9 @@
           "fr": "Je cherche quelqu’un qui sache cuisiner.",
           "en": "I’m looking for someone who can cook."
         }
+      ],
+      "articles": [
+        "subjunctive"
       ]
     },
     {
@@ -242,6 +248,9 @@
           "fr": "Ils se sont téléphoné.",
           "en": "They called each other."
         }
+      ],
+      "articles": [
+        "verbs-with-se"
       ]
     }
   ],
