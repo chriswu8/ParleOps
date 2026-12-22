@@ -234,6 +234,183 @@
           ]
         }
       ]
+    },
+    {
+      "title": "Giving directions",
+      "words": [
+        {
+          "forms": [
+            {
+              "fr": "à gauche",
+              "ipa": "a ɡoʃ",
+              "say": "ah GOHSH"
+            }
+          ],
+          "en": "to the left",
+          "inDialogue": true,
+          "examples": [
+            {
+              "fr": "Il faut tourner à gauche au coin.",
+              "en": "You have to turn left at the corner.",
+              "audio": "audio/10.11/02.mp3"
+            },
+            {
+              "fr": "La banque est à gauche.",
+              "en": "The bank is on the left."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "à droite",
+              "ipa": "a dʁwat",
+              "say": "ah DRWAHT"
+            }
+          ],
+          "en": "to the right",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Nous prenons à droite après l’église ?",
+              "en": "Do we turn right after the church?",
+              "audio": "audio/09.01/07.mp3"
+            },
+            {
+              "fr": "Tournez à droite.",
+              "en": "Turn right."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "tout droit",
+              "ipa": "tu dʁwa",
+              "say": "too DRWAH"
+            }
+          ],
+          "en": "straight ahead",
+          "inDialogue": true,
+          "examples": [
+            {
+              "fr": "Allez tout droit.",
+              "en": "Go straight ahead."
+            },
+            {
+              "fr": "C’est tout droit, monsieur.",
+              "en": "It’s straight ahead, sir."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "à côté de",
+              "ipa": "a kote də",
+              "say": "ah koh-TAY duh"
+            }
+          ],
+          "en": "next to",
+          "inDialogue": true,
+          "examples": [
+            {
+              "fr": "Il y a un livre à côté d’un crayon.",
+              "en": "There’s a book next to a pencil.",
+              "audio": "audio/06.07/01.mp3"
+            },
+            {
+              "fr": "J’habite à côté du parc.",
+              "en": "I live next to the park."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "en face",
+              "ipa": "ɑ̃ fas",
+              "say": "ah(n) FAHSS"
+            }
+          ],
+          "en": "across the street, opposite",
+          "inDialogue": true,
+          "examples": [
+            {
+              "fr": "Le café est en face.",
+              "en": "The café is across the street."
+            },
+            {
+              "fr": "La gare est en face du parc.",
+              "en": "The station is opposite the park."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "entre",
+              "ipa": "ɑ̃tʁ",
+              "say": "AH(N)TR"
+            }
+          ],
+          "en": "between",
+          "inDialogue": true,
+          "examples": [
+            {
+              "fr": "Il y a une pomme entre une banane et un sandwich.",
+              "en": "There’s an apple between a banana and a sandwich.",
+              "audio": "audio/06.07/02.mp3"
+            },
+            {
+              "fr": "La poste est entre la banque et le café.",
+              "en": "The post office is between the bank and the café."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "près",
+              "ipa": "pʁɛ",
+              "say": "PREH"
+            }
+          ],
+          "en": "near, close",
+          "inDialogue": true,
+          "examples": [
+            {
+              "fr": "C’est tout près.",
+              "en": "It’s very close."
+            },
+            {
+              "fr": "J’habite près de la gare.",
+              "en": "I live near the station."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "loin",
+              "ipa": "lwɛ̃",
+              "say": "LWEH(N)"
+            }
+          ],
+          "en": "far",
+          "inDialogue": true,
+          "examples": [
+            {
+              "fr": "C’est loin ?",
+              "en": "Is it far?"
+            },
+            {
+              "fr": "Le parc n’est pas loin.",
+              "en": "The park isn’t far."
+            }
+          ]
+        }
+      ]
     }
   ]
 }
