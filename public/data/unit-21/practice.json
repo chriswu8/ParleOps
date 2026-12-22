@@ -69,6 +69,55 @@
           "answer": "He used to be my teacher."
         }
       ]
+    },
+    {
+      "type": "fill",
+      "title": "Fill in the blank",
+      "instructions": "Type the missing word. Missing accents are accepted, and the correct spelling is shown.",
+      "items": [
+        {
+          "fr": "Un cheval, des chevaux.",
+          "en": "A horse, horses.",
+          "prompt": "Un cheval, des ___.",
+          "answer": "chevaux",
+          "hint": "A horse, horses."
+        },
+        {
+          "fr": "Je peux emprunter ton stylo ?",
+          "en": "Can I borrow your pen?",
+          "prompt": "Je peux ___ ton stylo ?",
+          "answer": "emprunter",
+          "hint": "Can I borrow your pen?"
+        },
+        {
+          "fr": "C’est inutile d’insister.",
+          "en": "There’s no point insisting.",
+          "prompt": "C’est ___ d’insister.",
+          "answer": "inutile",
+          "hint": "There’s no point insisting. (utile, with a prefix)"
+        },
+        {
+          "fr": "C’est un vieil ami.",
+          "en": "He’s an old friend.",
+          "prompt": "C’est un ___ ami.",
+          "answer": "vieil",
+          "hint": "He’s an old friend. (vieux)"
+        },
+        {
+          "fr": "Elle chante mieux que moi.",
+          "en": "She sings better than me.",
+          "prompt": "Elle chante ___ que moi.",
+          "answer": "mieux",
+          "hint": "She sings better than me. (mieux or meilleur)"
+        },
+        {
+          "fr": "J’ai vingt ans.",
+          "en": "I’m twenty.",
+          "prompt": "J’ai vingt ___.",
+          "answer": "ans",
+          "hint": "I’m twenty. (ans or années)"
+        }
+      ]
     }
   ]
 }
