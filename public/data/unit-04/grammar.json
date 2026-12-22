@@ -140,6 +140,29 @@
           "en": "I live near the station."
         }
       ]
+    },
+    {
+      "title": "4. Telling someone what to do",
+      "body": [
+        "To give directions, use the verb without tu or vous: Tournez à gauche ! Allez tout droit !",
+        "With tu, an -er verb drops its final -s: tu tournes becomes Tourne ! The form of aller is Va ! To say “do not”, put ne... pas around the verb."
+      ],
+      "examples": [
+        {
+          "fr": "Tournez à droite.",
+          "en": "Turn right."
+        },
+        {
+          "fr": "Va chez le médecin.",
+          "en": "Go to the doctor.",
+          "audio": "audio/11.14/06.mp3"
+        },
+        {
+          "fr": "Ne prenez pas l’ascenseur.",
+          "en": "Don’t take the elevator.",
+          "audio": "audio/11.10/08-answer.mp3"
+        }
+      ]
     }
   ],
   "expressions": []
