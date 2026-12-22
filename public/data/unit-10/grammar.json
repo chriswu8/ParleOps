@@ -136,6 +136,35 @@
           "en": "I didn’t go out."
         }
       ]
+    },
+    {
+      "title": "5. Putting events in order",
+      "body": [
+        "Use d’abord (first), puis or ensuite (then) and enfin (finally) to guide your listener.",
+        "Il y a before a length of time means “ago”: il y a deux jours. Pendant tells how long something lasted: pendant deux jours."
+      ],
+      "examples": [
+        {
+          "fr": "D’abord, vous avez déjeuné.",
+          "en": "First, you had lunch.",
+          "audio": "audio/13.06/01.mp3"
+        },
+        {
+          "fr": "Puis, nous avons fait la vaisselle.",
+          "en": "Then we did the dishes.",
+          "audio": "audio/13.06/02.mp3"
+        },
+        {
+          "fr": "Finalement, j’ai quitté la maison.",
+          "en": "In the end, I left the house.",
+          "audio": "audio/13.06/03.mp3"
+        },
+        {
+          "fr": "Ils se sont connus il y a un an.",
+          "en": "They met a year ago.",
+          "audio": "audio/13.10/08.mp3"
+        }
+      ]
     }
   ],
   "expressions": []
