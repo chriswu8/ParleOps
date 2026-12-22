@@ -299,6 +299,9 @@
           "fr": "Il leur en parlera.",
           "en": "He’ll talk to them about it."
         }
+      ],
+      "articles": [
+        "small-words-before-the-verb"
       ]
     },
     {
@@ -385,6 +388,9 @@
           "en": "the brave heroes",
           "audio": "audio/01.07/07.mp3"
         }
+      ],
+      "articles": [
+        "linking-words"
       ]
     },
     {
