@@ -477,6 +477,137 @@
           ]
         }
       ]
+    },
+    {
+      "title": "Where people are from",
+      "words": [
+        {
+          "forms": [
+            {
+              "fr": "américain",
+              "ipa": "ameʁikɛ̃",
+              "say": "ah-may-ree-KEH(N)",
+              "gender": "m."
+            },
+            {
+              "fr": "américaine",
+              "ipa": "ameʁikɛn",
+              "say": "ah-may-ree-KEN",
+              "gender": "f."
+            }
+          ],
+          "en": "American",
+          "inDialogue": true,
+          "examples": [
+            {
+              "fr": "Êtes-vous américain ?",
+              "en": "Are you American? (to a man)",
+              "audio": "audio/03.09/03.mp3"
+            },
+            {
+              "fr": "Odette est américaine.",
+              "en": "Odette is American."
+            },
+            {
+              "fr": "Je suis américain, de Boston.",
+              "en": "I’m American, from Boston. (a man speaking)"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "canadien",
+              "ipa": "kanadjɛ̃",
+              "say": "kah-nah-DYEH(N)",
+              "gender": "m."
+            },
+            {
+              "fr": "canadienne",
+              "ipa": "kanadjɛn",
+              "say": "kah-nah-DYEN",
+              "gender": "f."
+            }
+          ],
+          "en": "Canadian",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Marc est canadien.",
+              "en": "Marc is Canadian."
+            },
+            {
+              "fr": "Nadia est canadienne.",
+              "en": "Nadia is Canadian."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "français",
+              "ipa": "fʁɑ̃sɛ",
+              "say": "frah(n)-SEH",
+              "gender": "m."
+            },
+            {
+              "fr": "française",
+              "ipa": "fʁɑ̃sɛz",
+              "say": "frah(n)-SEZ",
+              "gender": "f."
+            }
+          ],
+          "en": "French",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Ils sont français.",
+              "en": "They are French.",
+              "audio": "audio/02.01/07.mp3"
+            },
+            {
+              "fr": "Sophie est française.",
+              "en": "Sophie is French."
+            },
+            {
+              "fr": "Il est français, de Lyon.",
+              "en": "He’s French, from Lyon."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "anglais",
+              "ipa": "ɑ̃ɡlɛ",
+              "say": "ah(n)-GLEH",
+              "gender": "m."
+            },
+            {
+              "fr": "anglaise",
+              "ipa": "ɑ̃ɡlɛz",
+              "say": "ah(n)-GLEZ",
+              "gender": "f."
+            }
+          ],
+          "en": "English",
+          "inDialogue": true,
+          "examples": [
+            {
+              "fr": "Tom est anglais.",
+              "en": "Tom is English."
+            },
+            {
+              "fr": "Emma est anglaise, de Londres.",
+              "en": "Emma is English, from London."
+            },
+            {
+              "fr": "Je suis professeur d’anglais.",
+              "en": "I’m an English teacher."
+            }
+          ]
+        }
+      ]
     }
   ]
 }
