@@ -56,6 +56,69 @@
           "audio": "audio/06.12/13.mp3"
         }
       ]
+    },
+    {
+      "title": "2. Partir, sortir and dormir",
+      "body": [
+        "These three verbs share one pattern. In the singular, the consonant before the ending disappears: je pars, je sors, je dors. It comes back in the plural.",
+        "Partir means to leave on a trip. Sortir means to go out, for example with friends."
+      ],
+      "table": {
+        "headers": [
+          "Person",
+          "partir",
+          "sortir"
+        ],
+        "rows": [
+          [
+            "je",
+            "pars",
+            "sors"
+          ],
+          [
+            "tu",
+            "pars",
+            "sors"
+          ],
+          [
+            "il, elle, on",
+            "part",
+            "sort"
+          ],
+          [
+            "nous",
+            "partons",
+            "sortons"
+          ],
+          [
+            "vous",
+            "partez",
+            "sortez"
+          ],
+          [
+            "ils, elles",
+            "partent",
+            "sortent"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "fr": "Éliane part pour New York.",
+          "en": "Éliane is leaving for New York.",
+          "audio": "audio/07.01/04.mp3"
+        },
+        {
+          "fr": "Nous sortons vendredi.",
+          "en": "We’re going out on Friday.",
+          "audio": "audio/07.01/06.mp3"
+        },
+        {
+          "fr": "Les chats dorment beaucoup.",
+          "en": "Cats sleep a lot.",
+          "audio": "audio/07.01/02.mp3"
+        }
+      ]
     }
   ],
   "expressions": []
