@@ -65,6 +65,9 @@
           "fr": "Il faut que tu dormes.",
           "en": "You have to sleep."
         }
+      ],
+      "articles": [
+        "subjunctive"
       ]
     },
     {
@@ -141,6 +144,9 @@
           "fr": "Il faut que j’aille à la banque.",
           "en": "I have to go to the bank."
         }
+      ],
+      "articles": [
+        "subjunctive"
       ]
     },
     {
@@ -162,6 +168,9 @@
           "fr": "Je ne pense pas qu’elle comprenne.",
           "en": "I don’t think she understands."
         }
+      ],
+      "articles": [
+        "subjunctive"
       ]
     },
     {
@@ -183,6 +192,9 @@
           "fr": "Attends ici jusqu’à ce que je revienne.",
           "en": "Wait here until I come back."
         }
+      ],
+      "articles": [
+        "subjunctive"
       ]
     },
     {

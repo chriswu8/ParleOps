@@ -787,6 +787,9 @@
     {
       "title": "In the kitchen",
       "extra": true,
+      "articles": [
+        "words-built-from-words"
+      ],
       "words": [
         {
           "forms": [
@@ -2792,6 +2795,9 @@
     {
       "title": "More phrases with the subjunctive",
       "extra": true,
+      "articles": [
+        "subjunctive"
+      ],
       "words": [
         {
           "forms": [
