@@ -1,0 +1,102 @@
+{
+  "exercises": [
+    {
+      "type": "listen",
+      "title": "Listen and identify",
+      "instructions": "Play each sentence, then choose what you heard or what it means.",
+      "items": [
+        {
+          "fr": "nous prendrons le train",
+          "en": "we will take the train",
+          "answer": "prendrons",
+          "choices": [
+            "prenons",
+            "prendrons",
+            "prendrions"
+          ],
+          "audio": "audio/15.01/03.mp3"
+        },
+        {
+          "fr": "vous serez déjà à Boston",
+          "en": "you will already be in Boston",
+          "answer": "serez",
+          "choices": [
+            "êtes",
+            "serez",
+            "étiez"
+          ],
+          "audio": "audio/15.01/05.mp3"
+        },
+        {
+          "fr": "J’aimerais sortir.",
+          "en": "I would like to go out.",
+          "answer": "J’aimerais",
+          "choices": [
+            "J’aime",
+            "J’aimais",
+            "J’aimerais"
+          ],
+          "audio": "audio/15.04/01.mp3"
+        },
+        {
+          "fr": "Renée partira.",
+          "en": "Renée will leave.",
+          "answer": "partira",
+          "choices": [
+            "part",
+            "partira",
+            "est partie"
+          ],
+          "audio": "audio/15.01/01.mp3"
+        },
+        {
+          "fr": "Si j’étais libre, je serais avec toi.",
+          "en": "If I were free, I would be with you.",
+          "answer": "libre",
+          "choices": [
+            "libre",
+            "riche",
+            "malade"
+          ],
+          "audio": "audio/15.05/01.mp3"
+        },
+        {
+          "fr": "Si j’ai l’argent, j’irai à Québec cet été.",
+          "en": "If I have the money, I’ll go to Québec City this summer.",
+          "answer": "If I have the money, I’ll go.",
+          "choices": [
+            "I had the money, so I went.",
+            "If I have the money, I’ll go.",
+            "I don’t have the money to go."
+          ],
+          "choiceLang": "en",
+          "audio": "audio/15.02/05.mp3"
+        },
+        {
+          "fr": "Tu devrais faire de l’exercice.",
+          "en": "You should exercise.",
+          "answer": "You should exercise.",
+          "choices": [
+            "You should exercise.",
+            "You exercise every day.",
+            "You will not exercise."
+          ],
+          "choiceLang": "en",
+          "audio": "audio/15.05/05.mp3"
+        },
+        {
+          "fr": "Ils voudraient voyager.",
+          "en": "They would like to travel.",
+          "answer": "They would like to travel.",
+          "choices": [
+            "They are traveling.",
+            "They traveled.",
+            "They would like to travel."
+          ],
+          "choiceLang": "en",
+          "audio": "audio/15.04/02.mp3"
+        }
+      ]
+    }
+  ]
+}
