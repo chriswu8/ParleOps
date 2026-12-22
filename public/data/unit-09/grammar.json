@@ -1,0 +1,62 @@
+{
+  "grammar": [
+    {
+      "title": "1. To and from places",
+      "body": [
+        "For cities, use à to go there and de to come from there: à Paris, de Paris.",
+        "For countries it depends on the gender. Most countries that end in -e are feminine and take en and de. The others take au and du. Plural names take aux and des."
+      ],
+      "table": {
+        "headers": [
+          "",
+          "to, in",
+          "from"
+        ],
+        "rows": [
+          [
+            "City",
+            "à Montréal",
+            "de Montréal"
+          ],
+          [
+            "Feminine country",
+            "en France",
+            "de France"
+          ],
+          [
+            "Masculine country",
+            "au Canada",
+            "du Canada"
+          ],
+          [
+            "Plural country",
+            "aux États-Unis",
+            "des États-Unis"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "fr": "Je vais en France.",
+          "en": "I’m going to France."
+        },
+        {
+          "fr": "J’aime mieux passer les vacances au Mexique.",
+          "en": "I prefer to spend my vacation in Mexico.",
+          "audio": "audio/06.12/04.mp3"
+        },
+        {
+          "fr": "Ils arrivent du Canada.",
+          "en": "They’re arriving from Canada.",
+          "audio": "audio/06.12/09.mp3"
+        },
+        {
+          "fr": "Cet avion arrive des États-Unis.",
+          "en": "This plane is arriving from the United States.",
+          "audio": "audio/06.12/13.mp3"
+        }
+      ]
+    }
+  ],
+  "expressions": []
+}
