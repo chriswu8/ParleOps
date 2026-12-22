@@ -45,6 +45,82 @@
       ],
       "mistake": "Translating an English idiom word by word. *Je suis sur la lune* does not mean you are happy. It only says that you are on the moon.",
       "lesson": "unit-22/vocabulary/etre-aux-anges"
+    },
+    {
+      "slug": "learn-an-idiom",
+      "title": "How to learn an idiom you can use",
+      "summary": "Which words change, which stay, and how to check that it fits.",
+      "group": "Meaning behind the words",
+      "body": [
+        {
+          "text": "An idiom is a group of words with one meaning, like “to pull someone’s leg”. You learn it as a block, but one or two small parts of it move."
+        },
+        {
+          "heading": "What changes"
+        },
+        {
+          "text": "The verb changes with the person and the time. Small words such as *mon*, *ton* and *son* change to match the person."
+        },
+        {
+          "table": {
+            "headers": [
+              "Person",
+              "avoir faim",
+              "donner sa langue au chat"
+            ],
+            "rows": [
+              [
+                "I",
+                "J’ai faim.",
+                "Je donne ma langue au chat."
+              ],
+              [
+                "you",
+                "Tu as faim.",
+                "Tu donnes ta langue au chat."
+              ],
+              [
+                "she",
+                "Elle a faim.",
+                "Elle donne sa langue au chat."
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "What stays"
+        },
+        {
+          "text": "Everything else is frozen. You cannot swap an animal, a color or a food for one you like better."
+        },
+        {
+          "examples": [
+            {
+              "fr": "Il pleut des cordes.",
+              "en": "It’s pouring.",
+              "literal": "It is raining ropes."
+            },
+            {
+              "fr": "J’ai un chat dans la gorge.",
+              "en": "I have a frog in my throat.",
+              "literal": "I have a cat in the throat."
+            }
+          ]
+        },
+        {
+          "heading": "Four questions to ask"
+        },
+        {
+          "list": [
+            "What picture do the words paint?",
+            "What does the speaker feel: happy, annoyed, joking?",
+            "Would I say it to a friend, to my boss, or to both?",
+            "Can I make one true sentence about my own life with it?"
+          ]
+        }
+      ],
+      "mistake": "Using an idiom too often. One in a talk sounds natural. Five in a row sounds like a joke.",
+      "lesson": "unit-20/vocabulary/poser-un-lapin-a"
     }
   ]
 }
