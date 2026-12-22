@@ -926,6 +926,207 @@
           ]
         }
       ]
+    },
+    {
+      "title": "Built with a prefix",
+      "extra": true,
+      "words": [
+        {
+          "forms": [
+            {
+              "fr": "impossible",
+              "ipa": "ɛ̃pɔsibl",
+              "say": "eh(n)-poh-SEEBL"
+            }
+          ],
+          "en": "impossible",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "C’est impossible !",
+              "en": "It’s impossible!"
+            },
+            {
+              "fr": "une mission impossible",
+              "en": "an impossible mission"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "malheureux",
+              "ipa": "maløʁø",
+              "say": "mah-luh-RUH"
+            },
+            {
+              "fr": "malheureuse",
+              "ipa": "maløʁøz",
+              "say": "mah-luh-RUHZ"
+            }
+          ],
+          "en": "unhappy",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "un enfant malheureux",
+              "en": "an unhappy child"
+            },
+            {
+              "fr": "Elle est malheureuse ici.",
+              "en": "She’s unhappy here."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "malhonnête",
+              "ipa": "malɔnɛt",
+              "say": "mah-loh-NET"
+            }
+          ],
+          "en": "dishonest",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "un vendeur malhonnête",
+              "en": "a dishonest salesman"
+            },
+            {
+              "fr": "C’est malhonnête.",
+              "en": "It’s dishonest."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "désagréable",
+              "ipa": "dezaɡʁeabl",
+              "say": "day-zah-gray-AHBL"
+            }
+          ],
+          "en": "unpleasant",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "une odeur désagréable",
+              "en": "an unpleasant smell"
+            },
+            {
+              "fr": "Il est désagréable avec moi.",
+              "en": "He’s unpleasant to me."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "défaire",
+              "ipa": "defɛʁ",
+              "say": "day-FEHR"
+            }
+          ],
+          "en": "to undo",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "défaire sa valise",
+              "en": "to unpack your suitcase"
+            },
+            {
+              "fr": "Le nœud est défait.",
+              "en": "The knot has come undone."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "refaire",
+              "ipa": "ʁəfɛʁ",
+              "say": "ruh-FEHR"
+            }
+          ],
+          "en": "to do again",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "On refait l’exercice.",
+              "en": "We’re doing the exercise again."
+            },
+            {
+              "fr": "J’ai refait le gâteau.",
+              "en": "I made the cake again."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "relire",
+              "ipa": "ʁəliʁ",
+              "say": "ruh-LEER"
+            }
+          ],
+          "en": "to reread",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Relis ta lettre.",
+              "en": "Reread your letter."
+            },
+            {
+              "fr": "J’ai relu ce roman.",
+              "en": "I reread that novel."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "irresponsable",
+              "ipa": "iʁɛspɔ̃sabl",
+              "say": "ee-ress-poh(n)-SAHBL"
+            }
+          ],
+          "en": "irresponsible",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "un conducteur irresponsable",
+              "en": "an irresponsible driver"
+            },
+            {
+              "fr": "C’est irresponsable de sa part.",
+              "en": "It’s irresponsible of him."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la préhistoire",
+              "ipa": "la pʁeistwaʁ",
+              "say": "lah pray-eess-TWAR",
+              "gender": "f."
+            }
+          ],
+          "en": "prehistory",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "un musée de la préhistoire",
+              "en": "a prehistory museum"
+            },
+            {
+              "fr": "les animaux de la préhistoire",
+              "en": "prehistoric animals"
+            }
+          ]
+        }
+      ]
     }
   ]
 }
