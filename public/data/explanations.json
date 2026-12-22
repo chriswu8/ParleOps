@@ -11698,5 +11698,249 @@
     "articles": [
       "faire-makes-and-does"
     ]
+  },
+  "les-parents": {
+    "headword": "les parents",
+    "picture": {
+      "meaning": "👨‍👩‍👧"
+    },
+    "meaning": "Mother and father, or relatives in general.",
+    "mistake": "*Un parent* can be a cousin or an uncle. The situation tells you which."
+  },
+  "le-petit-fils": {
+    "headword": "le petit-fils",
+    "literal": "small son",
+    "words": [
+      {
+        "word": "petit",
+        "en": "small"
+      },
+      {
+        "word": "fils",
+        "en": "son"
+      }
+    ],
+    "picture": {
+      "meaning": "👴👶"
+    },
+    "meaning": "A grandson. English uses “grand” on both sides, but French uses “small” for the younger ones.",
+    "mistake": "*Fils* is said FEESS. A granddaughter is *une petite-fille*, but *une petite fille*, with no hyphen, is a little girl.",
+    "articles": [
+      "words-built-from-words"
+    ]
+  },
+  "le-beau-pere": {
+    "headword": "le beau-père",
+    "literal": "handsome father",
+    "words": [
+      {
+        "word": "beau",
+        "en": "beautiful, nice"
+      },
+      {
+        "word": "père",
+        "en": "father"
+      }
+    ],
+    "picture": {
+      "meaning": "👔"
+    },
+    "meaning": "A father-in-law or a stepfather. *Beau* here means “by marriage”, not good-looking.",
+    "mistake": "A handsome father is *un père qui est beau*.",
+    "articles": [
+      "words-built-from-words"
+    ]
+  },
+  "le-beau-frere": {
+    "headword": "le beau-frère",
+    "literal": "handsome brother",
+    "words": [
+      {
+        "word": "beau",
+        "en": "beautiful, nice"
+      },
+      {
+        "word": "frère",
+        "en": "brother"
+      }
+    ],
+    "picture": {
+      "meaning": "👔"
+    },
+    "meaning": "A brother-in-law. *Beau* here means “by marriage”.",
+    "mistake": "A stepbrother or half brother is *un demi-frère*.",
+    "articles": [
+      "words-built-from-words"
+    ]
+  },
+  "le-beau-fils": {
+    "headword": "le beau-fils",
+    "literal": "handsome son",
+    "words": [
+      {
+        "word": "beau",
+        "en": "beautiful, nice"
+      },
+      {
+        "word": "fils",
+        "en": "son"
+      }
+    ],
+    "picture": {
+      "meaning": "👔"
+    },
+    "meaning": "A son-in-law or a stepson. *Un gendre* is another word for a son-in-law.",
+    "articles": [
+      "words-built-from-words"
+    ]
+  },
+  "l-arriere-grand-pere": {
+    "headword": "l’arrière-grand-père",
+    "literal": "back grandfather",
+    "words": [
+      {
+        "word": "arrière",
+        "en": "back"
+      },
+      {
+        "word": "grand",
+        "en": "big"
+      },
+      {
+        "word": "père",
+        "en": "father"
+      }
+    ],
+    "picture": {
+      "meaning": "👴👴"
+    },
+    "meaning": "A great-grandfather. *Arrière* means “back”, one step further back in time.",
+    "articles": [
+      "words-built-from-words"
+    ]
+  },
+  "l-assistant-social": {
+    "headword": "l’assistant social",
+    "literal": "social assistant",
+    "words": [
+      {
+        "word": "assistant",
+        "en": "assistant"
+      },
+      {
+        "word": "social",
+        "en": "social"
+      }
+    ],
+    "picture": {
+      "meaning": "🤝"
+    },
+    "meaning": "A social worker.",
+    "articles": [
+      "words-built-from-words"
+    ]
+  },
+  "le-maillot-de-bain": {
+    "headword": "le maillot de bain",
+    "literal": "jersey of bath",
+    "words": [
+      {
+        "word": "maillot",
+        "en": "jersey"
+      },
+      {
+        "word": "de",
+        "en": "of"
+      },
+      {
+        "word": "bain",
+        "en": "bath"
+      }
+    ],
+    "picture": {
+      "meaning": "🩱🏊"
+    },
+    "meaning": "A swimsuit. *Bain* means a bath, and also a swim.",
+    "articles": [
+      "words-built-from-words"
+    ]
+  },
+  "la-robe-de-nuit": {
+    "headword": "la robe de nuit",
+    "literal": "dress of night",
+    "words": [
+      {
+        "word": "robe",
+        "en": "dress"
+      },
+      {
+        "word": "de",
+        "en": "of"
+      },
+      {
+        "word": "nuit",
+        "en": "night"
+      }
+    ],
+    "picture": {
+      "meaning": "🌙👗"
+    },
+    "meaning": "A nightgown.",
+    "articles": [
+      "words-built-from-words"
+    ]
+  },
+  "le-soutien-gorge": {
+    "headword": "le soutien-gorge",
+    "literal": "support-throat",
+    "words": [
+      {
+        "word": "soutien",
+        "en": "support"
+      },
+      {
+        "word": "gorge",
+        "en": "throat"
+      }
+    ],
+    "picture": {
+      "meaning": "👙"
+    },
+    "meaning": "A bra. *Gorge* now means throat, but in old polite French it also meant the chest.",
+    "articles": [
+      "words-built-from-words"
+    ]
+  },
+  "bas": {
+    "headword": "bas",
+    "picture": {
+      "meaning": "⬇️🧦"
+    },
+    "meaning": "As a noun, *les bas* are stockings. As an adjective, *bas* means low."
+  },
+  "les-boucles-d-oreille": {
+    "headword": "les boucles d’oreille",
+    "literal": "loops of ear",
+    "words": [
+      {
+        "word": "boucles",
+        "en": "loops"
+      },
+      {
+        "word": "d’",
+        "en": "of"
+      },
+      {
+        "word": "oreille",
+        "en": "ear"
+      }
+    ],
+    "picture": {
+      "meaning": "👂💍"
+    },
+    "meaning": "Earrings.",
+    "articles": [
+      "words-built-from-words"
+    ]
   }
 }
