@@ -1,0 +1,136 @@
+{
+  "categories": [
+    {
+      "title": "Passing on news",
+      "words": [
+        {
+          "forms": [
+            {
+              "fr": "raconter",
+              "ipa": "ʁakɔ̃te",
+              "say": "rah-koh(n)-TAY"
+            }
+          ],
+          "en": "to tell (a story)",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Raconte-moi ta journée.",
+              "en": "Tell me about your day."
+            },
+            {
+              "fr": "Il raconte toujours la même histoire.",
+              "en": "He always tells the same story."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "avouer",
+              "ipa": "avwe",
+              "say": "ah-VWAY"
+            }
+          ],
+          "en": "to admit, to confess",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "J’avoue que j’ai tort.",
+              "en": "I admit that I’m wrong."
+            },
+            {
+              "fr": "Il a avoué son secret.",
+              "en": "He confessed his secret."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "prévenir",
+              "ipa": "pʁevəniʁ",
+              "say": "pray-vuh-NEER"
+            }
+          ],
+          "en": "to warn, to let know",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Préviens-moi si tu es en retard.",
+              "en": "Let me know if you’re late."
+            },
+            {
+              "fr": "Je t’avais prévenu !",
+              "en": "I warned you!"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "sans blague",
+              "ipa": "sɑ̃ blaɡ",
+              "say": "sah(n) BLAHG"
+            }
+          ],
+          "en": "no kidding",
+          "inDialogue": true,
+          "examples": [
+            {
+              "fr": "Sans blague, il a gagné !",
+              "en": "No kidding, he won!"
+            },
+            {
+              "fr": "Tu chantes ? Sans blague !",
+              "en": "You sing? No kidding!"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "rien de spécial",
+              "ipa": "ʁiɛ̃ də spesjal",
+              "say": "ree-eh(n) duh spay-SYAHL"
+            }
+          ],
+          "en": "nothing special",
+          "inDialogue": true,
+          "examples": [
+            {
+              "fr": "Je n’ai rien de spécial à dire.",
+              "en": "I have nothing special to say."
+            },
+            {
+              "fr": "Ce soir ? Rien de spécial.",
+              "en": "Tonight? Nothing special."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la rumeur",
+              "ipa": "la ʁymœʁ",
+              "say": "lah rew-MUHR",
+              "gender": "f."
+            }
+          ],
+          "en": "the rumor",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Ce n’est qu’une rumeur.",
+              "en": "It’s only a rumor."
+            },
+            {
+              "fr": "La rumeur court dans le quartier.",
+              "en": "The rumor is going around the neighborhood."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
