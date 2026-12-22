@@ -1,5 +1,8 @@
 // The box that explains a fixed expression. One box is shared by the whole page.
+import { articleLinks } from './articles.js';
 import { h } from './dom.js';
+import { explain, explanationFor, howItWorks, meaning } from './explanations.js';
+import { lessonLink } from './lesson-link.js';
 import { exampleRow } from './read-aloud.js';
 
 const GAP = 6;
@@ -11,15 +14,6 @@ export const isTipOpen = (button) => owner === button && tip.matches(':popover-o
 
 export function closeTip() {
   if (tip.matches(':popover-open')) tip.hidePopover();
-}
-
-function lessonLink(lesson) {
-  const unit = Number(lesson.match(/^unit-(\d+)/)[1]);
-  return h(
-    'a',
-    { class: 'tip-link', href: `#/${lesson}`, target: '_blank', rel: 'noopener' },
-    `See the lesson in Unit ${unit} (new tab)`,
-  );
 }
 
 // Below the expression, or above it when there is no room below.
@@ -42,12 +36,22 @@ export function toggleTip(button, { fr, en, examples, lesson }) {
   closeTip();
   owner = button;
   tip.setAttribute('aria-label', `Meaning of ${fr}`);
+  const explanation = explanationFor(fr);
+  const sentences = explanation.example ? [...examples, explanation.example] : examples;
   tip.replaceChildren(
-    h('p', { lang: 'fr', class: 'tip-title' }, fr),
-    h('p', {}, en),
-    h('ul', { class: 'examples' }, examples.map((item) => exampleRow(item))),
-    ...(lesson ? [lessonLink(lesson)] : []),
+    ...[
+      h('p', { lang: 'fr', class: 'tip-title' }, fr),
+      meaning(en, explanation),
+      explain(explanation),
+      howItWorks(explanation),
+      h('ul', { class: 'examples' }, sentences.map((item) => exampleRow(item))),
+      lesson ? lessonLink(lesson) : null,
+      articleLinks(explanation.articles),
+    ]
+      .flat()
+      .filter(Boolean),
   );
+  tip.scrollTop = 0;
   tip.showPopover({ source: button });
   place(button);
 }

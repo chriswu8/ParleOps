@@ -16,7 +16,9 @@
 .tip-box {
   position: absolute;
   inset: auto;
-  width: min(22rem, calc(100vw - 1rem));
+  width: min(26rem, calc(100vw - 1rem));
+  max-height: min(34rem, 70vh);
+  overflow-y: auto;
   margin: 0;
   padding: 0.9rem 1rem;
   border: 1px solid var(--line);
@@ -30,6 +32,11 @@
   margin: 0;
   font-size: 1.15rem;
   font-weight: 600;
+}
+
+.tip-box .meaning,
+.tip-box .examples {
+  margin-left: 0;
 }
 
 .tip-link {
