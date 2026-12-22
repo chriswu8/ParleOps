@@ -911,6 +911,222 @@
           ]
         }
       ]
+    },
+    {
+      "title": "More colors",
+      "extra": true,
+      "words": [
+        {
+          "forms": [
+            {
+              "fr": "jaune",
+              "ipa": "ʒon",
+              "say": "ZHOHN"
+            }
+          ],
+          "en": "yellow",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "un vélo jaune",
+              "en": "a yellow bike"
+            },
+            {
+              "fr": "La cuisine est jaune.",
+              "en": "The kitchen is yellow."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "vert",
+              "ipa": "vɛʁ",
+              "say": "VEHR"
+            },
+            {
+              "fr": "verte",
+              "ipa": "vɛʁt",
+              "say": "VEHRT"
+            }
+          ],
+          "en": "green",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "un manteau vert",
+              "en": "a green coat"
+            },
+            {
+              "fr": "La porte est verte.",
+              "en": "The door is green."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "marron",
+              "ipa": "maʁɔ̃",
+              "say": "mah-ROH(N)"
+            }
+          ],
+          "en": "brown",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "un sac marron",
+              "en": "a brown bag"
+            },
+            {
+              "fr": "J’ai les yeux marron.",
+              "en": "I have brown eyes."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "rose",
+              "ipa": "ʁoz",
+              "say": "ROHZ"
+            }
+          ],
+          "en": "pink",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "une fleur rose",
+              "en": "a pink flower"
+            },
+            {
+              "fr": "Le mur est rose.",
+              "en": "The wall is pink."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "violet",
+              "ipa": "vjɔlɛ",
+              "say": "vyoh-LEH"
+            },
+            {
+              "fr": "violette",
+              "ipa": "vjɔlɛt",
+              "say": "vyoh-LET"
+            }
+          ],
+          "en": "purple",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "un cahier violet",
+              "en": "a purple notebook"
+            },
+            {
+              "fr": "une robe violette",
+              "en": "a purple dress"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "orange",
+              "ipa": "ɔʁɑ̃ʒ",
+              "say": "oh-RAH(N)ZH"
+            }
+          ],
+          "en": "orange",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "un chat orange",
+              "en": "an orange cat"
+            },
+            {
+              "fr": "La lampe est orange.",
+              "en": "The lamp is orange."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "bleu marine",
+              "ipa": "blø maʁin",
+              "say": "bluh mah-REEN"
+            }
+          ],
+          "en": "navy blue",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "un fauteuil bleu marine",
+              "en": "a navy blue armchair",
+              "audio": "audio/02.13/04.mp3"
+            },
+            {
+              "fr": "une veste bleu marine",
+              "en": "a navy blue jacket"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "blond",
+              "ipa": "blɔ̃",
+              "say": "BLOH(N)"
+            },
+            {
+              "fr": "blonde",
+              "ipa": "blɔ̃d",
+              "say": "BLOH(N)D"
+            }
+          ],
+          "en": "blond",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Il est blond.",
+              "en": "He’s blond."
+            },
+            {
+              "fr": "Ma sœur est blonde.",
+              "en": "My sister is blond."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "brun",
+              "ipa": "bʁɛ̃",
+              "say": "BREH(N)"
+            },
+            {
+              "fr": "brune",
+              "ipa": "bʁyn",
+              "say": "BREWN"
+            }
+          ],
+          "en": "dark-haired, brown",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "David est brun.",
+              "en": "David is dark-haired."
+            },
+            {
+              "fr": "Elle est brune.",
+              "en": "She’s dark-haired."
+            }
+          ]
+        }
+      ]
     }
   ]
 }
