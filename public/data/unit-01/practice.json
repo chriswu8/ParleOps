@@ -95,6 +95,75 @@
           "audio": "audio/02.03/08.mp3"
         }
       ]
+    },
+    {
+      "type": "fill",
+      "title": "Fill in the blank",
+      "instructions": "Type the missing word. Missing accents are accepted, and the correct spelling is shown.",
+      "items": [
+        {
+          "fr": "Je suis de Québec.",
+          "en": "I’m from Québec City.",
+          "prompt": "Je ___ de Québec.",
+          "answer": "suis",
+          "hint": "I’m from Québec City.",
+          "audio": "audio/03.13/03-answer.mp3"
+        },
+        {
+          "fr": "Vous êtes du Canada ?",
+          "en": "Are you from Canada?",
+          "prompt": "Vous ___ du Canada ?",
+          "answer": "êtes",
+          "hint": "Are you from Canada?",
+          "audio": "audio/02.03/08.mp3"
+        },
+        {
+          "fr": "Nous sommes très sympathiques !",
+          "en": "We are very nice!",
+          "prompt": "Nous ___ très sympathiques !",
+          "answer": "sommes",
+          "hint": "We are very nice!",
+          "audio": "audio/02.01/04.mp3"
+        },
+        {
+          "fr": "Ils sont français.",
+          "en": "They are French.",
+          "prompt": "Ils ___ français.",
+          "answer": "sont",
+          "hint": "They are French.",
+          "audio": "audio/02.01/07.mp3"
+        },
+        {
+          "fr": "Je m’appelle Rachelle.",
+          "en": "My name is Rachelle.",
+          "prompt": "Je ___ Rachelle.",
+          "answer": "m’appelle",
+          "hint": "My name is Rachelle.",
+          "audio": "audio/05.07/02.mp3"
+        },
+        {
+          "fr": "C’est un ami.",
+          "en": "He’s a friend.",
+          "prompt": "C’est ___ ami.",
+          "answer": "un",
+          "hint": "He’s a friend."
+        },
+        {
+          "fr": "Nadia est canadienne.",
+          "en": "Nadia is Canadian.",
+          "prompt": "Nadia est ___.",
+          "answer": "canadienne",
+          "hint": "Nadia is Canadian."
+        },
+        {
+          "fr": "Comment vas-tu ?",
+          "en": "How are you? (to a friend)",
+          "prompt": "Comment vas-___ ?",
+          "answer": "tu",
+          "hint": "How are you? (to a friend)",
+          "audio": "audio/03.12/04.mp3"
+        }
+      ]
     }
   ]
 }
