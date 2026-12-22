@@ -231,5 +231,29 @@
       ]
     }
   ],
-  "expressions": []
+  "expressions": [
+    {
+      "title": "Le train, le pain, demain",
+      "body": [
+        "Ain sounds like the in of vin. Train is TREH(N), with no n at the end.",
+        "In the feminine the n comes back: prochain is proh-SHEH(N), prochaine is proh-SHEN."
+      ],
+      "examples": [
+        {
+          "fr": "le dernier train",
+          "en": "the last train",
+          "audio": "audio/01.06/09-question.mp3"
+        },
+        {
+          "fr": "Le prochain train est à midi.",
+          "en": "The next train is at noon."
+        },
+        {
+          "fr": "Nous allons voyager l’année prochaine.",
+          "en": "We’re going to travel next year.",
+          "audio": "audio/06.03/03.mp3"
+        }
+      ]
+    }
+  ]
 }
