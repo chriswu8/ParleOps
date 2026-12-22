@@ -4103,6 +4103,264 @@
           ]
         }
       ]
+    },
+    {
+      "title": "Inside, outside, up and down",
+      "extra": true,
+      "words": [
+        {
+          "forms": [
+            {
+              "fr": "dehors",
+              "ipa": "dəɔʁ",
+              "say": "duh-OR"
+            }
+          ],
+          "en": "outside",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Les enfants jouaient dehors.",
+              "en": "The children were playing outside."
+            },
+            {
+              "fr": "Il fait froid dehors.",
+              "en": "It’s cold outside."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "à l’intérieur",
+              "ipa": "a lɛ̃teʁjœʁ",
+              "say": "ah leh(n)-tay-RYUHR"
+            }
+          ],
+          "en": "inside",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "On restait à l’intérieur.",
+              "en": "We stayed inside."
+            },
+            {
+              "fr": "Il fait chaud à l’intérieur.",
+              "en": "It’s warm inside."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "à l’extérieur",
+              "ipa": "a lɛksteʁjœʁ",
+              "say": "ah leks-tay-RYUHR"
+            }
+          ],
+          "en": "outside",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Le chien dormait à l’extérieur.",
+              "en": "The dog slept outside."
+            },
+            {
+              "fr": "une table à l’extérieur",
+              "en": "a table outside"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "en haut",
+              "ipa": "ɑ̃ o",
+              "say": "ah(n) OH"
+            }
+          ],
+          "en": "upstairs, up",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Ma chambre était en haut.",
+              "en": "My bedroom was upstairs."
+            },
+            {
+              "fr": "Regarde en haut !",
+              "en": "Look up!"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "en bas",
+              "ipa": "ɑ̃ ba",
+              "say": "ah(n) BAH"
+            }
+          ],
+          "en": "downstairs, down",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "La cuisine est en bas.",
+              "en": "The kitchen is downstairs."
+            },
+            {
+              "fr": "Je t’attends en bas.",
+              "en": "I’m waiting for you downstairs."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "là-haut",
+              "ipa": "lao",
+              "say": "lah-OH"
+            }
+          ],
+          "en": "up there",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Il y a un oiseau là-haut.",
+              "en": "There’s a bird up there."
+            },
+            {
+              "fr": "Que fais-tu là-haut ?",
+              "en": "What are you doing up there?"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "en avant",
+              "ipa": "ɑ̃n‿avɑ̃",
+              "say": "ah(n)-nah-VAH(N)"
+            }
+          ],
+          "en": "forward, in front",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "En avant !",
+              "en": "Forward!"
+            },
+            {
+              "fr": "Il marchait en avant.",
+              "en": "He was walking in front."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "à l’arrière",
+              "ipa": "a laʁjɛʁ",
+              "say": "ah lah-RYEHR"
+            }
+          ],
+          "en": "in back",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Les enfants étaient à l’arrière.",
+              "en": "The children were in back."
+            },
+            {
+              "fr": "un jardin à l’arrière",
+              "en": "a garden in back"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "au fond",
+              "ipa": "o fɔ̃",
+              "say": "oh FOH(N)"
+            }
+          ],
+          "en": "at the back, at the bottom",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "La grange était au fond du jardin.",
+              "en": "The barn was at the back of the garden."
+            },
+            {
+              "fr": "au fond de la salle",
+              "en": "at the back of the room"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "tout près",
+              "ipa": "tu pʁɛ",
+              "say": "too PREH"
+            }
+          ],
+          "en": "very near",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "L’école était tout près.",
+              "en": "The school was very near."
+            },
+            {
+              "fr": "C’est tout près d’ici.",
+              "en": "It’s very near here."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "tant",
+              "ipa": "tɑ̃",
+              "say": "TAH(N)"
+            }
+          ],
+          "en": "so much",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Je l’aimais tant !",
+              "en": "I loved him so much!"
+            },
+            {
+              "fr": "Ne parle pas tant !",
+              "en": "Don’t talk so much!"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "plus mal",
+              "ipa": "ply mal",
+              "say": "plew MAHL"
+            }
+          ],
+          "en": "worse",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Il chante plus mal que moi.",
+              "en": "He sings worse than I do."
+            },
+            {
+              "fr": "Ça va plus mal aujourd’hui.",
+              "en": "Things are worse today."
+            }
+          ]
+        }
+      ]
     }
   ]
 }
