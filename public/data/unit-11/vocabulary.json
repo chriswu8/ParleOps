@@ -1,0 +1,144 @@
+{
+  "categories": [
+    {
+      "title": "Childhood",
+      "words": [
+        {
+          "forms": [
+            {
+              "fr": "l’enfance",
+              "ipa": "lɑ̃fɑ̃s",
+              "say": "lah(n)-FAH(N)SS",
+              "gender": "f."
+            }
+          ],
+          "en": "childhood",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "J’ai de bons souvenirs de mon enfance.",
+              "en": "I have good memories of my childhood."
+            },
+            {
+              "fr": "Son enfance était heureuse.",
+              "en": "Her childhood was happy."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le souvenir",
+              "ipa": "lə suvniʁ",
+              "say": "luh soov-NEER",
+              "gender": "m."
+            }
+          ],
+          "en": "the memory, the souvenir",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "C’est un beau souvenir.",
+              "en": "It’s a lovely memory."
+            },
+            {
+              "fr": "Nous nous souvenons de notre ancienne école.",
+              "en": "We remember our old school.",
+              "audio": "audio/12.10/07.mp3"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "l’école",
+              "ipa": "lekɔl",
+              "say": "lay-KUL",
+              "gender": "f."
+            }
+          ],
+          "en": "the school",
+          "inDialogue": true,
+          "examples": [
+            {
+              "fr": "C’était vraiment une école spéciale.",
+              "en": "It was really a special school.",
+              "audio": "audio/14.03/07.mp3"
+            },
+            {
+              "fr": "Je marchais jusqu’à l’école.",
+              "en": "I used to walk to school."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la photo",
+              "ipa": "la foto",
+              "say": "lah foh-TOH",
+              "gender": "f."
+            }
+          ],
+          "en": "the photo",
+          "inDialogue": true,
+          "examples": [
+            {
+              "fr": "Montrent-elles la photo à Martine ?",
+              "en": "Are they showing Martine the photo?",
+              "audio": "audio/09.11/12-question.mp3"
+            },
+            {
+              "fr": "C’est une vieille photo.",
+              "en": "It’s an old photo."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "l’histoire",
+              "ipa": "listwaʁ",
+              "say": "leess-TWAR",
+              "gender": "f."
+            }
+          ],
+          "en": "the story, history",
+          "inDialogue": true,
+          "examples": [
+            {
+              "fr": "Il raconte une histoire.",
+              "en": "He’s telling a story."
+            },
+            {
+              "fr": "J’aime les histoires de Mamie.",
+              "en": "I like Grandma’s stories."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "jouer",
+              "ipa": "ʒwe",
+              "say": "ZHWAY"
+            }
+          ],
+          "en": "to play",
+          "inDialogue": true,
+          "examples": [
+            {
+              "fr": "Les enfants jouent-ils dehors le soir en été ?",
+              "en": "Do the children play outside on summer evenings?",
+              "audio": "audio/10.11/14.mp3"
+            },
+            {
+              "fr": "Je jouais dans le jardin.",
+              "en": "I used to play in the garden."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
