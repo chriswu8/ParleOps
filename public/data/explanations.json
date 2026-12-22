@@ -7084,5 +7084,349 @@
       "en": "Have a good trip and see you soon!"
     },
     "mistake": "With a day or time, use *à* + the time: *à demain*, *à lundi*, *à ce soir*."
+  },
+  "bonne-nuit": {
+    "headword": "bonne nuit",
+    "words": [
+      {
+        "word": "bonne",
+        "en": "good"
+      },
+      {
+        "word": "nuit",
+        "en": "night"
+      }
+    ],
+    "picture": {
+      "literal": "🌙",
+      "meaning": "🛏️"
+    },
+    "meaning": "Good night, said just before someone goes to bed.",
+    "example": {
+      "fr": "Bonne nuit, dors bien !",
+      "en": "Good night, sleep well!"
+    },
+    "mistake": "When you leave a restaurant or a party in the evening, say *bonne soirée* or *bonsoir*."
+  },
+  "de-rien": {
+    "headword": "de rien",
+    "literal": "of nothing",
+    "words": [
+      {
+        "word": "de",
+        "en": "for, of"
+      },
+      {
+        "word": "rien",
+        "en": "nothing"
+      }
+    ],
+    "picture": {
+      "literal": "🙏",
+      "meaning": "🤗"
+    },
+    "meaning": "You’re welcome. You are saying that the favor was nothing.",
+    "usage": "Fine with everyone, but relaxed. *Je vous en prie* is more polite.",
+    "example": {
+      "fr": "Merci pour le café ! De rien.",
+      "en": "Thanks for the coffee! You’re welcome."
+    },
+    "mistake": "Do not translate “you’re welcome” as *bienvenue* in France. In Québec, people do say *bienvenue*.",
+    "articles": [
+      "france-and-quebec"
+    ]
+  },
+  "pas-mal": {
+    "headword": "pas mal",
+    "words": [
+      {
+        "word": "pas",
+        "en": "not"
+      },
+      {
+        "word": "mal",
+        "en": "bad"
+      }
+    ],
+    "picture": {
+      "literal": "🤔",
+      "meaning": "👍"
+    },
+    "meaning": "Not bad, which in French often means quite good.",
+    "example": {
+      "fr": "Pas mal, ton dessin !",
+      "en": "Your drawing is pretty good!"
+    },
+    "mistake": "*Pas mal de* + a noun means “quite a lot of”: *pas mal de gens*."
+  },
+  "comme-ci-comme-ca": {
+    "headword": "comme ci comme ça",
+    "literal": "like this, like that",
+    "words": [
+      {
+        "word": "comme",
+        "en": "like, as"
+      },
+      {
+        "word": "ci",
+        "en": "this"
+      },
+      {
+        "word": "comme",
+        "en": "like, as"
+      },
+      {
+        "word": "ça",
+        "en": "that"
+      }
+    ],
+    "picture": {
+      "literal": "🤷",
+      "meaning": "😐"
+    },
+    "meaning": "So-so.",
+    "usage": "Schoolbooks love it, but you will hear it less in real life. People more often say *bof* or *ça va*.",
+    "example": {
+      "fr": "Le film ? Comme ci comme ça.",
+      "en": "The movie? So-so."
+    }
+  },
+  "d-accord": {
+    "headword": "d’accord",
+    "literal": "of agreement",
+    "words": [
+      {
+        "word": "d’",
+        "en": "of"
+      },
+      {
+        "word": "accord",
+        "en": "agreement"
+      }
+    ],
+    "picture": {
+      "literal": "🤝",
+      "meaning": "👌"
+    },
+    "meaning": "Okay, all right. You are saying that you agree.",
+    "scene": {
+      "situation": "Friends set a time.",
+      "lines": [
+        {
+          "speaker": "A",
+          "fr": "On se retrouve à midi ?",
+          "en": "Shall we meet at noon?",
+          "voice": "female"
+        },
+        {
+          "speaker": "B",
+          "fr": "D’accord, à midi !",
+          "en": "Okay, noon it is!",
+          "voice": "male"
+        }
+      ],
+      "why": "He accepts her plan."
+    },
+    "example": {
+      "fr": "D’accord, je t’attends.",
+      "en": "Okay, I’ll wait for you."
+    },
+    "mistake": "The *d* at the end is silent. “I agree” is *je suis d’accord*, with *être*."
+  },
+  "etre-d-accord": {
+    "headword": "être d’accord",
+    "literal": "to be of agreement",
+    "words": [
+      {
+        "word": "être",
+        "en": "to be"
+      },
+      {
+        "word": "d’",
+        "en": "of"
+      },
+      {
+        "word": "accord",
+        "en": "agreement"
+      }
+    ],
+    "picture": {
+      "literal": "🤝",
+      "meaning": "👍"
+    },
+    "meaning": "To agree with someone.",
+    "example": {
+      "fr": "Mes parents ne sont pas d’accord entre eux.",
+      "en": "My parents don’t agree with each other."
+    },
+    "mistake": "Never say *je suis agréé* or *j’accorde*. *D’accord* does not change for women or groups."
+  },
+  "en-general": {
+    "headword": "en général",
+    "literal": "in general",
+    "words": [
+      {
+        "word": "en",
+        "en": "in"
+      },
+      {
+        "word": "général",
+        "en": "general"
+      }
+    ],
+    "picture": {
+      "literal": "📊",
+      "meaning": "🔁"
+    },
+    "meaning": "Usually, in general.",
+    "example": {
+      "fr": "En général, je me couche à onze heures.",
+      "en": "I usually go to bed at eleven."
+    }
+  },
+  "en-solde": {
+    "headword": "en solde",
+    "literal": "in sale",
+    "words": [
+      {
+        "word": "en",
+        "en": "in"
+      },
+      {
+        "word": "solde",
+        "en": "sale, lower price"
+      }
+    ],
+    "picture": {
+      "literal": "🏷️",
+      "meaning": "🛍️"
+    },
+    "meaning": "On sale, at a reduced price.",
+    "example": {
+      "fr": "Ces bottes sont en solde.",
+      "en": "These boots are on sale."
+    },
+    "mistake": "“For sale” is *à vendre*. *Les soldes* are the official sale seasons."
+  },
+  "d-habitude": {
+    "headword": "d’habitude",
+    "literal": "of habit",
+    "words": [
+      {
+        "word": "d’",
+        "en": "of"
+      },
+      {
+        "word": "habitude",
+        "en": "habit"
+      }
+    ],
+    "picture": {
+      "literal": "🔁",
+      "meaning": "📅"
+    },
+    "meaning": "Usually.",
+    "example": {
+      "fr": "D’habitude, il prend le bus.",
+      "en": "He usually takes the bus."
+    },
+    "mistake": "*Comme d’habitude* means “as usual”."
+  },
+  "tous-les-jours": {
+    "headword": "tous les jours",
+    "literal": "all the days",
+    "words": [
+      {
+        "word": "tous",
+        "en": "all"
+      },
+      {
+        "word": "les",
+        "en": "the"
+      },
+      {
+        "word": "jours",
+        "en": "days"
+      }
+    ],
+    "picture": {
+      "literal": "📅📅",
+      "meaning": "🔁"
+    },
+    "meaning": "Every day.",
+    "example": {
+      "fr": "Je bois du café tous les jours.",
+      "en": "I drink coffee every day."
+    },
+    "mistake": "Do not say the s in *tous* here. *Toute la journée* means “all day long”."
+  },
+  "tout-le-monde": {
+    "headword": "tout le monde",
+    "literal": "all the world",
+    "words": [
+      {
+        "word": "tout",
+        "en": "all"
+      },
+      {
+        "word": "le",
+        "en": "the"
+      },
+      {
+        "word": "monde",
+        "en": "world"
+      }
+    ],
+    "picture": {
+      "literal": "🌍",
+      "meaning": "👥"
+    },
+    "meaning": "Everybody. The words say “all the world”, but it only means the people in question.",
+    "scene": {
+      "situation": "A teacher starts the class.",
+      "lines": [
+        {
+          "speaker": "A",
+          "fr": "Bonjour tout le monde !",
+          "en": "Hello everyone!",
+          "voice": "female"
+        },
+        {
+          "speaker": "B",
+          "fr": "Bonjour, madame !",
+          "en": "Hello, ma’am!",
+          "voice": "male"
+        }
+      ],
+      "why": "She greets the whole class, not the whole planet."
+    },
+    "example": {
+      "fr": "Tout le monde aime ce gâteau.",
+      "en": "Everybody likes this cake."
+    },
+    "mistake": "The verb is singular: *tout le monde est là*. “The whole world” is *le monde entier*."
+  },
+  "tres-peu": {
+    "headword": "très peu",
+    "words": [
+      {
+        "word": "très",
+        "en": "very"
+      },
+      {
+        "word": "peu",
+        "en": "little"
+      }
+    ],
+    "picture": {
+      "literal": "🤏",
+      "meaning": "📉"
+    },
+    "meaning": "Very little, very few.",
+    "example": {
+      "fr": "J’ai très peu de temps.",
+      "en": "I have very little time."
+    },
+    "mistake": "*Un peu* means “a little”, which is positive. *Peu* means “not much”."
   }
 }
