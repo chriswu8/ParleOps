@@ -4057,6 +4057,264 @@
           ]
         }
       ]
+    },
+    {
+      "title": "More verbs followed by à or de",
+      "extra": true,
+      "words": [
+        {
+          "forms": [
+            {
+              "fr": "chercher à",
+              "ipa": "ʃɛʁʃe a",
+              "say": "shehr-SHAY ah"
+            }
+          ],
+          "en": "to try to",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Je cherche à comprendre.",
+              "en": "I’m trying to understand."
+            },
+            {
+              "fr": "Il cherche à louer une voiture.",
+              "en": "He’s trying to rent a car."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "commencer à",
+              "ipa": "kɔmɑ̃se a",
+              "say": "koh-mah(n)-SAY ah"
+            }
+          ],
+          "en": "to begin to",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Il commence à pleuvoir.",
+              "en": "It’s beginning to rain."
+            },
+            {
+              "fr": "Je commence à comprendre.",
+              "en": "I’m beginning to understand."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "continuer à",
+              "ipa": "kɔ̃tinɥe a",
+              "say": "koh(n)-tee-NWAY ah"
+            }
+          ],
+          "en": "to continue to",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "On continue à marcher.",
+              "en": "We keep walking."
+            },
+            {
+              "fr": "Elle continue à étudier.",
+              "en": "She continues to study."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "réussir à",
+              "ipa": "ʁeysiʁ a",
+              "say": "ray-ew-SEER ah"
+            }
+          ],
+          "en": "to succeed in",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Je réussis à trouver l’hôtel.",
+              "en": "I manage to find the hotel."
+            },
+            {
+              "fr": "Il ne réussit pas à dormir.",
+              "en": "He can’t manage to sleep."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "servir à",
+              "ipa": "sɛʁviʁ a",
+              "say": "sehr-VEER ah"
+            }
+          ],
+          "en": "to be used for",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Ça sert à ouvrir la porte.",
+              "en": "It’s used to open the door."
+            },
+            {
+              "fr": "À quoi ça sert ?",
+              "en": "What is that for?"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "tenir à",
+              "ipa": "təniʁ a",
+              "say": "tuh-NEER ah"
+            }
+          ],
+          "en": "to be eager to",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Je tiens à visiter ce musée.",
+              "en": "I really want to visit this museum."
+            },
+            {
+              "fr": "Elle tient à payer.",
+              "en": "She insists on paying."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "choisir de",
+              "ipa": "ʃwaziʁ də",
+              "say": "shwah-ZEER duh"
+            }
+          ],
+          "en": "to choose to",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Nous choisissons de rester.",
+              "en": "We choose to stay."
+            },
+            {
+              "fr": "Il choisit de partir.",
+              "en": "He chooses to leave."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "demander de",
+              "ipa": "dəmɑ̃de də",
+              "say": "duh-mah(n)-DAY duh"
+            }
+          ],
+          "en": "to ask to",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Il me demande de l’aider.",
+              "en": "He’s asking me to help him."
+            },
+            {
+              "fr": "Demande à Marc de venir.",
+              "en": "Ask Marc to come."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "dire de",
+              "ipa": "diʁ də",
+              "say": "DEER duh"
+            }
+          ],
+          "en": "to tell to",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Dis à David d’attendre.",
+              "en": "Tell David to wait."
+            },
+            {
+              "fr": "Elle me dit de tourner à droite.",
+              "en": "She’s telling me to turn right."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "essayer de",
+              "ipa": "esɛje də",
+              "say": "ay-seh-YAY duh"
+            }
+          ],
+          "en": "to try to",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "J’essaie de dormir.",
+              "en": "I’m trying to sleep."
+            },
+            {
+              "fr": "Essaie de parler français !",
+              "en": "Try to speak French!"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "finir de",
+              "ipa": "finiʁ də",
+              "say": "fee-NEER duh"
+            }
+          ],
+          "en": "to finish (doing)",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Je finis de faire ma valise.",
+              "en": "I’m finishing packing."
+            },
+            {
+              "fr": "Tu as fini de manger ?",
+              "en": "Have you finished eating?"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "rêver de",
+              "ipa": "ʁɛve də",
+              "say": "reh-VAY duh"
+            }
+          ],
+          "en": "to dream of",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Il rêve de voyager.",
+              "en": "He dreams of traveling."
+            },
+            {
+              "fr": "Je rêve d’aller au Japon.",
+              "en": "I dream of going to Japan."
+            }
+          ]
+        }
+      ]
     }
   ]
 }
