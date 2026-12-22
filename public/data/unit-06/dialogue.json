@@ -1,0 +1,218 @@
+{
+  "setting": "On Saturday morning, Marc calls Rachelle to plan the day. David is with her.",
+  "speakers": {
+    "Rachelle": "female",
+    "David": "male",
+    "Marc": "male"
+  },
+  "lines": [
+    {
+      "speaker": "Marc",
+      "fr": "Salut, Rachelle ! Quelle heure est-il ?",
+      "en": "Hi, Rachelle! What time is it?",
+      "guide": [
+        {
+          "word": "Quelle heure est-il",
+          "ipa": "kɛl‿œʁ‿ɛtil",
+          "say": "keh-LUHR eh-TEEL"
+        }
+      ]
+    },
+    {
+      "speaker": "Rachelle",
+      "fr": "Il est dix heures et demie. Tu dors encore ?",
+      "en": "It’s half past ten. Are you still sleeping?",
+      "guide": [
+        {
+          "word": "dix heures",
+          "ipa": "diz‿œʁ",
+          "say": "dee-ZUHR"
+        },
+        {
+          "word": "demie",
+          "ipa": "dəmi",
+          "say": "duh-MEE"
+        },
+        {
+          "word": "dors encore",
+          "ipa": "dɔʁ ɑ̃kɔʁ",
+          "say": "dor ah(n)-KOR"
+        }
+      ]
+    },
+    {
+      "speaker": "Marc",
+      "fr": "Non, non ! Quel temps fait-il ?",
+      "en": "No, no! What’s the weather like?",
+      "guide": [
+        {
+          "word": "Quel temps",
+          "ipa": "kɛl tɑ̃",
+          "say": "kel TAH(N)"
+        },
+        {
+          "word": "fait-il",
+          "ipa": "fɛtil",
+          "say": "feh-TEEL"
+        }
+      ]
+    },
+    {
+      "speaker": "Rachelle",
+      "fr": "Il fait beau, mais il fait froid.",
+      "en": "It’s nice out, but it’s cold.",
+      "guide": [
+        {
+          "word": "Il fait beau",
+          "ipa": "il fɛ bo",
+          "say": "eel feh BOH"
+        },
+        {
+          "word": "froid",
+          "ipa": "fʁwa",
+          "say": "FRWAH"
+        }
+      ]
+    },
+    {
+      "speaker": "Marc",
+      "fr": "Super ! On va faire du ski ?",
+      "en": "Great! Shall we go skiing?",
+      "guide": [
+        {
+          "word": "faire du ski",
+          "ipa": "fɛʁ dy ski",
+          "say": "fehr dew SKEE"
+        }
+      ]
+    },
+    {
+      "speaker": "Rachelle",
+      "fr": "David, tu veux faire du ski aujourd’hui ?",
+      "en": "David, do you want to go skiing today?",
+      "guide": [
+        {
+          "word": "tu veux",
+          "ipa": "ty vø",
+          "say": "tew VUH"
+        }
+      ]
+    },
+    {
+      "speaker": "David",
+      "fr": "Aujourd’hui ? Non, je vais travailler cet après-midi.",
+      "en": "Today? No, I’m going to work this afternoon.",
+      "guide": [
+        {
+          "word": "cet après-midi",
+          "ipa": "sɛt‿apʁɛmidi",
+          "say": "seh-tah-preh-mee-DEE"
+        }
+      ]
+    },
+    {
+      "speaker": "Rachelle",
+      "fr": "Et demain ?",
+      "en": "And tomorrow?",
+      "guide": [
+        {
+          "word": "demain",
+          "ipa": "dəmɛ̃",
+          "say": "duh-MEH(N)"
+        }
+      ]
+    },
+    {
+      "speaker": "David",
+      "fr": "Demain, je suis libre.",
+      "en": "Tomorrow, I’m free.",
+      "guide": [
+        {
+          "word": "libre",
+          "ipa": "libʁ",
+          "say": "LEEBR"
+        }
+      ]
+    },
+    {
+      "speaker": "Marc",
+      "fr": "Demain, il va neiger. C’est parfait !",
+      "en": "Tomorrow, it’s going to snow. That’s perfect!",
+      "guide": [
+        {
+          "word": "neiger",
+          "ipa": "nɛʒe",
+          "say": "neh-ZHAY"
+        }
+      ]
+    },
+    {
+      "speaker": "Rachelle",
+      "fr": "À quelle heure est-ce qu’on part ?",
+      "en": "What time are we leaving?",
+      "guide": [
+        {
+          "word": "À quelle heure",
+          "ipa": "a kɛl‿œʁ",
+          "say": "ah keh-LUHR"
+        },
+        {
+          "word": "part",
+          "ipa": "paʁ",
+          "say": "PAR"
+        }
+      ]
+    },
+    {
+      "speaker": "Marc",
+      "fr": "À huit heures du matin.",
+      "en": "At eight in the morning.",
+      "guide": [
+        {
+          "word": "huit heures",
+          "ipa": "ɥit‿œʁ",
+          "say": "wee-TUHR"
+        }
+      ]
+    },
+    {
+      "speaker": "David",
+      "fr": "Huit heures ? C’est trop tôt !",
+      "en": "Eight o’clock? That’s too early!",
+      "guide": [
+        {
+          "word": "tôt",
+          "ipa": "to",
+          "say": "TOH"
+        }
+      ]
+    },
+    {
+      "speaker": "Rachelle",
+      "fr": "Alors, à neuf heures. On va prendre un café avant.",
+      "en": "Then nine o’clock. We’ll have a coffee first.",
+      "guide": [
+        {
+          "word": "Alors",
+          "ipa": "alɔʁ",
+          "say": "ah-LOR"
+        },
+        {
+          "word": "neuf heures",
+          "ipa": "nœv‿œʁ",
+          "say": "nuh-VUHR"
+        },
+        {
+          "word": "avant",
+          "ipa": "avɑ̃",
+          "say": "ah-VAH(N)"
+        }
+      ]
+    },
+    {
+      "speaker": "Marc",
+      "fr": "D’accord. À demain !",
+      "en": "OK. See you tomorrow!"
+    }
+  ]
+}
