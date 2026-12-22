@@ -4601,6 +4601,629 @@
           ]
         }
       ]
+    },
+    {
+      "title": "More past forms",
+      "extra": true,
+      "words": [
+        {
+          "forms": [
+            {
+              "fr": "eu",
+              "ipa": "y",
+              "say": "EW"
+            }
+          ],
+          "en": "had (avoir)",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "J’ai eu peur.",
+              "en": "I got scared."
+            },
+            {
+              "fr": "Il a eu un accident.",
+              "en": "He had an accident."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "été",
+              "ipa": "ete",
+              "say": "ay-TAY"
+            }
+          ],
+          "en": "been (être)",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "J’ai été malade.",
+              "en": "I was sick."
+            },
+            {
+              "fr": "Tu as été en Italie ?",
+              "en": "Have you been to Italy?"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "dit",
+              "ipa": "di",
+              "say": "DEE"
+            }
+          ],
+          "en": "said, told (dire)",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Qu’est-ce qu’il a dit ?",
+              "en": "What did he say?"
+            },
+            {
+              "fr": "J’ai dit non.",
+              "en": "I said no."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "pu",
+              "ipa": "py",
+              "say": "PEW"
+            }
+          ],
+          "en": "been able to (pouvoir)",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Je n’ai pas pu venir.",
+              "en": "I couldn’t come."
+            },
+            {
+              "fr": "Elle a pu dormir.",
+              "en": "She was able to sleep."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "voulu",
+              "ipa": "vuly",
+              "say": "voo-LEW"
+            }
+          ],
+          "en": "wanted (vouloir)",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Il n’a pas voulu manger.",
+              "en": "He didn’t want to eat."
+            },
+            {
+              "fr": "J’ai voulu t’aider.",
+              "en": "I wanted to help you."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "dû",
+              "ipa": "dy",
+              "say": "DEW"
+            }
+          ],
+          "en": "had to (devoir)",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "J’ai dû partir.",
+              "en": "I had to leave."
+            },
+            {
+              "fr": "Il a dû oublier.",
+              "en": "He must have forgotten."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "su",
+              "ipa": "sy",
+              "say": "SEW"
+            }
+          ],
+          "en": "known, found out (savoir)",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "J’ai su la vérité.",
+              "en": "I found out the truth."
+            },
+            {
+              "fr": "Comment l’as-tu su ?",
+              "en": "How did you find out?"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "cru",
+              "ipa": "kʁy",
+              "say": "KREW"
+            }
+          ],
+          "en": "believed (croire)",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "J’ai cru son histoire.",
+              "en": "I believed his story."
+            },
+            {
+              "fr": "Il m’a cru.",
+              "en": "He believed me."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "connu",
+              "ipa": "kɔny",
+              "say": "koh-NEW"
+            }
+          ],
+          "en": "known (connaître)",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Je l’ai connu à Lyon.",
+              "en": "I got to know him in Lyon."
+            },
+            {
+              "fr": "un chanteur connu",
+              "en": "a well-known singer"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "reçu",
+              "ipa": "ʁəsy",
+              "say": "ruh-SEW"
+            }
+          ],
+          "en": "received (recevoir)",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "J’ai reçu ta lettre.",
+              "en": "I received your letter."
+            },
+            {
+              "fr": "Tu as reçu mon message ?",
+              "en": "Did you get my message?"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "tenu",
+              "ipa": "təny",
+              "say": "tuh-NEW"
+            }
+          ],
+          "en": "held, kept (tenir)",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Il a tenu sa promesse.",
+              "en": "He kept his promise."
+            },
+            {
+              "fr": "Elle m’a tenu la main.",
+              "en": "She held my hand."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "vécu",
+              "ipa": "veky",
+              "say": "vay-KEW"
+            }
+          ],
+          "en": "lived (vivre)",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "J’ai vécu en France.",
+              "en": "I lived in France."
+            },
+            {
+              "fr": "Ils ont vécu ici dix ans.",
+              "en": "They lived here for ten years."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "plu",
+              "ipa": "ply",
+              "say": "PLEW"
+            }
+          ],
+          "en": "rained (pleuvoir), pleased (plaire)",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Il a plu hier.",
+              "en": "It rained yesterday."
+            },
+            {
+              "fr": "Le film m’a plu.",
+              "en": "I liked the movie."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "offert",
+              "ipa": "ɔfɛʁ",
+              "say": "oh-FEHR"
+            }
+          ],
+          "en": "offered, given (offrir)",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Il m’a offert un livre.",
+              "en": "He gave me a book."
+            },
+            {
+              "fr": "Qui t’a offert ça ?",
+              "en": "Who gave you that?"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "ouvert",
+              "ipa": "uvɛʁ",
+              "say": "oo-VEHR"
+            }
+          ],
+          "en": "opened (ouvrir)",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "J’ai ouvert la fenêtre.",
+              "en": "I opened the window."
+            },
+            {
+              "fr": "Le musée est ouvert.",
+              "en": "The museum is open."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "conduit",
+              "ipa": "kɔ̃dɥi",
+              "say": "koh(n)-DWEE"
+            }
+          ],
+          "en": "driven (conduire)",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Elle a conduit toute la nuit.",
+              "en": "She drove all night."
+            },
+            {
+              "fr": "J’ai conduit sa voiture.",
+              "en": "I drove his car."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "suivi",
+              "ipa": "sɥivi",
+              "say": "swee-VEE"
+            }
+          ],
+          "en": "followed, taken (suivre)",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "J’ai suivi un cours d’histoire.",
+              "en": "I took a history class."
+            },
+            {
+              "fr": "Le chien m’a suivi.",
+              "en": "The dog followed me."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "né",
+              "ipa": "ne",
+              "say": "NAY"
+            },
+            {
+              "fr": "née",
+              "ipa": "ne",
+              "say": "NAY"
+            }
+          ],
+          "en": "born (naître)",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Il est né à Québec.",
+              "en": "He was born in Québec City."
+            },
+            {
+              "fr": "Elle est née en mai.",
+              "en": "She was born in May."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "mort",
+              "ipa": "mɔʁ",
+              "say": "MOR"
+            },
+            {
+              "fr": "morte",
+              "ipa": "mɔʁt",
+              "say": "MORT"
+            }
+          ],
+          "en": "died, dead (mourir)",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Il est mort en 1960.",
+              "en": "He died in 1960."
+            },
+            {
+              "fr": "Elle est morte jeune.",
+              "en": "She died young."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "arrivé",
+              "ipa": "aʁive",
+              "say": "ah-ree-VAY"
+            },
+            {
+              "fr": "arrivée",
+              "ipa": "aʁive",
+              "say": "ah-ree-VAY"
+            }
+          ],
+          "en": "arrived (arriver)",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Le train est arrivé.",
+              "en": "The train arrived."
+            },
+            {
+              "fr": "Elle est arrivée en retard.",
+              "en": "She arrived late."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "descendu",
+              "ipa": "dɛsɑ̃dy",
+              "say": "deh-sah(n)-DEW"
+            },
+            {
+              "fr": "descendue",
+              "ipa": "dɛsɑ̃dy",
+              "say": "deh-sah(n)-DEW"
+            }
+          ],
+          "en": "gone down (descendre)",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Il est descendu du train.",
+              "en": "He got off the train."
+            },
+            {
+              "fr": "Elle est descendue à la cave.",
+              "en": "She went down to the cellar."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "monté",
+              "ipa": "mɔ̃te",
+              "say": "moh(n)-TAY"
+            },
+            {
+              "fr": "montée",
+              "ipa": "mɔ̃te",
+              "say": "moh(n)-TAY"
+            }
+          ],
+          "en": "gone up (monter)",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Il est monté dans le bus.",
+              "en": "He got on the bus."
+            },
+            {
+              "fr": "Elle est montée se coucher.",
+              "en": "She went up to bed."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "entré",
+              "ipa": "ɑ̃tʁe",
+              "say": "ah(n)-TRAY"
+            },
+            {
+              "fr": "entrée",
+              "ipa": "ɑ̃tʁe",
+              "say": "ah(n)-TRAY"
+            }
+          ],
+          "en": "entered (entrer)",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Il est entré sans parler.",
+              "en": "He came in without speaking."
+            },
+            {
+              "fr": "Elle est entrée dans le café.",
+              "en": "She went into the café."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "rentré",
+              "ipa": "ʁɑ̃tʁe",
+              "say": "rah(n)-TRAY"
+            },
+            {
+              "fr": "rentrée",
+              "ipa": "ʁɑ̃tʁe",
+              "say": "rah(n)-TRAY"
+            }
+          ],
+          "en": "gone home (rentrer)",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Il est rentré tard.",
+              "en": "He came home late."
+            },
+            {
+              "fr": "Elle est rentrée à minuit.",
+              "en": "She came home at midnight."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "retourné",
+              "ipa": "ʁətuʁne",
+              "say": "ruh-toor-NAY"
+            },
+            {
+              "fr": "retournée",
+              "ipa": "ʁətuʁne",
+              "say": "ruh-toor-NAY"
+            }
+          ],
+          "en": "returned (retourner)",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Il est retourné à Boston.",
+              "en": "He went back to Boston."
+            },
+            {
+              "fr": "Elle est retournée au bureau.",
+              "en": "She went back to the office."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "tombé",
+              "ipa": "tɔ̃be",
+              "say": "toh(n)-BAY"
+            },
+            {
+              "fr": "tombée",
+              "ipa": "tɔ̃be",
+              "say": "toh(n)-BAY"
+            }
+          ],
+          "en": "fallen (tomber)",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Il est tombé dans la neige.",
+              "en": "He fell in the snow."
+            },
+            {
+              "fr": "Elle est tombée malade.",
+              "en": "She got sick."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "devenu",
+              "ipa": "dəvny",
+              "say": "duhv-NEW"
+            },
+            {
+              "fr": "devenue",
+              "ipa": "dəvny",
+              "say": "duhv-NEW"
+            }
+          ],
+          "en": "become (devenir)",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Il est devenu célèbre.",
+              "en": "He became famous."
+            },
+            {
+              "fr": "Elle est devenue médecin.",
+              "en": "She became a doctor."
+            }
+          ]
+        }
+      ]
     }
   ]
 }
