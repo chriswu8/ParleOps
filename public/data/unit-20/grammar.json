@@ -135,6 +135,26 @@
           "en": "They saw a light."
         }
       ]
+    },
+    {
+      "title": "3. Once he had...: passé antérieur",
+      "body": [
+        "In books, after quand, dès que or à peine, you will see eut or fut + a past participle. It is one step before the passé simple."
+      ],
+      "examples": [
+        {
+          "fr": "Dès qu’il eut fini, il partit.",
+          "en": "As soon as he had finished, he left."
+        },
+        {
+          "fr": "Quand elle fut arrivée, tout changea.",
+          "en": "When she had arrived, everything changed."
+        },
+        {
+          "fr": "À peine eut-il parlé qu’on rit.",
+          "en": "He had hardly spoken when people laughed."
+        }
+      ]
     }
   ],
   "expressions": []
