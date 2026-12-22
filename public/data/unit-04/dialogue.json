@@ -1,0 +1,248 @@
+{
+  "setting": "It is Friday evening. David is going to the party at Marc’s place, but he is lost. He asks a woman in the street, then he calls Rachelle.",
+  "speakers": {
+    "Rachelle": "female",
+    "David": "male",
+    "Une passante": "female"
+  },
+  "lines": [
+    {
+      "speaker": "David",
+      "fr": "Pardon, madame. Je cherche la rue Saint-Denis.",
+      "en": "Excuse me, ma’am. I’m looking for Saint-Denis Street.",
+      "guide": [
+        {
+          "word": "Pardon",
+          "ipa": "paʁdɔ̃",
+          "say": "par-DOH(N)"
+        },
+        {
+          "word": "rue",
+          "ipa": "ʁy",
+          "say": "REW"
+        },
+        {
+          "word": "Saint-Denis",
+          "ipa": "sɛ̃ dəni",
+          "say": "seh(n) duh-NEE"
+        }
+      ]
+    },
+    {
+      "speaker": "Une passante",
+      "fr": "La rue Saint-Denis ? C’est facile.",
+      "en": "Saint-Denis Street? That’s easy.",
+      "guide": [
+        {
+          "word": "facile",
+          "ipa": "fasil",
+          "say": "fah-SEEL"
+        }
+      ]
+    },
+    {
+      "speaker": "Une passante",
+      "fr": "Allez tout droit, puis tournez à gauche.",
+      "en": "Go straight ahead, then turn left.",
+      "guide": [
+        {
+          "word": "tout droit",
+          "ipa": "tu dʁwa",
+          "say": "too DRWAH"
+        },
+        {
+          "word": "tournez",
+          "ipa": "tuʁne",
+          "say": "toor-NAY"
+        },
+        {
+          "word": "à gauche",
+          "ipa": "a ɡoʃ",
+          "say": "ah GOHSH"
+        }
+      ]
+    },
+    {
+      "speaker": "David",
+      "fr": "C’est loin ?",
+      "en": "Is it far?",
+      "guide": [
+        {
+          "word": "loin",
+          "ipa": "lwɛ̃",
+          "say": "LWEH(N)"
+        }
+      ]
+    },
+    {
+      "speaker": "Une passante",
+      "fr": "Non, c’est à cinq minutes à pied.",
+      "en": "No, it’s five minutes on foot.",
+      "guide": [
+        {
+          "word": "cinq minutes",
+          "ipa": "sɛ̃ minyt",
+          "say": "seh(n) mee-NEWT"
+        },
+        {
+          "word": "à pied",
+          "ipa": "a pje",
+          "say": "ah PYAY"
+        }
+      ]
+    },
+    {
+      "speaker": "David",
+      "fr": "Merci beaucoup, madame !",
+      "en": "Thank you very much, ma’am!"
+    },
+    {
+      "speaker": "Une passante",
+      "fr": "Je vous en prie. Bonne soirée !",
+      "en": "You’re welcome. Have a good evening!",
+      "guide": [
+        {
+          "word": "Je vous en prie",
+          "ipa": "ʒə vuz‿ɑ̃ pʁi",
+          "say": "zhuh voo-zah(n) PREE"
+        },
+        {
+          "word": "soirée",
+          "ipa": "swaʁe",
+          "say": "swah-RAY"
+        }
+      ]
+    },
+    {
+      "speaker": "David",
+      "fr": "Allô, Rachelle ? C’est David.",
+      "en": "Hello, Rachelle? It’s David.",
+      "guide": [
+        {
+          "word": "Allô",
+          "ipa": "alo",
+          "say": "ah-LOH"
+        }
+      ]
+    },
+    {
+      "speaker": "Rachelle",
+      "fr": "David ! Où es-tu ?",
+      "en": "David! Where are you?",
+      "guide": [
+        {
+          "word": "Où es-tu",
+          "ipa": "u ɛty",
+          "say": "oo eh-TEW"
+        }
+      ]
+    },
+    {
+      "speaker": "David",
+      "fr": "Je suis devant une pharmacie, à côté du métro.",
+      "en": "I’m in front of a pharmacy, next to the subway.",
+      "guide": [
+        {
+          "word": "pharmacie",
+          "ipa": "faʁmasi",
+          "say": "far-mah-SEE"
+        },
+        {
+          "word": "métro",
+          "ipa": "metʁo",
+          "say": "may-TROH"
+        }
+      ]
+    },
+    {
+      "speaker": "Rachelle",
+      "fr": "Tu es tout près ! Tu vois le parc ?",
+      "en": "You’re very close! Do you see the park?",
+      "guide": [
+        {
+          "word": "tout près",
+          "ipa": "tu pʁɛ",
+          "say": "too PREH"
+        },
+        {
+          "word": "vois",
+          "ipa": "vwa",
+          "say": "VWAH"
+        },
+        {
+          "word": "parc",
+          "ipa": "paʁk",
+          "say": "PARK"
+        }
+      ]
+    },
+    {
+      "speaker": "David",
+      "fr": "Oui, il est en face.",
+      "en": "Yes, it’s across the street.",
+      "guide": [
+        {
+          "word": "en face",
+          "ipa": "ɑ̃ fas",
+          "say": "ah(n) FAHSS"
+        }
+      ]
+    },
+    {
+      "speaker": "Rachelle",
+      "fr": "Traverse le parc et va jusqu’à la boulangerie.",
+      "en": "Cross the park and go as far as the bakery.",
+      "guide": [
+        {
+          "word": "Traverse",
+          "ipa": "tʁavɛʁs",
+          "say": "trah-VEHRSS"
+        },
+        {
+          "word": "jusqu’à",
+          "ipa": "ʒyska",
+          "say": "zhewss-KAH"
+        },
+        {
+          "word": "boulangerie",
+          "ipa": "bulɑ̃ʒʁi",
+          "say": "boo-lah(n)zh-REE"
+        }
+      ]
+    },
+    {
+      "speaker": "Rachelle",
+      "fr": "Marc habite entre la boulangerie et la banque.",
+      "en": "Marc lives between the bakery and the bank.",
+      "guide": [
+        {
+          "word": "entre",
+          "ipa": "ɑ̃tʁ",
+          "say": "AH(N)TR"
+        },
+        {
+          "word": "banque",
+          "ipa": "bɑ̃k",
+          "say": "BAH(N)K"
+        }
+      ]
+    },
+    {
+      "speaker": "David",
+      "fr": "D’accord, j’arrive !",
+      "en": "OK, I’m on my way!",
+      "guide": [
+        {
+          "word": "D’accord",
+          "ipa": "dakɔʁ",
+          "say": "dah-KOR"
+        },
+        {
+          "word": "j’arrive",
+          "ipa": "ʒaʁiv",
+          "say": "zhah-REEV"
+        }
+      ]
+    }
+  ]
+}
