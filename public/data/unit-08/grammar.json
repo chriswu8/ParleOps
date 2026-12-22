@@ -238,6 +238,32 @@
           "audio": "audio/10.07/10.mp3"
         }
       ]
+    },
+    {
+      "title": "Big numbers at the register",
+      "body": [
+        "French counts in a special way after 69: soixante-dix (60 + 10), quatre-vingts (4 x 20), quatre-vingt-dix (4 x 20 + 10).",
+        "In Belgium and Switzerland you will hear septante for 70 and nonante for 90."
+      ],
+      "examples": [
+        {
+          "fr": "soixante-dix",
+          "en": "seventy"
+        },
+        {
+          "fr": "quatre-vingts",
+          "en": "eighty"
+        },
+        {
+          "fr": "quatre-vingt-dix",
+          "en": "ninety"
+        },
+        {
+          "fr": "quarante-cinq plus quarante-cinq égale quatre-vingt-dix",
+          "en": "forty-five plus forty-five equals ninety",
+          "audio": "audio/04.02/02.mp3"
+        }
+      ]
     }
   ]
 }
