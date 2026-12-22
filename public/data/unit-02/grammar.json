@@ -257,6 +257,30 @@
           "audio": "audio/02.10/08-answer.mp3"
         }
       ]
+    },
+    {
+      "title": "Hearing one or many",
+      "body": [
+        "The plural -s is silent, so chat and chats sound the same. Listen to the small word in front: le (luh) means one, and les (lay) means several.",
+        "The same goes for un and des."
+      ],
+      "examples": [
+        {
+          "fr": "le chat gris",
+          "en": "the gray cat",
+          "audio": "audio/01.06/03-question.mp3"
+        },
+        {
+          "fr": "les chats gris",
+          "en": "the gray cats",
+          "audio": "audio/01.06/03-answer.mp3"
+        },
+        {
+          "fr": "des lampes bleues",
+          "en": "blue lamps",
+          "audio": "audio/01.06/01-answer.mp3"
+        }
+      ]
     }
   ]
 }
