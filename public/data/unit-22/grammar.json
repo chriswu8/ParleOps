@@ -368,6 +368,31 @@
           "en": "She never says anything any more."
         }
       ]
+    },
+    {
+      "title": "8. Tout, in all its jobs",
+      "body": [
+        "Before a noun it agrees: tout le jour, toute la nuit, tous les jours, toutes les filles. Alone, tout means “everything” and tous means “all of them”, with the s said out loud.",
+        "Before an adjective it means “very” or “completely”: tout petit, toute petite."
+      ],
+      "examples": [
+        {
+          "fr": "Tout va bien.",
+          "en": "Everything is fine."
+        },
+        {
+          "fr": "Ils sont tous venus.",
+          "en": "They all came."
+        },
+        {
+          "fr": "Elle est toute seule.",
+          "en": "She’s all alone."
+        },
+        {
+          "fr": "C’est tout près.",
+          "en": "It’s very close."
+        }
+      ]
     }
   ],
   "expressions": []
