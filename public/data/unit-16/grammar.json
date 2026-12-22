@@ -74,6 +74,58 @@
           "en": "French is spoken here."
         }
       ]
+    },
+    {
+      "title": "3. Turning verbs into nouns",
+      "body": [
+        "News French likes nouns. Many come from verbs, with a few common endings. Nouns in -tion, -ure and -ée are feminine. Nouns in -ment and -age are masculine."
+      ],
+      "table": {
+        "headers": [
+          "Verb",
+          "Noun"
+        ],
+        "rows": [
+          [
+            "construire",
+            "la construction"
+          ],
+          [
+            "changer",
+            "le changement"
+          ],
+          [
+            "ouvrir, fermer",
+            "l’ouverture, la fermeture"
+          ],
+          [
+            "arriver",
+            "l’arrivée"
+          ],
+          [
+            "partir",
+            "le départ"
+          ],
+          [
+            "atterrir",
+            "l’atterrissage"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "fr": "l’ouverture du magasin",
+          "en": "the opening of the store"
+        },
+        {
+          "fr": "Le changement est difficile.",
+          "en": "Change is hard."
+        },
+        {
+          "fr": "Son arrivée a surpris tout le monde.",
+          "en": "Her arrival surprised everyone."
+        }
+      ]
     }
   ],
   "expressions": []
