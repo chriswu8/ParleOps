@@ -1127,6 +1127,227 @@
           ]
         }
       ]
+    },
+    {
+      "title": "Personality",
+      "extra": true,
+      "words": [
+        {
+          "forms": [
+            {
+              "fr": "courageux",
+              "ipa": "kuʁaʒø",
+              "say": "koo-rah-ZHUH"
+            },
+            {
+              "fr": "courageuse",
+              "ipa": "kuʁaʒøz",
+              "say": "koo-rah-ZHUHZ"
+            }
+          ],
+          "en": "brave",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "une femme courageuse",
+              "en": "a brave woman"
+            },
+            {
+              "fr": "Sois courageux !",
+              "en": "Be brave!"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "bavard",
+              "ipa": "bavaʁ",
+              "say": "bah-VAR"
+            },
+            {
+              "fr": "bavarde",
+              "ipa": "bavaʁd",
+              "say": "bah-VARD"
+            }
+          ],
+          "en": "talkative",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Ma voisine est bavarde.",
+              "en": "My neighbor is talkative."
+            },
+            {
+              "fr": "un élève bavard",
+              "en": "a talkative student"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "têtu",
+              "ipa": "tɛty",
+              "say": "teh-TEW"
+            },
+            {
+              "fr": "têtue",
+              "ipa": "tɛty",
+              "say": "teh-TEW"
+            }
+          ],
+          "en": "stubborn",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Tu es têtu !",
+              "en": "You’re stubborn!"
+            },
+            {
+              "fr": "Elle est têtue mais gentille.",
+              "en": "She’s stubborn but kind."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "égoïste",
+              "ipa": "eɡɔist",
+              "say": "ay-goh-EEST"
+            }
+          ],
+          "en": "selfish",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Ne sois pas égoïste.",
+              "en": "Don’t be selfish."
+            },
+            {
+              "fr": "C’est un geste égoïste.",
+              "en": "It’s a selfish act."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "honnête",
+              "ipa": "ɔnɛt",
+              "say": "oh-NET"
+            }
+          ],
+          "en": "honest",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "une réponse honnête",
+              "en": "an honest answer"
+            },
+            {
+              "fr": "Pour être honnête, non.",
+              "en": "To be honest, no."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "maladroit",
+              "ipa": "maladʁwa",
+              "say": "mah-lah-DRWAH"
+            },
+            {
+              "fr": "maladroite",
+              "ipa": "maladʁwat",
+              "say": "mah-lah-DRWAHT"
+            }
+          ],
+          "en": "clumsy",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Je suis maladroite.",
+              "en": "I’m clumsy. (a woman speaking)",
+              "voice": "female"
+            },
+            {
+              "fr": "un geste maladroit",
+              "en": "a clumsy movement"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "rancunier",
+              "ipa": "ʁɑ̃kynje",
+              "say": "rah(n)-kew-NYAY"
+            },
+            {
+              "fr": "rancunière",
+              "ipa": "ʁɑ̃kynjɛʁ",
+              "say": "rah(n)-kew-NYEHR"
+            }
+          ],
+          "en": "one to hold a grudge",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Il n’est pas rancunier.",
+              "en": "He doesn’t hold grudges."
+            },
+            {
+              "fr": "Ma sœur est rancunière.",
+              "en": "My sister holds grudges."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "de bonne humeur",
+              "ipa": "də bɔn ymœʁ",
+              "say": "duh bun ew-MUHR"
+            }
+          ],
+          "en": "in a good mood",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Tu es de bonne humeur !",
+              "en": "You’re in a good mood!"
+            },
+            {
+              "fr": "Le café me met de bonne humeur.",
+              "en": "Coffee puts me in a good mood."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "de mauvaise humeur",
+              "ipa": "də movɛz ymœʁ",
+              "say": "duh moh-vez ew-MUHR"
+            }
+          ],
+          "en": "in a bad mood",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Il est de mauvaise humeur.",
+              "en": "He’s in a bad mood."
+            },
+            {
+              "fr": "Elle s’est levée de mauvaise humeur.",
+              "en": "She got up in a bad mood."
+            }
+          ]
+        }
+      ]
     }
   ]
 }
