@@ -1899,6 +1899,87 @@
       ],
       "mistake": "Looking for “do”. French has no word for it. Do you like coffee? is just *tu aimes le café ?*",
       "lesson": "unit-03/grammar/questions-with-est-ce-que"
+    },
+    {
+      "slug": "verbs-with-a-and-de",
+      "title": "Penser à, rêver de: the small word after the verb",
+      "summary": "Why you must learn the verb with its partner.",
+      "group": "How French sentences work",
+      "body": [
+        {
+          "text": "Many French verbs need *à* or *de* before what comes next. English does the same with “look at” and “dream of”, but the partners rarely match."
+        },
+        {
+          "table": {
+            "headers": [
+              "Partner",
+              "French",
+              "English"
+            ],
+            "rows": [
+              [
+                "à",
+                "penser à quelqu’un",
+                "to think about someone"
+              ],
+              [
+                "à",
+                "commencer à lire",
+                "to start reading"
+              ],
+              [
+                "de",
+                "rêver de partir",
+                "to dream of leaving"
+              ],
+              [
+                "de",
+                "oublier de téléphoner",
+                "to forget to phone"
+              ],
+              [
+                "nothing",
+                "attendre le bus",
+                "to wait for the bus"
+              ],
+              [
+                "nothing",
+                "vouloir dormir",
+                "to want to sleep"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Some French verbs need nothing"
+        },
+        {
+          "text": "*Attendre*, *écouter*, *regarder*, *chercher* and *demander* already contain the “for”, “to” or “at”."
+        },
+        {
+          "examples": [
+            {
+              "fr": "Je cherche mes clés.",
+              "en": "I’m looking for my keys.",
+              "literal": "I search my keys."
+            }
+          ]
+        },
+        {
+          "heading": "Some need à where English has nothing"
+        },
+        {
+          "examples": [
+            {
+              "fr": "Je téléphone à ma mère.",
+              "en": "I’m calling my mother.",
+              "literal": "I phone to my mother."
+            }
+          ]
+        }
+      ],
+      "mistake": "*Je cherche pour mes clés*. The “for” is already inside *chercher*.",
+      "lesson": "unit-09/grammar/verb-verb-a-de-or-nothing"
     }
   ]
 }
