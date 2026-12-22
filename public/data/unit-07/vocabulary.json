@@ -1839,6 +1839,224 @@
           ]
         }
       ]
+    },
+    {
+      "title": "Jobs: working with your hands",
+      "extra": true,
+      "words": [
+        {
+          "forms": [
+            {
+              "fr": "le plombier",
+              "ipa": "lə plɔ̃bje",
+              "say": "luh ploh(n)-BYAY",
+              "gender": "m."
+            }
+          ],
+          "en": "the plumber",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Le plombier arrive à dix heures.",
+              "en": "The plumber is coming at ten."
+            },
+            {
+              "fr": "Mon oncle est plombier.",
+              "en": "My uncle is a plumber."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "l’électricien",
+              "ipa": "lelɛktʁisjɛ̃",
+              "say": "lay-lek-tree-SYEH(N)",
+              "gender": "m."
+            },
+            {
+              "fr": "l’électricienne",
+              "ipa": "lelɛktʁisjɛn",
+              "say": "lay-lek-tree-SYEN",
+              "gender": "f."
+            }
+          ],
+          "en": "the electrician",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "L’électricien répare la lampe.",
+              "en": "The electrician is fixing the lamp."
+            },
+            {
+              "fr": "Elle est électricienne.",
+              "en": "She’s an electrician."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le menuisier",
+              "ipa": "lə mənɥizje",
+              "say": "luh muh-nwee-ZYAY",
+              "gender": "m."
+            }
+          ],
+          "en": "the carpenter",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Le menuisier fait une table.",
+              "en": "The carpenter is making a table."
+            },
+            {
+              "fr": "Son frère est menuisier.",
+              "en": "His brother is a carpenter."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "l’ouvrier",
+              "ipa": "luvʁije",
+              "say": "loo-vree-YAY",
+              "gender": "m."
+            },
+            {
+              "fr": "l’ouvrière",
+              "ipa": "luvʁijɛʁ",
+              "say": "loo-vree-YEHR",
+              "gender": "f."
+            }
+          ],
+          "en": "the factory worker",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "L’ouvrier commence tôt.",
+              "en": "The worker starts early."
+            },
+            {
+              "fr": "Ma grand-mère était ouvrière.",
+              "en": "My grandmother was a factory worker."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le technicien",
+              "ipa": "lə tɛknisjɛ̃",
+              "say": "luh tek-nee-SYEH(N)",
+              "gender": "m."
+            },
+            {
+              "fr": "la technicienne",
+              "ipa": "la tɛknisjɛn",
+              "say": "lah tek-nee-SYEN",
+              "gender": "f."
+            }
+          ],
+          "en": "the technician",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Le technicien trouve le problème.",
+              "en": "The technician finds the problem."
+            },
+            {
+              "fr": "Elle est technicienne.",
+              "en": "She’s a technician."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "l’artisan",
+              "ipa": "laʁtizɑ̃",
+              "say": "lar-tee-ZAH(N)",
+              "gender": "m."
+            },
+            {
+              "fr": "l’artisane",
+              "ipa": "laʁtizan",
+              "say": "lar-tee-ZAHN",
+              "gender": "f."
+            }
+          ],
+          "en": "the craftsperson",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "L’artisan fait des bijoux.",
+              "en": "The craftsman makes jewelry."
+            },
+            {
+              "fr": "une artisane de talent",
+              "en": "a talented craftswoman"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "l’agriculteur",
+              "ipa": "laɡʁikyltœʁ",
+              "say": "lah-gree-kewl-TUHR",
+              "gender": "m."
+            },
+            {
+              "fr": "l’agricultrice",
+              "ipa": "laɡʁikyltʁis",
+              "say": "lah-gree-kewl-TREESS",
+              "gender": "f."
+            }
+          ],
+          "en": "the farmer",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "L’agriculteur a vingt vaches.",
+              "en": "The farmer has twenty cows."
+            },
+            {
+              "fr": "Sa cousine est agricultrice.",
+              "en": "His cousin is a farmer."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le jardinier",
+              "ipa": "lə ʒaʁdinje",
+              "say": "luh zhar-dee-NYAY",
+              "gender": "m."
+            },
+            {
+              "fr": "la jardinière",
+              "ipa": "la ʒaʁdinjɛʁ",
+              "say": "lah zhar-dee-NYEHR",
+              "gender": "f."
+            }
+          ],
+          "en": "the gardener",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Le jardinier coupe les fleurs.",
+              "en": "The gardener is cutting the flowers."
+            },
+            {
+              "fr": "Ma voisine est jardinière.",
+              "en": "My neighbor is a gardener."
+            }
+          ]
+        }
+      ]
     }
   ]
 }
