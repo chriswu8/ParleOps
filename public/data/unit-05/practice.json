@@ -1,0 +1,101 @@
+{
+  "exercises": [
+    {
+      "type": "listen",
+      "title": "Listen and identify",
+      "instructions": "Play each sentence, then choose what you heard or what it means.",
+      "items": [
+        {
+          "fr": "Je bois une grande tasse de thé.",
+          "en": "I’m drinking a big cup of tea.",
+          "answer": "thé",
+          "choices": [
+            "thé",
+            "café",
+            "lait"
+          ],
+          "audio": "audio/09.01/01.mp3"
+        },
+        {
+          "fr": "Ils mangent bien.",
+          "en": "They eat well.",
+          "answer": "Ils mangent",
+          "choices": [
+            "Ils mangent",
+            "Nous mangeons",
+            "Vous mangez"
+          ],
+          "audio": "audio/05.04/02.mp3"
+        },
+        {
+          "fr": "un litre de lait",
+          "en": "a liter of milk",
+          "answer": "un litre de lait",
+          "choices": [
+            "un litre de lait",
+            "un kilo de lait",
+            "un verre de lait"
+          ],
+          "audio": "audio/09.04/04.mp3"
+        },
+        {
+          "fr": "J’adore le poisson.",
+          "en": "I love fish.",
+          "answer": "poisson",
+          "choices": [
+            "poison",
+            "poisson",
+            "boisson"
+          ]
+        },
+        {
+          "fr": "Eugène ne prend pas de sel.",
+          "en": "Eugène doesn’t take salt.",
+          "answer": "prend",
+          "choices": [
+            "prend",
+            "prennent",
+            "prenons"
+          ],
+          "audio": "audio/09.04/13.mp3"
+        },
+        {
+          "fr": "Préférez-vous le café ou le thé ?",
+          "en": "Do you prefer coffee or tea?",
+          "answer": "Do you prefer coffee or tea?",
+          "choices": [
+            "Would you like a coffee?",
+            "Do you prefer coffee or tea?",
+            "Do you drink too much coffee?"
+          ],
+          "choiceLang": "en",
+          "audio": "audio/05.06/13.mp3"
+        },
+        {
+          "fr": "Tu oublies d’acheter le pain.",
+          "en": "You forget to buy the bread.",
+          "answer": "You forget to buy the bread.",
+          "choices": [
+            "You eat too much bread.",
+            "You buy the bread.",
+            "You forget to buy the bread."
+          ],
+          "choiceLang": "en",
+          "audio": "audio/07.09/15.mp3"
+        },
+        {
+          "fr": "Puis-je avoir deux tasses de café ?",
+          "en": "May I have two cups of coffee?",
+          "answer": "May I have two cups of coffee?",
+          "choices": [
+            "May I have two cups of coffee?",
+            "May I have ten cups of coffee?",
+            "May I have two cups of tea?"
+          ],
+          "choiceLang": "en",
+          "audio": "audio/07.06/11.mp3"
+        }
+      ]
+    }
+  ]
+}
