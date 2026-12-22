@@ -167,6 +167,60 @@
           "audio": "audio/07.02/01.mp3"
         }
       ]
+    },
+    {
+      "type": "repeat",
+      "title": "Repeat after me",
+      "instructions": "You hear each sentence twice, with a pause in between for you to speak. Try 0.75x first.",
+      "items": [
+        {
+          "fr": "Où est votre famille ?",
+          "en": "Where is your family?",
+          "tip": "End famille on a y sound, not an l.",
+          "audio": "audio/03.13/02-question.mp3"
+        },
+        {
+          "fr": "Ma famille est à San Francisco.",
+          "en": "My family is in San Francisco.",
+          "tip": "Keep the rhythm even, with no strong beats.",
+          "audio": "audio/03.13/02-answer.mp3"
+        },
+        {
+          "fr": "Le frère de ma mère est mon oncle.",
+          "en": "My mother’s brother is my uncle.",
+          "tip": "Link mon and oncle: moh(n)-NOH(N)KL.",
+          "audio": "audio/10.12/01.mp3"
+        },
+        {
+          "fr": "ses amis",
+          "en": "his friends, her friends",
+          "tip": "Link with a z: say-zah-MEE.",
+          "audio": "audio/10.01/09.mp3"
+        },
+        {
+          "fr": "Elles viennent plus tard.",
+          "en": "They’re coming later.",
+          "tip": "Finish viennent on a clear n.",
+          "audio": "audio/07.02/03.mp3"
+        },
+        {
+          "fr": "Je viens de déjeuner.",
+          "en": "I have just had lunch.",
+          "tip": "Viens is nasal: VYEH(N).",
+          "audio": "audio/07.02/04.mp3"
+        },
+        {
+          "fr": "Leur fils a dix ans.",
+          "en": "Their son is ten.",
+          "tip": "Sound the s of fils, and link dix ans with a z."
+        },
+        {
+          "fr": "notre appartement",
+          "en": "our apartment",
+          "tip": "Run the words together: nuh-trah-par-tuh-MAH(N).",
+          "audio": "audio/10.01/07.mp3"
+        }
+      ]
     }
   ]
 }
