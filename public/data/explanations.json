@@ -676,5 +676,698 @@
     "articles": [
       "au-aux-du-des"
     ]
+  },
+  "etre-au-courant": {
+    "headword": "être au courant",
+    "literal": "to be in the current",
+    "words": [
+      {
+        "word": "être",
+        "en": "to be"
+      },
+      {
+        "word": "au",
+        "en": "to the, at the (à + le)"
+      },
+      {
+        "word": "courant",
+        "en": "current"
+      }
+    ],
+    "picture": {
+      "literal": "🌊⚡",
+      "meaning": "📰👂"
+    },
+    "meaning": "To know about something, to have heard the news. Think of news flowing like a current, with you in it.",
+    "usage": "Use it all the time, at work and at home. Add *de* to say what you know about.",
+    "scene": {
+      "situation": "Two colleagues talk by the coffee machine.",
+      "lines": [
+        {
+          "speaker": "A",
+          "fr": "Marc déménage. Tu es au courant ?",
+          "en": "Marc is moving. Did you know?",
+          "voice": "female"
+        },
+        {
+          "speaker": "B",
+          "fr": "Non, première nouvelle !",
+          "en": "No, that’s news to me!",
+          "voice": "male"
+        }
+      ],
+      "why": "She asks if the news has reached him yet."
+    },
+    "example": {
+      "fr": "Je suis au courant du problème.",
+      "en": "I know about the problem."
+    },
+    "mistake": "It does not mean “currently”. That is *en ce moment*.",
+    "articles": [
+      "au-aux-du-des"
+    ]
+  },
+  "avoir-la-chair-de-poule": {
+    "headword": "avoir la chair de poule",
+    "literal": "to have the flesh of a hen",
+    "words": [
+      {
+        "word": "avoir",
+        "en": "to have"
+      },
+      {
+        "word": "la",
+        "en": "the"
+      },
+      {
+        "word": "chair",
+        "en": "flesh"
+      },
+      {
+        "word": "de",
+        "en": "of"
+      },
+      {
+        "word": "poule",
+        "en": "hen"
+      }
+    ],
+    "picture": {
+      "literal": "🐔",
+      "meaning": "🥶😨"
+    },
+    "meaning": "To have goosebumps. Your skin looks like a plucked chicken’s. English chose a goose.",
+    "usage": "Use it for cold, fear or strong emotion, such as beautiful music.",
+    "scene": {
+      "situation": "Two friends are listening to a singer.",
+      "lines": [
+        {
+          "speaker": "A",
+          "fr": "Quelle voix !",
+          "en": "What a voice!",
+          "voice": "female"
+        },
+        {
+          "speaker": "B",
+          "fr": "Oui, j’ai la chair de poule.",
+          "en": "Yes, I’ve got goosebumps.",
+          "voice": "male"
+        }
+      ],
+      "why": "The song is so moving that he feels it on his skin."
+    },
+    "example": {
+      "fr": "Ce film d’horreur donne la chair de poule.",
+      "en": "This horror movie gives you goosebumps."
+    },
+    "mistake": "*Chair* looks like the English word “chair” but means flesh. A chair is *une chaise*.",
+    "articles": [
+      "learn-an-idiom"
+    ]
+  },
+  "poser-un-lapin-a": {
+    "headword": "poser un lapin à",
+    "literal": "to put down a rabbit for someone",
+    "words": [
+      {
+        "word": "poser",
+        "en": "to put down"
+      },
+      {
+        "word": "un",
+        "en": "a"
+      },
+      {
+        "word": "lapin",
+        "en": "rabbit"
+      },
+      {
+        "word": "à",
+        "en": "to, at"
+      }
+    ],
+    "picture": {
+      "literal": "🐇",
+      "meaning": "⌚😞"
+    },
+    "meaning": "Not to come to a meeting or a date, without warning. Nothing in the words tells you this, so learn it as one block.",
+    "usage": "Use it with friends, mostly for dates and appointments.",
+    "scene": {
+      "situation": "A woman has waited an hour at a café.",
+      "lines": [
+        {
+          "speaker": "B",
+          "fr": "Il n’est pas venu ?",
+          "en": "He didn’t come?",
+          "voice": "male"
+        },
+        {
+          "speaker": "A",
+          "fr": "Non, il m’a posé un lapin.",
+          "en": "No, he stood me up.",
+          "voice": "female"
+        }
+      ],
+      "why": "They had a date and he never came or called."
+    },
+    "example": {
+      "fr": "Ne me pose pas un lapin samedi !",
+      "en": "Don’t stand me up on Saturday!"
+    },
+    "mistake": "The person who waits goes with *à*: *poser un lapin à* Marc, *il m’a posé un lapin*.",
+    "articles": [
+      "learn-an-idiom"
+    ]
+  },
+  "avoir-d-autres-chats-a-fouetter": {
+    "headword": "avoir d’autres chats à fouetter",
+    "literal": "to have other cats to whip",
+    "words": [
+      {
+        "word": "avoir",
+        "en": "to have"
+      },
+      {
+        "word": "d’",
+        "en": "of"
+      },
+      {
+        "word": "autres",
+        "en": "other"
+      },
+      {
+        "word": "chats",
+        "en": "cats"
+      },
+      {
+        "word": "à",
+        "en": "to, at"
+      },
+      {
+        "word": "fouetter",
+        "en": "to whip"
+      }
+    ],
+    "picture": {
+      "literal": "🐈🐈",
+      "meaning": "📚😤"
+    },
+    "meaning": "To have more important things to do. It is only a picture, and no cats are hurt. English says “bigger fish to fry”.",
+    "usage": "Use it when something small is taking your time. It can sound a bit impatient.",
+    "scene": {
+      "situation": "Someone wants to talk about the color of the folders.",
+      "lines": [
+        {
+          "speaker": "A",
+          "fr": "On prend les dossiers bleus ou verts ?",
+          "en": "Do we take the blue or the green folders?",
+          "voice": "female"
+        },
+        {
+          "speaker": "B",
+          "fr": "Choisis, j’ai d’autres chats à fouetter.",
+          "en": "You choose, I’ve got bigger fish to fry.",
+          "voice": "male"
+        }
+      ],
+      "why": "The color does not matter to him. He has real work waiting."
+    },
+    "example": {
+      "fr": "La police a d’autres chats à fouetter.",
+      "en": "The police have bigger fish to fry."
+    },
+    "mistake": "Keep *d’autres*, not *des autres*.",
+    "articles": [
+      "learn-an-idiom"
+    ]
+  },
+  "quand-on-parle-du-loup": {
+    "headword": "quand on parle du loup",
+    "literal": "when one speaks of the wolf",
+    "words": [
+      {
+        "word": "quand",
+        "en": "when"
+      },
+      {
+        "word": "on",
+        "en": "one, people"
+      },
+      {
+        "word": "parle",
+        "en": "speaks"
+      },
+      {
+        "word": "du",
+        "en": "of the (de + le)"
+      },
+      {
+        "word": "loup",
+        "en": "wolf"
+      }
+    ],
+    "picture": {
+      "literal": "🗣️🐺",
+      "meaning": "👋😲"
+    },
+    "meaning": "You say it when a person you were just talking about walks in. The full proverb adds on *en voit la queue*, “you see its tail”.",
+    "usage": "Say it with a smile when the person arrives. English uses the devil, French uses a wolf.",
+    "scene": {
+      "situation": "Two people are talking about Inès, and she opens the door.",
+      "lines": [
+        {
+          "speaker": "A",
+          "fr": "Inès est toujours en retard...",
+          "en": "Inès is always late...",
+          "voice": "female"
+        },
+        {
+          "speaker": "B",
+          "fr": "Tiens, quand on parle du loup !",
+          "en": "Well, speak of the devil!",
+          "voice": "male"
+        }
+      ],
+      "why": "*Inès* came in at the *exact* moment they mentioned her."
+    },
+    "example": {
+      "fr": "Quand on parle du loup, le voilà !",
+      "en": "Speak of the devil, there he is!"
+    },
+    "mistake": "The p in *loup* is silent: LOO.",
+    "articles": [
+      "learn-an-idiom"
+    ]
+  },
+  "etre-une-poule-mouillee": {
+    "headword": "être une poule mouillée",
+    "literal": "to be a wet hen",
+    "words": [
+      {
+        "word": "être",
+        "en": "to be"
+      },
+      {
+        "word": "une",
+        "en": "a"
+      },
+      {
+        "word": "poule",
+        "en": "hen"
+      },
+      {
+        "word": "mouillée",
+        "en": "wet"
+      }
+    ],
+    "picture": {
+      "literal": "🐔💧",
+      "meaning": "😨🙈"
+    },
+    "meaning": "To be easily scared. A wet hen looks small and miserable.",
+    "usage": "Friends say it to tease. It is a mild insult, so do not use it with people you do not know well.",
+    "scene": {
+      "situation": "Friends are standing by a cold lake.",
+      "lines": [
+        {
+          "speaker": "A",
+          "fr": "Allez, saute ! Tu es une poule mouillée ?",
+          "en": "Come on, jump! Are you a chicken?",
+          "voice": "female"
+        },
+        {
+          "speaker": "B",
+          "fr": "Moi ? Jamais !",
+          "en": "Me? Never!",
+          "voice": "male"
+        }
+      ],
+      "why": "She is teasing him so that he will jump."
+    },
+    "example": {
+      "fr": "Mon frère est une poule mouillée : il a peur du noir.",
+      "en": "My brother is a chicken: he’s afraid of the dark."
+    },
+    "mistake": "It stays feminine even for a man: *il est une poule mouillée*.",
+    "articles": [
+      "learn-an-idiom"
+    ]
+  },
+  "avoir-le-cafard": {
+    "headword": "avoir le cafard",
+    "literal": "to have the cockroach",
+    "words": [
+      {
+        "word": "avoir",
+        "en": "to have"
+      },
+      {
+        "word": "le",
+        "en": "the"
+      },
+      {
+        "word": "cafard",
+        "en": "cockroach"
+      }
+    ],
+    "picture": {
+      "literal": "🪳",
+      "meaning": "😔🌧️"
+    },
+    "meaning": "To feel down or a little depressed. Imagine a dark little insect that will not leave you alone.",
+    "usage": "Use it for a passing low mood. It is friendly, everyday French, not a medical word.",
+    "scene": {
+      "situation": "It has rained all week.",
+      "lines": [
+        {
+          "speaker": "A",
+          "fr": "Ça ne va pas ?",
+          "en": "Is something wrong?",
+          "voice": "female"
+        },
+        {
+          "speaker": "B",
+          "fr": "J’ai le cafard. Il pleut depuis lundi.",
+          "en": "I’m feeling down. It’s been raining since Monday.",
+          "voice": "male"
+        }
+      ],
+      "why": "The gray weather has put him in a sad mood."
+    },
+    "example": {
+      "fr": "Le dimanche soir, j’ai souvent le cafard.",
+      "en": "On Sunday evenings I often feel down."
+    },
+    "mistake": "With *un* or *des*, it is about insects: *Il y a des cafards dans la cuisine*.",
+    "articles": [
+      "learn-an-idiom"
+    ]
+  },
+  "etre-tetu-comme-une-mule": {
+    "headword": "être têtu comme une mule",
+    "literal": "to be stubborn like a mule",
+    "words": [
+      {
+        "word": "être",
+        "en": "to be"
+      },
+      {
+        "word": "têtu",
+        "en": "stubborn"
+      },
+      {
+        "word": "comme",
+        "en": "like, as"
+      },
+      {
+        "word": "une",
+        "en": "a"
+      },
+      {
+        "word": "mule",
+        "en": "mule"
+      }
+    ],
+    "picture": {
+      "literal": "🫏",
+      "meaning": "🙅😤"
+    },
+    "meaning": "Very stubborn. Both languages use the same animal, because a mule can refuse to move.",
+    "usage": "Use it about someone who will not change their mind. Said kindly, it can be a joke.",
+    "scene": {
+      "situation": "A man refuses to ask for directions.",
+      "lines": [
+        {
+          "speaker": "A",
+          "fr": "Demande ton chemin !",
+          "en": "Ask for directions!",
+          "voice": "female"
+        },
+        {
+          "speaker": "B",
+          "fr": "Non, je vais trouver tout seul.",
+          "en": "No, I’ll find it on my own.",
+          "voice": "male"
+        },
+        {
+          "speaker": "A",
+          "fr": "Tu es têtu comme une mule !",
+          "en": "You’re as stubborn as a mule!",
+          "voice": "female"
+        }
+      ],
+      "why": "He is lost but will not change his mind."
+    },
+    "example": {
+      "fr": "Ma fille est têtue comme une mule.",
+      "en": "My daughter is as stubborn as a mule."
+    },
+    "mistake": "*Comme* means “like” or “as” here. French does not use *aussi... que* in set comparisons like this one.",
+    "articles": [
+      "learn-an-idiom"
+    ]
+  },
+  "faire-d-une-pierre-deux-coups": {
+    "headword": "faire d’une pierre deux coups",
+    "literal": "to make two hits from one stone",
+    "words": [
+      {
+        "word": "faire",
+        "en": "to make, to do"
+      },
+      {
+        "word": "d’",
+        "en": "of"
+      },
+      {
+        "word": "une",
+        "en": "a"
+      },
+      {
+        "word": "pierre",
+        "en": "stone"
+      },
+      {
+        "word": "deux",
+        "en": "two"
+      },
+      {
+        "word": "coups",
+        "en": "hits"
+      }
+    ],
+    "picture": {
+      "literal": "🪨🎯🎯",
+      "meaning": "✅✅"
+    },
+    "meaning": "To do two useful things with one action. One stone, two hits.",
+    "usage": "Use it when a plan saves you a trip or some time.",
+    "scene": {
+      "situation": "Someone is planning their Saturday.",
+      "lines": [
+        {
+          "speaker": "A",
+          "fr": "Tu vas en ville samedi ?",
+          "en": "Are you going into town on Saturday?",
+          "voice": "female"
+        },
+        {
+          "speaker": "B",
+          "fr": "Oui, je vois Marc et je fais les courses. Je fais d’une pierre deux coups.",
+          "en": "Yes, I’m seeing Marc and doing the shopping. Two birds with one stone.",
+          "voice": "male"
+        }
+      ],
+      "why": "One trip does two jobs."
+    },
+    "example": {
+      "fr": "En marchant, on fait d’une pierre deux coups : sport et économies.",
+      "en": "By walking, you kill two birds with one stone: exercise and savings."
+    },
+    "mistake": "There are no birds in the French version. Do not add *oiseaux*.",
+    "articles": [
+      "faire-makes-and-does"
+    ]
+  },
+  "prendre-le-taureau-par-les-cornes": {
+    "headword": "prendre le taureau par les cornes",
+    "words": [
+      {
+        "word": "prendre",
+        "en": "to take"
+      },
+      {
+        "word": "le",
+        "en": "the"
+      },
+      {
+        "word": "taureau",
+        "en": "bull"
+      },
+      {
+        "word": "par",
+        "en": "by"
+      },
+      {
+        "word": "les",
+        "en": "the"
+      },
+      {
+        "word": "cornes",
+        "en": "horns"
+      }
+    ],
+    "picture": {
+      "literal": "🐂✊",
+      "meaning": "💪📋"
+    },
+    "meaning": "To face a problem directly instead of avoiding it. It is the same picture as in English.",
+    "usage": "Use it when someone finally deals with something hard.",
+    "scene": {
+      "situation": "A pile of bills has been on the table for weeks.",
+      "lines": [
+        {
+          "speaker": "A",
+          "fr": "Tu as payé les factures ?",
+          "en": "Have you paid the bills?",
+          "voice": "female"
+        },
+        {
+          "speaker": "B",
+          "fr": "Non. Allez, je prends le taureau par les cornes !",
+          "en": "No. Right, I’m taking the bull by the horns!",
+          "voice": "male"
+        }
+      ],
+      "why": "He has avoided the bills and now decides to deal with them."
+    },
+    "example": {
+      "fr": "Elle a pris le taureau par les cornes et a appelé le directeur.",
+      "en": "She took the bull by the horns and called the director."
+    },
+    "articles": [
+      "learn-an-idiom"
+    ]
+  },
+  "revenir-a-ses-moutons": {
+    "headword": "revenir à ses moutons",
+    "literal": "to come back to one’s sheep",
+    "words": [
+      {
+        "word": "revenir",
+        "en": "to come back"
+      },
+      {
+        "word": "à",
+        "en": "to, at"
+      },
+      {
+        "word": "ses",
+        "en": "one’s (his, her)"
+      },
+      {
+        "word": "moutons",
+        "en": "sheep"
+      }
+    ],
+    "picture": {
+      "literal": "🐑🐑",
+      "meaning": "💬↩️"
+    },
+    "meaning": "To return to the subject after talking about something else. It comes from a comic play of the Middle Ages, where a judge says it in a trial about sheep.",
+    "usage": "You will nearly always hear it as *Revenons à nos moutons*. It is a light way to get a talk back on track.",
+    "scene": {
+      "situation": "A meeting has drifted to vacation stories.",
+      "lines": [
+        {
+          "speaker": "A",
+          "fr": "... et la plage était magnifique !",
+          "en": "... and the beach was wonderful!",
+          "voice": "female"
+        },
+        {
+          "speaker": "B",
+          "fr": "Super. Revenons à nos moutons : le budget.",
+          "en": "Great. Let’s get back to the subject: the budget.",
+          "voice": "male"
+        }
+      ],
+      "why": "He wants to go back to the topic of the meeting."
+    },
+    "example": {
+      "fr": "Où en étions-nous ? Revenons à nos moutons.",
+      "en": "Where were we? Let’s get back to the subject."
+    },
+    "mistake": "Say it with *nos*, “our”: the subject belongs to everyone in the talk.",
+    "articles": [
+      "learn-an-idiom"
+    ]
+  },
+  "il-n-y-a-pas-un-chat": {
+    "headword": "il n’y a pas un chat",
+    "literal": "there is not one cat",
+    "words": [
+      {
+        "word": "il",
+        "en": "it"
+      },
+      {
+        "word": "n’",
+        "en": "not (first part)"
+      },
+      {
+        "word": "y",
+        "en": "there"
+      },
+      {
+        "word": "a",
+        "en": "has"
+      },
+      {
+        "word": "pas",
+        "en": "not (second part)"
+      },
+      {
+        "word": "un",
+        "en": "one"
+      },
+      {
+        "word": "chat",
+        "en": "cat"
+      }
+    ],
+    "picture": {
+      "literal": "🐈❌",
+      "meaning": "🏙️🤫"
+    },
+    "meaning": "There is nobody at all. If not even a cat is around, the place is truly empty.",
+    "usage": "Use it for streets, shops, parties and beaches that are strangely empty.",
+    "scene": {
+      "situation": "Two people walk into a restaurant.",
+      "lines": [
+        {
+          "speaker": "A",
+          "fr": "C’est fermé ?",
+          "en": "Is it closed?",
+          "voice": "female"
+        },
+        {
+          "speaker": "B",
+          "fr": "Non, mais il n’y a pas un chat !",
+          "en": "No, but there’s not a soul here!",
+          "voice": "male"
+        }
+      ],
+      "why": "The restaurant is open and completely empty."
+    },
+    "example": {
+      "fr": "À six heures du matin, il n’y a pas un chat.",
+      "en": "At six in the morning there’s not a soul."
+    },
+    "mistake": "Say *pas un chat*, not *pas de chat*. *Pas de chat* would be about real cats.",
+    "articles": [
+      "y-and-en",
+      "ne-pas"
+    ]
   }
 }
