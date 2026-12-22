@@ -1,9 +1,16 @@
 const cache = new Map();
 
+// French puts a space before ? ! : ; and inside « ». Making it a no-break space
+// keeps the mark from landing alone on the next line.
+function keepTogether(key, value) {
+  if (typeof value !== 'string') return value;
+  return value.replace(/ (?=[?!:;»])/g, '\u00a0').replace(/« /g, '«\u00a0');
+}
+
 async function fetchJson(path) {
   const response = await fetch(path);
   if (!response.ok) throw new Error(`Could not load ${path} (${response.status})`);
-  return response.json();
+  return JSON.parse(await response.text(), keepTogether);
 }
 
 function load(path) {
