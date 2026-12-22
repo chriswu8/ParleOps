@@ -312,6 +312,200 @@
           ]
         }
       ]
+    },
+    {
+      "title": "Everyday verbs",
+      "words": [
+        {
+          "forms": [
+            {
+              "fr": "travailler",
+              "ipa": "tʁavaje",
+              "say": "trah-vah-YAY"
+            }
+          ],
+          "en": "to work",
+          "inDialogue": true,
+          "examples": [
+            {
+              "fr": "Travaillez-vous en ville ?",
+              "en": "Do you work in town?",
+              "audio": "audio/03.10/03.mp3"
+            },
+            {
+              "fr": "Je déteste travailler.",
+              "en": "I hate working.",
+              "audio": "audio/03.06/01.mp3"
+            },
+            {
+              "fr": "Il travaille le soir.",
+              "en": "He works in the evening."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "étudier",
+              "ipa": "etydje",
+              "say": "ay-tew-DYAY"
+            }
+          ],
+          "en": "to study",
+          "inDialogue": true,
+          "examples": [
+            {
+              "fr": "Nous étudions après les cours.",
+              "en": "We study after class.",
+              "audio": "audio/03.05/02.mp3"
+            },
+            {
+              "fr": "Quand étudies-tu ?",
+              "en": "When do you study?",
+              "audio": "audio/03.12/10.mp3"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "habiter",
+              "ipa": "abite",
+              "say": "ah-bee-TAY"
+            }
+          ],
+          "en": "to live (in a place)",
+          "inDialogue": true,
+          "examples": [
+            {
+              "fr": "nous habitons",
+              "en": "we live",
+              "audio": "audio/03.02/06.mp3"
+            },
+            {
+              "fr": "J’habite à Montréal.",
+              "en": "I live in Montréal."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "parler",
+              "ipa": "paʁle",
+              "say": "par-LAY"
+            }
+          ],
+          "en": "to speak, to talk",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Au Québec, tout le monde parle français.",
+              "en": "In Québec, everyone speaks French.",
+              "audio": "audio/06.12/06.mp3"
+            },
+            {
+              "fr": "Je parle au professeur après le cours.",
+              "en": "I talk to the teacher after class.",
+              "audio": "audio/03.06/04.mp3"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "écouter",
+              "ipa": "ekute",
+              "say": "ay-koo-TAY"
+            }
+          ],
+          "en": "to listen to",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "elle écoute",
+              "en": "she listens",
+              "audio": "audio/03.02/02.mp3"
+            },
+            {
+              "fr": "Est-ce que tu m’écoutes ?",
+              "en": "Are you listening to me?",
+              "audio": "audio/09.05/01-question.mp3"
+            },
+            {
+              "fr": "J’écoute la musique.",
+              "en": "I listen to the music."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "regarder",
+              "ipa": "ʁəɡaʁde",
+              "say": "ruh-gar-DAY"
+            }
+          ],
+          "en": "to look at, to watch",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Marc et Josiane adorent regarder la télé le soir.",
+              "en": "Marc and Josiane love watching TV in the evening.",
+              "audio": "audio/03.05/07.mp3"
+            },
+            {
+              "fr": "Que regardez-vous ?",
+              "en": "What are you looking at?",
+              "audio": "audio/03.11/10.mp3"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "jouer",
+              "ipa": "ʒwe",
+              "say": "ZHWAY"
+            }
+          ],
+          "en": "to play",
+          "inDialogue": true,
+          "examples": [
+            {
+              "fr": "Jouons-nous au Scrabble ce soir ?",
+              "en": "Are we playing Scrabble this evening?",
+              "audio": "audio/03.09/05.mp3"
+            },
+            {
+              "fr": "Elle joue au tennis.",
+              "en": "She plays tennis."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "danser",
+              "ipa": "dɑ̃se",
+              "say": "dah(n)-SAY"
+            }
+          ],
+          "en": "to dance",
+          "inDialogue": true,
+          "examples": [
+            {
+              "fr": "J’aime danser.",
+              "en": "I like to dance.",
+              "audio": "audio/07.09/01.mp3"
+            },
+            {
+              "fr": "Elle danse bien.",
+              "en": "She dances well."
+            }
+          ]
+        }
+      ]
     }
   ]
 }
