@@ -227,6 +227,72 @@
           "en": "Me, I love my family."
         }
       ]
+    },
+    {
+      "title": "7. Mine, yours, his, hers",
+      "body": [
+        "These forms replace a noun and match the thing you own, not the owner. La sienne can mean “his” or “hers”."
+      ],
+      "table": {
+        "headers": [
+          "Owner",
+          "le",
+          "la",
+          "les"
+        ],
+        "rows": [
+          [
+            "mine",
+            "le mien",
+            "la mienne",
+            "les miens, les miennes"
+          ],
+          [
+            "yours (tu)",
+            "le tien",
+            "la tienne",
+            "les tiens, les tiennes"
+          ],
+          [
+            "his, hers",
+            "le sien",
+            "la sienne",
+            "les siens, les siennes"
+          ],
+          [
+            "ours",
+            "le nôtre",
+            "la nôtre",
+            "les nôtres"
+          ],
+          [
+            "yours (vous)",
+            "le vôtre",
+            "la vôtre",
+            "les vôtres"
+          ],
+          [
+            "theirs",
+            "le leur",
+            "la leur",
+            "les leurs"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "fr": "Ma sœur est grande. Et la tienne ?",
+          "en": "My sister is tall. And yours?"
+        },
+        {
+          "fr": "C’est ton sac ou le mien ?",
+          "en": "Is it your bag or mine?"
+        },
+        {
+          "fr": "Leur maison est plus vieille que la nôtre.",
+          "en": "Their house is older than ours."
+        }
+      ]
     }
   ],
   "expressions": [
