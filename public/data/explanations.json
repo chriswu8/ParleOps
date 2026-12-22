@@ -2029,5 +2029,671 @@
     "articles": [
       "avoir-where-english-says-to-be"
     ]
+  },
+  "rire-jaune": {
+    "headword": "rire jaune",
+    "literal": "to laugh yellow",
+    "words": [
+      {
+        "word": "rire",
+        "en": "to laugh"
+      },
+      {
+        "word": "jaune",
+        "en": "yellow"
+      }
+    ],
+    "picture": {
+      "literal": "🟡😬",
+      "meaning": "🙃"
+    },
+    "meaning": "To laugh when you do not find it funny, to hide that you are embarrassed or hurt.",
+    "usage": "Use it when a joke lands badly on someone.",
+    "scene": {
+      "situation": "The boss joked about cutting everyone’s pay.",
+      "lines": [
+        {
+          "speaker": "A",
+          "fr": "Vous avez ri ?",
+          "en": "Did you laugh?",
+          "voice": "female"
+        },
+        {
+          "speaker": "B",
+          "fr": "Oui, on a ri jaune.",
+          "en": "Yes, but it was a forced laugh.",
+          "voice": "male"
+        }
+      ],
+      "why": "Nobody found the joke funny, but it was the boss."
+    },
+    "example": {
+      "fr": "Il a ri jaune en voyant l’addition.",
+      "en": "He gave a sickly smile when he saw the bill."
+    },
+    "mistake": "*Jaune* does not change here, because it describes how you laugh: *elles rient jaune*.",
+    "articles": [
+      "learn-an-idiom"
+    ]
+  },
+  "rouge-comme-une-tomate": {
+    "headword": "rouge comme une tomate",
+    "literal": "red like a tomato",
+    "words": [
+      {
+        "word": "rouge",
+        "en": "red"
+      },
+      {
+        "word": "comme",
+        "en": "like, as"
+      },
+      {
+        "word": "une",
+        "en": "a"
+      },
+      {
+        "word": "tomate",
+        "en": "tomato"
+      }
+    ],
+    "picture": {
+      "literal": "🍅",
+      "meaning": "😳"
+    },
+    "meaning": "With a very red face, usually from embarrassment. English also says “red as a beet”.",
+    "usage": "Use it when someone blushes, gets too much sun or runs too hard.",
+    "scene": {
+      "situation": "A shy student has just spoken in front of the class.",
+      "lines": [
+        {
+          "speaker": "A",
+          "fr": "Ça va ? Tu es rouge comme une tomate !",
+          "en": "Are you okay? You’re as red as a tomato!",
+          "voice": "female"
+        },
+        {
+          "speaker": "B",
+          "fr": "Je déteste parler devant la classe.",
+          "en": "I hate speaking in front of the class.",
+          "voice": "male"
+        }
+      ],
+      "why": "He is shy, so his face went red."
+    },
+    "example": {
+      "fr": "Après la course, ils étaient rouges comme des tomates.",
+      "en": "After the race they were as red as tomatoes."
+    },
+    "mistake": "For several people, both words go plural: *rouges comme des tomates*.",
+    "articles": [
+      "learn-an-idiom"
+    ]
+  },
+  "un-coup-de-foudre": {
+    "headword": "un coup de foudre",
+    "literal": "a strike of lightning",
+    "words": [
+      {
+        "word": "coup",
+        "en": "hit"
+      },
+      {
+        "word": "de",
+        "en": "of"
+      },
+      {
+        "word": "foudre",
+        "en": "lightning"
+      }
+    ],
+    "picture": {
+      "literal": "⚡",
+      "meaning": "😍"
+    },
+    "meaning": "Love at first sight. It hits you suddenly, like lightning.",
+    "usage": "Use it for people, and also for a house, a town or a piece of clothing.",
+    "scene": {
+      "situation": "A couple explains how they met.",
+      "lines": [
+        {
+          "speaker": "A",
+          "fr": "Vous vous êtes rencontrés comment ?",
+          "en": "How did you two meet?",
+          "voice": "female"
+        },
+        {
+          "speaker": "B",
+          "fr": "Dans un train. Un vrai coup de foudre !",
+          "en": "On a train. It was real love at first sight!",
+          "voice": "male"
+        }
+      ],
+      "why": "They fell in love the moment they met."
+    },
+    "example": {
+      "fr": "J’ai eu un coup de foudre pour cet appartement.",
+      "en": "I fell in love with this apartment on the spot."
+    },
+    "mistake": "*Foudre* is lightning, not thunder. Thunder is *le tonnerre*.",
+    "articles": [
+      "coup"
+    ]
+  },
+  "il-pleut-des-cordes": {
+    "headword": "il pleut des cordes",
+    "literal": "it is raining ropes",
+    "words": [
+      {
+        "word": "il",
+        "en": "it"
+      },
+      {
+        "word": "pleut",
+        "en": "is raining"
+      },
+      {
+        "word": "des",
+        "en": "some"
+      },
+      {
+        "word": "cordes",
+        "en": "ropes"
+      }
+    ],
+    "picture": {
+      "literal": "🌧️🪢",
+      "meaning": "☔💦"
+    },
+    "meaning": "It is raining very hard. The rain falls in lines so thick that they look like ropes.",
+    "usage": "Use it any time the rain is heavy. English chose cats and dogs, French chose ropes.",
+    "scene": {
+      "situation": "Someone is about to go out without an umbrella.",
+      "lines": [
+        {
+          "speaker": "A",
+          "fr": "Je sors, à plus tard !",
+          "en": "I’m going out, see you later!",
+          "voice": "female"
+        },
+        {
+          "speaker": "B",
+          "fr": "Prends un parapluie, il pleut des cordes !",
+          "en": "Take an umbrella, it’s pouring!",
+          "voice": "male"
+        }
+      ],
+      "why": "The rain is so heavy that she will get soaked."
+    },
+    "example": {
+      "fr": "On ne joue pas, il pleut des cordes.",
+      "en": "We’re not playing, it’s pouring."
+    },
+    "mistake": "The *il* is not a person. It is the empty “it” of weather. Never say *il pleut des chats et des chiens*.",
+    "articles": [
+      "il-with-nobody"
+    ]
+  },
+  "il-fait-un-froid-de-canard": {
+    "headword": "il fait un froid de canard",
+    "literal": "it makes a cold of duck",
+    "words": [
+      {
+        "word": "il",
+        "en": "it"
+      },
+      {
+        "word": "fait",
+        "en": "makes"
+      },
+      {
+        "word": "un",
+        "en": "a"
+      },
+      {
+        "word": "froid",
+        "en": "cold"
+      },
+      {
+        "word": "de",
+        "en": "of"
+      },
+      {
+        "word": "canard",
+        "en": "duck"
+      }
+    ],
+    "picture": {
+      "literal": "🦆❄️",
+      "meaning": "🥶🧣"
+    },
+    "meaning": "It is very cold. People often link it to duck hunting, which happens in cold weather. You only need to remember duck = freezing.",
+    "usage": "Use it for weather, not for a cold drink or a cold room.",
+    "scene": {
+      "situation": "Two people are waiting for a bus in January.",
+      "lines": [
+        {
+          "speaker": "A",
+          "fr": "Brrr, quel temps !",
+          "en": "Brrr, what weather!",
+          "voice": "female"
+        },
+        {
+          "speaker": "B",
+          "fr": "Oui, il fait un froid de canard !",
+          "en": "Yes, it’s freezing cold!",
+          "voice": "male"
+        }
+      ],
+      "why": "January and a long wait outside call for a strong expression."
+    },
+    "example": {
+      "fr": "Mets ton manteau, il fait un froid de canard.",
+      "en": "Put on your coat, it’s freezing."
+    },
+    "mistake": "Weather uses *faire*: *il fait froid*, not *il est froid*.",
+    "articles": [
+      "faire-makes-and-does"
+    ]
+  },
+  "etre-dans-les-nuages": {
+    "headword": "être dans les nuages",
+    "literal": "to be in the clouds",
+    "words": [
+      {
+        "word": "être",
+        "en": "to be"
+      },
+      {
+        "word": "dans",
+        "en": "in"
+      },
+      {
+        "word": "les",
+        "en": "the"
+      },
+      {
+        "word": "nuages",
+        "en": "clouds"
+      }
+    ],
+    "picture": {
+      "literal": "☁️😶‍🌫️",
+      "meaning": "💭🙃"
+    },
+    "meaning": "Not to be paying attention, to daydream. Your head is up in the clouds, far from here.",
+    "usage": "Use it about someone who did not hear you. It is gentle.",
+    "scene": {
+      "situation": "A teacher asks a student a question.",
+      "lines": [
+        {
+          "speaker": "A",
+          "fr": "David ? Tu es dans les nuages ?",
+          "en": "David? Are you daydreaming?",
+          "voice": "female"
+        },
+        {
+          "speaker": "B",
+          "fr": "Pardon ! Quelle était la question ?",
+          "en": "Sorry! What was the question?",
+          "voice": "male"
+        }
+      ],
+      "why": "He did not hear the question because he was thinking of something else."
+    },
+    "example": {
+      "fr": "Le lundi matin, je suis dans les nuages.",
+      "en": "On Monday mornings my head is in the clouds."
+    },
+    "mistake": "It does not mean very happy. For “on cloud nine”, say *être aux anges*.",
+    "articles": [
+      "learn-an-idiom"
+    ]
+  },
+  "faire-la-pluie-et-le-beau-temps": {
+    "headword": "faire la pluie et le beau temps",
+    "literal": "to make the rain and the nice weather",
+    "words": [
+      {
+        "word": "faire",
+        "en": "to make, to do"
+      },
+      {
+        "word": "la",
+        "en": "the"
+      },
+      {
+        "word": "pluie",
+        "en": "rain"
+      },
+      {
+        "word": "et",
+        "en": "and"
+      },
+      {
+        "word": "le",
+        "en": "the"
+      },
+      {
+        "word": "beau",
+        "en": "beautiful, nice"
+      },
+      {
+        "word": "temps",
+        "en": "time"
+      }
+    ],
+    "picture": {
+      "literal": "🌧️☀️",
+      "meaning": "👑🗂️"
+    },
+    "meaning": "To be the person who decides everything. It is as if they even control the weather.",
+    "usage": "Use it for someone with a lot of power in a group. It is often a small criticism.",
+    "scene": {
+      "situation": "A new employee asks who the manager is.",
+      "lines": [
+        {
+          "speaker": "A",
+          "fr": "C’est le directeur qui décide ?",
+          "en": "Is it the director who decides?",
+          "voice": "female"
+        },
+        {
+          "speaker": "B",
+          "fr": "Non, ici, c’est Sophie qui fait la pluie et le beau temps.",
+          "en": "No, here it’s Sophie who calls the shots.",
+          "voice": "male"
+        }
+      ],
+      "why": "Officially there is a director, but Sophie has the real power."
+    },
+    "example": {
+      "fr": "Dans cette ville, il fait la pluie et le beau temps.",
+      "en": "In this town, he calls the shots."
+    },
+    "mistake": "Do not mix it up with *parler de la pluie et du beau temps*, which is just small talk.",
+    "articles": [
+      "faire-makes-and-does"
+    ]
+  },
+  "parler-de-la-pluie-et-du-beau-temps": {
+    "headword": "parler de la pluie et du beau temps",
+    "literal": "to talk about the rain and the nice weather",
+    "words": [
+      {
+        "word": "parler",
+        "en": "to speak"
+      },
+      {
+        "word": "de",
+        "en": "about, of"
+      },
+      {
+        "word": "la",
+        "en": "the"
+      },
+      {
+        "word": "pluie",
+        "en": "rain"
+      },
+      {
+        "word": "et",
+        "en": "and"
+      },
+      {
+        "word": "du",
+        "en": "about the (de + le)"
+      },
+      {
+        "word": "beau",
+        "en": "beautiful, nice"
+      },
+      {
+        "word": "temps",
+        "en": "time"
+      }
+    ],
+    "picture": {
+      "literal": "💬🌦️",
+      "meaning": "🙂☕"
+    },
+    "meaning": "To make small talk about nothing important. The weather is a safe subject everywhere.",
+    "usage": "Use it for polite chat with people you do not know well.",
+    "scene": {
+      "situation": "Someone comes back from a lunch with the neighbors.",
+      "lines": [
+        {
+          "speaker": "A",
+          "fr": "Vous avez parlé de quoi ?",
+          "en": "What did you talk about?",
+          "voice": "female"
+        },
+        {
+          "speaker": "B",
+          "fr": "De la pluie et du beau temps.",
+          "en": "Just small talk.",
+          "voice": "male"
+        }
+      ],
+      "why": "They talked about nothing special, only to be polite."
+    },
+    "example": {
+      "fr": "Dans l’ascenseur, on parle de la pluie et du beau temps.",
+      "en": "In the elevator, people make small talk."
+    },
+    "mistake": "*Beau temps* means nice weather here. *Temps* can mean time or weather.",
+    "articles": [
+      "au-aux-du-des"
+    ]
+  },
+  "avoir-le-vent-en-poupe": {
+    "headword": "avoir le vent en poupe",
+    "literal": "to have the wind at the stern",
+    "words": [
+      {
+        "word": "avoir",
+        "en": "to have"
+      },
+      {
+        "word": "le",
+        "en": "the"
+      },
+      {
+        "word": "vent",
+        "en": "wind"
+      },
+      {
+        "word": "en",
+        "en": "in"
+      },
+      {
+        "word": "poupe",
+        "en": "stern, back of a ship"
+      }
+    ],
+    "picture": {
+      "literal": "⛵💨",
+      "meaning": "📈😎"
+    },
+    "meaning": "To be doing better and better. *La poupe* is the back of a ship. Wind from behind pushes you forward.",
+    "usage": "Use it for businesses, artists, teams and trends. It is a little more formal, common in the news.",
+    "scene": {
+      "situation": "Two people pass a crowded bakery.",
+      "lines": [
+        {
+          "speaker": "A",
+          "fr": "Il y a toujours la queue ici !",
+          "en": "There’s always a line here!",
+          "voice": "female"
+        },
+        {
+          "speaker": "B",
+          "fr": "Oui, cette boulangerie a le vent en poupe.",
+          "en": "Yes, this bakery is on a roll.",
+          "voice": "male"
+        }
+      ],
+      "why": "More and more customers come, so business is going well."
+    },
+    "example": {
+      "fr": "Le vélo a le vent en poupe.",
+      "en": "Cycling is really taking off."
+    },
+    "mistake": "*Poupe* (stern) is not *poupée* (doll).",
+    "articles": [
+      "learn-an-idiom"
+    ]
+  },
+  "un-coup-de-chance": {
+    "headword": "un coup de chance",
+    "literal": "a strike of luck",
+    "words": [
+      {
+        "word": "coup",
+        "en": "hit"
+      },
+      {
+        "word": "de",
+        "en": "of"
+      },
+      {
+        "word": "chance",
+        "en": "luck"
+      }
+    ],
+    "picture": {
+      "literal": "🎲💥",
+      "meaning": "🍀😄"
+    },
+    "meaning": "A piece of good luck that happens once.",
+    "usage": "Use it when something good happens that you did not plan.",
+    "scene": {
+      "situation": "Someone finds the last ticket for a concert.",
+      "lines": [
+        {
+          "speaker": "A",
+          "fr": "Il restait une place !",
+          "en": "There was one seat left!",
+          "voice": "female"
+        },
+        {
+          "speaker": "B",
+          "fr": "Quel coup de chance !",
+          "en": "What a stroke of luck!",
+          "voice": "male"
+        }
+      ],
+      "why": "She did not expect to find a ticket."
+    },
+    "example": {
+      "fr": "On s’est rencontrés par un coup de chance.",
+      "en": "We met by a stroke of luck."
+    },
+    "mistake": "*Chance* means luck in French. For the English “chance” (a possibility), say *une occasion* or *une possibilité*.",
+    "articles": [
+      "coup"
+    ]
+  },
+  "un-coup-de-main": {
+    "headword": "un coup de main",
+    "literal": "a strike of hand",
+    "words": [
+      {
+        "word": "coup",
+        "en": "hit"
+      },
+      {
+        "word": "de",
+        "en": "of"
+      },
+      {
+        "word": "main",
+        "en": "hand"
+      }
+    ],
+    "picture": {
+      "literal": "✋💥",
+      "meaning": "🤝📦"
+    },
+    "meaning": "A bit of help. Nobody is hit: *coup* often means a quick action, so this is a quick hand.",
+    "usage": "Use it all the time with friends, with *donner* (to give). With people you call *vous*, say *Pouvez-vous m’aider ?*",
+    "scene": {
+      "situation": "Someone is carrying a heavy box.",
+      "lines": [
+        {
+          "speaker": "A",
+          "fr": "Tu me donnes un coup de main ?",
+          "en": "Can you give me a hand?",
+          "voice": "female"
+        },
+        {
+          "speaker": "B",
+          "fr": "Bien sûr !",
+          "en": "Of course!",
+          "voice": "male"
+        }
+      ],
+      "why": "The box is heavy and a few seconds of help are enough."
+    },
+    "example": {
+      "fr": "J’ai besoin d’un coup de main samedi.",
+      "en": "I need a hand on Saturday."
+    },
+    "mistake": "Say *donner un coup de main*, never *donner une main*.",
+    "articles": [
+      "coup"
+    ]
+  },
+  "un-coup-de-fil": {
+    "headword": "un coup de fil",
+    "literal": "a strike of wire",
+    "words": [
+      {
+        "word": "coup",
+        "en": "hit"
+      },
+      {
+        "word": "de",
+        "en": "of"
+      },
+      {
+        "word": "fil",
+        "en": "wire, thread"
+      }
+    ],
+    "picture": {
+      "literal": "📞〰️",
+      "meaning": "📱👂"
+    },
+    "meaning": "A phone call. *Un fil* is a wire, from the days when every phone had one.",
+    "usage": "Use it with friends, with *passer* or *donner*. The neutral word is *un appel*.",
+    "register": "casual",
+    "scene": {
+      "situation": "Two friends say goodbye.",
+      "lines": [
+        {
+          "speaker": "A",
+          "fr": "On se voit demain ?",
+          "en": "Shall we see each other tomorrow?",
+          "voice": "female"
+        },
+        {
+          "speaker": "B",
+          "fr": "Oui, passe-moi un coup de fil !",
+          "en": "Yes, give me a call!",
+          "voice": "male"
+        }
+      ],
+      "why": "They will settle the plan by phone."
+    },
+    "example": {
+      "fr": "J’attends un coup de fil important.",
+      "en": "I’m waiting for an important call."
+    },
+    "mistake": "*Fil* sounds like FEEL, with the *l*. *Fils* (*son*) sounds like FEESS.",
+    "articles": [
+      "coup",
+      "casual-or-careful"
+    ]
   }
 }
