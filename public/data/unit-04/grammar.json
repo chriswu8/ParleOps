@@ -232,6 +232,27 @@
           "en": "What a noise!"
         }
       ]
+    },
+    {
+      "title": "8. Chez, en and à for getting around",
+      "body": [
+        "Use chez with a person or a profession: chez Marc, chez le coiffeur. Use à with a place.",
+        "For vehicles you sit inside, use en: en train, en voiture. For things you sit on, and for your feet, use à: à vélo, à cheval, à pied."
+      ],
+      "examples": [
+        {
+          "fr": "Je vais chez le dentiste.",
+          "en": "I’m going to the dentist."
+        },
+        {
+          "fr": "On rentre chez nous à pied.",
+          "en": "We’re walking home."
+        },
+        {
+          "fr": "Il va au travail en autobus.",
+          "en": "He goes to work by bus."
+        }
+      ]
     }
   ],
   "expressions": [
