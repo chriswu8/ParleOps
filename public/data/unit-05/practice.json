@@ -166,6 +166,57 @@
           "hint": "I’d like a coffee."
         }
       ]
+    },
+    {
+      "type": "repeat",
+      "title": "Repeat after me",
+      "instructions": "You hear each sentence twice, with a pause in between for you to speak. Try 0.75x first.",
+      "items": [
+        {
+          "fr": "Je voudrais un café.",
+          "en": "I’d like a coffee.",
+          "tip": "Voudrais ends in an open eh sound. The s is silent."
+        },
+        {
+          "fr": "Tout le monde adore le fromage suisse.",
+          "en": "Everyone loves Swiss cheese.",
+          "tip": "Fromage ends with the soft sound in “measure”.",
+          "audio": "audio/09.03/03.mp3"
+        },
+        {
+          "fr": "un litre de lait",
+          "en": "a liter of milk",
+          "tip": "Litre ends in a light tr. Lait is LEH.",
+          "audio": "audio/09.04/04.mp3"
+        },
+        {
+          "fr": "Je mange du pain le matin.",
+          "en": "I eat bread in the morning.",
+          "tip": "Pain and matin rhyme."
+        },
+        {
+          "fr": "J’adore le poisson.",
+          "en": "I love fish.",
+          "tip": "Keep the ss sharp."
+        },
+        {
+          "fr": "Je bois une grande tasse de thé.",
+          "en": "I’m drinking a big cup of tea.",
+          "tip": "Bois is BWAH, with no s.",
+          "audio": "audio/09.01/01.mp3"
+        },
+        {
+          "fr": "une douzaine d’œufs",
+          "en": "a dozen eggs",
+          "tip": "The end is just duh. The f and s are silent.",
+          "audio": "audio/09.04/01.mp3"
+        },
+        {
+          "fr": "L’addition, s’il vous plaît.",
+          "en": "The check, please.",
+          "tip": "The -tion ending is syoh(n)."
+        }
+      ]
     }
   ]
 }
