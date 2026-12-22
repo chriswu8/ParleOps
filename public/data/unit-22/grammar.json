@@ -172,6 +172,64 @@
           "en": "That’s it!"
         }
       ]
+    },
+    {
+      "title": "5. All the small words before a noun",
+      "body": [
+        "Pick the one that fits what you mean. After a “no”, un, une, du, de la and des all become de."
+      ],
+      "table": {
+        "headers": [
+          "You mean",
+          "Use",
+          "Example"
+        ],
+        "rows": [
+          [
+            "the one we know, or all of it",
+            "le, la, les",
+            "J’aime le pain."
+          ],
+          [
+            "one, or some you can count",
+            "un, une, des",
+            "J’ai une pomme."
+          ],
+          [
+            "some you cannot count",
+            "du, de la, de l’",
+            "Je veux du pain."
+          ],
+          [
+            "after a “no” or a quantity",
+            "de, d’",
+            "pas de pain, un kilo de pain"
+          ],
+          [
+            "a job, after être",
+            "nothing",
+            "Il est médecin."
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "fr": "J’aime le café.",
+          "en": "I like coffee."
+        },
+        {
+          "fr": "Je bois du café.",
+          "en": "I drink coffee."
+        },
+        {
+          "fr": "Je ne bois pas de café.",
+          "en": "I don’t drink coffee."
+        },
+        {
+          "fr": "Il a de beaux enfants.",
+          "en": "He has beautiful children."
+        }
+      ]
     }
   ],
   "expressions": []
