@@ -285,6 +285,27 @@
           "en": "On Saturdays, I play tennis."
         }
       ]
+    },
+    {
+      "title": "Moving to tu, and saying goodbye",
+      "body": [
+        "When two adults want to drop the vous, one of them offers: On se dit « tu » ? or On se tutoie ? The older person usually asks first.",
+        "To say when you will meet again, use à and the day: À vendredi ! To wish someone well, use bon or bonne: Bon week-end !"
+      ],
+      "examples": [
+        {
+          "fr": "On se tutoie ?",
+          "en": "Shall we say tu?"
+        },
+        {
+          "fr": "À vendredi !",
+          "en": "See you Friday!"
+        },
+        {
+          "fr": "Bon week-end !",
+          "en": "Have a good weekend!"
+        }
+      ]
     }
   ]
 }
