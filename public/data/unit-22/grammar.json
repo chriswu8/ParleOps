@@ -43,6 +43,45 @@
           "en": "the friend I’m talking to"
         }
       ]
+    },
+    {
+      "title": "2. Duquel: after près de, au cours de",
+      "body": [
+        "Dont replaces a simple de. After a longer phrase that ends in de, such as près de, à côté de or au cours de, use duquel, de laquelle, desquels or desquelles."
+      ],
+      "table": {
+        "headers": [
+          "",
+          "One",
+          "Several"
+        ],
+        "rows": [
+          [
+            "Masculine",
+            "duquel",
+            "desquels"
+          ],
+          [
+            "Feminine",
+            "de laquelle",
+            "desquelles"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "fr": "le parc près duquel j’habite",
+          "en": "the park I live near"
+        },
+        {
+          "fr": "la réunion au cours de laquelle il a parlé",
+          "en": "the meeting during which he spoke"
+        },
+        {
+          "fr": "le livre dont je parle",
+          "en": "the book I’m talking about"
+        }
+      ]
     }
   ],
   "expressions": []
