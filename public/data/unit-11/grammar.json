@@ -1,0 +1,67 @@
+{
+  "grammar": [
+    {
+      "title": "1. How things used to be",
+      "body": [
+        "To describe the past or talk about old habits, use the imperfect. Je jouais can mean “I played”, “I was playing” or “I used to play”.",
+        "Take the nous form of the present, drop -ons and add the endings in the table. Only être is different: j’étais."
+      ],
+      "table": {
+        "headers": [
+          "Person",
+          "jouer",
+          "être"
+        ],
+        "rows": [
+          [
+            "je",
+            "jouais",
+            "étais"
+          ],
+          [
+            "tu",
+            "jouais",
+            "étais"
+          ],
+          [
+            "il, elle, on",
+            "jouait",
+            "était"
+          ],
+          [
+            "nous",
+            "jouions",
+            "étions"
+          ],
+          [
+            "vous",
+            "jouiez",
+            "étiez"
+          ],
+          [
+            "ils, elles",
+            "jouaient",
+            "étaient"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "fr": "je commençais à lire",
+          "en": "I was starting to read",
+          "audio": "audio/14.02/04.mp3"
+        },
+        {
+          "fr": "nous étions à la cuisine",
+          "en": "we were in the kitchen",
+          "audio": "audio/14.02/07.mp3"
+        },
+        {
+          "fr": "Je jouais dans le jardin.",
+          "en": "I used to play in the garden."
+        }
+      ]
+    }
+  ],
+  "expressions": []
+}
