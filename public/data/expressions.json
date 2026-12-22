@@ -1,0 +1,5112 @@
+{
+  "verbs": {
+    "avoir": "avoir ai as a avons avez ont avais avait avions aviez avaient aurai auras aura aurons aurez auront aurais aurait aurions auriez auraient aie aies ait ayons ayez aient eu ayant",
+    "être": "être suis es est sommes êtes sont étais était étions étiez étaient serai seras sera serons serez seront serais serait serions seriez seraient sois soit soyons soyez soient été étant",
+    "faire": "faire fais fait faisons faites font faisais faisait faisions faisiez faisaient ferai feras fera ferons ferez feront ferais ferait ferions feriez feraient fasse fasses fassions fassiez fassent faisant",
+    "aller": "aller vais vas va allons allez vont allais allait allions alliez allaient irai iras ira irons irez iront irais irait iraient aille ailles aillent allé allée allés allées",
+    "prendre": "prendre prends prend prenons prenez prennent prenais prenait prenaient prendrai prendras prendra prendrons prendrez prendront prendrais prendrait prenne prennes prennent pris prise",
+    "mettre": "mettre mets met mettons mettez mettent mettais mettait mettaient mettrai mettras mettra mettrons mettrez mettront mettrais mettrait mette mettes mis mise",
+    "venir": "venir viens vient venons venez viennent venais venait venaient viendrai viendras viendra viendrons viendrez viendront viendrais viendrait vienne viennes venu venue venus venues",
+    "tenir": "tenir tiens tient tenons tenez tiennent tenais tenait tiendrai tiendra tenu",
+    "rendre": "rendre rends rend rendons rendez rendent rendais rendait rendrai rendras rendra rendrait rende rendu",
+    "entendre": "entendre entends entend entendons entendez entendent entendais entendait entendaient entendu entendus",
+    "perdre": "perdre perds perd perdons perdez perdent perdais perdait perdu",
+    "vouloir": "vouloir veux veut voulons voulez veulent voulais voulait voulu",
+    "pouvoir": "peux peut pouvons pouvez peuvent pouvais pouvait pouvaient",
+    "falloir": "faut fallait faudra faudrait fallu",
+    "valoir": "vaut valait vaudra vaudrait",
+    "pleuvoir": "pleut pleuvait pleuvra",
+    "voir": "voir vois voit voyons voyez voient voyait vu",
+    "dormir": "dormir dors dort dormons dormez dorment dormait dormi",
+    "sortir": "sortir sors sort sortons sortez sortent sortait sortira sorti sortie",
+    "connaître": "connaître connais connaît connaissons connaissez connaissent connaissait",
+    "revenir": "revenir reviens revient revenons revenez",
+    "aimer": "aimer aime aimes aimons aimez aiment aimé aimée aimés aimées aimais aimait aimions aimiez aimaient aimerai aimeras aimera aimerons aimerez aimeront aimerais aimerait aimerions aimeriez aimeraient aimant",
+    "parler": "parler parle parles parlons parlez parlent parlé parlée parlés parlées parlais parlait parlions parliez parlaient parlerai parleras parlera parlerons parlerez parleront parlerais parlerait parlerions parleriez parleraient parlant",
+    "passer": "passer passe passes passons passez passent passé passée passés passées passais passait passions passiez passaient passerai passeras passera passerons passerez passeront passerais passerait passerions passeriez passeraient passant",
+    "tomber": "tomber tombe tombes tombons tombez tombent tombé tombée tombés tombées tombais tombait tombions tombiez tombaient tomberai tomberas tombera tomberons tomberez tomberont tomberais tomberait tomberions tomberiez tomberaient tombant",
+    "moquer": "moquer moque moques moquons moquez moquent moqué moquée moqués moquées moquais moquait moquions moquiez moquaient moquerai moqueras moquera moquerons moquerez moqueront moquerais moquerait moquerions moqueriez moqueraient moquant",
+    "occuper": "occuper occupe occupes occupons occupez occupent occupé occupée occupés occupées occupais occupait occupions occupiez occupaient occuperai occuperas occupera occuperons occuperez occuperont occuperais occuperait occuperions occuperiez occuperaient occupant",
+    "casser": "casser casse casses cassons cassez cassent cassé cassée cassés cassées cassais cassait cassions cassiez cassaient casserai casseras cassera casserons casserez casseront casserais casserait casserions casseriez casseraient cassant",
+    "donner": "donner donne donnes donnons donnez donnent donné donnée donnés données donnais donnait donnions donniez donnaient donnerai donneras donnera donnerons donnerez donneront donnerais donnerait donnerions donneriez donneraient donnant",
+    "raconter": "raconter raconte racontes racontons racontez racontent raconté racontée racontés racontées racontais racontait racontions racontiez racontaient raconterai raconteras racontera raconterons raconterez raconteront raconterais raconterait raconterions raconteriez raconteraient racontant",
+    "poser": "poser pose poses posons posez posent posé posée posés posées posais posait posions posiez posaient poserai poseras posera poserons poserez poseront poserais poserait poserions poseriez poseraient posant",
+    "tourner": "tourner tourne tournes tournons tournez tournent tourné tournée tournés tournées tournais tournait tournions tourniez tournaient tournerai tourneras tournera tournerons tournerez tourneront tournerais tournerait tournerions tourneriez tourneraient tournant",
+    "coûter": "coûter coûte coûtes coûtons coûtez coûtent coûté coûtée coûtés coûtées coûtais coûtait coûtions coûtiez coûtaient coûterai coûteras coûtera coûterons coûterez coûteront coûterais coûterait coûterions coûteriez coûteraient coûtant"
+  },
+  "expressions": [
+    {
+      "fr": "parler de la pluie et du beau temps",
+      "en": "to make small talk",
+      "match": [
+        "{parler} de la pluie et du beau temps"
+      ],
+      "examples": [
+        {
+          "fr": "On a parlé de la pluie et du beau temps.",
+          "en": "We made small talk."
+        },
+        {
+          "fr": "Ils parlent de la pluie et du beau temps.",
+          "en": "They’re making small talk."
+        }
+      ],
+      "lesson": "unit-16/vocabulary/parler-de-la-pluie-et-du-beau-temps"
+    },
+    {
+      "fr": "quand les poules auront des dents",
+      "en": "when pigs fly",
+      "match": [
+        "quand les poules auront des dents"
+      ],
+      "examples": [
+        {
+          "fr": "Il paiera quand les poules auront des dents !",
+          "en": "He’ll pay when pigs fly!"
+        },
+        {
+          "fr": "Tu cuisineras quand les poules auront des dents.",
+          "en": "You’ll cook when pigs fly."
+        }
+      ],
+      "lesson": "unit-17/vocabulary/quand-les-poules-auront-des-dents"
+    },
+    {
+      "fr": "prendre le taureau par les cornes",
+      "en": "to take the bull by the horns",
+      "match": [
+        "{prendre} le taureau par les cornes"
+      ],
+      "examples": [
+        {
+          "fr": "Prends le taureau par les cornes !",
+          "en": "Take the bull by the horns!"
+        },
+        {
+          "fr": "Il a pris le taureau par les cornes.",
+          "en": "He took the bull by the horns."
+        }
+      ],
+      "lesson": "unit-20/vocabulary/prendre-le-taureau-par-les-cornes"
+    },
+    {
+      "fr": "mettre la charrue avant les bœufs",
+      "en": "to put the cart before the horse",
+      "match": [
+        "{mettre} la charrue avant les bœufs"
+      ],
+      "examples": [
+        {
+          "fr": "Ne mets pas la charrue avant les bœufs.",
+          "en": "Don’t put the cart before the horse."
+        },
+        {
+          "fr": "Il a mis la charrue avant les bœufs.",
+          "en": "He put the cart before the horse."
+        }
+      ],
+      "lesson": "unit-22/vocabulary/mettre-la-charrue-avant-les-boeufs"
+    },
+    {
+      "fr": "faire la pluie et le beau temps",
+      "en": "to call the shots",
+      "match": [
+        "{faire} la pluie et le beau temps"
+      ],
+      "examples": [
+        {
+          "fr": "Le patron fait la pluie et le beau temps.",
+          "en": "The boss calls the shots."
+        },
+        {
+          "fr": "Ici, c’est elle qui fait la pluie et le beau temps.",
+          "en": "Here, she’s the one who calls the shots."
+        }
+      ],
+      "lesson": "unit-16/vocabulary/faire-la-pluie-et-le-beau-temps"
+    },
+    {
+      "fr": "avoir d’autres chats à fouetter",
+      "en": "to have bigger fish to fry",
+      "match": [
+        "{avoir} d’autres chats à fouetter"
+      ],
+      "examples": [
+        {
+          "fr": "J’ai d’autres chats à fouetter.",
+          "en": "I have bigger fish to fry."
+        },
+        {
+          "fr": "On a d’autres chats à fouetter.",
+          "en": "We have better things to do."
+        }
+      ],
+      "lesson": "unit-20/vocabulary/avoir-d-autres-chats-a-fouetter"
+    },
+    {
+      "fr": "jeter l’argent par les fenêtres",
+      "en": "to throw money away",
+      "match": [
+        "jet(?:te|tes|er) l’argent par les fenêtres"
+      ],
+      "examples": [
+        {
+          "fr": "Il jette l’argent par les fenêtres.",
+          "en": "He throws money away."
+        },
+        {
+          "fr": "Arrête de jeter l’argent par les fenêtres !",
+          "en": "Stop throwing money away!"
+        }
+      ],
+      "lesson": "unit-22/vocabulary/jeter-l-argent-par-les-fenetres"
+    },
+    {
+      "fr": "l’argent ne fait pas le bonheur",
+      "en": "money can’t buy happiness",
+      "match": [
+        "l’argent ne fait pas le bonheur"
+      ],
+      "examples": [
+        {
+          "fr": "L’argent ne fait pas le bonheur, mais il aide.",
+          "en": "Money can’t buy happiness, but it helps."
+        },
+        {
+          "fr": "On dit que l’argent ne fait pas le bonheur.",
+          "en": "They say money can’t buy happiness."
+        }
+      ],
+      "lesson": "unit-22/vocabulary/l-argent-ne-fait-pas-le-bonheur"
+    },
+    {
+      "fr": "à quelque chose malheur est bon",
+      "en": "Every cloud has a silver lining.",
+      "match": [
+        "à quelque chose malheur est bon"
+      ],
+      "examples": [
+        {
+          "fr": "Le bus est parti ? À quelque chose malheur est bon, on marchera.",
+          "en": "The bus left? Every cloud has a silver lining, we’ll walk."
+        },
+        {
+          "fr": "À quelque chose malheur est bon, dit Mamie.",
+          "en": "Every cloud has a silver lining, says Grandma."
+        }
+      ],
+      "lesson": "unit-16/grammar/a-quelque-chose-malheur-est-bon"
+    },
+    {
+      "fr": "avoir la tête dans les étoiles",
+      "en": "to be a dreamer",
+      "match": [
+        "{avoir} la tête dans les étoiles"
+      ],
+      "examples": [
+        {
+          "fr": "Elle a la tête dans les étoiles.",
+          "en": "She’s a dreamer."
+        },
+        {
+          "fr": "J’avais la tête dans les étoiles.",
+          "en": "I was in a dream."
+        }
+      ],
+      "lesson": "unit-18/vocabulary/avoir-la-tete-dans-les-etoiles"
+    },
+    {
+      "fr": "Que faites-vous dans la vie ?",
+      "en": "What do you do for a living?",
+      "match": [
+        "que faites-vous dans la vie",
+        "que fais-tu dans la vie"
+      ],
+      "examples": [
+        {
+          "fr": "Et vous, que faites-vous dans la vie ?",
+          "en": "And you, what do you do for a living?"
+        },
+        {
+          "fr": "Que fais-tu dans la vie ?",
+          "en": "What do you do for a living?"
+        }
+      ],
+      "lesson": "unit-13/vocabulary/que-faites-vous-dans-la-vie"
+    },
+    {
+      "fr": "mettre les pieds dans le plat",
+      "en": "to put your foot in it",
+      "match": [
+        "{mettre} (?:toujours )?les pieds dans le plat"
+      ],
+      "examples": [
+        {
+          "fr": "J’ai mis les pieds dans le plat.",
+          "en": "I put my foot in it."
+        },
+        {
+          "fr": "Il met toujours les pieds dans le plat.",
+          "en": "He always puts his foot in it."
+        }
+      ],
+      "lesson": "unit-18/vocabulary/mettre-les-pieds-dans-le-plat"
+    },
+    {
+      "fr": "faire d’une pierre deux coups",
+      "en": "to kill two birds with one stone",
+      "match": [
+        "{faire} d’une pierre deux coups"
+      ],
+      "examples": [
+        {
+          "fr": "On fera d’une pierre deux coups.",
+          "en": "We’ll kill two birds with one stone."
+        },
+        {
+          "fr": "J’ai fait d’une pierre deux coups.",
+          "en": "I killed two birds with one stone."
+        }
+      ],
+      "lesson": "unit-20/vocabulary/faire-d-une-pierre-deux-coups"
+    },
+    {
+      "fr": "prendre ses jambes à son cou",
+      "en": "to run for it",
+      "match": [
+        "{prendre} (?:ses|vos|mes) jambes à (?:son|votre|mon) cou"
+      ],
+      "examples": [
+        {
+          "fr": "Il a pris ses jambes à son cou.",
+          "en": "He ran for it."
+        },
+        {
+          "fr": "Prenez vos jambes à votre cou !",
+          "en": "Run for it!"
+        }
+      ],
+      "lesson": "unit-18/vocabulary/prendre-ses-jambes-a-son-cou"
+    },
+    {
+      "fr": "mettre de l’eau dans son vin",
+      "en": "to compromise",
+      "match": [
+        "{mettre} de l’eau dans son vin"
+      ],
+      "examples": [
+        {
+          "fr": "Il faut mettre de l’eau dans son vin.",
+          "en": "You have to compromise."
+        },
+        {
+          "fr": "Il a mis de l’eau dans son vin.",
+          "en": "He toned it down."
+        }
+      ],
+      "lesson": "unit-19/vocabulary/mettre-de-l-eau-dans-son-vin"
+    },
+    {
+      "fr": "avoir du pain sur la planche",
+      "en": "to have a lot to do",
+      "match": [
+        "{avoir} du pain sur la planche"
+      ],
+      "examples": [
+        {
+          "fr": "J’ai du pain sur la planche.",
+          "en": "I have a lot on my plate."
+        },
+        {
+          "fr": "On a du pain sur la planche ce mois-ci.",
+          "en": "We have our work cut out this month."
+        }
+      ],
+      "lesson": "unit-19/vocabulary/avoir-du-pain-sur-la-planche"
+    },
+    {
+      "fr": "avoir un chat dans la gorge",
+      "en": "to have a frog in your throat",
+      "match": [
+        "{avoir} un chat dans la gorge"
+      ],
+      "examples": [
+        {
+          "fr": "Pardon, j’ai un chat dans la gorge.",
+          "en": "Sorry, I have a frog in my throat."
+        },
+        {
+          "fr": "Il avait un chat dans la gorge.",
+          "en": "He had a frog in his throat."
+        }
+      ],
+      "lesson": "unit-18/vocabulary/avoir-un-chat-dans-la-gorge"
+    },
+    {
+      "fr": "ce n’est pas la mer à boire",
+      "en": "it’s not that hard",
+      "match": [
+        "ce n’est pas la mer à boire"
+      ],
+      "examples": [
+        {
+          "fr": "Essaie, ce n’est pas la mer à boire.",
+          "en": "Try, it’s not that hard."
+        },
+        {
+          "fr": "Dix pages, ce n’est pas la mer à boire.",
+          "en": "Ten pages, that’s no big deal."
+        }
+      ],
+      "lesson": "unit-19/vocabulary/ce-n-est-pas-la-mer-a-boire"
+    },
+    {
+      "fr": "loin des yeux, loin du cœur",
+      "en": "out of sight, out of mind",
+      "match": [
+        "loin des yeux, loin du cœur"
+      ],
+      "examples": [
+        {
+          "fr": "Loin des yeux, loin du cœur, dit-on.",
+          "en": "Out of sight, out of mind, they say."
+        },
+        {
+          "fr": "C’est triste : loin des yeux, loin du cœur.",
+          "en": "It’s sad: out of sight, out of mind."
+        }
+      ],
+      "lesson": "unit-20/vocabulary/loin-des-yeux-loin-du-coeur"
+    },
+    {
+      "fr": "mettre les points sur les i",
+      "en": "to spell things out",
+      "match": [
+        "{mettre} les points sur les i"
+      ],
+      "examples": [
+        {
+          "fr": "Je vais mettre les points sur les i.",
+          "en": "I’m going to spell it out."
+        },
+        {
+          "fr": "Il a mis les points sur les i.",
+          "en": "He made things very clear."
+        }
+      ],
+      "lesson": "unit-22/vocabulary/mettre-les-points-sur-les-i"
+    },
+    {
+      "fr": "il fait un froid de canard",
+      "en": "it’s freezing cold",
+      "match": [
+        "il {faire} un froid de canard"
+      ],
+      "examples": [
+        {
+          "fr": "Il fait un froid de canard ce matin.",
+          "en": "It’s freezing this morning."
+        },
+        {
+          "fr": "Il faisait un froid de canard à Québec.",
+          "en": "It was freezing in Québec City."
+        }
+      ],
+      "lesson": "unit-16/vocabulary/il-fait-un-froid-de-canard"
+    },
+    {
+      "fr": "mieux vaut tard que jamais",
+      "en": "better late than never",
+      "match": [
+        "mieux vaut tard que jamais"
+      ],
+      "examples": [
+        {
+          "fr": "Te voilà ! Mieux vaut tard que jamais.",
+          "en": "There you are! Better late than never."
+        },
+        {
+          "fr": "Il a dit merci. Mieux vaut tard que jamais.",
+          "en": "He said thank you. Better late than never."
+        }
+      ],
+      "lesson": "unit-17/vocabulary/mieux-vaut-tard-que-jamais"
+    },
+    {
+      "fr": "coûter les yeux de la tête",
+      "en": "to cost an arm and a leg",
+      "match": [
+        "{coûter} les yeux de la tête"
+      ],
+      "examples": [
+        {
+          "fr": "Ça coûte les yeux de la tête !",
+          "en": "It costs an arm and a leg!"
+        },
+        {
+          "fr": "Son sac a coûté les yeux de la tête.",
+          "en": "Her bag cost a fortune."
+        }
+      ],
+      "lesson": "unit-18/vocabulary/couter-les-yeux-de-la-tete"
+    },
+    {
+      "fr": "chaque chose en son temps",
+      "en": "all in good time",
+      "match": [
+        "chaque chose en son temps"
+      ],
+      "examples": [
+        {
+          "fr": "Du calme, chaque chose en son temps.",
+          "en": "Calm down, all in good time."
+        },
+        {
+          "fr": "Chaque chose en son temps, mon petit.",
+          "en": "All in good time, little one."
+        }
+      ],
+      "lesson": "unit-17/vocabulary/chaque-chose-en-son-temps"
+    },
+    {
+      "fr": "être tiré par les cheveux",
+      "en": "to be far-fetched",
+      "match": [
+        "tirée?s? par les cheveux"
+      ],
+      "examples": [
+        {
+          "fr": "Cette histoire est tirée par les cheveux.",
+          "en": "This story is far-fetched."
+        },
+        {
+          "fr": "C’est un peu tiré par les cheveux.",
+          "en": "It’s a bit far-fetched."
+        }
+      ],
+      "lesson": "unit-18/vocabulary/etre-tire-par-les-cheveux"
+    },
+    {
+      "fr": "c’est la fin des haricots",
+      "en": "it’s all over, that’s the last straw",
+      "match": [
+        "c’est la fin des haricots"
+      ],
+      "examples": [
+        {
+          "fr": "Plus de café ? C’est la fin des haricots !",
+          "en": "No more coffee? That’s the end!"
+        },
+        {
+          "fr": "Si on perd, c’est la fin des haricots.",
+          "en": "If we lose, it’s all over."
+        }
+      ],
+      "lesson": "unit-19/vocabulary/c-est-la-fin-des-haricots"
+    },
+    {
+      "fr": "avoir le cœur sur la main",
+      "en": "to be generous",
+      "match": [
+        "{avoir} le cœur sur la main"
+      ],
+      "examples": [
+        {
+          "fr": "Mamie a le cœur sur la main.",
+          "en": "Grandma has a heart of gold."
+        },
+        {
+          "fr": "Il a le cœur sur la main.",
+          "en": "He’s very generous."
+        }
+      ],
+      "lesson": "unit-20/vocabulary/avoir-le-coeur-sur-la-main"
+    },
+    {
+      "fr": "faire la connaissance de",
+      "en": "to meet (for the first time)",
+      "match": [
+        "{faire} (?:la|sa|ta|votre|leur|ma) connaissance",
+        "{faire} connaissance"
+      ],
+      "examples": [
+        {
+          "fr": "Je suis content de faire ta connaissance.",
+          "en": "I’m glad to meet you. (a man speaking)",
+          "voice": "male"
+        },
+        {
+          "fr": "Elle fait la connaissance de Marc.",
+          "en": "She meets Marc."
+        }
+      ],
+      "lesson": "unit-06/vocabulary/faire-la-connaissance-de"
+    },
+    {
+      "fr": "donner sa langue au chat",
+      "en": "to give up guessing",
+      "match": [
+        "{donner} (?:sa|ma|ta) langue au chat"
+      ],
+      "examples": [
+        {
+          "fr": "Je donne ma langue au chat.",
+          "en": "I give up, tell me."
+        },
+        {
+          "fr": "Tu donnes ta langue au chat ?",
+          "en": "Do you give up?"
+        }
+      ],
+      "lesson": "unit-18/vocabulary/donner-sa-langue-au-chat"
+    },
+    {
+      "fr": "en faire tout un fromage",
+      "en": "to make a big deal of it",
+      "match": [
+        "en {faire} tout un fromage",
+        "n’en fais pas tout un fromage"
+      ],
+      "examples": [
+        {
+          "fr": "N’en fais pas tout un fromage !",
+          "en": "Don’t make a big deal of it!"
+        },
+        {
+          "fr": "Il en a fait tout un fromage.",
+          "en": "He made a big fuss about it."
+        }
+      ],
+      "lesson": "unit-19/vocabulary/en-faire-tout-un-fromage"
+    },
+    {
+      "fr": "être têtu comme une mule",
+      "en": "to be stubborn as a mule",
+      "match": [
+        "têtue? comme une mule"
+      ],
+      "examples": [
+        {
+          "fr": "Il est têtu comme une mule.",
+          "en": "He’s stubborn as a mule."
+        },
+        {
+          "fr": "Tu es têtue comme une mule !",
+          "en": "You’re stubborn as a mule! (to a woman)"
+        }
+      ],
+      "lesson": "unit-20/vocabulary/etre-tetu-comme-une-mule"
+    },
+    {
+      "fr": "mettre la main à la pâte",
+      "en": "to pitch in",
+      "match": [
+        "{mettre} la main à la pâte"
+      ],
+      "examples": [
+        {
+          "fr": "Tout le monde met la main à la pâte.",
+          "en": "Everyone pitches in."
+        },
+        {
+          "fr": "Viens mettre la main à la pâte !",
+          "en": "Come and pitch in!"
+        }
+      ],
+      "lesson": "unit-22/vocabulary/mettre-la-main-a-la-pate"
+    },
+    {
+      "fr": "pour une bouchée de pain",
+      "en": "for next to nothing",
+      "match": [
+        "pour une bouchée de pain"
+      ],
+      "examples": [
+        {
+          "fr": "Il l’a eu pour une bouchée de pain.",
+          "en": "He got it for next to nothing."
+        },
+        {
+          "fr": "une maison pour une bouchée de pain",
+          "en": "a house for a song"
+        }
+      ],
+      "lesson": "unit-22/vocabulary/pour-une-bouchee-de-pain"
+    },
+    {
+      "fr": "connaître comme sa poche",
+      "en": "to know like the back of your hand",
+      "match": [
+        "comme (?:sa|ma|ta) poche"
+      ],
+      "examples": [
+        {
+          "fr": "Je connais Montréal comme ma poche.",
+          "en": "I know Montréal like the back of my hand."
+        },
+        {
+          "fr": "Elle connaît la ville comme sa poche.",
+          "en": "She knows the city inside out."
+        }
+      ],
+      "lesson": "unit-22/vocabulary/connaitre-comme-sa-poche"
+    },
+    {
+      "fr": "c’est gentil de ta part",
+      "en": "that’s kind of you",
+      "match": [
+        "c’est (?:très |vraiment )?gentil de (?:ta|votre) part"
+      ],
+      "examples": [
+        {
+          "fr": "Merci, c’est gentil de ta part.",
+          "en": "Thanks, that’s kind of you."
+        },
+        {
+          "fr": "C’est très gentil de ta part.",
+          "en": "That’s very kind of you."
+        }
+      ],
+      "lesson": "unit-15/vocabulary/c-est-gentil-de-ta-part"
+    },
+    {
+      "fr": "faire la grasse matinée",
+      "en": "to sleep in",
+      "match": [
+        "{faire} la grasse matinée"
+      ],
+      "examples": [
+        {
+          "fr": "Dimanche, je fais la grasse matinée.",
+          "en": "On Sunday I sleep in."
+        },
+        {
+          "fr": "Il a fait la grasse matinée.",
+          "en": "He slept in."
+        }
+      ],
+      "lesson": "unit-17/vocabulary/faire-la-grasse-matinee"
+    },
+    {
+      "fr": "passer une nuit blanche",
+      "en": "to have a sleepless night",
+      "match": [
+        "{passer} une nuit blanche"
+      ],
+      "examples": [
+        {
+          "fr": "J’ai passé une nuit blanche.",
+          "en": "I didn’t sleep all night."
+        },
+        {
+          "fr": "On va passer une nuit blanche !",
+          "en": "We’re going to be up all night!"
+        }
+      ],
+      "lesson": "unit-17/vocabulary/passer-une-nuit-blanche"
+    },
+    {
+      "fr": "la cerise sur le gâteau",
+      "en": "the icing on the cake",
+      "match": [
+        "la cerise sur le gâteau"
+      ],
+      "examples": [
+        {
+          "fr": "Et la cerise sur le gâteau, c’est gratuit !",
+          "en": "And the icing on the cake, it’s free!"
+        },
+        {
+          "fr": "C’est la cerise sur le gâteau.",
+          "en": "It’s the icing on the cake."
+        }
+      ],
+      "lesson": "unit-19/vocabulary/la-cerise-sur-le-gateau"
+    },
+    {
+      "fr": "avoir la chair de poule",
+      "en": "to have goosebumps",
+      "match": [
+        "la chair de poule"
+      ],
+      "examples": [
+        {
+          "fr": "J’ai la chair de poule.",
+          "en": "I have goosebumps."
+        },
+        {
+          "fr": "Cette musique me donne la chair de poule.",
+          "en": "This music gives me goosebumps."
+        }
+      ],
+      "lesson": "unit-20/vocabulary/avoir-la-chair-de-poule"
+    },
+    {
+      "fr": "être une poule mouillée",
+      "en": "to be a chicken",
+      "match": [
+        "une poule mouillée"
+      ],
+      "examples": [
+        {
+          "fr": "Saute ! Tu es une poule mouillée ?",
+          "en": "Jump! Are you a chicken?"
+        },
+        {
+          "fr": "Je ne suis pas une poule mouillée.",
+          "en": "I’m not a chicken."
+        }
+      ],
+      "lesson": "unit-20/vocabulary/etre-une-poule-mouillee"
+    },
+    {
+      "fr": "avoir une peur bleue de",
+      "en": "to be scared stiff of",
+      "match": [
+        "{avoir} une peur bleue"
+      ],
+      "examples": [
+        {
+          "fr": "J’ai une peur bleue des araignées.",
+          "en": "I’m terrified of spiders."
+        },
+        {
+          "fr": "Elle a une peur bleue de l’avion.",
+          "en": "She’s scared stiff of flying."
+        }
+      ],
+      "lesson": "unit-21/vocabulary/avoir-une-peur-bleue-de"
+    },
+    {
+      "fr": "avoir du fil à retordre",
+      "en": "a hard time, trouble",
+      "match": [
+        "du fil à retordre"
+      ],
+      "examples": [
+        {
+          "fr": "Ce moteur me donne du fil à retordre.",
+          "en": "This engine is giving me trouble."
+        },
+        {
+          "fr": "Il donne du fil à retordre à ses parents.",
+          "en": "He gives his parents a hard time."
+        }
+      ],
+      "lesson": "unit-14/grammar/du-fil-a-retordre"
+    },
+    {
+      "fr": "avoir le vent en poupe",
+      "en": "to be on a roll",
+      "match": [
+        "{avoir} le vent en poupe"
+      ],
+      "examples": [
+        {
+          "fr": "Ce chanteur a le vent en poupe.",
+          "en": "This singer is on a roll."
+        },
+        {
+          "fr": "Leur café a le vent en poupe.",
+          "en": "Their café is doing really well."
+        }
+      ],
+      "lesson": "unit-16/vocabulary/avoir-le-vent-en-poupe"
+    },
+    {
+      "fr": "tomber dans les pommes",
+      "en": "to faint",
+      "match": [
+        "{tomber} dans les pommes"
+      ],
+      "examples": [
+        {
+          "fr": "Elle est tombée dans les pommes.",
+          "en": "She fainted."
+        },
+        {
+          "fr": "J’ai failli tomber dans les pommes.",
+          "en": "I almost fainted."
+        }
+      ],
+      "lesson": "unit-19/vocabulary/tomber-dans-les-pommes"
+    },
+    {
+      "fr": "quand on parle du loup",
+      "en": "speak of the devil",
+      "match": [
+        "quand on parle du loup"
+      ],
+      "examples": [
+        {
+          "fr": "Tiens, quand on parle du loup !",
+          "en": "Look, speak of the devil!"
+        },
+        {
+          "fr": "Quand on parle du loup... bonjour Marc !",
+          "en": "Speak of the devil... hello Marc!"
+        }
+      ],
+      "lesson": "unit-20/vocabulary/quand-on-parle-du-loup"
+    },
+    {
+      "fr": "rouge comme une tomate",
+      "en": "red as a tomato",
+      "match": [
+        "rouge comme une tomate"
+      ],
+      "examples": [
+        {
+          "fr": "Il est rouge comme une tomate.",
+          "en": "He’s red as a tomato."
+        },
+        {
+          "fr": "Elle est devenue rouge comme une tomate.",
+          "en": "She turned as red as a beet."
+        }
+      ],
+      "lesson": "unit-21/vocabulary/rouge-comme-une-tomate"
+    },
+    {
+      "fr": "donner carte blanche à",
+      "en": "to give a free hand to",
+      "match": [
+        "{donner} carte blanche"
+      ],
+      "examples": [
+        {
+          "fr": "Je te donne carte blanche.",
+          "en": "I give you a free hand."
+        },
+        {
+          "fr": "On lui a donné carte blanche.",
+          "en": "They gave him a free hand."
+        }
+      ],
+      "lesson": "unit-21/vocabulary/donner-carte-blanche-a"
+    },
+    {
+      "fr": "la nuit porte conseil",
+      "en": "sleep on it",
+      "match": [
+        "la nuit porte conseil"
+      ],
+      "examples": [
+        {
+          "fr": "Attends demain, la nuit porte conseil.",
+          "en": "Wait until tomorrow, sleep on it."
+        },
+        {
+          "fr": "La nuit porte conseil, dit Mamie.",
+          "en": "Sleep on it, says Grandma."
+        }
+      ],
+      "lesson": "unit-17/vocabulary/la-nuit-porte-conseil"
+    },
+    {
+      "fr": "en avoir plein le dos",
+      "en": "to be fed up",
+      "match": [
+        "en {avoir} plein le dos"
+      ],
+      "examples": [
+        {
+          "fr": "J’en ai plein le dos !",
+          "en": "I’m fed up!"
+        },
+        {
+          "fr": "Elle en a plein le dos de ce travail.",
+          "en": "She’s fed up with this job."
+        }
+      ],
+      "lesson": "unit-18/vocabulary/en-avoir-plein-le-dos"
+    },
+    {
+      "fr": "revenir à ses moutons",
+      "en": "to get back to the subject",
+      "match": [
+        "{revenir} à nos moutons"
+      ],
+      "examples": [
+        {
+          "fr": "Revenons à nos moutons.",
+          "en": "Let’s get back to the subject."
+        },
+        {
+          "fr": "Bref, revenons à nos moutons.",
+          "en": "Anyway, back to what we were saying."
+        }
+      ],
+      "lesson": "unit-20/vocabulary/revenir-a-ses-moutons"
+    },
+    {
+      "fr": "être vert de jalousie",
+      "en": "to be green with envy",
+      "match": [
+        "verte? de jalousie"
+      ],
+      "examples": [
+        {
+          "fr": "Mon frère est vert de jalousie.",
+          "en": "My brother is green with envy."
+        },
+        {
+          "fr": "Il était vert de jalousie.",
+          "en": "He was green with envy."
+        }
+      ],
+      "lesson": "unit-21/vocabulary/etre-vert-de-jalousie"
+    },
+    {
+      "fr": "tourner autour du pot",
+      "en": "to beat around the bush",
+      "match": [
+        "{tourner} autour du pot"
+      ],
+      "examples": [
+        {
+          "fr": "Arrête de tourner autour du pot !",
+          "en": "Stop beating around the bush!"
+        },
+        {
+          "fr": "Il tourne autour du pot.",
+          "en": "He’s beating around the bush."
+        }
+      ],
+      "lesson": "unit-22/vocabulary/tourner-autour-du-pot"
+    },
+    {
+      "fr": "ce n’est pas la peine",
+      "en": "there’s no need, it’s not worth it",
+      "match": [
+        "pas la peine"
+      ],
+      "examples": [
+        {
+          "fr": "Ce n’est pas la peine de crier.",
+          "en": "There’s no need to shout."
+        },
+        {
+          "fr": "Tu m’aides ? Pas la peine, merci.",
+          "en": "Will you help me? No need, thanks."
+        }
+      ]
+    },
+    {
+      "fr": "être sur le point de",
+      "en": "to be about to",
+      "match": [
+        "{être} sur le point"
+      ],
+      "examples": [
+        {
+          "fr": "Le film est sur le point de commencer.",
+          "en": "The movie is about to start."
+        },
+        {
+          "fr": "Nous sommes sur le point de partir.",
+          "en": "We’re about to leave."
+        }
+      ],
+      "lesson": "unit-02/vocabulary/etre-sur-le-point-de"
+    },
+    {
+      "fr": "il n’y a pas de quoi",
+      "en": "don’t mention it",
+      "match": [
+        "il n’y a pas de quoi"
+      ],
+      "examples": [
+        {
+          "fr": "Merci ! Il n’y a pas de quoi.",
+          "en": "Thanks! Don’t mention it."
+        },
+        {
+          "fr": "Il n’y a pas de quoi, vraiment.",
+          "en": "Really, don’t mention it."
+        }
+      ],
+      "lesson": "unit-15/vocabulary/il-n-y-a-pas-de-quoi"
+    },
+    {
+      "fr": "être dans les nuages",
+      "en": "to have your head in the clouds",
+      "match": [
+        "{être} dans les nuages"
+      ],
+      "examples": [
+        {
+          "fr": "Il est toujours dans les nuages.",
+          "en": "He always has his head in the clouds."
+        },
+        {
+          "fr": "Tu es dans les nuages ?",
+          "en": "Are you daydreaming?"
+        }
+      ],
+      "lesson": "unit-16/vocabulary/etre-dans-les-nuages"
+    },
+    {
+      "fr": "dormir comme un loir",
+      "en": "to sleep like a log",
+      "match": [
+        "{dormir} comme un loir"
+      ],
+      "examples": [
+        {
+          "fr": "Il dort comme un loir.",
+          "en": "He sleeps like a log."
+        },
+        {
+          "fr": "J’ai dormi comme un loir.",
+          "en": "I slept like a log."
+        }
+      ],
+      "lesson": "unit-17/vocabulary/dormir-comme-un-loir"
+    },
+    {
+      "fr": "raconter des salades",
+      "en": "to tell tall tales",
+      "match": [
+        "{raconter} des salades"
+      ],
+      "examples": [
+        {
+          "fr": "Arrête de raconter des salades !",
+          "en": "Stop telling tall tales!"
+        },
+        {
+          "fr": "Il raconte des salades.",
+          "en": "He’s making things up."
+        }
+      ],
+      "lesson": "unit-19/vocabulary/raconter-des-salades"
+    },
+    {
+      "fr": "il n’y a pas un chat",
+      "en": "there’s not a soul",
+      "match": [
+        "il n’y (?:a|avait) pas un chat"
+      ],
+      "examples": [
+        {
+          "fr": "Il n’y a pas un chat dans la rue.",
+          "en": "There’s not a soul in the street."
+        },
+        {
+          "fr": "Il n’y avait pas un chat au café.",
+          "en": "The café was deserted."
+        }
+      ],
+      "lesson": "unit-20/vocabulary/il-n-y-a-pas-un-chat"
+    },
+    {
+      "fr": "avoir un faible pour",
+      "en": "to have a soft spot for",
+      "match": [
+        "{avoir} un faible"
+      ],
+      "examples": [
+        {
+          "fr": "J’ai un faible pour le chocolat.",
+          "en": "I have a weakness for chocolate."
+        },
+        {
+          "fr": "Il a un faible pour elle.",
+          "en": "He has a soft spot for her."
+        }
+      ],
+      "lesson": "unit-20/vocabulary/avoir-un-faible-pour"
+    },
+    {
+      "fr": "avoir l’habitude de",
+      "en": "to be used to",
+      "match": [
+        "{avoir} l’habitude"
+      ],
+      "examples": [
+        {
+          "fr": "J’ai l’habitude de manger tard.",
+          "en": "I’m used to eating late."
+        },
+        {
+          "fr": "Elle a l’habitude du froid.",
+          "en": "She’s used to the cold."
+        }
+      ],
+      "lesson": "unit-02/vocabulary/avoir-l-habitude-de"
+    },
+    {
+      "fr": "faire des économies",
+      "en": "to save money",
+      "match": [
+        "{faire} (?:des|d’)\\s?économies"
+      ],
+      "examples": [
+        {
+          "fr": "Je fais des économies.",
+          "en": "I’m saving money."
+        },
+        {
+          "fr": "Nous faisons des économies pour le voyage.",
+          "en": "We’re saving money for the trip."
+        }
+      ],
+      "lesson": "unit-06/vocabulary/faire-des-economies"
+    },
+    {
+      "fr": "faire une promenade",
+      "en": "to take a walk",
+      "match": [
+        "{faire} (?:une|des) promenades?"
+      ],
+      "examples": [
+        {
+          "fr": "On fait une promenade ?",
+          "en": "Shall we take a walk?"
+        },
+        {
+          "fr": "Je fais une promenade au parc.",
+          "en": "I’m taking a walk in the park."
+        }
+      ],
+      "lesson": "unit-06/vocabulary/faire-une-promenade"
+    },
+    {
+      "fr": "faire de la peine à",
+      "en": "to upset, to make sad",
+      "match": [
+        "{faire} de la peine"
+      ],
+      "examples": [
+        {
+          "fr": "Ça me fait de la peine.",
+          "en": "That makes me sad."
+        },
+        {
+          "fr": "Je ne veux pas te faire de peine.",
+          "en": "I don’t want to upset you."
+        }
+      ],
+      "lesson": "unit-06/vocabulary/faire-de-la-peine-a"
+    },
+    {
+      "fr": "faire de la monnaie",
+      "en": "to make change",
+      "match": [
+        "{faire} de la monnaie"
+      ],
+      "examples": [
+        {
+          "fr": "Pourriez-vous me faire de la monnaie ?",
+          "en": "Could you make change for me?"
+        },
+        {
+          "fr": "Il fait de la monnaie à la caisse.",
+          "en": "He’s getting change at the register."
+        }
+      ],
+      "lesson": "unit-12/vocabulary/faire-de-la-monnaie"
+    },
+    {
+      "fr": "se rendre compte de",
+      "en": "to realize",
+      "match": [
+        "{rendre} compte"
+      ],
+      "examples": [
+        {
+          "fr": "Je me rends compte du problème.",
+          "en": "I realize there’s a problem."
+        },
+        {
+          "fr": "Tu te rends compte ?",
+          "en": "Can you believe it?"
+        }
+      ],
+      "lesson": "unit-11/vocabulary/se-rendre-compte-de"
+    },
+    {
+      "fr": "il pleut des cordes",
+      "en": "it’s pouring",
+      "match": [
+        "il {pleuvoir} des cordes"
+      ],
+      "examples": [
+        {
+          "fr": "Prends ton parapluie, il pleut des cordes !",
+          "en": "Take your umbrella, it’s pouring!"
+        },
+        {
+          "fr": "Hier, il pleuvait des cordes.",
+          "en": "It was pouring yesterday."
+        }
+      ],
+      "lesson": "unit-16/vocabulary/il-pleut-des-cordes"
+    },
+    {
+      "fr": "être dans le pétrin",
+      "en": "to be in a jam",
+      "match": [
+        "{être} (?:encore )?dans le pétrin"
+      ],
+      "examples": [
+        {
+          "fr": "On est dans le pétrin !",
+          "en": "We’re in a jam!"
+        },
+        {
+          "fr": "Il est encore dans le pétrin.",
+          "en": "He’s in trouble again."
+        }
+      ],
+      "lesson": "unit-19/vocabulary/etre-dans-le-petrin"
+    },
+    {
+      "fr": "avoir le cœur brisé",
+      "en": "to be heartbroken",
+      "match": [
+        "{avoir} le cœur brisé"
+      ],
+      "examples": [
+        {
+          "fr": "Elle a le cœur brisé.",
+          "en": "She’s heartbroken."
+        },
+        {
+          "fr": "J’ai eu le cœur brisé.",
+          "en": "I was heartbroken."
+        }
+      ],
+      "lesson": "unit-20/vocabulary/avoir-le-coeur-brise"
+    },
+    {
+      "fr": "voir la vie en rose",
+      "en": "to see life through rose-colored glasses",
+      "match": [
+        "{voir} la vie en rose"
+      ],
+      "examples": [
+        {
+          "fr": "Il voit la vie en rose.",
+          "en": "He sees the bright side of everything."
+        },
+        {
+          "fr": "Depuis mai, elle voit la vie en rose.",
+          "en": "Since May, she’s been on cloud nine."
+        }
+      ],
+      "lesson": "unit-21/vocabulary/voir-la-vie-en-rose"
+    },
+    {
+      "fr": "avoir la main verte",
+      "en": "to have a green thumb",
+      "match": [
+        "{avoir} la main verte"
+      ],
+      "examples": [
+        {
+          "fr": "Mamie a la main verte.",
+          "en": "Grandma has a green thumb."
+        },
+        {
+          "fr": "Je n’ai pas la main verte.",
+          "en": "I don’t have a green thumb."
+        }
+      ],
+      "lesson": "unit-21/vocabulary/avoir-la-main-verte"
+    },
+    {
+      "fr": "avoir de la chance",
+      "en": "to be lucky",
+      "match": [
+        "{avoir} (?:de la|de) chance"
+      ],
+      "examples": [
+        {
+          "fr": "Tu as de la chance !",
+          "en": "You’re lucky!"
+        },
+        {
+          "fr": "Nous avons de la chance.",
+          "en": "We’re lucky."
+        }
+      ],
+      "lesson": "unit-02/vocabulary/avoir-de-la-chance"
+    },
+    {
+      "fr": "faire la vaisselle",
+      "en": "to do the dishes",
+      "match": [
+        "{faire} la vaisselle"
+      ],
+      "examples": [
+        {
+          "fr": "Je fais la vaisselle.",
+          "en": "I’m doing the dishes."
+        },
+        {
+          "fr": "Qui va faire la vaisselle ?",
+          "en": "Who’s going to do the dishes?"
+        }
+      ],
+      "lesson": "unit-06/vocabulary/faire-la-vaisselle"
+    },
+    {
+      "fr": "faire de son mieux",
+      "en": "to do one’s best",
+      "match": [
+        "{faire} de (?:son|mon|ton|notre|votre|leur) mieux"
+      ],
+      "examples": [
+        {
+          "fr": "Je fais de mon mieux.",
+          "en": "I’m doing my best."
+        },
+        {
+          "fr": "Fais de ton mieux !",
+          "en": "Do your best!"
+        }
+      ],
+      "lesson": "unit-06/vocabulary/faire-de-son-mieux"
+    },
+    {
+      "fr": "toutes mes excuses",
+      "en": "my apologies",
+      "match": [
+        "toutes mes excuses"
+      ],
+      "examples": [
+        {
+          "fr": "Toutes mes excuses pour ce retard.",
+          "en": "My apologies for this delay."
+        },
+        {
+          "fr": "Je vous présente toutes mes excuses.",
+          "en": "I offer you my apologies."
+        }
+      ],
+      "lesson": "unit-15/vocabulary/toutes-mes-excuses"
+    },
+    {
+      "fr": "ce n’est pas grave",
+      "en": "it doesn’t matter",
+      "match": [
+        "(?:ce n’est|c’est) pas grave"
+      ],
+      "examples": [
+        {
+          "fr": "Ce n’est pas grave, ça arrive.",
+          "en": "It doesn’t matter, it happens."
+        },
+        {
+          "fr": "Tu as oublié ? Ce n’est pas grave.",
+          "en": "You forgot? It doesn’t matter."
+        }
+      ],
+      "lesson": "unit-15/vocabulary/ce-n-est-pas-grave"
+    },
+    {
+      "fr": "avoir le bras long",
+      "en": "to have connections",
+      "match": [
+        "{avoir} le bras long"
+      ],
+      "examples": [
+        {
+          "fr": "Son oncle a le bras long.",
+          "en": "Her uncle has connections."
+        },
+        {
+          "fr": "Il faut avoir le bras long.",
+          "en": "You have to know the right people."
+        }
+      ],
+      "lesson": "unit-18/vocabulary/avoir-le-bras-long"
+    },
+    {
+      "fr": "casser les pieds à",
+      "en": "to annoy, to bore",
+      "match": [
+        "{casser} les pieds"
+      ],
+      "examples": [
+        {
+          "fr": "Tu me casses les pieds !",
+          "en": "You’re getting on my nerves!"
+        },
+        {
+          "fr": "Il casse les pieds à tout le monde.",
+          "en": "He annoys everybody."
+        }
+      ],
+      "lesson": "unit-18/vocabulary/casser-les-pieds-a"
+    },
+    {
+      "fr": "tomber amoureux de",
+      "en": "to fall in love with",
+      "match": [
+        "{tomber} amoureu(?:x|se)"
+      ],
+      "examples": [
+        {
+          "fr": "Il est tombé amoureux d’elle.",
+          "en": "He fell in love with her."
+        },
+        {
+          "fr": "Elle tombe amoureuse chaque été.",
+          "en": "She falls in love every summer."
+        }
+      ],
+      "lesson": "unit-20/vocabulary/tomber-amoureux-de"
+    },
+    {
+      "fr": "de mauvaise humeur",
+      "en": "in a bad mood",
+      "match": [
+        "de mauvaise humeur"
+      ],
+      "examples": [
+        {
+          "fr": "Il est de mauvaise humeur.",
+          "en": "He’s in a bad mood."
+        },
+        {
+          "fr": "Elle s’est levée de mauvaise humeur.",
+          "en": "She got up in a bad mood."
+        }
+      ],
+      "lesson": "unit-21/vocabulary/de-mauvaise-humeur"
+    },
+    {
+      "fr": "comment allez-vous",
+      "en": "How are you? (polite)",
+      "match": [
+        "comment allez-vous"
+      ],
+      "examples": [
+        {
+          "fr": "Comment allez-vous ce matin ?",
+          "en": "How are you this morning?"
+        },
+        {
+          "fr": "Bonjour, madame, comment allez-vous ?",
+          "en": "Hello, how are you?"
+        }
+      ],
+      "lesson": "unit-01/vocabulary/comment-vous-appelez-vous"
+    },
+    {
+      "fr": "ne plus en pouvoir",
+      "en": "to be worn out, unable to take any more",
+      "match": [
+        "n’en {pouvoir} plus"
+      ],
+      "examples": [
+        {
+          "fr": "Je n’en peux plus !",
+          "en": "I can’t take any more!"
+        },
+        {
+          "fr": "Elle n’en peut plus de ce bruit.",
+          "en": "She can’t stand this noise any more."
+        }
+      ],
+      "lesson": "unit-18/grammar/y-and-en-for-ideas"
+    },
+    {
+      "fr": "comme ci comme ça",
+      "en": "so-so",
+      "match": [
+        "comme ci comme ça"
+      ],
+      "examples": [
+        {
+          "fr": "Ça va comme ci comme ça.",
+          "en": "I’m so-so."
+        },
+        {
+          "fr": "Comme ci comme ça, et vous ?",
+          "en": "So-so, and you?"
+        }
+      ],
+      "lesson": "unit-01/vocabulary/comme-ci-comme-ca"
+    },
+    {
+      "fr": "dans quinze jours",
+      "en": "in two weeks",
+      "match": [
+        "dans quinze jours"
+      ],
+      "examples": [
+        {
+          "fr": "Les vacances sont dans quinze jours.",
+          "en": "The vacation is in two weeks."
+        },
+        {
+          "fr": "On va déménager dans quinze jours.",
+          "en": "We’re going to move in two weeks."
+        }
+      ],
+      "lesson": "unit-06/vocabulary/dans-quinze-jours"
+    },
+    {
+      "fr": "faire les courses",
+      "en": "to do the shopping",
+      "match": [
+        "{faire} (?:les|des) courses"
+      ],
+      "examples": [
+        {
+          "fr": "Je fais les courses le samedi.",
+          "en": "I do the shopping on Saturdays."
+        },
+        {
+          "fr": "On va faire les courses.",
+          "en": "We’re going shopping for groceries."
+        }
+      ],
+      "lesson": "unit-06/vocabulary/faire-les-courses"
+    },
+    {
+      "fr": "faire les valises",
+      "en": "to pack",
+      "match": [
+        "{faire} (?:la|les|ma|ta|sa|mes|tes|ses|nos|vos|leurs|une) valises?"
+      ],
+      "examples": [
+        {
+          "fr": "On fait les valises ce soir.",
+          "en": "We’re packing tonight."
+        },
+        {
+          "fr": "Tu as fait ta valise ?",
+          "en": "Have you packed your suitcase?"
+        }
+      ],
+      "lesson": "unit-06/vocabulary/faire-les-valises"
+    },
+    {
+      "fr": "faire sa toilette",
+      "en": "to wash up and get ready",
+      "match": [
+        "{faire} (?:sa|ma|ta) toilette"
+      ],
+      "examples": [
+        {
+          "fr": "Il fait sa toilette.",
+          "en": "He’s washing up."
+        },
+        {
+          "fr": "Le chat fait sa toilette.",
+          "en": "The cat is washing itself."
+        }
+      ],
+      "lesson": "unit-06/vocabulary/faire-sa-toilette"
+    },
+    {
+      "fr": "faire attention à",
+      "en": "to pay attention to, to watch out for",
+      "match": [
+        "{faire} (?:bien )?attention"
+      ],
+      "examples": [
+        {
+          "fr": "Fais attention !",
+          "en": "Be careful!"
+        },
+        {
+          "fr": "Faites attention à la marche.",
+          "en": "Watch the step."
+        }
+      ],
+      "lesson": "unit-06/vocabulary/faire-attention-a"
+    },
+    {
+      "fr": "de temps en temps",
+      "en": "from time to time",
+      "match": [
+        "de temps en temps"
+      ],
+      "examples": [
+        {
+          "fr": "De temps en temps, on allait à la mer.",
+          "en": "From time to time, we went to the sea."
+        },
+        {
+          "fr": "Je le vois de temps en temps.",
+          "en": "I see him from time to time."
+        }
+      ],
+      "lesson": "unit-11/vocabulary/de-temps-en-temps"
+    },
+    {
+      "fr": "à cette époque-là",
+      "en": "in those days",
+      "match": [
+        "à cette époque-là"
+      ],
+      "examples": [
+        {
+          "fr": "À cette époque-là, on n’avait pas de voiture.",
+          "en": "In those days, we didn’t have a car."
+        },
+        {
+          "fr": "J’étais jeune à cette époque-là.",
+          "en": "I was young in those days."
+        }
+      ],
+      "lesson": "unit-11/vocabulary/a-cette-epoque-la"
+    },
+    {
+      "fr": "se faire des amis",
+      "en": "to make friends",
+      "match": [
+        "{refl}{faire} (?:des|d’)\\s?(?:nouveaux )?amis"
+      ],
+      "examples": [
+        {
+          "fr": "David se fait des amis facilement.",
+          "en": "David makes friends easily."
+        },
+        {
+          "fr": "Comment se faire des amis ici ?",
+          "en": "How do you make friends here?"
+        }
+      ],
+      "lesson": "unit-13/vocabulary/se-faire-des-amis"
+    },
+    {
+      "fr": "il vaut mieux que",
+      "en": "it is better that",
+      "match": [
+        "il {valoir} mieux"
+      ],
+      "examples": [
+        {
+          "fr": "Il vaut mieux que vous restiez.",
+          "en": "It’s better if you stay."
+        },
+        {
+          "fr": "Il vaut mieux que tu dormes.",
+          "en": "It’s better if you sleep."
+        }
+      ],
+      "lesson": "unit-13/vocabulary/il-vaut-mieux-que"
+    },
+    {
+      "fr": "quelqu’un d’autre",
+      "en": "someone else",
+      "match": [
+        "quelqu’un d’autre"
+      ],
+      "examples": [
+        {
+          "fr": "Demande à quelqu’un d’autre.",
+          "en": "Ask someone else."
+        },
+        {
+          "fr": "Il aime quelqu’un d’autre.",
+          "en": "He loves someone else."
+        }
+      ],
+      "lesson": "unit-15/vocabulary/quelqu-un-d-autre"
+    },
+    {
+      "fr": "en avoir marre de",
+      "en": "to be fed up with",
+      "match": [
+        "en {avoir} marre"
+      ],
+      "examples": [
+        {
+          "fr": "J’en ai marre de la pluie.",
+          "en": "I’m fed up with the rain."
+        },
+        {
+          "fr": "Elle en a marre d’attendre.",
+          "en": "She’s fed up with waiting."
+        }
+      ],
+      "lesson": "unit-15/vocabulary/en-avoir-marre-de"
+    },
+    {
+      "fr": "un coup de foudre",
+      "en": "love at first sight",
+      "match": [
+        "(?:un|le) (?:vrai )?coup de foudre"
+      ],
+      "examples": [
+        {
+          "fr": "C’était un vrai coup de foudre.",
+          "en": "It was real love at first sight."
+        },
+        {
+          "fr": "Elle a eu le coup de foudre pour lui.",
+          "en": "She fell for him at first sight."
+        }
+      ],
+      "lesson": "unit-16/vocabulary/un-coup-de-foudre"
+    },
+    {
+      "fr": "un coup de chance",
+      "en": "a stroke of luck",
+      "match": [
+        "(?:un|quel) coup de chance"
+      ],
+      "examples": [
+        {
+          "fr": "Quel coup de chance !",
+          "en": "What a stroke of luck!"
+        },
+        {
+          "fr": "C’était un coup de chance.",
+          "en": "It was a stroke of luck."
+        }
+      ],
+      "lesson": "unit-16/vocabulary/un-coup-de-chance"
+    },
+    {
+      "fr": "un coup de soleil",
+      "en": "a sunburn",
+      "match": [
+        "un coup de soleil"
+      ],
+      "examples": [
+        {
+          "fr": "J’ai pris un coup de soleil.",
+          "en": "I got a sunburn."
+        },
+        {
+          "fr": "un coup de soleil sur le nez",
+          "en": "a sunburned nose"
+        }
+      ],
+      "lesson": "unit-16/vocabulary/un-coup-de-soleil"
+    },
+    {
+      "fr": "prendre son temps",
+      "en": "to take your time",
+      "match": [
+        "{prendre} (?:son|ton|mon|votre) temps"
+      ],
+      "examples": [
+        {
+          "fr": "Prends ton temps !",
+          "en": "Take your time!"
+        },
+        {
+          "fr": "Elle a pris son temps.",
+          "en": "She took her time."
+        }
+      ],
+      "lesson": "unit-22/vocabulary/prendre-son-temps"
+    },
+    {
+      "fr": "il était une fois",
+      "en": "once upon a time",
+      "match": [
+        "il était une fois"
+      ],
+      "examples": [
+        {
+          "fr": "Il était une fois un roi.",
+          "en": "Once upon a time there was a king."
+        },
+        {
+          "fr": "Il était une fois une petite fille.",
+          "en": "Once upon a time there was a little girl."
+        }
+      ],
+      "lesson": "unit-20/grammar/il-etait-une-fois"
+    },
+    {
+      "fr": "je n’y arrive pas",
+      "en": "can’t manage to do it",
+      "match": [
+        "n’y arrive(?:s|z)? pas"
+      ],
+      "examples": [
+        {
+          "fr": "Aide-moi, je n’y arrive pas.",
+          "en": "Help me, I can’t do it."
+        },
+        {
+          "fr": "Elle n’y arrive pas seule.",
+          "en": "She can’t manage it alone."
+        }
+      ],
+      "lesson": "unit-18/grammar/set-phrases-with-y"
+    },
+    {
+      "fr": "être en vacances",
+      "en": "to be on vacation",
+      "match": [
+        "{être} en vacances"
+      ],
+      "examples": [
+        {
+          "fr": "Nous sommes en vacances.",
+          "en": "We’re on vacation."
+        },
+        {
+          "fr": "Elle est en vacances en France.",
+          "en": "She’s on vacation in France."
+        }
+      ],
+      "lesson": "unit-02/vocabulary/etre-en-vacances"
+    },
+    {
+      "fr": "être en train de",
+      "en": "to be in the middle of doing",
+      "match": [
+        "{être} en train"
+      ],
+      "examples": [
+        {
+          "fr": "Je suis en train de manger.",
+          "en": "I’m in the middle of eating."
+        },
+        {
+          "fr": "Il est en train de travailler.",
+          "en": "He’s busy working."
+        }
+      ],
+      "lesson": "unit-02/vocabulary/etre-en-train-de"
+    },
+    {
+      "fr": "faire des achats",
+      "en": "to go shopping",
+      "match": [
+        "{faire} (?:des|mes|ses) achats"
+      ],
+      "examples": [
+        {
+          "fr": "Elle fait des achats en ville.",
+          "en": "She’s shopping in town."
+        },
+        {
+          "fr": "J’ai des achats à faire.",
+          "en": "I have some shopping to do."
+        }
+      ],
+      "lesson": "unit-06/vocabulary/faire-des-achats"
+    },
+    {
+      "fr": "faire la cuisine",
+      "en": "to cook",
+      "match": [
+        "{faire} la cuisine"
+      ],
+      "examples": [
+        {
+          "fr": "Tu fais la cuisine ce soir ?",
+          "en": "Are you cooking tonight?"
+        },
+        {
+          "fr": "Il aime faire la cuisine.",
+          "en": "He likes to cook."
+        }
+      ],
+      "lesson": "unit-06/vocabulary/faire-la-cuisine"
+    },
+    {
+      "fr": "faire la lessive",
+      "en": "to do the laundry",
+      "match": [
+        "{faire} la lessive"
+      ],
+      "examples": [
+        {
+          "fr": "Il fait la lessive le lundi.",
+          "en": "He does the laundry on Mondays."
+        },
+        {
+          "fr": "Je vais faire la lessive.",
+          "en": "I’m going to do the laundry."
+        }
+      ],
+      "lesson": "unit-06/vocabulary/faire-la-lessive"
+    },
+    {
+      "fr": "de temps à autre",
+      "en": "now and then",
+      "match": [
+        "de temps à autre"
+      ],
+      "examples": [
+        {
+          "fr": "Il venait de temps à autre.",
+          "en": "He came now and then."
+        },
+        {
+          "fr": "J’y pense de temps à autre.",
+          "en": "I think about it now and then."
+        }
+      ],
+      "lesson": "unit-11/vocabulary/de-temps-a-autre"
+    },
+    {
+      "fr": "jamais de la vie",
+      "en": "never in my life",
+      "match": [
+        "jamais de la vie"
+      ],
+      "examples": [
+        {
+          "fr": "Moi, sauter ? Jamais de la vie !",
+          "en": "Me, jump? Not on your life!"
+        },
+        {
+          "fr": "Jamais de la vie je ne ferais ça.",
+          "en": "I’d never do that in my life."
+        }
+      ],
+      "lesson": "unit-15/vocabulary/jamais-de-la-vie"
+    },
+    {
+      "fr": "ne t’en fais pas",
+      "en": "don’t worry",
+      "match": [
+        "ne t’en fais pas",
+        "ne vous en faites pas"
+      ],
+      "examples": [
+        {
+          "fr": "Ne t’en fais pas, tout va bien.",
+          "en": "Don’t worry, everything’s fine."
+        },
+        {
+          "fr": "Ne t’en fais pas pour moi.",
+          "en": "Don’t worry about me."
+        }
+      ],
+      "lesson": "unit-15/vocabulary/ne-t-en-fais-pas"
+    },
+    {
+      "fr": "merci mille fois",
+      "en": "thanks a million",
+      "match": [
+        "merci mille fois"
+      ],
+      "examples": [
+        {
+          "fr": "Merci mille fois pour ton aide.",
+          "en": "Thanks a million for your help."
+        },
+        {
+          "fr": "Merci mille fois !",
+          "en": "Thanks a million!"
+        }
+      ],
+      "lesson": "unit-15/vocabulary/merci-mille-fois"
+    },
+    {
+      "fr": "s’y connaître en",
+      "en": "to know a lot about",
+      "match": [
+        "(?:m’|t’|s’|nous |vous )y {connaître}"
+      ],
+      "examples": [
+        {
+          "fr": "Il s’y connaît en vin.",
+          "en": "He knows a lot about wine."
+        },
+        {
+          "fr": "Je ne m’y connais pas.",
+          "en": "I don’t know much about it."
+        }
+      ],
+      "lesson": "unit-18/vocabulary/s-y-connaitre-en"
+    },
+    {
+      "fr": "une faim de loup",
+      "en": "a huge appetite",
+      "match": [
+        "une faim de loup"
+      ],
+      "examples": [
+        {
+          "fr": "J’ai une faim de loup !",
+          "en": "I’m starving!"
+        },
+        {
+          "fr": "Les enfants ont une faim de loup.",
+          "en": "The children are starving."
+        }
+      ],
+      "lesson": "unit-19/vocabulary/une-faim-de-loup"
+    },
+    {
+      "fr": "poser un lapin à",
+      "en": "to stand someone up",
+      "match": [
+        "{poser} un lapin"
+      ],
+      "examples": [
+        {
+          "fr": "Il m’a posé un lapin !",
+          "en": "He stood me up!"
+        },
+        {
+          "fr": "Elle a posé un lapin à Marc.",
+          "en": "She stood Marc up."
+        }
+      ],
+      "lesson": "unit-20/vocabulary/poser-un-lapin-a"
+    },
+    {
+      "fr": "avoir besoin de",
+      "en": "to need",
+      "match": [
+        "{avoir} besoin"
+      ],
+      "examples": [
+        {
+          "fr": "J’ai besoin d’une lampe.",
+          "en": "I need a lamp."
+        },
+        {
+          "fr": "Tu as besoin de dormir.",
+          "en": "You need to sleep."
+        }
+      ],
+      "lesson": "unit-02/vocabulary/avoir-besoin-de"
+    },
+    {
+      "fr": "rendre visite à",
+      "en": "to visit (a person)",
+      "match": [
+        "{rendre} visite"
+      ],
+      "examples": [
+        {
+          "fr": "Je rends visite à Marc.",
+          "en": "I’m visiting Marc."
+        },
+        {
+          "fr": "Nous rendons visite à nos amis.",
+          "en": "We’re visiting our friends."
+        }
+      ],
+      "lesson": "unit-03/vocabulary/rendre-visite-a"
+    },
+    {
+      "fr": "s’il vous plaît",
+      "en": "please (polite)",
+      "match": [
+        "s’il vous plaît",
+        "s’il te plaît"
+      ],
+      "examples": [
+        {
+          "fr": "Un café, s’il vous plaît.",
+          "en": "A coffee, please."
+        },
+        {
+          "fr": "Une table pour deux, s’il vous plaît.",
+          "en": "A table for two, please."
+        }
+      ],
+      "lesson": "unit-05/vocabulary/s-il-vous-plait"
+    },
+    {
+      "fr": "dans huit jours",
+      "en": "in a week",
+      "match": [
+        "dans huit jours"
+      ],
+      "examples": [
+        {
+          "fr": "Je pars dans huit jours.",
+          "en": "I’m leaving in a week."
+        },
+        {
+          "fr": "La fête est dans huit jours.",
+          "en": "The party is in a week."
+        }
+      ],
+      "lesson": "unit-06/vocabulary/dans-huit-jours"
+    },
+    {
+      "fr": "il fait mauvais",
+      "en": "the weather is bad",
+      "match": [
+        "il {faire} mauvais"
+      ],
+      "examples": [
+        {
+          "fr": "Il va faire mauvais demain.",
+          "en": "The weather is going to be bad tomorrow.",
+          "audio": "audio/08.13/09.mp3"
+        },
+        {
+          "fr": "Il fait mauvais aujourd’hui.",
+          "en": "The weather is bad today."
+        }
+      ],
+      "lesson": "unit-06/vocabulary/il-fait-mauvais"
+    },
+    {
+      "fr": "faire le marché",
+      "en": "to shop at the market",
+      "match": [
+        "{faire} le marché"
+      ],
+      "examples": [
+        {
+          "fr": "Mon père fait le marché.",
+          "en": "My father shops at the market."
+        },
+        {
+          "fr": "On fait le marché dimanche.",
+          "en": "We go to the market on Sunday."
+        }
+      ],
+      "lesson": "unit-06/vocabulary/faire-le-marche"
+    },
+    {
+      "fr": "faire le ménage",
+      "en": "to clean the house",
+      "match": [
+        "{faire} le ménage"
+      ],
+      "examples": [
+        {
+          "fr": "Nous faisons le ménage.",
+          "en": "We’re cleaning the house."
+        },
+        {
+          "fr": "Je déteste faire le ménage.",
+          "en": "I hate cleaning the house."
+        }
+      ],
+      "lesson": "unit-06/vocabulary/faire-le-menage"
+    },
+    {
+      "fr": "faire un voyage",
+      "en": "to take a trip",
+      "match": [
+        "{faire} (?:un|des) (?:beau |long )?voyages?"
+      ],
+      "examples": [
+        {
+          "fr": "Nous allons faire un voyage.",
+          "en": "We’re going to take a trip."
+        },
+        {
+          "fr": "Ils font un voyage en Italie.",
+          "en": "They’re taking a trip to Italy."
+        }
+      ],
+      "lesson": "unit-06/vocabulary/faire-un-voyage"
+    },
+    {
+      "fr": "faire la sieste",
+      "en": "to take a nap",
+      "match": [
+        "{faire} la sieste"
+      ],
+      "examples": [
+        {
+          "fr": "Mamie fait la sieste.",
+          "en": "Grandma is taking a nap."
+        },
+        {
+          "fr": "J’ai envie de faire la sieste.",
+          "en": "I feel like taking a nap."
+        }
+      ],
+      "lesson": "unit-06/vocabulary/faire-la-sieste"
+    },
+    {
+      "fr": "faire partie de",
+      "en": "to belong to",
+      "match": [
+        "{faire} partie"
+      ],
+      "examples": [
+        {
+          "fr": "Je fais partie d’un club.",
+          "en": "I belong to a club."
+        },
+        {
+          "fr": "Il fait partie de l’équipe.",
+          "en": "He’s part of the team."
+        }
+      ],
+      "lesson": "unit-06/vocabulary/faire-partie-de"
+    },
+    {
+      "fr": "faire plaisir à",
+      "en": "to please",
+      "match": [
+        "{faire} (?:très )?plaisir"
+      ],
+      "examples": [
+        {
+          "fr": "Ça me fait plaisir.",
+          "en": "That makes me happy."
+        },
+        {
+          "fr": "Je veux faire plaisir à Mamie.",
+          "en": "I want to please Grandma."
+        }
+      ],
+      "lesson": "unit-06/vocabulary/faire-plaisir-a"
+    },
+    {
+      "fr": "faire du bien à",
+      "en": "to do someone good",
+      "match": [
+        "{faire} du bien"
+      ],
+      "examples": [
+        {
+          "fr": "Le soleil me fait du bien.",
+          "en": "The sun does me good."
+        },
+        {
+          "fr": "Un café va te faire du bien.",
+          "en": "A coffee will do you good."
+        }
+      ],
+      "lesson": "unit-06/vocabulary/faire-du-bien-a"
+    },
+    {
+      "fr": "s’entendre avec",
+      "en": "to get along with",
+      "match": [
+        "{refl}{entendre} (?:très )?(?:bien|mal)(?: avec)?"
+      ],
+      "examples": [
+        {
+          "fr": "Je m’entends bien avec Marc.",
+          "en": "I get along well with Marc."
+        },
+        {
+          "fr": "Ils ne s’entendent pas.",
+          "en": "They don’t get along."
+        }
+      ],
+      "lesson": "unit-11/vocabulary/s-entendre-avec"
+    },
+    {
+      "fr": "j’aimerais bien",
+      "en": "I’d like to",
+      "match": [
+        "j’aimerais bien"
+      ],
+      "examples": [
+        {
+          "fr": "Oui, j’aimerais bien !",
+          "en": "Yes, I’d like that!"
+        },
+        {
+          "fr": "J’aimerais bien venir.",
+          "en": "I’d like to come."
+        }
+      ],
+      "lesson": "unit-13/vocabulary/j-aimerais-bien"
+    },
+    {
+      "fr": "perdre du temps",
+      "en": "to waste time",
+      "match": [
+        "{perdre} (?:du|de|son|ton|mon) temps"
+      ],
+      "examples": [
+        {
+          "fr": "On a perdu du temps.",
+          "en": "We wasted time."
+        },
+        {
+          "fr": "Ne perds pas de temps !",
+          "en": "Don’t waste time!"
+        }
+      ],
+      "lesson": "unit-10/vocabulary/perdre-du-temps"
+    },
+    {
+      "fr": "je vous en prie",
+      "en": "you’re welcome, please do",
+      "match": [
+        "je (?:vous|t’)\\s?en prie"
+      ],
+      "examples": [
+        {
+          "fr": "Merci ! Je vous en prie.",
+          "en": "Thank you! You’re welcome."
+        },
+        {
+          "fr": "Entrez, je vous en prie.",
+          "en": "Please, come in."
+        }
+      ],
+      "lesson": "unit-15/vocabulary/je-vous-en-prie"
+    },
+    {
+      "fr": "avoir la flemme",
+      "en": "to feel too lazy",
+      "match": [
+        "{avoir} la flemme"
+      ],
+      "examples": [
+        {
+          "fr": "J’ai la flemme de cuisiner.",
+          "en": "I can’t be bothered to cook."
+        },
+        {
+          "fr": "Il a la flemme de sortir.",
+          "en": "He’s too lazy to go out."
+        }
+      ],
+      "lesson": "unit-15/vocabulary/avoir-la-flemme"
+    },
+    {
+      "fr": "rien de spécial",
+      "en": "nothing special",
+      "match": [
+        "rien de spécial"
+      ],
+      "examples": [
+        {
+          "fr": "Je n’ai rien de spécial à dire.",
+          "en": "I have nothing special to say."
+        },
+        {
+          "fr": "Ce soir ? Rien de spécial.",
+          "en": "Tonight? Nothing special."
+        }
+      ],
+      "lesson": "unit-15/vocabulary/rien-de-special"
+    },
+    {
+      "fr": "un coup de main",
+      "en": "a helping hand",
+      "match": [
+        "(?:un|le) coup de main"
+      ],
+      "examples": [
+        {
+          "fr": "Tu me donnes un coup de main ?",
+          "en": "Will you give me a hand?"
+        },
+        {
+          "fr": "Merci pour le coup de main.",
+          "en": "Thanks for the help."
+        }
+      ],
+      "lesson": "unit-16/vocabulary/un-coup-de-main"
+    },
+    {
+      "fr": "ça vaut le coup",
+      "en": "it’s worth it",
+      "match": [
+        "ça (?:vaut|ne vaut pas|valait) le coup"
+      ],
+      "examples": [
+        {
+          "fr": "Va voir ce film, ça vaut le coup.",
+          "en": "Go see that film, it’s worth it."
+        },
+        {
+          "fr": "Ça ne vaut pas le coup.",
+          "en": "It’s not worth it."
+        }
+      ],
+      "lesson": "unit-16/vocabulary/ca-vaut-le-coup"
+    },
+    {
+      "fr": "mettre la table",
+      "en": "to set the table",
+      "match": [
+        "{mettre} la table"
+      ],
+      "examples": [
+        {
+          "fr": "Tu peux mettre la table ?",
+          "en": "Can you set the table?"
+        },
+        {
+          "fr": "J’ai déjà mis la table.",
+          "en": "I’ve already set the table."
+        }
+      ],
+      "lesson": "unit-17/vocabulary/mettre-la-table"
+    },
+    {
+      "fr": "tomber en panne",
+      "en": "to break down",
+      "match": [
+        "{tomber} en panne"
+      ],
+      "examples": [
+        {
+          "fr": "L’ordinateur est tombé en panne.",
+          "en": "The computer broke down."
+        },
+        {
+          "fr": "On est tombés en panne d’essence.",
+          "en": "We ran out of gas."
+        }
+      ],
+      "lesson": "unit-19/vocabulary/tomber-en-panne"
+    },
+    {
+      "fr": "c’est du gâteau",
+      "en": "it’s a piece of cake",
+      "match": [
+        "c’est du gâteau"
+      ],
+      "examples": [
+        {
+          "fr": "Cet exercice, c’est du gâteau.",
+          "en": "This exercise is a piece of cake."
+        },
+        {
+          "fr": "Pour elle, c’est du gâteau.",
+          "en": "For her it’s a piece of cake."
+        }
+      ],
+      "lesson": "unit-19/vocabulary/c-est-du-gateau"
+    },
+    {
+      "fr": "avoir le cafard",
+      "en": "to feel down",
+      "match": [
+        "{avoir} le cafard"
+      ],
+      "examples": [
+        {
+          "fr": "J’ai le cafard ce soir.",
+          "en": "I’m feeling down tonight."
+        },
+        {
+          "fr": "Elle a le cafard quand il pleut.",
+          "en": "She feels down when it rains."
+        }
+      ],
+      "lesson": "unit-20/vocabulary/avoir-le-cafard"
+    },
+    {
+      "fr": "de bonne humeur",
+      "en": "in a good mood",
+      "match": [
+        "de bonne humeur"
+      ],
+      "examples": [
+        {
+          "fr": "Tu es de bonne humeur !",
+          "en": "You’re in a good mood!"
+        },
+        {
+          "fr": "Le café me met de bonne humeur.",
+          "en": "Coffee puts me in a good mood."
+        }
+      ],
+      "lesson": "unit-21/vocabulary/de-bonne-humeur"
+    },
+    {
+      "fr": "être au courant",
+      "en": "to know about it",
+      "match": [
+        "{être} au courant"
+      ],
+      "examples": [
+        {
+          "fr": "Tu es au courant ?",
+          "en": "Have you heard?"
+        },
+        {
+          "fr": "Je n’étais pas au courant.",
+          "en": "I didn’t know about it."
+        }
+      ],
+      "lesson": "unit-22/vocabulary/etre-au-courant"
+    },
+    {
+      "fr": "avoir envie de",
+      "en": "to feel like, to want",
+      "match": [
+        "{avoir} envie"
+      ],
+      "examples": [
+        {
+          "fr": "J’ai envie d’un café.",
+          "en": "I feel like a coffee."
+        },
+        {
+          "fr": "Tu as envie de sortir ?",
+          "en": "Do you feel like going out?"
+        }
+      ],
+      "lesson": "unit-02/vocabulary/avoir-envie-de"
+    },
+    {
+      "fr": "avoir honte de",
+      "en": "to be ashamed of",
+      "match": [
+        "{avoir} honte"
+      ],
+      "examples": [
+        {
+          "fr": "Il a honte de sa chambre.",
+          "en": "He’s ashamed of his room."
+        },
+        {
+          "fr": "Je n’ai pas honte.",
+          "en": "I’m not ashamed."
+        }
+      ],
+      "lesson": "unit-02/vocabulary/avoir-honte-de"
+    },
+    {
+      "fr": "être à l’heure",
+      "en": "to be on time",
+      "match": [
+        "{être} à l’heure"
+      ],
+      "examples": [
+        {
+          "fr": "Le train est à l’heure.",
+          "en": "The train is on time."
+        },
+        {
+          "fr": "Nous sommes toujours à l’heure.",
+          "en": "We’re always on time.",
+          "audio": "audio/02.07/07.mp3"
+        }
+      ],
+      "lesson": "unit-02/vocabulary/etre-a-l-heure"
+    },
+    {
+      "fr": "être en avance",
+      "en": "to be early",
+      "match": [
+        "{être} en avance"
+      ],
+      "examples": [
+        {
+          "fr": "Tu es en avance !",
+          "en": "You’re early!"
+        },
+        {
+          "fr": "Je suis souvent en avance.",
+          "en": "I’m often early."
+        }
+      ],
+      "lesson": "unit-02/vocabulary/etre-en-avance"
+    },
+    {
+      "fr": "être de retour",
+      "en": "to be back",
+      "match": [
+        "{être} de retour"
+      ],
+      "examples": [
+        {
+          "fr": "Je suis de retour !",
+          "en": "I’m back!"
+        },
+        {
+          "fr": "Marc est de retour lundi.",
+          "en": "Marc is back on Monday."
+        }
+      ],
+      "lesson": "unit-02/vocabulary/etre-de-retour"
+    },
+    {
+      "fr": "tout à l’heure",
+      "en": "in a little while, a while ago",
+      "match": [
+        "tout à l’heure"
+      ],
+      "examples": [
+        {
+          "fr": "Je vais sortir tout à l’heure.",
+          "en": "I’m going out in a little while."
+        },
+        {
+          "fr": "À tout à l’heure !",
+          "en": "See you later!"
+        }
+      ],
+      "lesson": "unit-06/vocabulary/tout-a-l-heure"
+    },
+    {
+      "fr": "faire le plein",
+      "en": "to fill up the car",
+      "match": [
+        "{faire} le plein"
+      ],
+      "examples": [
+        {
+          "fr": "On doit faire le plein.",
+          "en": "We have to fill up."
+        },
+        {
+          "fr": "Je fais le plein ici.",
+          "en": "I’m filling up here."
+        }
+      ],
+      "lesson": "unit-06/vocabulary/faire-le-plein"
+    },
+    {
+      "fr": "tous les jours",
+      "en": "every day",
+      "match": [
+        "tous les jours"
+      ],
+      "examples": [
+        {
+          "fr": "Papa se rase tous les jours.",
+          "en": "Dad shaves every day.",
+          "audio": "audio/12.01/06.mp3"
+        },
+        {
+          "fr": "Je marchais tous les jours.",
+          "en": "I used to walk every day."
+        }
+      ],
+      "lesson": "unit-11/vocabulary/tous-les-jours"
+    },
+    {
+      "fr": "à ce moment-là",
+      "en": "at that moment",
+      "match": [
+        "à ce moment-là"
+      ],
+      "examples": [
+        {
+          "fr": "À ce moment-là, je dormais.",
+          "en": "At that moment, I was sleeping."
+        },
+        {
+          "fr": "Il est arrivé à ce moment-là.",
+          "en": "He arrived at that moment."
+        }
+      ],
+      "lesson": "unit-11/vocabulary/a-ce-moment-la"
+    },
+    {
+      "fr": "de bonne heure",
+      "en": "early",
+      "match": [
+        "de bonne heure"
+      ],
+      "examples": [
+        {
+          "fr": "On se levait de bonne heure.",
+          "en": "We used to get up early."
+        },
+        {
+          "fr": "Il est parti de bonne heure.",
+          "en": "He left early."
+        }
+      ],
+      "lesson": "unit-11/vocabulary/de-bonne-heure"
+    },
+    {
+      "fr": "venir chercher",
+      "en": "to come and pick up",
+      "match": [
+        "{venir} (?:me |te |le |la |nous |vous |les )?chercher"
+      ],
+      "examples": [
+        {
+          "fr": "Je viendrai te chercher à sept heures.",
+          "en": "I’ll come pick you up at seven."
+        },
+        {
+          "fr": "Tu peux venir me chercher ?",
+          "en": "Can you come and get me?"
+        }
+      ],
+      "lesson": "unit-13/vocabulary/venir-chercher"
+    },
+    {
+      "fr": "il se peut que",
+      "en": "it may be that",
+      "match": [
+        "il se peut qu(?:e|’)"
+      ],
+      "examples": [
+        {
+          "fr": "Il se peut qu’il pleuve.",
+          "en": "It may rain."
+        },
+        {
+          "fr": "Il se peut que je sois en retard.",
+          "en": "I may be late."
+        }
+      ],
+      "lesson": "unit-13/vocabulary/il-se-peut-que"
+    },
+    {
+      "fr": "n’importe quoi",
+      "en": "anything, nonsense",
+      "match": [
+        "n’importe quoi"
+      ],
+      "examples": [
+        {
+          "fr": "Il mange n’importe quoi.",
+          "en": "He eats anything."
+        },
+        {
+          "fr": "Tu dis n’importe quoi !",
+          "en": "You’re talking nonsense!"
+        }
+      ],
+      "lesson": "unit-15/vocabulary/n-importe-quoi"
+    },
+    {
+      "fr": "je suis désolé",
+      "en": "I’m sorry",
+      "match": [
+        "{être} désolée?s?"
+      ],
+      "examples": [
+        {
+          "fr": "Je suis désolé pour hier.",
+          "en": "I’m sorry about yesterday. (a man speaking)",
+          "voice": "male"
+        },
+        {
+          "fr": "Je suis vraiment désolée.",
+          "en": "I’m really sorry. (a woman speaking)",
+          "voice": "female"
+        }
+      ],
+      "lesson": "unit-15/vocabulary/je-suis-desole"
+    },
+    {
+      "fr": "c’est pourquoi",
+      "en": "that is why",
+      "match": [
+        "c’est pourquoi"
+      ],
+      "examples": [
+        {
+          "fr": "Il pleut, c’est pourquoi je reste.",
+          "en": "It’s raining, that’s why I’m staying."
+        },
+        {
+          "fr": "C’est pourquoi elle est partie.",
+          "en": "That’s why she left."
+        }
+      ],
+      "lesson": "unit-16/vocabulary/c-est-pourquoi"
+    },
+    {
+      "fr": "un coup de fil",
+      "en": "a phone call",
+      "match": [
+        "un coup de fil"
+      ],
+      "examples": [
+        {
+          "fr": "Passe-moi un coup de fil.",
+          "en": "Give me a call."
+        },
+        {
+          "fr": "J’ai reçu un coup de fil de Marc.",
+          "en": "I got a call from Marc."
+        }
+      ],
+      "lesson": "unit-16/vocabulary/un-coup-de-fil"
+    },
+    {
+      "fr": "à tes souhaits",
+      "en": "bless you",
+      "match": [
+        "à (?:tes|vos) souhaits"
+      ],
+      "examples": [
+        {
+          "fr": "Atchoum ! À tes souhaits !",
+          "en": "Achoo! Bless you!"
+        },
+        {
+          "fr": "À tes souhaits ! Merci.",
+          "en": "Bless you! Thanks."
+        }
+      ],
+      "lesson": "unit-18/vocabulary/a-tes-souhaits"
+    },
+    {
+      "fr": "avoir du mal à",
+      "en": "to have trouble (doing)",
+      "match": [
+        "{avoir} du mal"
+      ],
+      "examples": [
+        {
+          "fr": "J’ai du mal à dormir.",
+          "en": "I have trouble sleeping."
+        },
+        {
+          "fr": "Il a du mal à comprendre.",
+          "en": "He has trouble understanding."
+        }
+      ],
+      "lesson": "unit-18/vocabulary/avoir-du-mal-a"
+    },
+    {
+      "fr": "broyer du noir",
+      "en": "to brood, to be gloomy",
+      "match": [
+        "broyer du noir",
+        "broie du noir"
+      ],
+      "examples": [
+        {
+          "fr": "Arrête de broyer du noir.",
+          "en": "Stop brooding."
+        },
+        {
+          "fr": "Il broie du noir depuis lundi.",
+          "en": "He’s been gloomy since Monday."
+        }
+      ],
+      "lesson": "unit-21/vocabulary/broyer-du-noir"
+    },
+    {
+      "fr": "être aux anges",
+      "en": "to be over the moon",
+      "match": [
+        "{être} aux anges"
+      ],
+      "examples": [
+        {
+          "fr": "Elle est aux anges !",
+          "en": "She’s over the moon!"
+        },
+        {
+          "fr": "J’étais aux anges.",
+          "en": "I was over the moon."
+        }
+      ],
+      "lesson": "unit-22/vocabulary/etre-aux-anges"
+    },
+    {
+      "fr": "en avoir assez",
+      "en": "to have had enough",
+      "match": [
+        "en {avoir} assez"
+      ],
+      "examples": [
+        {
+          "fr": "J’en ai assez !",
+          "en": "I’ve had enough!"
+        },
+        {
+          "fr": "Il en a assez de ce travail.",
+          "en": "He’s had enough of this job."
+        }
+      ],
+      "lesson": "unit-18/grammar/set-phrases-with-en"
+    },
+    {
+      "fr": "avoir sommeil",
+      "en": "to be sleepy",
+      "match": [
+        "{avoir} sommeil"
+      ],
+      "examples": [
+        {
+          "fr": "J’ai sommeil.",
+          "en": "I’m sleepy."
+        },
+        {
+          "fr": "Les enfants ont sommeil.",
+          "en": "The children are sleepy."
+        }
+      ],
+      "lesson": "unit-02/vocabulary/avoir-sommeil"
+    },
+    {
+      "fr": "avoir peur de",
+      "en": "to be afraid of",
+      "match": [
+        "{avoir} peur"
+      ],
+      "examples": [
+        {
+          "fr": "J’ai peur du chien.",
+          "en": "I’m afraid of the dog."
+        },
+        {
+          "fr": "Il a peur de parler.",
+          "en": "He’s afraid to speak."
+        }
+      ],
+      "lesson": "unit-02/vocabulary/avoir-peur-de"
+    },
+    {
+      "fr": "tout de suite",
+      "en": "right away",
+      "match": [
+        "tout de suite"
+      ],
+      "examples": [
+        {
+          "fr": "J’arrive tout de suite !",
+          "en": "I’m coming right away!"
+        },
+        {
+          "fr": "Appelle-moi tout de suite.",
+          "en": "Call me right away."
+        }
+      ],
+      "lesson": "unit-06/vocabulary/tout-de-suite"
+    },
+    {
+      "fr": "il fait froid",
+      "en": "it’s cold",
+      "match": [
+        "il {faire} froid"
+      ],
+      "examples": [
+        {
+          "fr": "Il fait froid. Je couvre les enfants.",
+          "en": "It’s cold. I’m covering the children.",
+          "audio": "audio/08.05/14.mp3"
+        },
+        {
+          "fr": "Il fait froid en hiver.",
+          "en": "It’s cold in winter."
+        }
+      ],
+      "lesson": "unit-06/vocabulary/il-fait-froid"
+    },
+    {
+      "fr": "il fait chaud",
+      "en": "it’s hot",
+      "match": [
+        "il {faire} chaud"
+      ],
+      "examples": [
+        {
+          "fr": "Quels vêtements portez-vous quand il fait chaud ?",
+          "en": "What clothes do you wear when it’s hot?",
+          "audio": "audio/06.14/04-question.mp3"
+        },
+        {
+          "fr": "Il fait chaud en été.",
+          "en": "It’s hot in summer."
+        }
+      ],
+      "lesson": "unit-06/vocabulary/il-fait-chaud"
+    },
+    {
+      "fr": "tout le monde",
+      "en": "everyone",
+      "match": [
+        "tout le monde"
+      ],
+      "examples": [
+        {
+          "fr": "Tout le monde chantait.",
+          "en": "Everyone was singing."
+        },
+        {
+          "fr": "Tout le monde est là.",
+          "en": "Everyone is here."
+        }
+      ],
+      "lesson": "unit-11/vocabulary/tout-le-monde"
+    },
+    {
+      "fr": "quelque chose",
+      "en": "something",
+      "match": [
+        "quelque chose"
+      ],
+      "examples": [
+        {
+          "fr": "Apprenez-vous quelque chose dans ce cours ?",
+          "en": "Are you learning something in this class?"
+        },
+        {
+          "fr": "Je cherche quelque chose.",
+          "en": "I’m looking for something."
+        }
+      ],
+      "lesson": "unit-12/vocabulary/quelque-chose"
+    },
+    {
+      "fr": "c’est dommage",
+      "en": "that’s too bad",
+      "match": [
+        "c’est dommage",
+        "quel dommage"
+      ],
+      "examples": [
+        {
+          "fr": "Tu ne viens pas ? C’est dommage.",
+          "en": "You’re not coming? That’s too bad."
+        },
+        {
+          "fr": "C’est dommage qu’il pleuve.",
+          "en": "It’s too bad it’s raining."
+        }
+      ],
+      "lesson": "unit-13/vocabulary/c-est-dommage"
+    },
+    {
+      "fr": "n’importe qui",
+      "en": "anyone at all",
+      "match": [
+        "n’importe qui"
+      ],
+      "examples": [
+        {
+          "fr": "N’importe qui peut le faire.",
+          "en": "Anyone can do it."
+        },
+        {
+          "fr": "Ne parle pas à n’importe qui.",
+          "en": "Don’t talk to just anyone."
+        }
+      ],
+      "lesson": "unit-15/vocabulary/n-importe-qui"
+    },
+    {
+      "fr": "sans problème",
+      "en": "no problem",
+      "match": [
+        "sans problème"
+      ],
+      "examples": [
+        {
+          "fr": "Je peux t’aider, sans problème.",
+          "en": "I can help you, no problem."
+        },
+        {
+          "fr": "Sans problème !",
+          "en": "No problem!"
+        }
+      ],
+      "lesson": "unit-15/vocabulary/sans-probleme"
+    },
+    {
+      "fr": "ça m’est égal",
+      "en": "I don’t mind, I don’t care",
+      "match": [
+        "ça (?:m|t|lui )’?est (?:complètement )?égal"
+      ],
+      "examples": [
+        {
+          "fr": "Rouge ou bleu, ça m’est égal.",
+          "en": "Red or blue, I don’t mind."
+        },
+        {
+          "fr": "Ça m’est complètement égal.",
+          "en": "I don’t care at all."
+        }
+      ],
+      "lesson": "unit-15/vocabulary/ca-m-est-egal"
+    },
+    {
+      "fr": "félicitations",
+      "en": "congratulations",
+      "match": [
+        "félicitations"
+      ],
+      "examples": [
+        {
+          "fr": "Félicitations pour ton examen !",
+          "en": "Congratulations on your exam!"
+        },
+        {
+          "fr": "Toutes nos félicitations !",
+          "en": "All our congratulations!"
+        }
+      ],
+      "lesson": "unit-15/vocabulary/felicitations"
+    },
+    {
+      "fr": "laisse tomber",
+      "en": "forget it, drop it",
+      "match": [
+        "laissez? tomber"
+      ],
+      "examples": [
+        {
+          "fr": "Laisse tomber, c’est trop cher.",
+          "en": "Forget it, it’s too expensive."
+        },
+        {
+          "fr": "Laisse tomber cette idée.",
+          "en": "Drop that idea."
+        }
+      ],
+      "lesson": "unit-15/vocabulary/laisse-tomber"
+    },
+    {
+      "fr": "un coup d’œil",
+      "en": "a quick look",
+      "match": [
+        "un coup d’œil"
+      ],
+      "examples": [
+        {
+          "fr": "Jette un coup d’œil à cet article.",
+          "en": "Take a quick look at this article."
+        },
+        {
+          "fr": "J’y ai jeté un coup d’œil.",
+          "en": "I took a quick look at it."
+        }
+      ],
+      "lesson": "unit-16/vocabulary/un-coup-d-oeil"
+    },
+    {
+      "fr": "tenir le coup",
+      "en": "to hold on, to cope",
+      "match": [
+        "{tenir} le coup"
+      ],
+      "examples": [
+        {
+          "fr": "Tiens le coup, c’est presque fini !",
+          "en": "Hang in there, it’s almost over!"
+        },
+        {
+          "fr": "Elle tient le coup.",
+          "en": "She’s coping."
+        }
+      ],
+      "lesson": "unit-16/vocabulary/tenir-le-coup"
+    },
+    {
+      "fr": "dormir debout",
+      "en": "to be asleep on your feet",
+      "match": [
+        "{dormir} debout"
+      ],
+      "examples": [
+        {
+          "fr": "Je dors debout !",
+          "en": "I’m asleep on my feet!"
+        },
+        {
+          "fr": "une histoire à dormir debout",
+          "en": "a tall tale"
+        }
+      ],
+      "lesson": "unit-17/vocabulary/dormir-debout"
+    },
+    {
+      "fr": "tomber malade",
+      "en": "to get sick",
+      "match": [
+        "{tomber} malades?"
+      ],
+      "examples": [
+        {
+          "fr": "Il est tombé malade.",
+          "en": "He got sick."
+        },
+        {
+          "fr": "Je tombe malade chaque hiver.",
+          "en": "I get sick every winter."
+        }
+      ],
+      "lesson": "unit-18/vocabulary/tomber-malade"
+    },
+    {
+      "fr": "être d’accord",
+      "en": "to agree",
+      "match": [
+        "{être} (?:tout à fait )?d’accord"
+      ],
+      "examples": [
+        {
+          "fr": "Je suis d’accord avec toi.",
+          "en": "I agree with you."
+        },
+        {
+          "fr": "Nous ne sommes pas d’accord.",
+          "en": "We don’t agree."
+        }
+      ],
+      "lesson": "unit-19/vocabulary/etre-d-accord"
+    },
+    {
+      "fr": "autrement dit",
+      "en": "in other words",
+      "match": [
+        "autrement dit"
+      ],
+      "examples": [
+        {
+          "fr": "Autrement dit, tu refuses.",
+          "en": "In other words, you refuse."
+        },
+        {
+          "fr": "Autrement dit, c’est fini.",
+          "en": "In other words, it’s over."
+        }
+      ],
+      "lesson": "unit-19/vocabulary/autrement-dit"
+    },
+    {
+      "fr": "en conclusion",
+      "en": "in conclusion",
+      "match": [
+        "en conclusion"
+      ],
+      "examples": [
+        {
+          "fr": "En conclusion, tout va bien.",
+          "en": "In conclusion, all is well."
+        },
+        {
+          "fr": "En conclusion, il faut agir.",
+          "en": "In conclusion, we must act."
+        }
+      ],
+      "lesson": "unit-19/vocabulary/en-conclusion"
+    },
+    {
+      "fr": "faire le pont",
+      "en": "to take a long weekend",
+      "match": [
+        "{faire} le pont"
+      ],
+      "examples": [
+        {
+          "fr": "On fait le pont en mai.",
+          "en": "We’re taking a long weekend in May."
+        },
+        {
+          "fr": "Tu fais le pont ?",
+          "en": "Are you taking the extra day off?"
+        }
+      ],
+      "lesson": "unit-22/vocabulary/faire-le-pont"
+    },
+    {
+      "fr": "il paraît que",
+      "en": "I hear that, apparently",
+      "match": [
+        "il paraît qu(?:e|’)"
+      ],
+      "examples": [
+        {
+          "fr": "Il paraît qu’elle déménage.",
+          "en": "I hear she’s moving."
+        },
+        {
+          "fr": "Il paraît que c’est fermé.",
+          "en": "Apparently it’s closed."
+        }
+      ],
+      "lesson": "unit-16/grammar/il-with-no-one-behind-it"
+    },
+    {
+      "fr": "avoir raison",
+      "en": "to be right",
+      "match": [
+        "{avoir} (?:tout à fait )?raison"
+      ],
+      "examples": [
+        {
+          "fr": "Tu as raison.",
+          "en": "You’re right."
+        },
+        {
+          "fr": "Le professeur a raison.",
+          "en": "The teacher is right."
+        }
+      ],
+      "lesson": "unit-02/vocabulary/avoir-raison"
+    },
+    {
+      "fr": "en ce moment",
+      "en": "right now",
+      "match": [
+        "en ce moment"
+      ],
+      "examples": [
+        {
+          "fr": "En ce moment, il neige.",
+          "en": "Right now, it’s snowing."
+        },
+        {
+          "fr": "Que fais-tu en ce moment ?",
+          "en": "What are you doing right now?"
+        }
+      ],
+      "lesson": "unit-06/vocabulary/en-ce-moment"
+    },
+    {
+      "fr": "il fait beau",
+      "en": "the weather is nice",
+      "match": [
+        "il {faire} beau"
+      ],
+      "examples": [
+        {
+          "fr": "Aujourd’hui, il fait beau, mais il fait frais.",
+          "en": "Today it’s nice out, but it’s cool.",
+          "audio": "audio/06.13/02.mp3"
+        },
+        {
+          "fr": "Il fait beau ce matin.",
+          "en": "It’s nice out this morning."
+        }
+      ],
+      "lesson": "unit-06/vocabulary/il-fait-beau"
+    },
+    {
+      "fr": "faire le lit",
+      "en": "to make the bed",
+      "match": [
+        "{faire} (?:le|les|mon|ton|son|ses|mes) lits?"
+      ],
+      "examples": [
+        {
+          "fr": "Fais ton lit !",
+          "en": "Make your bed!"
+        },
+        {
+          "fr": "Je fais le lit le matin.",
+          "en": "I make the bed in the morning."
+        }
+      ],
+      "lesson": "unit-06/vocabulary/faire-le-lit"
+    },
+    {
+      "fr": "faire peur à",
+      "en": "to scare",
+      "match": [
+        "{faire} peur"
+      ],
+      "examples": [
+        {
+          "fr": "Tu me fais peur !",
+          "en": "You’re scaring me!"
+        },
+        {
+          "fr": "L’orage fait peur au chien.",
+          "en": "The storm scares the dog."
+        }
+      ],
+      "lesson": "unit-06/vocabulary/faire-peur-a"
+    },
+    {
+      "fr": "avec plaisir",
+      "en": "with pleasure",
+      "match": [
+        "avec plaisir"
+      ],
+      "examples": [
+        {
+          "fr": "Oui, avec plaisir !",
+          "en": "Yes, with pleasure!"
+        },
+        {
+          "fr": "Je viendrai avec plaisir.",
+          "en": "I’ll be glad to come."
+        }
+      ],
+      "lesson": "unit-13/vocabulary/avec-plaisir"
+    },
+    {
+      "fr": "je m’appelle",
+      "en": "my name is (I call myself)",
+      "match": [
+        "(?:je m’appelle|tu t’appelles|il s’appelle|elle s’appelle|vous vous appelez)"
+      ],
+      "examples": [
+        {
+          "fr": "Je m’appelle Rachelle.",
+          "en": "My name is Rachelle.",
+          "audio": "audio/05.07/02.mp3"
+        },
+        {
+          "fr": "Bonsoir, je m’appelle David.",
+          "en": "Good evening, my name is David."
+        }
+      ],
+      "lesson": "unit-01/vocabulary/je-m-appelle"
+    },
+    {
+      "fr": "n’importe où",
+      "en": "anywhere",
+      "match": [
+        "n’importe où"
+      ],
+      "examples": [
+        {
+          "fr": "Assieds-toi n’importe où.",
+          "en": "Sit anywhere."
+        },
+        {
+          "fr": "Je dors n’importe où.",
+          "en": "I can sleep anywhere."
+        }
+      ],
+      "lesson": "unit-15/vocabulary/n-importe-ou"
+    },
+    {
+      "fr": "pourquoi pas",
+      "en": "why not",
+      "match": [
+        "pourquoi pas"
+      ],
+      "examples": [
+        {
+          "fr": "Un café ? Pourquoi pas !",
+          "en": "Coffee? Why not!"
+        },
+        {
+          "fr": "Pourquoi pas demain ?",
+          "en": "Why not tomorrow?"
+        }
+      ],
+      "lesson": "unit-15/vocabulary/pourquoi-pas"
+    },
+    {
+      "fr": "pas question",
+      "en": "no way",
+      "match": [
+        "pas question"
+      ],
+      "examples": [
+        {
+          "fr": "Pas question de partir !",
+          "en": "No way we’re leaving!"
+        },
+        {
+          "fr": "Il conduit ? Pas question !",
+          "en": "Him, drive? No way!"
+        }
+      ],
+      "lesson": "unit-15/vocabulary/pas-question"
+    },
+    {
+      "fr": "une fois que",
+      "en": "once",
+      "match": [
+        "une fois qu(?:e|’)"
+      ],
+      "examples": [
+        {
+          "fr": "Une fois que tu auras fini, appelle-moi.",
+          "en": "Once you’ve finished, call me."
+        },
+        {
+          "fr": "Une fois qu’il dort, tout est calme.",
+          "en": "Once he’s asleep, everything is calm."
+        }
+      ],
+      "lesson": "unit-17/vocabulary/une-fois-que"
+    },
+    {
+      "fr": "se moquer de",
+      "en": "to make fun of",
+      "match": [
+        "{refl}{moquer} de"
+      ],
+      "examples": [
+        {
+          "fr": "Ne te moque pas de lui !",
+          "en": "Don’t make fun of him!"
+        },
+        {
+          "fr": "Tu te moques de moi ?",
+          "en": "Are you making fun of me?"
+        }
+      ],
+      "lesson": "unit-18/vocabulary/se-moquer-de"
+    },
+    {
+      "fr": "s’en occuper",
+      "en": "to take care of it",
+      "match": [
+        "(?:m’|t’|s’|nous |vous )en {occuper}"
+      ],
+      "examples": [
+        {
+          "fr": "Je m’en occupe.",
+          "en": "I’ll take care of it."
+        },
+        {
+          "fr": "Qui s’en occupe ?",
+          "en": "Who’s taking care of it?"
+        }
+      ],
+      "lesson": "unit-18/vocabulary/s-en-occuper"
+    },
+    {
+      "fr": "en vouloir à",
+      "en": "to be angry with, to hold it against",
+      "match": [
+        "(?:m’|t’|lui |nous |vous |leur )en {vouloir}"
+      ],
+      "examples": [
+        {
+          "fr": "Tu m’en veux ?",
+          "en": "Are you angry with me?"
+        },
+        {
+          "fr": "Je ne t’en veux pas.",
+          "en": "I don’t hold it against you."
+        }
+      ],
+      "lesson": "unit-18/vocabulary/en-vouloir-a"
+    },
+    {
+      "fr": "se faire mal",
+      "en": "to hurt yourself",
+      "match": [
+        "se faire mal",
+        "(?:me suis|t’es|s’est|nous sommes|vous êtes|se sont) fait mal",
+        "(?:je me|tu te|il se|elle se) fai(?:s|t) mal"
+      ],
+      "examples": [
+        {
+          "fr": "Tu t’es fait mal ?",
+          "en": "Did you hurt yourself?"
+        },
+        {
+          "fr": "Elle s’est fait mal au bras.",
+          "en": "She hurt her arm."
+        }
+      ],
+      "lesson": "unit-18/vocabulary/se-faire-mal"
+    },
+    {
+      "fr": "tout d’abord",
+      "en": "first of all",
+      "match": [
+        "tout d’abord"
+      ],
+      "examples": [
+        {
+          "fr": "Tout d’abord, merci d’être venus.",
+          "en": "First of all, thank you for coming."
+        },
+        {
+          "fr": "Tout d’abord, regardons le prix.",
+          "en": "First of all, let’s look at the price."
+        }
+      ],
+      "lesson": "unit-19/vocabulary/tout-d-abord"
+    },
+    {
+      "fr": "au contraire",
+      "en": "on the contrary",
+      "match": [
+        "au contraire"
+      ],
+      "examples": [
+        {
+          "fr": "Au contraire, c’est simple !",
+          "en": "On the contrary, it’s simple!"
+        },
+        {
+          "fr": "Je ne suis pas fâché, au contraire.",
+          "en": "I’m not angry, quite the opposite. (a man speaking)",
+          "voice": "male"
+        }
+      ],
+      "lesson": "unit-19/vocabulary/au-contraire"
+    },
+    {
+      "fr": "c’est-à-dire",
+      "en": "that is to say",
+      "match": [
+        "c’est-à-dire"
+      ],
+      "examples": [
+        {
+          "fr": "demain, c’est-à-dire lundi",
+          "en": "tomorrow, that is to say Monday"
+        },
+        {
+          "fr": "C’est-à-dire ?",
+          "en": "Meaning?"
+        }
+      ],
+      "lesson": "unit-19/vocabulary/c-est-a-dire"
+    },
+    {
+      "fr": "le lendemain",
+      "en": "the next day",
+      "match": [
+        "le lendemain matin"
+      ],
+      "examples": [
+        {
+          "fr": "Le lendemain, il neigeait.",
+          "en": "The next day it was snowing."
+        },
+        {
+          "fr": "le lendemain matin",
+          "en": "the next morning"
+        }
+      ],
+      "lesson": "unit-20/vocabulary/le-lendemain"
+    },
+    {
+      "fr": "se douter de",
+      "en": "to suspect",
+      "match": [
+        "(?:m’en|t’en|s’en) (?:doute|doutes|doutais|doutait)"
+      ],
+      "examples": [
+        {
+          "fr": "Je m’en doutais !",
+          "en": "I thought so!"
+        },
+        {
+          "fr": "Il ne se doute de rien.",
+          "en": "He suspects nothing."
+        }
+      ],
+      "lesson": "unit-21/vocabulary/se-douter-de"
+    },
+    {
+      "fr": "vouloir dire",
+      "en": "to mean",
+      "match": [
+        "{vouloir} dire"
+      ],
+      "examples": [
+        {
+          "fr": "Que veut dire ce mot ?",
+          "en": "What does this word mean?"
+        },
+        {
+          "fr": "Je veux dire demain, pas mardi.",
+          "en": "I mean tomorrow, not Tuesday."
+        }
+      ],
+      "lesson": "unit-21/grammar/fixing-a-mistake"
+    },
+    {
+      "fr": "il s’agit de",
+      "en": "it is about, it is a matter of",
+      "match": [
+        "il s’agi(?:t|ssait) d(?:e|u|’)"
+      ],
+      "examples": [
+        {
+          "fr": "Il s’agit d’un film français.",
+          "en": "It’s about a French film."
+        },
+        {
+          "fr": "De quoi s’agit-il ? Il s’agit de ton frère.",
+          "en": "What’s it about? It’s about your brother."
+        }
+      ],
+      "lesson": "unit-16/grammar/il-with-no-one-behind-it"
+    },
+    {
+      "fr": "avoir chaud",
+      "en": "to be hot",
+      "match": [
+        "{avoir} chaud"
+      ],
+      "examples": [
+        {
+          "fr": "J’ai chaud !",
+          "en": "I’m hot!"
+        },
+        {
+          "fr": "Tu as chaud ?",
+          "en": "Are you hot?"
+        }
+      ],
+      "lesson": "unit-02/vocabulary/avoir-chaud"
+    },
+    {
+      "fr": "avoir froid",
+      "en": "to be cold",
+      "match": [
+        "{avoir} froid"
+      ],
+      "examples": [
+        {
+          "fr": "J’ai froid.",
+          "en": "I’m cold."
+        },
+        {
+          "fr": "Le chat a froid.",
+          "en": "The cat is cold."
+        }
+      ],
+      "lesson": "unit-02/vocabulary/avoir-froid"
+    },
+    {
+      "fr": "avoir mal à",
+      "en": "to have a pain in",
+      "match": [
+        "{avoir} mal(?= (?:à|au|aux|partout)|\\s?[.,!?]|$)"
+      ],
+      "examples": [
+        {
+          "fr": "J’ai mal à la tête.",
+          "en": "I have a headache."
+        },
+        {
+          "fr": "Elle a mal au dos.",
+          "en": "Her back hurts."
+        }
+      ],
+      "lesson": "unit-02/vocabulary/avoir-mal-a"
+    },
+    {
+      "fr": "avoir l’air",
+      "en": "to seem, to look",
+      "match": [
+        "{avoir} l’air"
+      ],
+      "examples": [
+        {
+          "fr": "Tu as l’air fatigué.",
+          "en": "You look tired."
+        },
+        {
+          "fr": "Il a l’air content.",
+          "en": "He seems pleased."
+        }
+      ],
+      "lesson": "unit-02/vocabulary/avoir-l-air"
+    },
+    {
+      "fr": "être prêt à",
+      "en": "to be ready to",
+      "match": [
+        "{être} prêts? à",
+        "{être} prêtes? à"
+      ],
+      "examples": [
+        {
+          "fr": "Il est prêt à partir.",
+          "en": "He’s ready to leave."
+        },
+        {
+          "fr": "Elle est prête à commencer.",
+          "en": "She’s ready to start."
+        }
+      ],
+      "lesson": "unit-02/vocabulary/etre-pret-a"
+    },
+    {
+      "fr": "aimer mieux",
+      "en": "to prefer",
+      "match": [
+        "{aimer} mieux"
+      ],
+      "examples": [
+        {
+          "fr": "J’aime mieux le thé.",
+          "en": "I prefer tea."
+        },
+        {
+          "fr": "Elle aime mieux danser.",
+          "en": "She prefers to dance."
+        }
+      ],
+      "lesson": "unit-03/vocabulary/aimer-mieux"
+    },
+    {
+      "fr": "faire mal à",
+      "en": "to hurt",
+      "match": [
+        "(?:(?:me|te|lui|nous|vous|leur) )?{faire} mal"
+      ],
+      "examples": [
+        {
+          "fr": "Ça fait mal !",
+          "en": "That hurts!"
+        },
+        {
+          "fr": "Mes chaussures me font mal.",
+          "en": "My shoes hurt."
+        }
+      ],
+      "lesson": "unit-06/vocabulary/faire-mal-a"
+    },
+    {
+      "fr": "par moments",
+      "en": "at times",
+      "match": [
+        "par moments"
+      ],
+      "examples": [
+        {
+          "fr": "Par moments, j’étais triste.",
+          "en": "At times, I was sad."
+        },
+        {
+          "fr": "Il pleut par moments.",
+          "en": "It rains at times."
+        }
+      ],
+      "lesson": "unit-11/vocabulary/par-moments"
+    },
+    {
+      "fr": "se mettre à",
+      "en": "to start",
+      "match": [
+        "{refl}{mettre} à(?= \\p{L}+(?:er|ir|re)(?!\\p{L}))"
+      ],
+      "examples": [
+        {
+          "fr": "Il se met à pleurer.",
+          "en": "He starts to cry."
+        },
+        {
+          "fr": "Elle s’est mise à rire.",
+          "en": "She started laughing."
+        }
+      ],
+      "lesson": "unit-11/vocabulary/se-mettre-a"
+    },
+    {
+      "fr": "en revanche",
+      "en": "on the other hand",
+      "match": [
+        "en revanche"
+      ],
+      "examples": [
+        {
+          "fr": "En revanche, je serai libre lundi.",
+          "en": "On the other hand, I’ll be free on Monday."
+        },
+        {
+          "fr": "C’est loin. En revanche, c’est beau.",
+          "en": "It’s far. On the other hand, it’s beautiful."
+        }
+      ],
+      "lesson": "unit-12/vocabulary/en-revanche"
+    },
+    {
+      "fr": "moi de même",
+      "en": "likewise",
+      "match": [
+        "moi de même"
+      ],
+      "examples": [
+        {
+          "fr": "Enchantée ! Moi de même.",
+          "en": "Pleased to meet you! Likewise."
+        },
+        {
+          "fr": "Moi de même, madame.",
+          "en": "Likewise, ma’am."
+        }
+      ],
+      "lesson": "unit-13/vocabulary/moi-de-meme"
+    },
+    {
+      "fr": "tout à fait",
+      "en": "absolutely, exactly",
+      "match": [
+        "tout à fait"
+      ],
+      "examples": [
+        {
+          "fr": "Vous avez tout à fait raison.",
+          "en": "You’re absolutely right."
+        },
+        {
+          "fr": "Tout à fait !",
+          "en": "Absolutely!"
+        }
+      ],
+      "lesson": "unit-15/vocabulary/tout-a-fait"
+    },
+    {
+      "fr": "pas du tout",
+      "en": "not at all",
+      "match": [
+        "pas du tout"
+      ],
+      "examples": [
+        {
+          "fr": "Je ne suis pas du tout fatigué.",
+          "en": "I’m not at all tired. (a man speaking)",
+          "voice": "male"
+        },
+        {
+          "fr": "Ça te dérange ? Pas du tout.",
+          "en": "Does it bother you? Not at all."
+        }
+      ],
+      "lesson": "unit-15/vocabulary/pas-du-tout"
+    },
+    {
+      "fr": "aucune idée",
+      "en": "no idea",
+      "match": [
+        "aucune idée"
+      ],
+      "examples": [
+        {
+          "fr": "Où est-il ? Aucune idée.",
+          "en": "Where is he? No idea."
+        },
+        {
+          "fr": "Je n’en ai aucune idée.",
+          "en": "I have no idea."
+        }
+      ],
+      "lesson": "unit-15/vocabulary/aucune-idee"
+    },
+    {
+      "fr": "bon courage",
+      "en": "good luck, hang in there",
+      "match": [
+        "bon courage"
+      ],
+      "examples": [
+        {
+          "fr": "Bon courage pour demain !",
+          "en": "Good luck for tomorrow!"
+        },
+        {
+          "fr": "Tu travailles ce soir ? Bon courage !",
+          "en": "You’re working tonight? Hang in there!"
+        }
+      ],
+      "lesson": "unit-15/vocabulary/bon-courage"
+    },
+    {
+      "fr": "sans blague",
+      "en": "no kidding",
+      "match": [
+        "sans blague"
+      ],
+      "examples": [
+        {
+          "fr": "Sans blague, il a gagné !",
+          "en": "No kidding, he won!"
+        },
+        {
+          "fr": "Tu chantes ? Sans blague !",
+          "en": "You sing? No kidding!"
+        }
+      ],
+      "lesson": "unit-15/vocabulary/sans-blague"
+    },
+    {
+      "fr": "tout à coup",
+      "en": "suddenly",
+      "match": [
+        "tout à coup"
+      ],
+      "examples": [
+        {
+          "fr": "Tout à coup, il s’est levé.",
+          "en": "Suddenly he stood up."
+        },
+        {
+          "fr": "Tout à coup, la lumière s’est éteinte.",
+          "en": "Suddenly the light went out."
+        }
+      ],
+      "lesson": "unit-16/vocabulary/tout-a-coup"
+    },
+    {
+      "fr": "faire venir",
+      "en": "to send for",
+      "match": [
+        "{faire} venir"
+      ],
+      "examples": [
+        {
+          "fr": "On a fait venir un médecin.",
+          "en": "We sent for a doctor."
+        },
+        {
+          "fr": "Fais venir le plombier.",
+          "en": "Call in the plumber."
+        }
+      ],
+      "lesson": "unit-18/vocabulary/faire-venir"
+    },
+    {
+      "fr": "s’en sortir",
+      "en": "to manage, to pull through",
+      "match": [
+        "(?:m’|t’|s’|nous |vous )en {sortir}"
+      ],
+      "examples": [
+        {
+          "fr": "Tu t’en sors bien.",
+          "en": "You’re managing well."
+        },
+        {
+          "fr": "Il va s’en sortir.",
+          "en": "He’s going to pull through."
+        }
+      ],
+      "lesson": "unit-18/vocabulary/s-en-sortir"
+    },
+    {
+      "fr": "par exemple",
+      "en": "for example",
+      "match": [
+        "par exemple"
+      ],
+      "examples": [
+        {
+          "fr": "J’aime les fruits, par exemple les poires.",
+          "en": "I like fruit, pears for example."
+        },
+        {
+          "fr": "Prenons par exemple ce livre.",
+          "en": "Let’s take this book, for example."
+        }
+      ],
+      "lesson": "unit-19/vocabulary/par-exemple"
+    },
+    {
+      "fr": "être fou de",
+      "en": "to be crazy about",
+      "match": [
+        "{être} (?:fou|folle) de"
+      ],
+      "examples": [
+        {
+          "fr": "Il est fou de toi.",
+          "en": "He’s crazy about you."
+        },
+        {
+          "fr": "Je suis folle de ce livre.",
+          "en": "I’m crazy about this book. (a woman speaking)",
+          "voice": "female"
+        }
+      ],
+      "lesson": "unit-20/vocabulary/etre-fou-de"
+    },
+    {
+      "fr": "en tant que",
+      "en": "as, in the role of",
+      "match": [
+        "en tant qu(?:e|’)"
+      ],
+      "examples": [
+        {
+          "fr": "Je te parle en tant qu’ami.",
+          "en": "I’m talking to you as a friend. (a man speaking)",
+          "voice": "male"
+        },
+        {
+          "fr": "Il travaille en tant que guide.",
+          "en": "He works as a guide."
+        }
+      ],
+      "lesson": "unit-22/vocabulary/en-tant-que"
+    },
+    {
+      "fr": "au cours de",
+      "en": "during",
+      "match": [
+        "au cours d(?:e|u|’)"
+      ],
+      "examples": [
+        {
+          "fr": "au cours de la semaine",
+          "en": "during the week"
+        },
+        {
+          "fr": "Il a neigé au cours de la nuit.",
+          "en": "It snowed during the night."
+        }
+      ],
+      "lesson": "unit-22/vocabulary/au-cours-de"
+    },
+    {
+      "fr": "être fauché",
+      "en": "to be broke",
+      "match": [
+        "{être} fauchée?s?"
+      ],
+      "examples": [
+        {
+          "fr": "Je suis fauché ce mois-ci.",
+          "en": "I’m broke this month. (a man speaking)",
+          "voice": "male"
+        },
+        {
+          "fr": "Elle est toujours fauchée.",
+          "en": "She’s always broke."
+        }
+      ],
+      "lesson": "unit-22/vocabulary/etre-fauche"
+    },
+    {
+      "fr": "à partir de",
+      "en": "from ... on",
+      "match": [
+        "à partir d(?:e|u|’)"
+      ],
+      "examples": [
+        {
+          "fr": "Le musée ouvre à partir de dix heures.",
+          "en": "The museum opens from ten on."
+        },
+        {
+          "fr": "à partir de demain",
+          "en": "from tomorrow on"
+        }
+      ],
+      "lesson": "unit-16/grammar/by-from-until-exact-times"
+    },
+    {
+      "fr": "bonne nuit",
+      "en": "good night",
+      "match": [
+        "bonne nuit"
+      ],
+      "examples": [
+        {
+          "fr": "Bonne nuit, David !",
+          "en": "Good night, David!"
+        },
+        {
+          "fr": "Bonne nuit et à demain.",
+          "en": "Good night and see you tomorrow."
+        }
+      ],
+      "lesson": "unit-01/vocabulary/bonne-nuit"
+    },
+    {
+      "fr": "avoir faim",
+      "en": "to be hungry",
+      "match": [
+        "{avoir} faim"
+      ],
+      "examples": [
+        {
+          "fr": "Nous avons faim ! Nous avons envie de déjeuner.",
+          "en": "We’re hungry! We feel like having lunch.",
+          "audio": "audio/02.11/05.mp3"
+        },
+        {
+          "fr": "Tu as faim ?",
+          "en": "Are you hungry?"
+        }
+      ],
+      "lesson": "unit-02/vocabulary/avoir-faim"
+    },
+    {
+      "fr": "avoir soif",
+      "en": "to be thirsty",
+      "match": [
+        "{avoir} soif"
+      ],
+      "examples": [
+        {
+          "fr": "Les enfants ont soif.",
+          "en": "The children are thirsty.",
+          "audio": "audio/02.11/07.mp3"
+        },
+        {
+          "fr": "J’ai soif.",
+          "en": "I’m thirsty."
+        }
+      ],
+      "lesson": "unit-02/vocabulary/avoir-soif"
+    },
+    {
+      "fr": "avoir tort",
+      "en": "to be wrong",
+      "match": [
+        "{avoir} tort"
+      ],
+      "examples": [
+        {
+          "fr": "J’ai tort ?",
+          "en": "Am I wrong?"
+        },
+        {
+          "fr": "Ils ont tort.",
+          "en": "They’re wrong."
+        }
+      ],
+      "lesson": "unit-02/vocabulary/avoir-tort"
+    },
+    {
+      "fr": "avoir lieu",
+      "en": "to take place",
+      "match": [
+        "{avoir} lieu"
+      ],
+      "examples": [
+        {
+          "fr": "La fête a lieu ici.",
+          "en": "The party takes place here."
+        },
+        {
+          "fr": "Le cours a lieu le lundi.",
+          "en": "The class takes place on Mondays."
+        }
+      ],
+      "lesson": "unit-02/vocabulary/avoir-lieu"
+    },
+    {
+      "fr": "en général",
+      "en": "generally",
+      "match": [
+        "en général"
+      ],
+      "examples": [
+        {
+          "fr": "En général, je suis à l’heure.",
+          "en": "I’m generally on time."
+        },
+        {
+          "fr": "En général, il y a du bruit ici.",
+          "en": "There’s generally noise here."
+        }
+      ],
+      "lesson": "unit-02/vocabulary/en-general"
+    },
+    {
+      "fr": "d’habitude",
+      "en": "usually",
+      "match": [
+        "d’habitude",
+        "comme d’habitude"
+      ],
+      "examples": [
+        {
+          "fr": "D’habitude, je me lève tôt.",
+          "en": "Usually, I get up early."
+        },
+        {
+          "fr": "D’habitude, on mangeait à midi.",
+          "en": "Usually, we ate at noon."
+        }
+      ],
+      "lesson": "unit-11/vocabulary/d-habitude"
+    },
+    {
+      "fr": "à cause de",
+      "en": "because of (something bad)",
+      "match": [
+        "à cause d(?:e|u|es|’)(?!\\p{L}{4})"
+      ],
+      "examples": [
+        {
+          "fr": "On est en retard à cause de la neige.",
+          "en": "We’re late because of the snow."
+        },
+        {
+          "fr": "C’est à cause de toi !",
+          "en": "It’s because of you!"
+        }
+      ],
+      "lesson": "unit-16/vocabulary/a-cause-de"
+    },
+    {
+      "fr": "au lieu de",
+      "en": "instead of",
+      "match": [
+        "au lieu d(?:e|u|’)"
+      ],
+      "examples": [
+        {
+          "fr": "Aide-moi au lieu de rire !",
+          "en": "Help me instead of laughing!"
+        },
+        {
+          "fr": "du thé au lieu du café",
+          "en": "tea instead of coffee"
+        }
+      ],
+      "lesson": "unit-17/vocabulary/au-lieu-de"
+    },
+    {
+      "fr": "tant mieux",
+      "en": "good, all the better",
+      "match": [
+        "tant mieux"
+      ],
+      "examples": [
+        {
+          "fr": "Tu vas mieux ? Tant mieux !",
+          "en": "You’re better? Good!"
+        },
+        {
+          "fr": "Tant mieux pour toi.",
+          "en": "Good for you."
+        }
+      ],
+      "lesson": "unit-17/vocabulary/tant-mieux"
+    },
+    {
+      "fr": "s’en aller",
+      "en": "to go away, to leave",
+      "match": [
+        "(?:m’|t’|s’|nous |vous )en {aller}",
+        "va-t’en",
+        "allez-vous-en",
+        "allons-nous-en"
+      ],
+      "examples": [
+        {
+          "fr": "Je m’en vais.",
+          "en": "I’m leaving."
+        },
+        {
+          "fr": "Va-t’en !",
+          "en": "Go away!"
+        }
+      ],
+      "lesson": "unit-18/vocabulary/s-en-aller"
+    },
+    {
+      "fr": "s’en faire",
+      "en": "to worry",
+      "match": [
+        "(?:m’|t’|s’|nous |vous )en {faire}"
+      ],
+      "examples": [
+        {
+          "fr": "Ne t’en fais pas.",
+          "en": "Don’t worry."
+        },
+        {
+          "fr": "Elle s’en fait trop.",
+          "en": "She worries too much."
+        }
+      ],
+      "lesson": "unit-18/vocabulary/s-en-faire"
+    },
+    {
+      "fr": "à mon avis",
+      "en": "in my opinion",
+      "match": [
+        "à (?:mon|ton|son|votre) avis"
+      ],
+      "examples": [
+        {
+          "fr": "À mon avis, il a tort.",
+          "en": "In my opinion, he’s wrong."
+        },
+        {
+          "fr": "À mon avis, c’est trop cher.",
+          "en": "In my opinion, it’s too expensive."
+        }
+      ],
+      "lesson": "unit-19/vocabulary/a-mon-avis"
+    },
+    {
+      "fr": "d’ailleurs",
+      "en": "besides, by the way",
+      "match": [
+        "d’ailleurs"
+      ],
+      "examples": [
+        {
+          "fr": "D’ailleurs, il l’a dit.",
+          "en": "Besides, he said so."
+        },
+        {
+          "fr": "Je n’ai pas faim. D’ailleurs, il est tard.",
+          "en": "I’m not hungry. Besides, it’s late."
+        }
+      ],
+      "lesson": "unit-19/vocabulary/d-ailleurs"
+    },
+    {
+      "fr": "par contre",
+      "en": "on the other hand",
+      "match": [
+        "par contre"
+      ],
+      "examples": [
+        {
+          "fr": "Par contre, j’aime le jazz.",
+          "en": "On the other hand, I like jazz."
+        },
+        {
+          "fr": "Il est petit. Par contre, il court vite.",
+          "en": "He’s short. On the other hand, he runs fast."
+        }
+      ],
+      "lesson": "unit-19/vocabulary/par-contre"
+    },
+    {
+      "fr": "rire jaune",
+      "en": "to give a forced laugh",
+      "match": [
+        "(?:ri|ris|rit|rire) jaune"
+      ],
+      "examples": [
+        {
+          "fr": "Il a ri jaune.",
+          "en": "He gave a forced laugh."
+        },
+        {
+          "fr": "Je ris jaune.",
+          "en": "I’m laughing, but I don’t find it funny."
+        }
+      ],
+      "lesson": "unit-21/vocabulary/rire-jaune"
+    },
+    {
+      "fr": "avoir beau",
+      "en": "to do something in vain, no matter how much",
+      "match": [
+        "{avoir} beau"
+      ],
+      "examples": [
+        {
+          "fr": "J’ai beau chercher, je ne trouve rien.",
+          "en": "However hard I look, I find nothing."
+        },
+        {
+          "fr": "Il a beau crier, personne n’entend.",
+          "en": "He can shout all he wants, nobody hears."
+        }
+      ],
+      "lesson": "unit-19/grammar/avoir-beau-trying-in-vain"
+    },
+    {
+      "fr": "sans doute",
+      "en": "probably (not “without a doubt”)",
+      "match": [
+        "sans doute"
+      ],
+      "examples": [
+        {
+          "fr": "Il viendra sans doute.",
+          "en": "He’ll probably come."
+        },
+        {
+          "fr": "Tu as sans doute raison.",
+          "en": "You’re probably right."
+        }
+      ],
+      "lesson": "unit-19/grammar/how-sure-are-you"
+    },
+    {
+      "fr": "au revoir",
+      "en": "goodbye",
+      "match": [
+        "au revoir"
+      ],
+      "examples": [
+        {
+          "fr": "Au revoir, monsieur !",
+          "en": "Goodbye, sir!"
+        },
+        {
+          "fr": "Merci et au revoir !",
+          "en": "Thank you and goodbye!"
+        }
+      ],
+      "lesson": "unit-01/vocabulary/au-revoir"
+    },
+    {
+      "fr": "à bientôt",
+      "en": "see you soon",
+      "match": [
+        "à bientôt"
+      ],
+      "examples": [
+        {
+          "fr": "À bientôt, Rachelle !",
+          "en": "See you soon, Rachelle!"
+        },
+        {
+          "fr": "Au revoir, à bientôt !",
+          "en": "Goodbye, see you soon!"
+        }
+      ],
+      "lesson": "unit-01/vocabulary/a-bientot"
+    },
+    {
+      "fr": "être pris",
+      "en": "to have other plans",
+      "match": [
+        "{être} prise?(?= jusqu| ce soir|[ .,!?]*$)"
+      ],
+      "examples": [
+        {
+          "fr": "Je suis pris samedi.",
+          "en": "I have other plans on Saturday. (a man speaking)",
+          "voice": "male"
+        },
+        {
+          "fr": "Elle est prise ce soir-là.",
+          "en": "She has plans that evening."
+        }
+      ],
+      "lesson": "unit-13/vocabulary/etre-pris"
+    },
+    {
+      "fr": "en retard",
+      "en": "late",
+      "match": [
+        "en retard"
+      ],
+      "examples": [
+        {
+          "fr": "Je suis en retard.",
+          "en": "I’m late."
+        },
+        {
+          "fr": "Aujourd’hui, nous sommes un peu en retard.",
+          "en": "Today we are a little late.",
+          "audio": "audio/02.07/04.mp3"
+        }
+      ],
+      "lesson": "unit-01/vocabulary/en-retard"
+    },
+    {
+      "fr": "ça marche",
+      "en": "okay, that works",
+      "match": [
+        "ça marche"
+      ],
+      "examples": [
+        {
+          "fr": "À huit heures ? Ça marche.",
+          "en": "At eight? That works."
+        },
+        {
+          "fr": "Ça marche pour moi.",
+          "en": "That works for me."
+        }
+      ],
+      "lesson": "unit-15/vocabulary/ca-marche"
+    },
+    {
+      "fr": "ça dépend",
+      "en": "it depends",
+      "match": [
+        "ça dépend"
+      ],
+      "examples": [
+        {
+          "fr": "Ça dépend du temps.",
+          "en": "It depends on the weather."
+        },
+        {
+          "fr": "Tu aimes le poisson ? Ça dépend.",
+          "en": "Do you like fish? It depends."
+        }
+      ],
+      "lesson": "unit-15/vocabulary/ca-depend"
+    },
+    {
+      "fr": "d’un côté",
+      "en": "on one hand",
+      "match": [
+        "d’un côté"
+      ],
+      "examples": [
+        {
+          "fr": "D’un côté, c’est pratique.",
+          "en": "On one hand, it’s practical."
+        },
+        {
+          "fr": "D’un côté oui, de l’autre non.",
+          "en": "On one hand yes, on the other no."
+        }
+      ],
+      "lesson": "unit-19/vocabulary/d-un-cote"
+    },
+    {
+      "fr": "très peu",
+      "en": "very little",
+      "match": [
+        "très peu"
+      ],
+      "examples": [
+        {
+          "fr": "Il parle très peu.",
+          "en": "He says very little."
+        },
+        {
+          "fr": "Il y a très peu de lumière.",
+          "en": "There’s very little light."
+        }
+      ],
+      "lesson": "unit-02/vocabulary/tres-peu"
+    },
+    {
+      "fr": "d’accord",
+      "en": "OK, agreed",
+      "match": [
+        "d’accord"
+      ],
+      "examples": [
+        {
+          "fr": "D’accord, à demain !",
+          "en": "OK, see you tomorrow!"
+        },
+        {
+          "fr": "Je suis d’accord.",
+          "en": "I agree."
+        }
+      ],
+      "lesson": "unit-06/vocabulary/d-accord"
+    },
+    {
+      "fr": "en solde",
+      "en": "on sale",
+      "match": [
+        "en soldes?"
+      ],
+      "examples": [
+        {
+          "fr": "Cette robe est en solde.",
+          "en": "This dress is on sale."
+        },
+        {
+          "fr": "Les chaussures sont en solde.",
+          "en": "The shoes are on sale."
+        }
+      ],
+      "lesson": "unit-08/vocabulary/en-solde"
+    },
+    {
+      "fr": "bien que",
+      "en": "although",
+      "match": [
+        "(?<!si |sais )bien qu(?:e|’)(?! (?:oui|non))"
+      ],
+      "examples": [
+        {
+          "fr": "Bien qu’il soit tard, on reste.",
+          "en": "Although it’s late, we’re staying."
+        },
+        {
+          "fr": "Il sort bien qu’il fasse froid.",
+          "en": "He’s going out although it’s cold."
+        }
+      ],
+      "lesson": "unit-13/vocabulary/bien-que"
+    },
+    {
+      "fr": "bien sûr",
+      "en": "of course",
+      "match": [
+        "bien sûr"
+      ],
+      "examples": [
+        {
+          "fr": "Bien sûr que oui !",
+          "en": "Of course!"
+        },
+        {
+          "fr": "Tu viens ? Bien sûr !",
+          "en": "Are you coming? Of course!"
+        }
+      ],
+      "lesson": "unit-15/vocabulary/bien-sur"
+    },
+    {
+      "fr": "faute de",
+      "en": "for lack of",
+      "match": [
+        "faute d(?:e|’)"
+      ],
+      "examples": [
+        {
+          "fr": "Faute de temps, je mange un sandwich.",
+          "en": "For lack of time, I’m eating a sandwich."
+        },
+        {
+          "fr": "Le magasin a fermé faute de clients.",
+          "en": "The store closed for lack of customers."
+        }
+      ],
+      "lesson": "unit-16/vocabulary/faute-de"
+    },
+    {
+      "fr": "tant que",
+      "en": "as long as",
+      "match": [
+        "(?<!en )tant qu(?:e|’)"
+      ],
+      "examples": [
+        {
+          "fr": "Reste tant que tu veux.",
+          "en": "Stay as long as you want."
+        },
+        {
+          "fr": "Tant qu’il pleut, on attend.",
+          "en": "As long as it’s raining, we wait."
+        }
+      ],
+      "lesson": "unit-17/vocabulary/tant-que"
+    },
+    {
+      "fr": "tant pis",
+      "en": "too bad, oh well",
+      "match": [
+        "tant pis"
+      ],
+      "examples": [
+        {
+          "fr": "Il est parti ? Tant pis.",
+          "en": "He left? Oh well."
+        },
+        {
+          "fr": "Tant pis pour lui !",
+          "en": "Too bad for him!"
+        }
+      ],
+      "lesson": "unit-17/vocabulary/tant-pis"
+    },
+    {
+      "fr": "venir de",
+      "en": "to have just done something",
+      "match": [
+        "{venir} (?:de|d’)(?=\\s?\\p{L}+(?:er|ir|re|oir)(?!\\p{L}))"
+      ],
+      "examples": [
+        {
+          "fr": "Je viens de manger.",
+          "en": "I’ve just eaten."
+        },
+        {
+          "fr": "Elle vient d’arriver.",
+          "en": "She has just arrived."
+        }
+      ],
+      "lesson": "unit-07/grammar/venir-and-what-just-happened"
+    },
+    {
+      "fr": "ça y est",
+      "en": "That’s it! It’s done!",
+      "match": [
+        "ça y est"
+      ],
+      "examples": [
+        {
+          "fr": "Ça y est, j’ai fini !",
+          "en": "That’s it, I’m done!"
+        },
+        {
+          "fr": "Ça y est, il neige !",
+          "en": "There it is, it’s snowing!"
+        }
+      ],
+      "lesson": "unit-18/grammar/set-phrases-with-y"
+    },
+    {
+      "fr": "oh là là",
+      "en": "Oh my! Goodness!",
+      "match": [
+        "oh là là"
+      ],
+      "examples": [
+        {
+          "fr": "Oh là là, quelle chaleur !",
+          "en": "Goodness, it’s so hot!"
+        },
+        {
+          "fr": "Oh là là, c’est beau !",
+          "en": "Wow, it’s beautiful!"
+        }
+      ],
+      "lesson": "unit-21/grammar/oh-la-la"
+    },
+    {
+      "fr": "de rien",
+      "en": "you’re welcome",
+      "match": [
+        "(?<!plus |doute )de rien(?! d)"
+      ],
+      "examples": [
+        {
+          "fr": "Merci ! De rien.",
+          "en": "Thank you! You’re welcome."
+        },
+        {
+          "fr": "De rien, madame.",
+          "en": "You’re welcome, ma’am."
+        }
+      ],
+      "lesson": "unit-01/vocabulary/de-rien"
+    },
+    {
+      "fr": "pas mal",
+      "en": "not bad",
+      "match": [
+        "(?<!fait |font )pas mal"
+      ],
+      "examples": [
+        {
+          "fr": "Pas mal, et toi ?",
+          "en": "Not bad, and you?"
+        },
+        {
+          "fr": "Ça va ? Pas mal, merci.",
+          "en": "How are you? Not bad, thanks."
+        }
+      ],
+      "lesson": "unit-01/vocabulary/pas-mal"
+    },
+    {
+      "fr": "dès que",
+      "en": "as soon as",
+      "match": [
+        "dès qu(?:e|’)"
+      ],
+      "examples": [
+        {
+          "fr": "Je partirai dès que je serai prêt.",
+          "en": "I’ll leave as soon as I’m ready. (a man speaking)",
+          "voice": "male"
+        },
+        {
+          "fr": "Dès qu’il arrivera, on mangera.",
+          "en": "As soon as he arrives, we’ll eat."
+        }
+      ],
+      "lesson": "unit-12/vocabulary/des-que"
+    },
+    {
+      "fr": "grâce à",
+      "en": "thanks to",
+      "match": [
+        "grâce (?:à|au|aux)"
+      ],
+      "examples": [
+        {
+          "fr": "J’ai réussi grâce à toi.",
+          "en": "I succeeded thanks to you."
+        },
+        {
+          "fr": "Grâce au train, on arrive tôt.",
+          "en": "Thanks to the train, we get in early."
+        }
+      ],
+      "lesson": "unit-16/vocabulary/grace-a"
+    },
+    {
+      "fr": "du coup",
+      "en": "so, as a result (casual)",
+      "match": [
+        "du coup"
+      ],
+      "examples": [
+        {
+          "fr": "Il est malade, du coup il reste au lit.",
+          "en": "He’s sick, so he’s staying in bed."
+        },
+        {
+          "fr": "Du coup, on fait quoi ?",
+          "en": "So what do we do?"
+        }
+      ],
+      "lesson": "unit-16/vocabulary/du-coup"
+    },
+    {
+      "fr": "quant à",
+      "en": "as for",
+      "match": [
+        "quant (?:à|au|aux)"
+      ],
+      "examples": [
+        {
+          "fr": "Quant à moi, je reste.",
+          "en": "As for me, I’m staying."
+        },
+        {
+          "fr": "Quant au prix, on verra.",
+          "en": "As for the price, we’ll see."
+        }
+      ],
+      "lesson": "unit-22/vocabulary/quant-a"
+    },
+    {
+      "fr": "il faut",
+      "en": "it is necessary, you have to",
+      "match": [
+        "il {falloir}"
+      ],
+      "examples": [
+        {
+          "fr": "Il faut partir.",
+          "en": "We have to leave."
+        },
+        {
+          "fr": "Il faut du lait pour ce gâteau.",
+          "en": "You need milk for this cake."
+        }
+      ],
+      "lesson": "unit-12/vocabulary/il-faut"
+    },
+    {
+      "fr": "on y va",
+      "en": "Let’s go!",
+      "match": [
+        "on y va"
+      ],
+      "examples": [
+        {
+          "fr": "Tu es prêt ? On y va !",
+          "en": "Ready? Let’s go!"
+        },
+        {
+          "fr": "On y va à pied.",
+          "en": "We’re walking there."
+        }
+      ],
+      "lesson": "unit-18/grammar/set-phrases-with-y"
+    },
+    {
+      "fr": "en fait",
+      "en": "actually, in fact",
+      "match": [
+        "en fait"
+      ],
+      "examples": [
+        {
+          "fr": "En fait, je préfère le thé.",
+          "en": "Actually, I prefer tea."
+        },
+        {
+          "fr": "En fait, il a raison.",
+          "en": "Actually, he’s right."
+        }
+      ],
+      "lesson": "unit-19/grammar/en-fait-au-fait-d-ailleurs-ailleurs"
+    },
+    {
+      "fr": "au fait",
+      "en": "by the way",
+      "match": [
+        "au fait"
+      ],
+      "examples": [
+        {
+          "fr": "Au fait, tu viens demain ?",
+          "en": "By the way, are you coming tomorrow?"
+        },
+        {
+          "fr": "Au fait, merci pour hier.",
+          "en": "By the way, thanks for yesterday."
+        }
+      ],
+      "lesson": "unit-19/grammar/en-fait-au-fait-d-ailleurs-ailleurs"
+    },
+    {
+      "fr": "tant de",
+      "en": "so much, so many",
+      "match": [
+        "tant de"
+      ],
+      "examples": [
+        {
+          "fr": "Il y a tant de bruit !",
+          "en": "There’s so much noise!"
+        },
+        {
+          "fr": "J’ai tant de choses à faire.",
+          "en": "I have so many things to do."
+        }
+      ]
+    },
+    {
+      "fr": "malgré",
+      "en": "in spite of",
+      "match": [
+        "malgré tout"
+      ],
+      "examples": [
+        {
+          "fr": "On sort malgré la pluie.",
+          "en": "We’re going out in spite of the rain."
+        },
+        {
+          "fr": "malgré tout",
+          "en": "in spite of everything"
+        }
+      ],
+      "lesson": "unit-19/vocabulary/malgre"
+    },
+    {
+      "fr": "il y a",
+      "en": "there is, there are, or “ago” before a length of time",
+      "match": [
+        "il (?:n’)?y (?:a|avait|aura|aurait|ait)(?! pas de quoi)"
+      ],
+      "examples": [
+        {
+          "fr": "Il y a un chat dans le jardin.",
+          "en": "There’s a cat in the yard."
+        },
+        {
+          "fr": "Je suis arrivé il y a deux jours.",
+          "en": "I arrived two days ago."
+        }
+      ],
+      "lesson": "unit-02/grammar/il-y-a-there-is-there-are"
+    },
+    {
+      "fr": "ça va",
+      "en": "How’s it going? or “I’m fine”",
+      "match": [
+        "ça va(?! mal| viendra)"
+      ],
+      "examples": [
+        {
+          "fr": "Ça va ? Oui, ça va bien.",
+          "en": "How’s it going? Fine, thanks."
+        },
+        {
+          "fr": "Ça va aller.",
+          "en": "It’ll be okay."
+        }
+      ],
+      "lesson": "unit-01/vocabulary/ca-va-mal"
+    },
+    {
+      "fr": "vas-y",
+      "en": "Go on! Go ahead!",
+      "match": [
+        "vas-y"
+      ],
+      "examples": [
+        {
+          "fr": "Vas-y, essaie !",
+          "en": "Go on, try!"
+        },
+        {
+          "fr": "Vas-y, je t’écoute.",
+          "en": "Go ahead, I’m listening."
+        }
+      ],
+      "lesson": "unit-18/grammar/set-phrases-with-y",
+      "audio": "audio/11.12/07-question.mp3"
+    },
+    {
+      "fr": "d’ici",
+      "en": "by, between now and",
+      "match": [
+        "d’ici(?= (?:demain|lundi|mardi|mercredi|jeudi|vendredi|samedi|dimanche|une|deux|trois|là))"
+      ],
+      "examples": [
+        {
+          "fr": "Je finis d’ici vendredi.",
+          "en": "I’ll finish by Friday."
+        },
+        {
+          "fr": "D’ici là, repose-toi.",
+          "en": "Until then, rest."
+        }
+      ],
+      "lesson": "unit-16/grammar/by-from-until-exact-times"
+    }
+  ]
+}
