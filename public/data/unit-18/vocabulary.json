@@ -1,0 +1,157 @@
+{
+  "categories": [
+    {
+      "title": "Getting things done for you",
+      "words": [
+        {
+          "forms": [
+            {
+              "fr": "se faire couper les cheveux",
+              "ipa": "sə fɛʁ kupe le ʃəvø",
+              "say": "suh fehr koo-pay lay shuh-VUH"
+            }
+          ],
+          "en": "to get your hair cut",
+          "inDialogue": true,
+          "examples": [
+            {
+              "fr": "Je me fais couper les cheveux demain.",
+              "en": "I’m getting my hair cut tomorrow."
+            },
+            {
+              "fr": "Elle s’est fait couper les cheveux.",
+              "en": "She got her hair cut."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "faire réparer",
+              "ipa": "fɛʁ ʁepaʁe",
+              "say": "fehr ray-pah-RAY"
+            }
+          ],
+          "en": "to have repaired",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Je fais réparer mon vélo.",
+              "en": "I’m having my bike repaired."
+            },
+            {
+              "fr": "Il a fait réparer le toit.",
+              "en": "He had the roof repaired."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "faire venir",
+              "ipa": "fɛʁ vəniʁ",
+              "say": "fehr vuh-NEER"
+            }
+          ],
+          "en": "to send for",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "On a fait venir un médecin.",
+              "en": "We sent for a doctor."
+            },
+            {
+              "fr": "Fais venir le plombier.",
+              "en": "Call in the plumber."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "laisser faire",
+              "ipa": "lɛse fɛʁ",
+              "say": "leh-say FEHR"
+            }
+          ],
+          "en": "to let someone do it",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Laisse-moi faire.",
+              "en": "Let me do it."
+            },
+            {
+              "fr": "Il laisse faire les enfants.",
+              "en": "He lets the children do as they like."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "se laisser convaincre",
+              "ipa": "sə lɛse kɔ̃vɛ̃kʁ",
+              "say": "suh leh-say koh(n)-VEH(N)KR"
+            }
+          ],
+          "en": "to let yourself be persuaded",
+          "inDialogue": true,
+          "examples": [
+            {
+              "fr": "Je me suis laissé convaincre.",
+              "en": "I let myself be persuaded."
+            },
+            {
+              "fr": "Elle se laisse convaincre facilement.",
+              "en": "She’s easily persuaded."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "se moquer de",
+              "ipa": "sə mɔke də",
+              "say": "suh moh-KAY duh"
+            }
+          ],
+          "en": "to make fun of",
+          "inDialogue": true,
+          "examples": [
+            {
+              "fr": "Ne te moque pas de lui !",
+              "en": "Don’t make fun of him!"
+            },
+            {
+              "fr": "Tu te moques de moi ?",
+              "en": "Are you making fun of me?"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la bêtise",
+              "ipa": "la bɛtiz",
+              "say": "lah beh-TEEZ",
+              "gender": "f."
+            }
+          ],
+          "en": "the silly thing",
+          "inDialogue": true,
+          "examples": [
+            {
+              "fr": "J’ai fait une bêtise.",
+              "en": "I did something silly."
+            },
+            {
+              "fr": "Il ne dit que des bêtises.",
+              "en": "He only talks nonsense."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
