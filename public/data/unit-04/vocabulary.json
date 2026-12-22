@@ -1446,6 +1446,222 @@
           ]
         }
       ]
+    },
+    {
+      "title": "More place words",
+      "extra": true,
+      "words": [
+        {
+          "forms": [
+            {
+              "fr": "derrière",
+              "ipa": "dɛʁjɛʁ",
+              "say": "deh-RYEHR"
+            }
+          ],
+          "en": "behind",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Le parc est derrière la gare.",
+              "en": "The park is behind the station."
+            },
+            {
+              "fr": "Il est derrière toi.",
+              "en": "He’s behind you."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "sous",
+              "ipa": "su",
+              "say": "SOO"
+            }
+          ],
+          "en": "under",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Le chat est sous la table.",
+              "en": "The cat is under the table."
+            },
+            {
+              "fr": "Le métro passe sous la rue.",
+              "en": "The subway runs under the street."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "sur",
+              "ipa": "syʁ",
+              "say": "SEWR"
+            }
+          ],
+          "en": "on",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Le café est sur la place.",
+              "en": "The café is on the square."
+            },
+            {
+              "fr": "Les clés sont sur la table.",
+              "en": "The keys are on the table."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "par",
+              "ipa": "paʁ",
+              "say": "PAR"
+            }
+          ],
+          "en": "by, through",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Passez par le parc.",
+              "en": "Go through the park."
+            },
+            {
+              "fr": "Il regarde par la fenêtre.",
+              "en": "He’s looking out the window."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "par terre",
+              "ipa": "paʁ tɛʁ",
+              "say": "par TEHR"
+            }
+          ],
+          "en": "on the ground, on the floor",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Ton sac est par terre.",
+              "en": "Your bag is on the floor."
+            },
+            {
+              "fr": "Le chat dort par terre.",
+              "en": "The cat sleeps on the floor."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "hors de",
+              "ipa": "ɔʁ də",
+              "say": "OR duh"
+            }
+          ],
+          "en": "out of, outside",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Il habite hors de la ville.",
+              "en": "He lives outside the city."
+            },
+            {
+              "fr": "hors de danger",
+              "en": "out of danger"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "au nord de",
+              "ipa": "o nɔʁ də",
+              "say": "oh NOR duh"
+            }
+          ],
+          "en": "north of",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "C’est au nord de Paris.",
+              "en": "It’s north of Paris."
+            },
+            {
+              "fr": "Il habite au nord de la ville.",
+              "en": "He lives north of the city."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "au sud de",
+              "ipa": "o syd də",
+              "say": "oh SEWD duh"
+            }
+          ],
+          "en": "south of",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "C’est au sud du parc.",
+              "en": "It’s south of the park."
+            },
+            {
+              "fr": "une ville au sud de Lyon",
+              "en": "a city south of Lyon"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "à l’est de",
+              "ipa": "a lɛst də",
+              "say": "ah LEST duh"
+            }
+          ],
+          "en": "east of",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "C’est à l’est de Montréal.",
+              "en": "It’s east of Montréal."
+            },
+            {
+              "fr": "à l’est de la gare",
+              "en": "east of the train station"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "à l’ouest de",
+              "ipa": "a lwɛst də",
+              "say": "ah LWEST duh"
+            }
+          ],
+          "en": "west of",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "C’est à l’ouest du métro.",
+              "en": "It’s west of the subway."
+            },
+            {
+              "fr": "à l’ouest de la ville",
+              "en": "west of the city"
+            }
+          ]
+        }
+      ]
     }
   ]
 }
