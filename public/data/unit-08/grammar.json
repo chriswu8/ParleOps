@@ -235,6 +235,26 @@
           "en": "How much does that cost?"
         }
       ]
+    },
+    {
+      "title": "8. Which one? Lequel",
+      "body": [
+        "Lequel asks someone to choose. It matches the noun: lequel, laquelle, lesquels, lesquelles."
+      ],
+      "examples": [
+        {
+          "fr": "Laquelle préférez-vous ?",
+          "en": "Which one do you prefer?"
+        },
+        {
+          "fr": "Lequel est le moins cher ?",
+          "en": "Which one is the cheapest?"
+        },
+        {
+          "fr": "Lesquels sont en solde ?",
+          "en": "Which ones are on sale?"
+        }
+      ]
     }
   ],
   "expressions": [
