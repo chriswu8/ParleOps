@@ -2248,6 +2248,254 @@
           ]
         }
       ]
+    },
+    {
+      "title": "In the kitchen",
+      "extra": true,
+      "words": [
+        {
+          "forms": [
+            {
+              "fr": "le sel",
+              "ipa": "lə sɛl",
+              "say": "luh SEL",
+              "gender": "m."
+            }
+          ],
+          "en": "salt",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Il n’y a pas assez de sel.",
+              "en": "There isn’t enough salt."
+            },
+            {
+              "fr": "Le sel, s’il te plaît.",
+              "en": "The salt, please."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le poivre",
+              "ipa": "lə pwavʁ",
+              "say": "luh PWAHVR",
+              "gender": "m."
+            }
+          ],
+          "en": "pepper",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "du sel et du poivre",
+              "en": "salt and pepper"
+            },
+            {
+              "fr": "Il y a trop de poivre.",
+              "en": "There’s too much pepper."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le sucre",
+              "ipa": "lə sykʁ",
+              "say": "luh SEWKR",
+              "gender": "m."
+            }
+          ],
+          "en": "sugar",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "un café sans sucre",
+              "en": "a coffee without sugar"
+            },
+            {
+              "fr": "Je ne prends pas de sucre.",
+              "en": "I don’t take sugar."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la farine",
+              "ipa": "la faʁin",
+              "say": "lah fah-REEN",
+              "gender": "f."
+            }
+          ],
+          "en": "flour",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "un kilo de farine",
+              "en": "a kilo of flour"
+            },
+            {
+              "fr": "Il faut de la farine.",
+              "en": "You need flour."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "l’huile d’olive",
+              "ipa": "lɥil dɔliv",
+              "say": "lweel doh-LEEV",
+              "gender": "f."
+            }
+          ],
+          "en": "olive oil",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "une bouteille d’huile d’olive",
+              "en": "a bottle of olive oil"
+            },
+            {
+              "fr": "Un peu d’huile d’olive ?",
+              "en": "A little olive oil?"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la moutarde",
+              "ipa": "la mutaʁd",
+              "say": "lah moo-TARD",
+              "gender": "f."
+            }
+          ],
+          "en": "mustard",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "La moutarde est forte.",
+              "en": "The mustard is strong."
+            },
+            {
+              "fr": "Je voudrais de la moutarde.",
+              "en": "I’d like some mustard."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "les herbes",
+              "ipa": "lez‿ɛʁb",
+              "say": "lay-ZEHRB",
+              "gender": "f."
+            }
+          ],
+          "en": "herbs",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "une omelette aux herbes",
+              "en": "an herb omelet"
+            },
+            {
+              "fr": "J’ajoute des herbes.",
+              "en": "I’m adding herbs."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "les épices",
+              "ipa": "lez‿epis",
+              "say": "lay-zay-PEESS",
+              "gender": "f."
+            }
+          ],
+          "en": "spices",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "un plat avec des épices",
+              "en": "a dish with spices"
+            },
+            {
+              "fr": "J’aime les épices.",
+              "en": "I like spices."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le riz",
+              "ipa": "lə ʁi",
+              "say": "luh REE",
+              "gender": "m."
+            }
+          ],
+          "en": "rice",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "du poisson avec du riz",
+              "en": "fish with rice"
+            },
+            {
+              "fr": "Le riz est prêt.",
+              "en": "The rice is ready."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la bière",
+              "ipa": "la bjɛʁ",
+              "say": "lah BYEHR",
+              "gender": "f."
+            }
+          ],
+          "en": "beer",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "une bière belge",
+              "en": "a Belgian beer"
+            },
+            {
+              "fr": "Je voudrais une bière.",
+              "en": "I’d like a beer."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la limonade",
+              "ipa": "la limɔnad",
+              "say": "lah lee-moh-NAHD",
+              "gender": "f."
+            }
+          ],
+          "en": "the lemon soda",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Une limonade bien froide !",
+              "en": "A nice cold lemon soda!"
+            },
+            {
+              "fr": "Les enfants boivent de la limonade.",
+              "en": "The children are drinking lemon soda."
+            }
+          ]
+        }
+      ]
     }
   ]
 }
