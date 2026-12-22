@@ -1,0 +1,196 @@
+{
+  "setting": "David is doing the shopping with Inès. His French is good now, but some words still trick him.",
+  "speakers": {
+    "David": "male",
+    "Inès": "female"
+  },
+  "lines": [
+    {
+      "speaker": "David",
+      "fr": "Je suis allé à la librairie pour emprunter un roman.",
+      "en": "I went to the bookstore to borrow a novel.",
+      "guide": [
+        {
+          "word": "librairie",
+          "ipa": "libʁɛʁi",
+          "say": "lee-breh-REE"
+        },
+        {
+          "word": "emprunter",
+          "ipa": "ɑ̃pʁɛ̃te",
+          "say": "ah(n)-preh(n)-TAY"
+        }
+      ]
+    },
+    {
+      "speaker": "Inès",
+      "fr": "Emprunter ? À la librairie, on achète. On emprunte à la bibliothèque !",
+      "en": "Borrow? At a bookstore, you buy. You borrow at the library!",
+      "guide": [
+        {
+          "word": "achète",
+          "ipa": "aʃɛt",
+          "say": "ah-SHET"
+        },
+        {
+          "word": "bibliothèque",
+          "ipa": "biblijɔtɛk",
+          "say": "bee-blee-yoh-TEK"
+        }
+      ]
+    },
+    {
+      "speaker": "David",
+      "fr": "Zut, je me trompe toujours !",
+      "en": "Darn, I always get it wrong!",
+      "guide": [
+        {
+          "word": "je me trompe",
+          "ipa": "ʒə mə tʁɔ̃p",
+          "say": "zhuh muh TROH(N)P"
+        }
+      ]
+    },
+    {
+      "speaker": "Inès",
+      "fr": "Ce n’est pas grave. Moi, je confonds « library » et « librairie » en anglais.",
+      "en": "It doesn’t matter. I mix up “library” and “librairie” in English.",
+      "guide": [
+        {
+          "word": "pas grave",
+          "ipa": "pa ɡʁav",
+          "say": "pah GRAHV"
+        },
+        {
+          "word": "confonds",
+          "ipa": "kɔ̃fɔ̃",
+          "say": "koh(n)-FOH(N)"
+        }
+      ]
+    },
+    {
+      "speaker": "David",
+      "fr": "Est-ce que cette confiture contient des préservatifs ?",
+      "en": "Does this jam contain condoms?",
+      "guide": [
+        {
+          "word": "confiture",
+          "ipa": "kɔ̃fityʁ",
+          "say": "koh(n)-fee-TEWR"
+        },
+        {
+          "word": "contient",
+          "ipa": "kɔ̃tjɛ̃",
+          "say": "koh(n)-TYEH(N)"
+        }
+      ]
+    },
+    {
+      "speaker": "Inès",
+      "fr": "Des conservateurs, David ! Un préservatif, c’est... autre chose.",
+      "en": "Preservatives, David! A préservatif is... something else.",
+      "guide": [
+        {
+          "word": "conservateurs",
+          "ipa": "kɔ̃sɛʁvatœʁ",
+          "say": "koh(n)-sehr-vah-TUHR"
+        },
+        {
+          "word": "autre chose",
+          "ipa": "otʁ ʃoz",
+          "say": "ohtr SHOHZ"
+        }
+      ]
+    },
+    {
+      "speaker": "David",
+      "fr": "Oh là là ! Je suis rouge comme une tomate.",
+      "en": "Oh dear! I’m as red as a tomato.",
+      "guide": [
+        {
+          "word": "Oh là là",
+          "ipa": "ɔ la la",
+          "say": "oh lah LAH"
+        },
+        {
+          "word": "rouge comme une tomate",
+          "ipa": "ʁuʒ kɔm yn tɔmat",
+          "say": "roozh kum ewn toh-MAHT"
+        }
+      ]
+    },
+    {
+      "speaker": "Inès",
+      "fr": "Tu es sensible, c’est mignon.",
+      "en": "You’re sensitive, it’s sweet.",
+      "guide": [
+        {
+          "word": "sensible",
+          "ipa": "sɑ̃sibl",
+          "say": "sah(n)-SEEBL"
+        },
+        {
+          "word": "mignon",
+          "ipa": "miɲɔ̃",
+          "say": "mee-NYOH(N)"
+        }
+      ]
+    },
+    {
+      "speaker": "David",
+      "fr": "Sensible ? Raisonnable, tu veux dire ?",
+      "en": "Sensible? You mean reasonable?",
+      "guide": [
+        {
+          "word": "Raisonnable",
+          "ipa": "ʁɛzɔnabl",
+          "say": "reh-zoh-NAHBL"
+        },
+        {
+          "word": "tu veux dire",
+          "ipa": "ty vø diʁ",
+          "say": "tew vuh DEER"
+        }
+      ]
+    },
+    {
+      "speaker": "Inès",
+      "fr": "Non, sensible, comme « sensitive » !",
+      "en": "No, sensible, as in “sensitive”!"
+    },
+    {
+      "speaker": "David",
+      "fr": "Un ancien collègue m’avait prévenu : méfie-toi des faux amis !",
+      "en": "A former colleague warned me: beware of false friends!",
+      "guide": [
+        {
+          "word": "ancien",
+          "ipa": "ɑ̃sjɛ̃",
+          "say": "ah(n)-SYEH(N)"
+        },
+        {
+          "word": "méfie-toi",
+          "ipa": "mefitwa",
+          "say": "may-fee-TWAH"
+        },
+        {
+          "word": "faux amis",
+          "ipa": "foz‿ami",
+          "say": "foh-zah-MEE"
+        }
+      ]
+    },
+    {
+      "speaker": "Inès",
+      "fr": "Heureusement, moi, je suis une vraie amie.",
+      "en": "Luckily, I’m a real friend.",
+      "guide": [
+        {
+          "word": "Heureusement",
+          "ipa": "øʁøzmɑ̃",
+          "say": "uh-ruhz-MAH(N)"
+        }
+      ]
+    }
+  ]
+}
