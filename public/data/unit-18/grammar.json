@@ -23,6 +23,9 @@
           "fr": "Fais entrer le chat.",
           "en": "Let the cat in."
         }
+      ],
+      "articles": [
+        "faire-makes-and-does"
       ]
     },
     {
@@ -44,6 +47,9 @@
           "fr": "Je me suis fait voler mon sac.",
           "en": "I had my bag stolen."
         }
+      ],
+      "articles": [
+        "faire-makes-and-does"
       ]
     },
     {
@@ -89,6 +95,9 @@
           "fr": "Fais-les entrer.",
           "en": "Have them come in."
         }
+      ],
+      "articles": [
+        "small-words-before-the-verb"
       ]
     },
     {
@@ -144,6 +153,9 @@
           "fr": "Je m’en souviens très bien.",
           "en": "I remember it very well."
         }
+      ],
+      "articles": [
+        "y-and-en"
       ]
     },
     {
@@ -199,6 +211,9 @@
           "fr": "Je n’en peux plus !",
           "en": "I can’t take any more!"
         }
+      ],
+      "articles": [
+        "y-and-en"
       ]
     },
     {
@@ -315,6 +330,9 @@
           "fr": "Je n’y arrive pas.",
           "en": "I can’t do it."
         }
+      ],
+      "articles": [
+        "y-and-en"
       ]
     },
     {
@@ -335,6 +353,9 @@
           "fr": "Il en fait trop.",
           "en": "He overdoes it."
         }
+      ],
+      "articles": [
+        "y-and-en"
       ]
     }
   ]
