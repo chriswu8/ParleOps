@@ -1072,6 +1072,606 @@
           ]
         }
       ]
+    },
+    {
+      "title": "Around the week",
+      "extra": true,
+      "words": [
+        {
+          "forms": [
+            {
+              "fr": "l’an",
+              "ipa": "lɑ̃",
+              "say": "LAH(N)",
+              "gender": "m."
+            }
+          ],
+          "en": "the year",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "J’ai trente ans.",
+              "en": "I’m thirty years old."
+            },
+            {
+              "fr": "deux fois par an",
+              "en": "twice a year"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le mois",
+              "ipa": "lə mwa",
+              "say": "luh MWAH",
+              "gender": "m."
+            }
+          ],
+          "en": "the month",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Le mois de mai est beau.",
+              "en": "The month of May is beautiful."
+            },
+            {
+              "fr": "un mois par an",
+              "en": "one month a year"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "l’anniversaire",
+              "ipa": "lanivɛʁsɛʁ",
+              "say": "lah-nee-vehr-SEHR",
+              "gender": "m."
+            }
+          ],
+          "en": "the birthday, the anniversary",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Bon anniversaire !",
+              "en": "Happy birthday!"
+            },
+            {
+              "fr": "C’est son anniversaire samedi.",
+              "en": "It’s her birthday on Saturday."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la soirée",
+              "ipa": "la swaʁe",
+              "say": "lah swah-RAY",
+              "gender": "f."
+            }
+          ],
+          "en": "the evening, the party",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Bonne soirée !",
+              "en": "Have a good evening!"
+            },
+            {
+              "fr": "une soirée tranquille",
+              "en": "a quiet evening"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "les devoirs",
+              "ipa": "le dəvwaʁ",
+              "say": "lay duh-VWAR",
+              "gender": "m."
+            }
+          ],
+          "en": "the homework",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "J’ai des devoirs ce soir.",
+              "en": "I have homework tonight."
+            },
+            {
+              "fr": "Il déteste les devoirs.",
+              "en": "He hates homework."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la salle de classe",
+              "ipa": "la sal də klas",
+              "say": "lah sahl duh KLAHSS",
+              "gender": "f."
+            }
+          ],
+          "en": "the classroom",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "La salle de classe est petite.",
+              "en": "The classroom is small."
+            },
+            {
+              "fr": "Nous sommes dans la salle de classe.",
+              "en": "We’re in the classroom."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la question",
+              "ipa": "la kɛstjɔ̃",
+              "say": "lah kess-TYOH(N)",
+              "gender": "f."
+            }
+          ],
+          "en": "the question",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "J’ai une question.",
+              "en": "I have a question."
+            },
+            {
+              "fr": "C’est une bonne question.",
+              "en": "That’s a good question."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le mot",
+              "ipa": "lə mo",
+              "say": "luh MOH",
+              "gender": "m."
+            }
+          ],
+          "en": "the word",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Je cherche un mot.",
+              "en": "I’m looking for a word."
+            },
+            {
+              "fr": "Quel est ce mot ?",
+              "en": "What is this word?"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la phrase",
+              "ipa": "la fʁaz",
+              "say": "lah FRAHZ",
+              "gender": "f."
+            }
+          ],
+          "en": "the sentence",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "La phrase est longue.",
+              "en": "The sentence is long."
+            },
+            {
+              "fr": "Écoute la phrase.",
+              "en": "Listen to the sentence."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la page",
+              "ipa": "la paʒ",
+              "say": "lah PAHZH",
+              "gender": "f."
+            }
+          ],
+          "en": "the page",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "C’est à la page dix.",
+              "en": "It’s on page ten."
+            },
+            {
+              "fr": "Tournez la page.",
+              "en": "Turn the page."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le papier",
+              "ipa": "lə papje",
+              "say": "luh pah-PYAY",
+              "gender": "m."
+            }
+          ],
+          "en": "the paper",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "J’ai du papier.",
+              "en": "I have some paper."
+            },
+            {
+              "fr": "un sac en papier",
+              "en": "a paper bag"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la feuille",
+              "ipa": "la fœj",
+              "say": "lah FUH-ee",
+              "gender": "f."
+            }
+          ],
+          "en": "the leaf, the sheet of paper",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "une feuille de papier",
+              "en": "a sheet of paper"
+            },
+            {
+              "fr": "Les feuilles sont jaunes.",
+              "en": "The leaves are yellow."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le feutre",
+              "ipa": "lə føtʁ",
+              "say": "luh FUHTR",
+              "gender": "m."
+            }
+          ],
+          "en": "the felt-tip pen",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "un feutre noir",
+              "en": "a black felt-tip pen"
+            },
+            {
+              "fr": "Il cherche ses feutres.",
+              "en": "He’s looking for his felt-tip pens."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le thème",
+              "ipa": "lə tɛm",
+              "say": "luh TEM",
+              "gender": "m."
+            }
+          ],
+          "en": "the theme",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Le thème est intéressant.",
+              "en": "The theme is interesting."
+            },
+            {
+              "fr": "Quel est le thème du cours ?",
+              "en": "What is the theme of the class?"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le mail",
+              "ipa": "lə mɛl",
+              "say": "luh MEL",
+              "gender": "m."
+            }
+          ],
+          "en": "the e-mail",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "J’ai dix mails.",
+              "en": "I have ten e-mails."
+            },
+            {
+              "fr": "C’est un mail de Marc.",
+              "en": "It’s an e-mail from Marc."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le message",
+              "ipa": "lə mɛsaʒ",
+              "say": "luh meh-SAHZH",
+              "gender": "m."
+            }
+          ],
+          "en": "the message",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Tu as un message.",
+              "en": "You have a message."
+            },
+            {
+              "fr": "Le message est court.",
+              "en": "The message is short."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la lettre",
+              "ipa": "la lɛtʁ",
+              "say": "lah LETR",
+              "gender": "f."
+            }
+          ],
+          "en": "the letter",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "une longue lettre",
+              "en": "a long letter"
+            },
+            {
+              "fr": "Il y a une lettre pour toi.",
+              "en": "There’s a letter for you."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la carte postale",
+              "ipa": "la kaʁt pɔstal",
+              "say": "lah kart puss-TAHL",
+              "gender": "f."
+            }
+          ],
+          "en": "the postcard",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "J’adore les cartes postales.",
+              "en": "I love postcards."
+            },
+            {
+              "fr": "C’est une carte postale de Nice.",
+              "en": "It’s a postcard from Nice."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "les gens",
+              "ipa": "le ʒɑ̃",
+              "say": "lay ZHAH(N)",
+              "gender": "m."
+            }
+          ],
+          "en": "people",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Les gens sont gentils ici.",
+              "en": "People are kind here."
+            },
+            {
+              "fr": "Il y a beaucoup de gens.",
+              "en": "There are a lot of people."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "les cheveux",
+              "ipa": "le ʃəvø",
+              "say": "lay shuh-VUH",
+              "gender": "m."
+            }
+          ],
+          "en": "the hair",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Elle a les cheveux longs.",
+              "en": "She has long hair."
+            },
+            {
+              "fr": "J’ai les cheveux courts.",
+              "en": "I have short hair."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la santé",
+              "ipa": "la sɑ̃te",
+              "say": "lah sah(n)-TAY",
+              "gender": "f."
+            }
+          ],
+          "en": "health",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "C’est bon pour la santé.",
+              "en": "It’s good for your health."
+            },
+            {
+              "fr": "La santé est importante.",
+              "en": "Health is important."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le médicament",
+              "ipa": "lə medikamɑ̃",
+              "say": "luh may-dee-kah-MAH(N)",
+              "gender": "m."
+            }
+          ],
+          "en": "the medicine",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Je cherche mes médicaments.",
+              "en": "I’m looking for my medicine."
+            },
+            {
+              "fr": "C’est un nouveau médicament.",
+              "en": "It’s a new medicine."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la guerre",
+              "ipa": "la ɡɛʁ",
+              "say": "lah GEHR",
+              "gender": "f."
+            }
+          ],
+          "en": "the war",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Il déteste la guerre.",
+              "en": "He hates war."
+            },
+            {
+              "fr": "un film de guerre",
+              "en": "a war movie"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le prix",
+              "ipa": "lə pʁi",
+              "say": "luh PREE",
+              "gender": "m."
+            }
+          ],
+          "en": "the price",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Quel est le prix ?",
+              "en": "What is the price?"
+            },
+            {
+              "fr": "Le prix est bon.",
+              "en": "The price is good."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le bruit",
+              "ipa": "lə bʁɥi",
+              "say": "luh BRWEE",
+              "gender": "m."
+            }
+          ],
+          "en": "the noise",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Je n’aime pas le bruit.",
+              "en": "I don’t like noise."
+            },
+            {
+              "fr": "Il y a trop de bruit.",
+              "en": "There’s too much noise."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la douche",
+              "ipa": "la duʃ",
+              "say": "lah DOOSH",
+              "gender": "f."
+            }
+          ],
+          "en": "the shower",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "La douche est froide.",
+              "en": "The shower is cold."
+            },
+            {
+              "fr": "Il chante dans la douche.",
+              "en": "He sings in the shower."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la pièce",
+              "ipa": "la pjɛs",
+              "say": "lah PYESS",
+              "gender": "f."
+            }
+          ],
+          "en": "the room, the play",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "un appartement de trois pièces",
+              "en": "a three-room apartment"
+            },
+            {
+              "fr": "La pièce commence à huit heures.",
+              "en": "The play starts at eight."
+            }
+          ]
+        }
+      ]
     }
   ]
 }
