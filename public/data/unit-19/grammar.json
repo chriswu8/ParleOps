@@ -47,6 +47,31 @@
           "en": "In conclusion, let’s stay here."
         }
       ]
+    },
+    {
+      "title": "2. But, however, although",
+      "body": [
+        "Mais, pourtant, cependant and en revanche join two sentences. Malgré takes a noun.",
+        "Bien que and quoique take the subjunctive. Même si takes the normal form."
+      ],
+      "examples": [
+        {
+          "fr": "Il fait froid, pourtant il sort.",
+          "en": "It’s cold, and yet he’s going out."
+        },
+        {
+          "fr": "Malgré le bruit, elle dort.",
+          "en": "In spite of the noise, she’s asleep."
+        },
+        {
+          "fr": "Bien qu’il soit tard, je travaille.",
+          "en": "Although it’s late, I’m working."
+        },
+        {
+          "fr": "Même s’il est tard, je travaille.",
+          "en": "Even though it’s late, I’m working."
+        }
+      ]
     }
   ],
   "expressions": []
