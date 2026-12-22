@@ -2112,6 +2112,285 @@
           ]
         }
       ]
+    },
+    {
+      "title": "Chores with faire",
+      "extra": true,
+      "words": [
+        {
+          "forms": [
+            {
+              "fr": "faire les courses",
+              "ipa": "fɛʁ le kuʁs",
+              "say": "fehr lay KOORS"
+            }
+          ],
+          "en": "to do the shopping",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Je fais les courses le samedi.",
+              "en": "I do the shopping on Saturdays."
+            },
+            {
+              "fr": "On va faire les courses.",
+              "en": "We’re going shopping for groceries."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "faire des achats",
+              "ipa": "fɛʁ dez‿aʃa",
+              "say": "fehr day-zah-SHAH"
+            }
+          ],
+          "en": "to go shopping",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Elle fait des achats en ville.",
+              "en": "She’s shopping in town."
+            },
+            {
+              "fr": "J’ai des achats à faire.",
+              "en": "I have some shopping to do."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "faire le marché",
+              "ipa": "fɛʁ lə maʁʃe",
+              "say": "fehr luh mar-SHAY"
+            }
+          ],
+          "en": "to shop at the market",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Mon père fait le marché.",
+              "en": "My father shops at the market."
+            },
+            {
+              "fr": "On fait le marché dimanche.",
+              "en": "We go to the market on Sunday."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "faire la cuisine",
+              "ipa": "fɛʁ la kɥizin",
+              "say": "fehr lah kwee-ZEEN"
+            }
+          ],
+          "en": "to cook",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Tu fais la cuisine ce soir ?",
+              "en": "Are you cooking tonight?"
+            },
+            {
+              "fr": "Il aime faire la cuisine.",
+              "en": "He likes to cook."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "faire la vaisselle",
+              "ipa": "fɛʁ la vɛsɛl",
+              "say": "fehr lah veh-SEL"
+            }
+          ],
+          "en": "to do the dishes",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Je fais la vaisselle.",
+              "en": "I’m doing the dishes."
+            },
+            {
+              "fr": "Qui va faire la vaisselle ?",
+              "en": "Who’s going to do the dishes?"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "faire le ménage",
+              "ipa": "fɛʁ lə menaʒ",
+              "say": "fehr luh may-NAHZH"
+            }
+          ],
+          "en": "to clean the house",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Nous faisons le ménage.",
+              "en": "We’re cleaning the house."
+            },
+            {
+              "fr": "Je déteste faire le ménage.",
+              "en": "I hate cleaning the house."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "faire la lessive",
+              "ipa": "fɛʁ la lɛsiv",
+              "say": "fehr lah leh-SEEV"
+            }
+          ],
+          "en": "to do the laundry",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Il fait la lessive le lundi.",
+              "en": "He does the laundry on Mondays."
+            },
+            {
+              "fr": "Je vais faire la lessive.",
+              "en": "I’m going to do the laundry."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "faire le lit",
+              "ipa": "fɛʁ lə li",
+              "say": "fehr luh LEE"
+            }
+          ],
+          "en": "to make the bed",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Fais ton lit !",
+              "en": "Make your bed!"
+            },
+            {
+              "fr": "Je fais le lit le matin.",
+              "en": "I make the bed in the morning."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "faire les valises",
+              "ipa": "fɛʁ le valiz",
+              "say": "fehr lay vah-LEEZ"
+            }
+          ],
+          "en": "to pack",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "On fait les valises ce soir.",
+              "en": "We’re packing tonight."
+            },
+            {
+              "fr": "Tu as fait ta valise ?",
+              "en": "Have you packed your suitcase?"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "faire sa toilette",
+              "ipa": "fɛʁ sa twalɛt",
+              "say": "fehr sah twah-LET"
+            }
+          ],
+          "en": "to wash up and get ready",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Il fait sa toilette.",
+              "en": "He’s washing up."
+            },
+            {
+              "fr": "Le chat fait sa toilette.",
+              "en": "The cat is washing itself."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "faire le plein",
+              "ipa": "fɛʁ lə plɛ̃",
+              "say": "fehr luh PLEH(N)"
+            }
+          ],
+          "en": "to fill up the car",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "On doit faire le plein.",
+              "en": "We have to fill up."
+            },
+            {
+              "fr": "Je fais le plein ici.",
+              "en": "I’m filling up here."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "faire des économies",
+              "ipa": "fɛʁ dez‿ekɔnɔmi",
+              "say": "fehr day-zay-koh-noh-MEE"
+            }
+          ],
+          "en": "to save money",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Je fais des économies.",
+              "en": "I’m saving money."
+            },
+            {
+              "fr": "Nous faisons des économies pour le voyage.",
+              "en": "We’re saving money for the trip."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "faire de la vitesse",
+              "ipa": "fɛʁ də la vitɛs",
+              "say": "fehr duh lah vee-TESS"
+            }
+          ],
+          "en": "to speed",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Il fait de la vitesse.",
+              "en": "He’s speeding."
+            },
+            {
+              "fr": "Ne fais pas de vitesse !",
+              "en": "Don’t speed!"
+            }
+          ]
+        }
+      ]
     }
   ]
 }
