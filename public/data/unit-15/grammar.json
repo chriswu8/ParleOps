@@ -251,6 +251,9 @@
           "fr": "Tu n’aimes pas ça ? Si !",
           "en": "You don’t like it? Yes, I do!"
         }
+      ],
+      "articles": [
+        "casual-or-careful"
       ]
     },
     {
@@ -272,6 +275,9 @@
           "fr": "J’sais pas.",
           "en": "I don’t know. (casual)"
         }
+      ],
+      "articles": [
+        "casual-or-careful"
       ]
     },
     {
