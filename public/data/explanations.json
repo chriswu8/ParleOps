@@ -9007,5 +9007,334 @@
       "en": "The plane is late because of the fog."
     },
     "mistake": "*À cause de* comes before a noun, *parce que* before a sentence. For a good *cause*, use *grâce à*."
+  },
+  "grace-a": {
+    "headword": "grâce à",
+    "literal": "grace to",
+    "words": [
+      {
+        "word": "grâce",
+        "en": "grace, favor"
+      },
+      {
+        "word": "à",
+        "en": "to, at"
+      }
+    ],
+    "picture": {
+      "literal": "🙌",
+      "meaning": "😊"
+    },
+    "meaning": "Thanks to, for something good.",
+    "example": {
+      "fr": "Grâce à cette carte, on a trouvé la rue.",
+      "en": "Thanks to this map, we found the street."
+    },
+    "mistake": "Do not use it for bad results. *À* + *le* becomes *au*: *grâce au soleil*."
+  },
+  "faute-de": {
+    "headword": "faute de",
+    "literal": "fault of",
+    "words": [
+      {
+        "word": "faute",
+        "en": "fault, lack"
+      },
+      {
+        "word": "de",
+        "en": "of"
+      }
+    ],
+    "picture": {
+      "literal": "📉",
+      "meaning": "🤷"
+    },
+    "meaning": "For lack of. It does not say that anyone is to blame.",
+    "example": {
+      "fr": "Faute d’argent, ils restent à la maison.",
+      "en": "For lack of money, they’re staying home."
+    },
+    "mistake": "“It’s my fault” is *c’est ma faute*."
+  },
+  "c-est-pourquoi": {
+    "headword": "c’est pourquoi",
+    "literal": "it is why",
+    "words": [
+      {
+        "word": "c’",
+        "en": "it, that"
+      },
+      {
+        "word": "est",
+        "en": "is"
+      },
+      {
+        "word": "pourquoi",
+        "en": "why"
+      }
+    ],
+    "picture": {
+      "literal": "➡️",
+      "meaning": "💡"
+    },
+    "meaning": "That is why.",
+    "usage": "Good in writing. In speech, people say *c’est pour ça que*.",
+    "example": {
+      "fr": "J’étais malade, c’est pourquoi je n’ai pas appelé.",
+      "en": "I was sick, that’s why I didn’t call."
+    }
+  },
+  "du-coup": {
+    "headword": "du coup",
+    "picture": {
+      "literal": "➡️",
+      "meaning": "💬"
+    },
+    "meaning": "So, as a result. You will hear it all the time in France.",
+    "register": "casual",
+    "example": {
+      "fr": "Le café est fermé, du coup on va chez moi.",
+      "en": "The café is closed, so we’re going to my place."
+    },
+    "mistake": "Use *donc* in writing.",
+    "articles": [
+      "coup",
+      "casual-or-careful"
+    ]
+  },
+  "une-fois-que": {
+    "headword": "une fois que",
+    "literal": "one time that",
+    "words": [
+      {
+        "word": "fois",
+        "en": "time"
+      },
+      {
+        "word": "que",
+        "en": "that"
+      }
+    ],
+    "picture": {
+      "literal": "✅",
+      "meaning": "➡️"
+    },
+    "meaning": "Once, as soon as something is finished.",
+    "example": {
+      "fr": "Une fois que tu connais la règle, c’est facile.",
+      "en": "Once you know the rule, it’s easy."
+    },
+    "articles": [
+      "words-built-from-words"
+    ]
+  },
+  "tant-que": {
+    "headword": "tant que",
+    "literal": "so much that",
+    "words": [
+      {
+        "word": "tant",
+        "en": "so much"
+      },
+      {
+        "word": "que",
+        "en": "that"
+      }
+    ],
+    "picture": {
+      "literal": "⏳",
+      "meaning": "🔁"
+    },
+    "meaning": "As long as.",
+    "example": {
+      "fr": "Tant que tu habites ici, tu fais ton lit.",
+      "en": "As long as you live here, you make your bed."
+    },
+    "mistake": "*En tant que* is different. It means “as”, in a role."
+  },
+  "au-lieu-de": {
+    "headword": "au lieu de",
+    "literal": "in the place of",
+    "words": [
+      {
+        "word": "au",
+        "en": "to the, at the (à + le)"
+      },
+      {
+        "word": "lieu",
+        "en": "place"
+      },
+      {
+        "word": "de",
+        "en": "of"
+      }
+    ],
+    "picture": {
+      "literal": "🔄",
+      "meaning": "👉"
+    },
+    "meaning": "Instead of.",
+    "example": {
+      "fr": "Marche au lieu de prendre la voiture.",
+      "en": "Walk instead of taking the car."
+    },
+    "mistake": "*Lieu* means place. The verb after it stays in its basic form.",
+    "articles": [
+      "au-aux-du-des"
+    ]
+  },
+  "tant-pis": {
+    "headword": "tant pis",
+    "literal": "so much worse",
+    "words": [
+      {
+        "word": "tant",
+        "en": "so much"
+      },
+      {
+        "word": "pis",
+        "en": "worse"
+      }
+    ],
+    "picture": {
+      "literal": "😕",
+      "meaning": "🤷"
+    },
+    "meaning": "Too bad, oh well. You accept that something did not work out.",
+    "scene": {
+      "situation": "The shop is closed.",
+      "lines": [
+        {
+          "speaker": "A",
+          "fr": "C’est fermé !",
+          "en": "It’s closed!",
+          "voice": "female"
+        },
+        {
+          "speaker": "B",
+          "fr": "Tant pis, on reviendra demain.",
+          "en": "Oh well, we’ll come back tomorrow.",
+          "voice": "male"
+        }
+      ],
+      "why": "It is a small problem and he moves on."
+    },
+    "example": {
+      "fr": "Tu ne veux pas venir ? Tant pis pour toi !",
+      "en": "You don’t want to come? Your loss!"
+    },
+    "mistake": "To show that you are sorry for someone, say *c’est dommage*. *Tant pis* can sound cold."
+  },
+  "tant-mieux": {
+    "headword": "tant mieux",
+    "literal": "so much better",
+    "words": [
+      {
+        "word": "tant",
+        "en": "so much"
+      },
+      {
+        "word": "mieux",
+        "en": "better"
+      }
+    ],
+    "picture": {
+      "literal": "😌",
+      "meaning": "👍"
+    },
+    "meaning": "Good, I’m glad. It is the opposite of *tant pis*.",
+    "example": {
+      "fr": "Il ne pleut plus ? Tant mieux !",
+      "en": "It’s stopped raining? Good!"
+    }
+  },
+  "faire-venir": {
+    "headword": "faire venir",
+    "literal": "to make come",
+    "words": [
+      {
+        "word": "faire",
+        "en": "to make, to do"
+      },
+      {
+        "word": "venir",
+        "en": "to come"
+      }
+    ],
+    "picture": {
+      "literal": "📞",
+      "meaning": "👨‍🔧"
+    },
+    "meaning": "To send for someone, to have them come.",
+    "example": {
+      "fr": "On a fait venir un électricien.",
+      "en": "We called in an electrician."
+    },
+    "articles": [
+      "faire-makes-and-does"
+    ]
+  },
+  "se-moquer-de": {
+    "headword": "se moquer de",
+    "literal": "to mock of",
+    "words": [
+      {
+        "word": "se",
+        "en": "oneself"
+      },
+      {
+        "word": "moquer",
+        "en": "to mock"
+      },
+      {
+        "word": "de",
+        "en": "of"
+      }
+    ],
+    "picture": {
+      "literal": "😂👉",
+      "meaning": "😠"
+    },
+    "meaning": "To make fun of someone. It can also mean not to care: *je m’en moque*.",
+    "example": {
+      "fr": "Ils se moquent de mon accent.",
+      "en": "They make fun of my accent."
+    },
+    "mistake": "Keep the *de* before the person.",
+    "articles": [
+      "verbs-with-se"
+    ]
+  },
+  "s-en-aller": {
+    "headword": "s’en aller",
+    "literal": "to go oneself away from it",
+    "words": [
+      {
+        "word": "s’",
+        "en": "oneself"
+      },
+      {
+        "word": "en",
+        "en": "from there"
+      },
+      {
+        "word": "aller",
+        "en": "to go"
+      }
+    ],
+    "picture": {
+      "literal": "🚪",
+      "meaning": "👋"
+    },
+    "meaning": "To leave, to go away. *En* points to the place you are leaving.",
+    "example": {
+      "fr": "Il est tard, on s’en va.",
+      "en": "It’s late, we’re leaving."
+    },
+    "mistake": "It means the same as *partir*. *Va-t’en !* is a strong “Go away!”",
+    "articles": [
+      "y-and-en",
+      "verbs-with-se"
+    ]
   }
 }
