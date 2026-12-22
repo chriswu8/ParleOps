@@ -1,0 +1,88 @@
+{
+  "units": [
+    {
+      "id": "unit-01",
+      "number": 1,
+      "title": "Premières rencontres",
+      "summary": "Greet people, introduce yourself and say where you are from.",
+      "ready": true
+    },
+    {
+      "id": "unit-02",
+      "number": 2,
+      "title": "Autour de moi",
+      "summary": "Describe your home and things, say what you have and do not have.",
+      "ready": false
+    },
+    {
+      "id": "unit-03",
+      "number": 3,
+      "title": "Ma semaine",
+      "summary": "Talk about days, routines and what you like.",
+      "ready": false
+    },
+    {
+      "id": "unit-04",
+      "number": 4,
+      "title": "En ville",
+      "summary": "Ask questions and find your way around.",
+      "ready": false
+    },
+    {
+      "id": "unit-05",
+      "number": 5,
+      "title": "À table",
+      "summary": "Order food and drinks, and talk about quantities.",
+      "ready": false
+    },
+    {
+      "id": "unit-06",
+      "number": 6,
+      "title": "Le temps qui passe",
+      "summary": "Tell the time, talk about the weather and make plans.",
+      "ready": false
+    },
+    {
+      "id": "unit-07",
+      "number": 7,
+      "title": "En famille",
+      "summary": "Talk about family and what belongs to whom.",
+      "ready": false
+    },
+    {
+      "id": "unit-08",
+      "number": 8,
+      "title": "Au marché",
+      "summary": "Shop, compare and choose.",
+      "ready": false
+    },
+    {
+      "id": "unit-09",
+      "number": 9,
+      "title": "Bon voyage",
+      "summary": "Plan a trip and get around.",
+      "ready": false
+    },
+    {
+      "id": "unit-10",
+      "number": 10,
+      "title": "Hier",
+      "summary": "Say what you did yesterday.",
+      "ready": false
+    },
+    {
+      "id": "unit-11",
+      "number": 11,
+      "title": "Souvenirs",
+      "summary": "Describe how things used to be.",
+      "ready": false
+    },
+    {
+      "id": "unit-12",
+      "number": 12,
+      "title": "Demain",
+      "summary": "Talk about the future and what you would like.",
+      "ready": false
+    }
+  ]
+}
