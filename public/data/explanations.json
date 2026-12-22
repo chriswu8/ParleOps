@@ -13898,5 +13898,119 @@
     "articles": [
       "false-friends"
     ]
+  },
+  "la-bibliotheque": {
+    "headword": "la bibliothèque",
+    "picture": {
+      "meaning": "📚🪑"
+    },
+    "meaning": "A place where you borrow books, or a bookcase at home.",
+    "mistake": "A place that sells books is *une librairie*.",
+    "articles": [
+      "false-friends"
+    ]
+  },
+  "le-magasin": {
+    "headword": "le magasin",
+    "picture": {
+      "meaning": "🏬"
+    },
+    "meaning": "A store.",
+    "mistake": "It is not a magazine to read. That is *un magazine*.",
+    "articles": [
+      "false-friends"
+    ]
+  },
+  "le-travail": {
+    "headword": "le travail",
+    "picture": {
+      "meaning": "💼"
+    },
+    "meaning": "Work or a job. The plural is *travaux*, which can also mean roadwork.",
+    "mistake": "*Travailler* is to work. To travel is *voyager*."
+  },
+  "la-langue": {
+    "headword": "la langue",
+    "picture": {
+      "meaning": "👅🗣️"
+    },
+    "meaning": "A language, or the tongue in your mouth. English also says “mother tongue”."
+  },
+  "la-fois": {
+    "headword": "la fois",
+    "picture": {
+      "meaning": "🔢"
+    },
+    "meaning": "A time that you count: *une fois*, *deux fois*.",
+    "mistake": "French has several words for “time”. *Le temps* is time that passes, *l’heure* is clock time, and *une fois* is one occasion.",
+    "articles": [
+      "words-for-time"
+    ]
+  },
+  "sympathique": {
+    "headword": "sympathique",
+    "picture": {
+      "meaning": "🙂"
+    },
+    "meaning": "Friendly, nice. People usually say *sympa*.",
+    "mistake": "It is not “sympathetic”. For someone who listens and feels for you, say *compréhensif*.",
+    "articles": [
+      "false-friends"
+    ]
+  },
+  "timide": {
+    "headword": "timide",
+    "picture": {
+      "meaning": "🫣"
+    },
+    "meaning": "Shy."
+  },
+  "gros": {
+    "headword": "gros",
+    "picture": {
+      "meaning": "⚪"
+    },
+    "meaning": "Big and round, thick or fat.",
+    "mistake": "For a person it means fat and can hurt. *Un grand homme* is a great man, and *un homme grand* is a tall man.",
+    "articles": [
+      "describing-words"
+    ]
+  },
+  "formidable": {
+    "headword": "formidable",
+    "picture": {
+      "meaning": "🤩"
+    },
+    "meaning": "Great, wonderful.",
+    "mistake": "It does not mean frightening or hard to beat, as in English.",
+    "articles": [
+      "false-friends"
+    ]
+  },
+  "enchante": {
+    "headword": "enchanté",
+    "literal": "enchanted",
+    "picture": {
+      "meaning": "🤝✨"
+    },
+    "meaning": "Nice to meet you. You are saying that you are charmed.",
+    "mistake": "Say it the first time only. A woman writes *enchantée*."
+  },
+  "salut": {
+    "headword": "salut",
+    "picture": {
+      "meaning": "👋"
+    },
+    "meaning": "Hi, and also bye. It is for friends, not for a shop or an office.",
+    "articles": [
+      "tu-or-vous"
+    ]
+  },
+  "chic": {
+    "headword": "chic",
+    "picture": {
+      "meaning": "👗"
+    },
+    "meaning": "Stylish. It does not change for women."
   }
 }
