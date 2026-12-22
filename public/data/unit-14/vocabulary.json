@@ -1,0 +1,141 @@
+{
+  "categories": [
+    {
+      "title": "Spelling out loud",
+      "words": [
+        {
+          "forms": [
+            {
+              "fr": "l’alphabet",
+              "ipa": "lalfabɛ",
+              "say": "lahl-fah-BEH",
+              "gender": "m."
+            }
+          ],
+          "en": "the alphabet",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Récite l’alphabet.",
+              "en": "Recite the alphabet."
+            },
+            {
+              "fr": "Il y a vingt-six lettres dans l’alphabet.",
+              "en": "There are twenty-six letters in the alphabet."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la majuscule",
+              "ipa": "la maʒyskyl",
+              "say": "lah mah-zhewss-KEWL",
+              "gender": "f."
+            }
+          ],
+          "en": "the capital letter",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Paris prend une majuscule.",
+              "en": "Paris takes a capital letter."
+            },
+            {
+              "fr": "Écrivez en majuscules.",
+              "en": "Write in capital letters."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la minuscule",
+              "ipa": "la minyskyl",
+              "say": "lah mee-newss-KEWL",
+              "gender": "f."
+            }
+          ],
+          "en": "the lowercase letter",
+          "inDialogue": true,
+          "examples": [
+            {
+              "fr": "Tout est en minuscules.",
+              "en": "It’s all in lowercase."
+            },
+            {
+              "fr": "un « a » minuscule",
+              "en": "a lowercase “a”"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le mot de passe",
+              "ipa": "lə mo də pas",
+              "say": "luh moh duh PAHSS",
+              "gender": "m."
+            }
+          ],
+          "en": "the password",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "J’ai oublié mon mot de passe.",
+              "en": "I forgot my password."
+            },
+            {
+              "fr": "Choisis un bon mot de passe.",
+              "en": "Choose a good password."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le courriel",
+              "ipa": "lə kuʁjɛl",
+              "say": "luh koo-RYEL",
+              "gender": "m."
+            }
+          ],
+          "en": "the email (used in Canada)",
+          "inDialogue": true,
+          "examples": [
+            {
+              "fr": "Envoie-moi un courriel.",
+              "en": "Send me an email."
+            },
+            {
+              "fr": "Quel est votre courriel ?",
+              "en": "What is your email?"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "l’arobase",
+              "ipa": "laʁɔbaz",
+              "say": "lah-roh-BAHZ",
+              "gender": "f."
+            }
+          ],
+          "en": "the at sign",
+          "inDialogue": true,
+          "examples": [
+            {
+              "fr": "une arobase après le nom",
+              "en": "an at sign after the name"
+            },
+            {
+              "fr": "Où est l’arobase sur ce clavier ?",
+              "en": "Where is the at sign on this keyboard?"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
