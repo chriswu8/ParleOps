@@ -184,6 +184,27 @@
           "en": "Wait here until I come back."
         }
       ]
+    },
+    {
+      "title": "5. Who, that, where: qui, que, où",
+      "body": [
+        "Use these to join two sentences about the same thing. Qui is followed by a verb. Que is followed by a person or thing that does the action. Où is for a place or a time.",
+        "You cannot leave them out as in English: “the book I’m reading” is le livre que je lis."
+      ],
+      "examples": [
+        {
+          "fr": "C’est la voisine qui joue du piano.",
+          "en": "She’s the neighbor who plays the piano."
+        },
+        {
+          "fr": "Voilà le livre que je cherchais.",
+          "en": "There’s the book I was looking for."
+        },
+        {
+          "fr": "C’est le café où on s’est rencontrés.",
+          "en": "It’s the café where we met."
+        }
+      ]
     }
   ],
   "expressions": []
