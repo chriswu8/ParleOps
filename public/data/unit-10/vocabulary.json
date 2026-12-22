@@ -2140,6 +2140,430 @@
           ]
         }
       ]
+    },
+    {
+      "title": "Music and dance",
+      "extra": true,
+      "words": [
+        {
+          "forms": [
+            {
+              "fr": "la chanson",
+              "ipa": "la ʃɑ̃sɔ̃",
+              "say": "lah shah(n)-SOH(N)",
+              "gender": "f."
+            }
+          ],
+          "en": "the song",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Elle a chanté une chanson.",
+              "en": "She sang a song."
+            },
+            {
+              "fr": "C’est ma chanson préférée.",
+              "en": "It’s my favorite song."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le concert",
+              "ipa": "lə kɔ̃sɛʁ",
+              "say": "luh koh(n)-SEHR",
+              "gender": "m."
+            }
+          ],
+          "en": "the concert",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Le concert a duré deux heures.",
+              "en": "The concert lasted two hours."
+            },
+            {
+              "fr": "On va au concert ?",
+              "en": "Shall we go to the concert?"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la musique classique",
+              "ipa": "la myzik klasik",
+              "say": "lah mew-zeek klah-SEEK",
+              "gender": "f."
+            }
+          ],
+          "en": "classical music",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Il a écouté de la musique classique.",
+              "en": "He listened to classical music."
+            },
+            {
+              "fr": "J’aime la musique classique.",
+              "en": "I like classical music."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la musique de chambre",
+              "ipa": "la myzik də ʃɑ̃bʁ",
+              "say": "lah mew-zeek duh SHAH(N)BR",
+              "gender": "f."
+            }
+          ],
+          "en": "chamber music",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "un concert de musique de chambre",
+              "en": "a chamber music concert"
+            },
+            {
+              "fr": "La musique de chambre est douce.",
+              "en": "Chamber music is gentle."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le jazz",
+              "ipa": "lə dʒaz",
+              "say": "luh DZHAHZ",
+              "gender": "m."
+            }
+          ],
+          "en": "jazz",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "On a écouté du jazz.",
+              "en": "We listened to jazz."
+            },
+            {
+              "fr": "un club de jazz",
+              "en": "a jazz club"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "l’opéra",
+              "ipa": "lɔpeʁa",
+              "say": "loh-pay-RAH",
+              "gender": "m."
+            }
+          ],
+          "en": "the opera",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Ils sont allés à l’opéra.",
+              "en": "They went to the opera."
+            },
+            {
+              "fr": "un opéra italien",
+              "en": "an Italian opera"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "l’orchestre",
+              "ipa": "lɔʁkɛstʁ",
+              "say": "lor-KESTR",
+              "gender": "m."
+            }
+          ],
+          "en": "the orchestra, the band",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "L’orchestre a bien joué.",
+              "en": "The orchestra played well."
+            },
+            {
+              "fr": "Elle joue dans un orchestre.",
+              "en": "She plays in an orchestra."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le chœur",
+              "ipa": "lə kœʁ",
+              "say": "luh KUHR",
+              "gender": "m."
+            }
+          ],
+          "en": "the choir",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "J’ai chanté dans un chœur.",
+              "en": "I sang in a choir."
+            },
+            {
+              "fr": "Le chœur est excellent.",
+              "en": "The choir is excellent."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la symphonie",
+              "ipa": "la sɛ̃fɔni",
+              "say": "lah seh(n)-foh-NEE",
+              "gender": "f."
+            }
+          ],
+          "en": "the symphony",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "une symphonie de Beethoven",
+              "en": "a symphony by Beethoven"
+            },
+            {
+              "fr": "La symphonie a commencé.",
+              "en": "The symphony started."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le quatuor",
+              "ipa": "lə kwatɥɔʁ",
+              "say": "luh kwah-TWOR",
+              "gender": "m."
+            }
+          ],
+          "en": "the quartet",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "un quatuor à cordes",
+              "en": "a string quartet"
+            },
+            {
+              "fr": "Le quatuor a joué ce soir.",
+              "en": "The quartet played tonight."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le lecteur de CD",
+              "ipa": "lə lɛktœʁ də sede",
+              "say": "luh lek-tuhr duh say-DAY",
+              "gender": "m."
+            }
+          ],
+          "en": "the CD player",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Mon lecteur de CD est cassé.",
+              "en": "My CD player is broken."
+            },
+            {
+              "fr": "un vieux lecteur de CD",
+              "en": "an old CD player"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le lecteur MP3",
+              "ipa": "lə lɛktœʁ ɛm pe tʁwa",
+              "say": "luh lek-tuhr em pay TRWAH",
+              "gender": "m."
+            }
+          ],
+          "en": "the MP3 player",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "J’ai perdu mon lecteur MP3.",
+              "en": "I lost my MP3 player."
+            },
+            {
+              "fr": "un petit lecteur MP3",
+              "en": "a small MP3 player"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la cassette",
+              "ipa": "la kasɛt",
+              "say": "lah kah-SET",
+              "gender": "f."
+            }
+          ],
+          "en": "the cassette",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "J’ai trouvé de vieilles cassettes.",
+              "en": "I found some old cassettes."
+            },
+            {
+              "fr": "une cassette de musique",
+              "en": "a music cassette"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la danse",
+              "ipa": "la dɑ̃s",
+              "say": "lah DAH(N)SS",
+              "gender": "f."
+            }
+          ],
+          "en": "dance",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Elle a étudié la danse.",
+              "en": "She studied dance."
+            },
+            {
+              "fr": "un cours de danse",
+              "en": "a dance class"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la danse de salon",
+              "ipa": "la dɑ̃s də salɔ̃",
+              "say": "lah dah(n)ss duh sah-LOH(N)",
+              "gender": "f."
+            }
+          ],
+          "en": "ballroom dancing",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Ils ont appris la danse de salon.",
+              "en": "They learned ballroom dancing."
+            },
+            {
+              "fr": "La danse de salon est élégante.",
+              "en": "Ballroom dancing is elegant."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la danse folklorique",
+              "ipa": "la dɑ̃s fɔlklɔʁik",
+              "say": "lah dah(n)ss ful-kloh-REEK",
+              "gender": "f."
+            }
+          ],
+          "en": "folk dancing",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "un spectacle de danse folklorique",
+              "en": "a folk dance show"
+            },
+            {
+              "fr": "On a vu une danse folklorique.",
+              "en": "We saw a folk dance."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la danse moderne",
+              "ipa": "la dɑ̃s mɔdɛʁn",
+              "say": "lah dah(n)ss moh-DEHRN",
+              "gender": "f."
+            }
+          ],
+          "en": "modern dance",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Elle a fait de la danse moderne.",
+              "en": "She did modern dance."
+            },
+            {
+              "fr": "J’aime la danse moderne.",
+              "en": "I like modern dance."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le ballet",
+              "ipa": "lə balɛ",
+              "say": "luh bah-LEH",
+              "gender": "m."
+            }
+          ],
+          "en": "the ballet",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "J’ai vu un ballet russe.",
+              "en": "I saw a Russian ballet."
+            },
+            {
+              "fr": "Le ballet était magnifique.",
+              "en": "The ballet was magnificent."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le tango",
+              "ipa": "lə tɑ̃ɡo",
+              "say": "luh tah(n)-GOH",
+              "gender": "m."
+            }
+          ],
+          "en": "the tango",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Ils ont dansé le tango.",
+              "en": "They danced the tango."
+            },
+            {
+              "fr": "Le tango vient d’Argentine.",
+              "en": "The tango comes from Argentina."
+            }
+          ]
+        }
+      ]
     }
   ]
 }
