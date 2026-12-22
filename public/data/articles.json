@@ -2225,6 +2225,71 @@
       ],
       "mistake": "*Il est un médecin*. Say *il est médecin*, or *c’est un médecin*.",
       "lesson": "unit-07/grammar/c-est-or-il-est"
+    },
+    {
+      "slug": "silent-letters",
+      "title": "Letters you write but do not say",
+      "summary": "The endings that stay quiet, and the ones that speak.",
+      "group": "Sound and spelling",
+      "body": [
+        {
+          "text": "At the end of a French word, most consonants are silent. This is why many different spellings sound the same."
+        },
+        {
+          "table": {
+            "headers": [
+              "You see",
+              "You say"
+            ],
+            "rows": [
+              [
+                "petit",
+                "puh-TEE"
+              ],
+              [
+                "beaucoup",
+                "boh-KOO"
+              ],
+              [
+                "temps",
+                "TAH(N)"
+              ],
+              [
+                "ils parlent",
+                "eel PAHRL"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Four letters that you often hear"
+        },
+        {
+          "text": "*C*, r, f and *l* are often said at the end: *avec*, *bonjour*, *neuf*, *hôtel*. English speakers can remember the word “careful”. The r in long -er verbs is silent: *parler* is *pahr*-LAY."
+        },
+        {
+          "heading": "An e wakes up the letter before it"
+        },
+        {
+          "examples": [
+            {
+              "fr": "Il est petit. Elle est petite.",
+              "en": "He’s small. She’s small."
+            }
+          ]
+        },
+        {
+          "text": "In *petite* the t speaks: puh-TEET. The e itself stays quiet."
+        },
+        {
+          "heading": "Verb endings"
+        },
+        {
+          "text": "-e, -*es* and -*ent* sound the same: nothing. *Je parle*, *tu parles* and *ils parlent* are one sound."
+        }
+      ],
+      "mistake": "Saying the -*ent* of *ils parlent*. In a verb with *ils* it is silent. In other words, such as *souvent*, it is a nasal vowel.",
+      "lesson": "unit-01/grammar/silent-final-consonants"
     }
   ]
 }
