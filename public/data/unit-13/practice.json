@@ -1,0 +1,102 @@
+{
+  "exercises": [
+    {
+      "type": "listen",
+      "title": "Listen and identify",
+      "instructions": "Play each sentence, then choose what you heard or what it means.",
+      "items": [
+        {
+          "fr": "Il faut que tu sois à l’heure.",
+          "en": "You have to be on time.",
+          "answer": "sois",
+          "choices": [
+            "es",
+            "sois",
+            "seras"
+          ],
+          "audio": "audio/16.02/01.mp3"
+        },
+        {
+          "fr": "que nous parlions",
+          "en": "that we speak",
+          "answer": "parlions",
+          "choices": [
+            "parlons",
+            "parlions",
+            "parlerons"
+          ],
+          "audio": "audio/16.01/04-question.mp3"
+        },
+        {
+          "fr": "Le patron veut que tu reviennes.",
+          "en": "The boss wants you to come back.",
+          "answer": "reviennes",
+          "choices": [
+            "reviens",
+            "reviendras",
+            "reviennes"
+          ],
+          "audio": "audio/16.06/08.mp3"
+        },
+        {
+          "fr": "Il est important que nous allions au bureau.",
+          "en": "It is important that we go to the office.",
+          "answer": "allions",
+          "choices": [
+            "allions",
+            "allons",
+            "irons"
+          ],
+          "audio": "audio/16.02/03.mp3"
+        },
+        {
+          "fr": "Je doute qu’on sache quoi faire.",
+          "en": "I doubt we know what to do.",
+          "answer": "sache",
+          "choices": [
+            "sait",
+            "saura",
+            "sache"
+          ],
+          "audio": "audio/16.06/01.mp3"
+        },
+        {
+          "fr": "Voici le voisin à côté de qui nous habitons.",
+          "en": "Here is the neighbor we live next to.",
+          "answer": "Here is the neighbor we live next to.",
+          "choices": [
+            "Here is the neighbor who helps us.",
+            "Here is the neighbor we live next to.",
+            "Here is the house we live in."
+          ],
+          "choiceLang": "en",
+          "audio": "audio/08.10/02.mp3"
+        },
+        {
+          "fr": "Nous avons peur que le train soit en retard.",
+          "en": "We’re afraid the train will be late.",
+          "answer": "We’re afraid the train will be late.",
+          "choices": [
+            "We’re afraid of the train.",
+            "We’re late for the train.",
+            "We’re afraid the train will be late."
+          ],
+          "choiceLang": "en",
+          "audio": "audio/16.06/04.mp3"
+        },
+        {
+          "fr": "C’est le dictionnaire français dont j’ai besoin.",
+          "en": "It’s the French dictionary I need.",
+          "answer": "It’s the French dictionary I need.",
+          "choices": [
+            "It’s the French dictionary I need.",
+            "I have a French dictionary.",
+            "I don’t need a dictionary."
+          ],
+          "choiceLang": "en",
+          "audio": "audio/08.11/02.mp3"
+        }
+      ]
+    }
+  ]
+}
