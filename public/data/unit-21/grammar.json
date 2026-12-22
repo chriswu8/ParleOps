@@ -1,0 +1,65 @@
+{
+  "grammar": [
+    {
+      "title": "1. Small starts that change a word",
+      "body": [
+        "A few letters at the front give you the opposite or “again”. Il- goes before l, ir- before r, im- before m, b and p.",
+        "In- before a vowel is not nasal: inutile is ee-new-TEEL. Before a consonant it is: incapable starts with eh(n)."
+      ],
+      "table": {
+        "headers": [
+          "Start",
+          "Meaning",
+          "Example"
+        ],
+        "rows": [
+          [
+            "in-, im-, il-, ir-",
+            "not",
+            "inutile, impossible, illégal, irréel"
+          ],
+          [
+            "dé-, dés-",
+            "undo",
+            "défaire, désordre"
+          ],
+          [
+            "mal-, mé-",
+            "badly, not",
+            "malheureux, mécontent"
+          ],
+          [
+            "re-, ré-, r-",
+            "again",
+            "refaire, réécrire, rouvrir"
+          ],
+          [
+            "pré-",
+            "before",
+            "prévoir"
+          ],
+          [
+            "sur-, sous-",
+            "over, under",
+            "surprendre, sous-titre"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "fr": "C’est inutile d’insister.",
+          "en": "There’s no point insisting."
+        },
+        {
+          "fr": "Il est mécontent.",
+          "en": "He’s dissatisfied."
+        },
+        {
+          "fr": "Tu peux refermer la porte ?",
+          "en": "Can you close the door again?"
+        }
+      ]
+    }
+  ],
+  "expressions": []
+}
