@@ -2496,6 +2496,159 @@
           ]
         }
       ]
+    },
+    {
+      "title": "More verbs for meals",
+      "extra": true,
+      "words": [
+        {
+          "forms": [
+            {
+              "fr": "commander",
+              "ipa": "kɔmɑ̃de",
+              "say": "koh-mah(n)-DAY"
+            }
+          ],
+          "en": "to order",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Vous voulez commander ?",
+              "en": "Would you like to order?"
+            },
+            {
+              "fr": "Je commande une pizza.",
+              "en": "I’m ordering a pizza."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "apporter",
+              "ipa": "apɔʁte",
+              "say": "ah-por-TAY"
+            }
+          ],
+          "en": "to bring",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Le serveur apporte le pain.",
+              "en": "The server brings the bread."
+            },
+            {
+              "fr": "J’apporte le dessert.",
+              "en": "I’m bringing dessert."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "déjeuner",
+              "ipa": "deʒœne",
+              "say": "day-zhuh-NAY"
+            }
+          ],
+          "en": "to have lunch",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "On déjeune ensemble ?",
+              "en": "Shall we have lunch together?"
+            },
+            {
+              "fr": "Je déjeune à midi.",
+              "en": "I have lunch at noon."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "dîner",
+              "ipa": "dine",
+              "say": "dee-NAY"
+            }
+          ],
+          "en": "to have dinner",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Nous dînons à huit heures.",
+              "en": "We have dinner at eight."
+            },
+            {
+              "fr": "Il dîne au restaurant.",
+              "en": "He’s having dinner at a restaurant."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "comprendre",
+              "ipa": "kɔ̃pʁɑ̃dʁ",
+              "say": "koh(n)-PRAH(N)DR"
+            }
+          ],
+          "en": "to understand",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Je ne comprends pas la carte.",
+              "en": "I don’t understand the menu."
+            },
+            {
+              "fr": "Vous comprenez ?",
+              "en": "Do you understand?"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "apprendre",
+              "ipa": "apʁɑ̃dʁ",
+              "say": "ah-PRAH(N)DR"
+            }
+          ],
+          "en": "to learn, to teach",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "J’apprends le français.",
+              "en": "I’m learning French."
+            },
+            {
+              "fr": "Elle apprend à cuisiner.",
+              "en": "She’s learning to cook."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "surprendre",
+              "ipa": "syʁpʁɑ̃dʁ",
+              "say": "sewr-PRAH(N)DR"
+            }
+          ],
+          "en": "to surprise",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Ce goût me surprend.",
+              "en": "This taste surprises me."
+            },
+            {
+              "fr": "Tu me surprends !",
+              "en": "You surprise me!"
+            }
+          ]
+        }
+      ]
     }
   ]
 }
