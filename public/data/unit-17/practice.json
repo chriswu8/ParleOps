@@ -119,6 +119,38 @@
           "hint": "Help me instead of laughing!"
         }
       ]
+    },
+    {
+      "type": "repeat",
+      "title": "Repeat after me",
+      "instructions": "You hear each sentence twice, with a pause in between for you to speak. Try 0.75x first.",
+      "items": [
+        {
+          "fr": "J’aurai fini avant midi.",
+          "en": "I will have finished before noon.",
+          "tip": "J’aurai is zhoh-RAY."
+        },
+        {
+          "fr": "C’est dommage qu’il ait plu.",
+          "en": "It’s too bad it rained.",
+          "tip": "Plu has the French u. Round your lips."
+        },
+        {
+          "fr": "Tu n’aurais pas dû !",
+          "en": "You shouldn’t have!",
+          "tip": "Dû is DEW, never “doo”."
+        },
+        {
+          "fr": "Meilleurs vœux !",
+          "en": "Best wishes!",
+          "tip": "Vœux is VUH, with rounded lips."
+        },
+        {
+          "fr": "Demain, on fera la grasse matinée.",
+          "en": "Tomorrow we’ll sleep in.",
+          "tip": "Grasse ends in a clear ss sound."
+        }
+      ]
     }
   ]
 }
