@@ -1412,6 +1412,78 @@
       ],
       "mistake": "Leaving out *en* with a number. “I have two” is *j’en ai deux*, not *j’ai deux*.",
       "lesson": "unit-18/grammar/y-and-en-for-ideas"
+    },
+    {
+      "slug": "small-words-before-the-verb",
+      "title": "Je le vois: “I him see”",
+      "summary": "Why me, le, lui and others jump in front of the verb.",
+      "group": "How French sentences work",
+      "body": [
+        {
+          "text": "In English, “him” and “it” come after the verb. In French they come before it."
+        },
+        {
+          "examples": [
+            {
+              "fr": "Je le vois.",
+              "en": "I see him.",
+              "literal": "I him see."
+            },
+            {
+              "fr": "Elle me parle.",
+              "en": "She’s talking to me.",
+              "literal": "She to me speaks."
+            },
+            {
+              "fr": "Tu ne l’aimes pas ?",
+              "en": "Don’t you like it?"
+            }
+          ]
+        },
+        {
+          "table": {
+            "headers": [
+              "Direct",
+              "To someone"
+            ],
+            "rows": [
+              [
+                "me, te, nous, vous",
+                "me, te, nous, vous"
+              ],
+              [
+                "le, la, les",
+                "lui, leur"
+              ]
+            ]
+          }
+        },
+        {
+          "text": "*Lui* means “to him” or “to her”. *Leur* means “to them”."
+        },
+        {
+          "heading": "With two verbs"
+        },
+        {
+          "text": "The small word goes before the verb it belongs to, usually the second one."
+        },
+        {
+          "examples": [
+            {
+              "fr": "Je vais le faire.",
+              "en": "I’m going to do it."
+            }
+          ]
+        },
+        {
+          "heading": "When you tell someone to do something"
+        },
+        {
+          "text": "Then it goes after, with a hyphen: *regarde-le !* With “not”, it goes back in front: *ne le regarde pas !*"
+        }
+      ],
+      "mistake": "*Je vois le* for “I see him”. Say *je le vois*.",
+      "lesson": "unit-08/grammar/it-and-them-le-la-les"
     }
   ]
 }
