@@ -1,0 +1,203 @@
+{
+  "setting": "Marc has a new haircut and a sore back. He meets Rachelle in the street.",
+  "speakers": {
+    "Rachelle": "female",
+    "Marc": "male"
+  },
+  "lines": [
+    {
+      "speaker": "Rachelle",
+      "fr": "Marc ! Tu t’es fait couper les cheveux ?",
+      "en": "Marc! Did you get your hair cut?",
+      "guide": [
+        {
+          "word": "fait couper",
+          "ipa": "fɛ kupe",
+          "say": "feh koo-PAY"
+        },
+        {
+          "word": "les cheveux",
+          "ipa": "le ʃəvø",
+          "say": "lay shuh-VUH"
+        }
+      ]
+    },
+    {
+      "speaker": "Marc",
+      "fr": "Oui, et j’ai laissé la coiffeuse choisir. Qu’est-ce que tu en penses ?",
+      "en": "Yes, and I let the hairdresser choose. What do you think of it?",
+      "guide": [
+        {
+          "word": "laissé",
+          "ipa": "lɛse",
+          "say": "leh-SAY"
+        },
+        {
+          "word": "coiffeuse",
+          "ipa": "kwaføz",
+          "say": "kwah-FUHZ"
+        },
+        {
+          "word": "en penses",
+          "ipa": "ɑ̃ pɑ̃s",
+          "say": "ah(n) PAH(N)SS"
+        }
+      ]
+    },
+    {
+      "speaker": "Rachelle",
+      "fr": "C’est... court. Ça te rajeunit !",
+      "en": "It’s... short. It makes you look younger!",
+      "guide": [
+        {
+          "word": "court",
+          "ipa": "kuʁ",
+          "say": "KOOR"
+        },
+        {
+          "word": "rajeunit",
+          "ipa": "ʁaʒøni",
+          "say": "rah-zhuh-NEE"
+        }
+      ]
+    },
+    {
+      "speaker": "Marc",
+      "fr": "Tu te moques de moi !",
+      "en": "You’re making fun of me!",
+      "guide": [
+        {
+          "word": "te moques",
+          "ipa": "tə mɔk",
+          "say": "tuh MUK"
+        }
+      ]
+    },
+    {
+      "speaker": "Rachelle",
+      "fr": "Pas du tout ! Mais tu marches bizarrement. Tu t’es fait mal ?",
+      "en": "Not at all! But you’re walking strangely. Did you hurt yourself?",
+      "guide": [
+        {
+          "word": "bizarrement",
+          "ipa": "bizaʁmɑ̃",
+          "say": "bee-zar-MAH(N)"
+        },
+        {
+          "word": "fait mal",
+          "ipa": "fɛ mal",
+          "say": "feh MAHL"
+        }
+      ]
+    },
+    {
+      "speaker": "Marc",
+      "fr": "J’ai mal au dos. J’ai du mal à me baisser.",
+      "en": "My back hurts. I’m having trouble bending down.",
+      "guide": [
+        {
+          "word": "mal au dos",
+          "ipa": "mal o do",
+          "say": "mahl oh DOH"
+        },
+        {
+          "word": "du mal à",
+          "ipa": "dy mal a",
+          "say": "dew MAHL ah"
+        },
+        {
+          "word": "me baisser",
+          "ipa": "mə bɛse",
+          "say": "muh beh-SAY"
+        }
+      ]
+    },
+    {
+      "speaker": "Rachelle",
+      "fr": "Encore le vélo ?",
+      "en": "The bike again?",
+      "guide": [
+        {
+          "word": "Encore",
+          "ipa": "ɑ̃kɔʁ",
+          "say": "ah(n)-KOR"
+        }
+      ]
+    },
+    {
+      "speaker": "Marc",
+      "fr": "Je me suis laissé convaincre par David : quatre-vingts kilomètres !",
+      "en": "I let David talk me into it: eighty kilometers!",
+      "guide": [
+        {
+          "word": "laissé convaincre",
+          "ipa": "lɛse kɔ̃vɛ̃kʁ",
+          "say": "leh-say koh(n)-VEH(N)KR"
+        }
+      ]
+    },
+    {
+      "speaker": "Rachelle",
+      "fr": "Fais-toi soigner ! Tu veux que je t’emmène chez le médecin ?",
+      "en": "Get some treatment! Do you want me to take you to the doctor?",
+      "guide": [
+        {
+          "word": "soigner",
+          "ipa": "swaɲe",
+          "say": "swah-NYAY"
+        },
+        {
+          "word": "t’emmène",
+          "ipa": "tɑ̃mɛn",
+          "say": "tah(n)-MEN"
+        }
+      ]
+    },
+    {
+      "speaker": "Marc",
+      "fr": "Ne t’en fais pas, je m’en occupe.",
+      "en": "Don’t worry, I’m taking care of it.",
+      "guide": [
+        {
+          "word": "Ne t’en fais pas",
+          "ipa": "nə tɑ̃ fɛ pa",
+          "say": "nuh tah(n) feh PAH"
+        },
+        {
+          "word": "m’en occupe",
+          "ipa": "mɑ̃n‿ɔkyp",
+          "say": "mah(n)-noh-KEWP"
+        }
+      ]
+    },
+    {
+      "speaker": "Rachelle",
+      "fr": "D’accord. Allez, je m’en vais. Ne fais pas de bêtises !",
+      "en": "All right. Well, I’m off. Don’t do anything silly!",
+      "guide": [
+        {
+          "word": "m’en vais",
+          "ipa": "mɑ̃ vɛ",
+          "say": "mah(n) VEH"
+        },
+        {
+          "word": "bêtises",
+          "ipa": "bɛtiz",
+          "say": "beh-TEEZ"
+        }
+      ]
+    },
+    {
+      "speaker": "Marc",
+      "fr": "Je n’en ai pas la force !",
+      "en": "I don’t have the strength to!",
+      "guide": [
+        {
+          "word": "la force",
+          "ipa": "la fɔʁs",
+          "say": "lah FORS"
+        }
+      ]
+    }
+  ]
+}
