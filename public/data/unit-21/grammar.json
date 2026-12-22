@@ -440,6 +440,26 @@
           "en": "That’s good, keep going!"
         }
       ]
+    },
+    {
+      "title": "Oh là là !",
+      "body": [
+        "French people say it for surprise, worry or admiration. The voice tells you which. Zut ! and Mince ! are mild words for when something goes wrong."
+      ],
+      "examples": [
+        {
+          "fr": "Oh là là, quelle chaleur !",
+          "en": "Goodness, it’s so hot!"
+        },
+        {
+          "fr": "Zut, j’ai oublié mes clés !",
+          "en": "Darn, I forgot my keys!"
+        },
+        {
+          "fr": "Mince, il est déjà tard !",
+          "en": "Oh no, it’s already late!"
+        }
+      ]
     }
   ]
 }
