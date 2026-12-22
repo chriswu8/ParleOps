@@ -92,6 +92,76 @@
           "audio": "audio/02.10/03-question.mp3"
         }
       ]
+    },
+    {
+      "type": "fill",
+      "title": "Fill in the blank",
+      "instructions": "Type the missing word. Missing accents are accepted, and the correct spelling is shown.",
+      "items": [
+        {
+          "fr": "J’ai un vélo rouge.",
+          "en": "I have a red bicycle.",
+          "prompt": "J’___ un vélo rouge.",
+          "answer": "ai",
+          "hint": "I have a red bicycle.",
+          "audio": "audio/02.09/01.mp3"
+        },
+        {
+          "fr": "Arthur a une nouvelle amie.",
+          "en": "Arthur has a new friend.",
+          "prompt": "Arthur ___ une nouvelle amie.",
+          "answer": "a",
+          "hint": "Arthur has a new friend.",
+          "audio": "audio/02.09/02.mp3"
+        },
+        {
+          "fr": "Les enfants ont soif.",
+          "en": "The children are thirsty.",
+          "prompt": "Les enfants ___ soif.",
+          "answer": "ont",
+          "hint": "The children are thirsty.",
+          "audio": "audio/02.11/07.mp3"
+        },
+        {
+          "fr": "Elles n’ont pas de jardin.",
+          "en": "They don’t have a garden.",
+          "prompt": "Elles n’ont pas ___ jardin.",
+          "answer": "de",
+          "hint": "They don’t have a garden.",
+          "audio": "audio/02.09/04.mp3"
+        },
+        {
+          "fr": "Je n’ai pas d’amis ici.",
+          "en": "I don’t have friends here.",
+          "prompt": "Je n’ai ___ d’amis ici.",
+          "answer": "pas",
+          "hint": "I don’t have friends here.",
+          "audio": "audio/02.09/05.mp3"
+        },
+        {
+          "fr": "Il y a un café à côté.",
+          "en": "There’s a café next door.",
+          "prompt": "Il y ___ un café à côté.",
+          "answer": "a",
+          "hint": "There’s a café next door."
+        },
+        {
+          "fr": "Les fleurs rouges sont belles.",
+          "en": "The red flowers are beautiful.",
+          "prompt": "Les fleurs rouges sont ___.",
+          "answer": "belles",
+          "hint": "The red flowers are beautiful.",
+          "audio": "audio/02.03/02.mp3"
+        },
+        {
+          "fr": "Il a vingt-cinq ans.",
+          "en": "He’s twenty-five years old.",
+          "prompt": "Il a vingt-cinq ___.",
+          "answer": "ans",
+          "hint": "He’s twenty-five years old.",
+          "audio": "audio/02.11/02.mp3"
+        }
+      ]
     }
   ]
 }
