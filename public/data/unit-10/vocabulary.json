@@ -1373,6 +1373,144 @@
           ]
         }
       ]
+    },
+    {
+      "title": "Water sports",
+      "extra": true,
+      "words": [
+        {
+          "forms": [
+            {
+              "fr": "la natation",
+              "ipa": "la natasjɔ̃",
+              "say": "lah nah-tah-SYOH(N)",
+              "gender": "f."
+            }
+          ],
+          "en": "swimming",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "J’ai fait de la natation.",
+              "en": "I went swimming."
+            },
+            {
+              "fr": "La natation est un bon sport.",
+              "en": "Swimming is a good sport."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la voile",
+              "ipa": "la vwal",
+              "say": "lah VWAHL",
+              "gender": "f."
+            }
+          ],
+          "en": "sailing, the sail",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Nous avons fait de la voile.",
+              "en": "We went sailing."
+            },
+            {
+              "fr": "une école de voile",
+              "en": "a sailing school"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le bateau",
+              "ipa": "lə bato",
+              "say": "luh bah-TOH",
+              "gender": "m."
+            }
+          ],
+          "en": "the boat, boating",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "On a loué un bateau.",
+              "en": "We rented a boat."
+            },
+            {
+              "fr": "Le bateau est parti.",
+              "en": "The boat left."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la planche à voile",
+              "ipa": "la plɑ̃ʃ a vwal",
+              "say": "lah plah(n)sh ah VWAHL",
+              "gender": "f."
+            }
+          ],
+          "en": "windsurfing",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Elle a appris la planche à voile.",
+              "en": "She learned windsurfing."
+            },
+            {
+              "fr": "On fait de la planche à voile en été.",
+              "en": "We go windsurfing in summer."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le surf",
+              "ipa": "lə sœʁf",
+              "say": "luh SUHRF",
+              "gender": "m."
+            }
+          ],
+          "en": "surfing",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Il a fait du surf au Maroc.",
+              "en": "He went surfing in Morocco."
+            },
+            {
+              "fr": "Le surf est difficile.",
+              "en": "Surfing is difficult."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le canoë-kayak",
+              "ipa": "lə kanɔekajak",
+              "say": "luh kah-noh-ay-kah-YAHK",
+              "gender": "m."
+            }
+          ],
+          "en": "canoeing and kayaking",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "On a fait du canoë-kayak sur le lac.",
+              "en": "We went kayaking on the lake."
+            },
+            {
+              "fr": "J’aime le canoë-kayak.",
+              "en": "I like kayaking."
+            }
+          ]
+        }
+      ]
     }
   ]
 }
