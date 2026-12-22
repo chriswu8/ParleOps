@@ -123,6 +123,118 @@
           ]
         }
       ]
+    },
+    {
+      "title": "Moving the story along",
+      "words": [
+        {
+          "forms": [
+            {
+              "fr": "soudain",
+              "ipa": "sudɛ̃",
+              "say": "soo-DEH(N)"
+            }
+          ],
+          "en": "suddenly",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Soudain, il s’arrêta.",
+              "en": "Suddenly he stopped."
+            },
+            {
+              "fr": "un bruit soudain",
+              "en": "a sudden noise"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "aussitôt",
+              "ipa": "osito",
+              "say": "oh-see-TOH"
+            }
+          ],
+          "en": "at once",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Elle répondit aussitôt.",
+              "en": "She answered at once."
+            },
+            {
+              "fr": "Aussitôt dit, aussitôt fait !",
+              "en": "No sooner said than done!"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "à peine",
+              "ipa": "a pɛn",
+              "say": "ah PEN"
+            }
+          ],
+          "en": "hardly, scarcely",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Il était à peine six heures.",
+              "en": "It was hardly six o’clock."
+            },
+            {
+              "fr": "Je l’entends à peine.",
+              "en": "I can hardly hear him."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le lendemain",
+              "ipa": "lə lɑ̃dmɛ̃",
+              "say": "luh lah(n)d-MEH(N)",
+              "gender": "m."
+            }
+          ],
+          "en": "the next day",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Le lendemain, il neigeait.",
+              "en": "The next day it was snowing."
+            },
+            {
+              "fr": "le lendemain matin",
+              "en": "the next morning"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la veille",
+              "ipa": "la vɛj",
+              "say": "lah VAY",
+              "gender": "f."
+            }
+          ],
+          "en": "the day before",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "la veille du départ",
+              "en": "the day before leaving"
+            },
+            {
+              "fr": "Je l’avais vu la veille.",
+              "en": "I had seen him the day before."
+            }
+          ]
+        }
+      ]
     }
   ]
 }
