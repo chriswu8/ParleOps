@@ -76,6 +76,35 @@
           "audio": "audio/05.06/15.mp3"
         }
       ]
+    },
+    {
+      "title": "3. Just de after a quantity or a “no”",
+      "body": [
+        "After a quantity word, use only de, or d’ before a vowel: beaucoup de, un peu de, trop de, un kilo de, une tasse de.",
+        "The same thing happens after ne... pas: Je mange du pain, but Je ne mange pas de pain."
+      ],
+      "examples": [
+        {
+          "fr": "un kilo d’oranges",
+          "en": "a kilo of oranges",
+          "audio": "audio/09.04/03.mp3"
+        },
+        {
+          "fr": "une bouteille de bière",
+          "en": "a bottle of beer",
+          "audio": "audio/09.04/07.mp3"
+        },
+        {
+          "fr": "Je ne veux pas de crème.",
+          "en": "I don’t want any cream.",
+          "audio": "audio/09.04/09.mp3"
+        },
+        {
+          "fr": "Eugène ne prend pas de sel.",
+          "en": "Eugène doesn’t take salt.",
+          "audio": "audio/09.04/13.mp3"
+        }
+      ]
     }
   ],
   "expressions": []
