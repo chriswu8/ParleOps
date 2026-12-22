@@ -182,6 +182,29 @@
           "audio": "audio/07.06/07.mp3"
         }
       ]
+    },
+    {
+      "title": "4. The little word y",
+      "body": [
+        "Y replaces a place you have already mentioned, like “there” in English. It goes right before the verb: Je vais à Québec becomes J’y vais.",
+        "English often leaves “there” out. French keeps y: On y va !"
+      ],
+      "examples": [
+        {
+          "fr": "J’y vais.",
+          "en": "I’m going there.",
+          "audio": "audio/09.09/01-answer.mp3"
+        },
+        {
+          "fr": "Ils y travaillent.",
+          "en": "They work there.",
+          "audio": "audio/09.11/14-answer.mp3"
+        },
+        {
+          "fr": "On y va !",
+          "en": "Let’s go!"
+        }
+      ]
     }
   ],
   "expressions": []
