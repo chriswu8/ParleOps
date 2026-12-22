@@ -82,7 +82,7 @@
       "number": 12,
       "title": "Demain",
       "summary": "Talk about the future and what you would like.",
-      "ready": false
+      "ready": true
     }
   ]
 }
