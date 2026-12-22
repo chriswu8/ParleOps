@@ -438,6 +438,139 @@
           ]
         }
       ]
+    },
+    {
+      "title": "Useful words",
+      "words": [
+        {
+          "forms": [
+            {
+              "fr": "si",
+              "ipa": "si",
+              "say": "SEE"
+            }
+          ],
+          "en": "if",
+          "inDialogue": true,
+          "examples": [
+            {
+              "fr": "Si je pars, me suivras-tu ?",
+              "en": "If I leave, will you follow me?",
+              "audio": "audio/15.02/01.mp3"
+            },
+            {
+              "fr": "Si tu veux !",
+              "en": "If you like!"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "peut-être",
+              "ipa": "pøtɛtʁ",
+              "say": "puh-TETR"
+            }
+          ],
+          "en": "maybe",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Peut-être demain.",
+              "en": "Maybe tomorrow."
+            },
+            {
+              "fr": "Il viendra peut-être.",
+              "en": "Maybe he’ll come."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "ensemble",
+              "ipa": "ɑ̃sɑ̃bl",
+              "say": "ah(n)-SAH(N)BL"
+            }
+          ],
+          "en": "together",
+          "inDialogue": true,
+          "examples": [
+            {
+              "fr": "Nous travaillons ensemble.",
+              "en": "We work together."
+            },
+            {
+              "fr": "On y va ensemble ?",
+              "en": "Shall we go together?"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "autre",
+              "ipa": "otʁ",
+              "say": "OHTR"
+            }
+          ],
+          "en": "other",
+          "inDialogue": true,
+          "examples": [
+            {
+              "fr": "Parlez-vous une autre langue ?",
+              "en": "Do you speak another language?",
+              "audio": "audio/05.03/03-question.mp3"
+            },
+            {
+              "fr": "une autre fois",
+              "en": "another time"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "quelqu’un",
+              "ipa": "kɛlkɛ̃",
+              "say": "kel-KEH(N)"
+            }
+          ],
+          "en": "someone",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Est-ce que tu invites quelqu’un ce soir ?",
+              "en": "Are you inviting someone this evening?"
+            },
+            {
+              "fr": "Quelqu’un arrive !",
+              "en": "Someone is coming!"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "quelque chose",
+              "ipa": "kɛlkə ʃoz",
+              "say": "kel-kuh SHOHZ"
+            }
+          ],
+          "en": "something",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Apprenez-vous quelque chose dans ce cours ?",
+              "en": "Are you learning something in this class?"
+            },
+            {
+              "fr": "Je cherche quelque chose.",
+              "en": "I’m looking for something."
+            }
+          ]
+        }
+      ]
     }
   ]
 }
