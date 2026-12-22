@@ -28,6 +28,13 @@ export function renderHome(units) {
       'Each unit has a dialogue, vocabulary, grammar notes and practice. ',
       'Press any speaker button, listen, then repeat.',
     ),
+    h(
+      'p',
+      {},
+      'Something does not make sense? ',
+      h('a', { href: '#/articles' }, 'Read the supporting articles'),
+      '.',
+    ),
     h('ol', { class: 'unit-list' }, units.map(unitRow)),
   ];
 }
