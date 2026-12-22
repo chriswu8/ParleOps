@@ -1,8 +1,9 @@
+import { articleLinks } from '../articles.js';
 import { h } from '../dom.js';
 import { exampleLine } from '../example-line.js';
 import { itemId } from '../slug.js';
 
-function renderTable({ headers, rows }) {
+export function renderTable({ headers, rows }) {
   return h(
     'div',
     { class: 'table-wrap' },
@@ -27,6 +28,7 @@ function renderPoint(point) {
     point.body.map((text) => h('p', {}, text)),
     point.table ? renderTable(point.table) : null,
     h('ul', { class: 'examples' }, point.examples.map(exampleLine)),
+    articleLinks(point.articles),
   );
 }
 
