@@ -15092,5 +15092,112 @@
       "meaning": "📄☂️"
     },
     "meaning": "Insurance. It can also mean self-confidence."
+  },
+  "le-formulaire": {
+    "headword": "le formulaire",
+    "picture": {
+      "meaning": "📋"
+    },
+    "meaning": "A form to fill in.",
+    "mistake": "*Une forme* is a shape.",
+    "articles": [
+      "false-friends"
+    ]
+  },
+  "bref": {
+    "headword": "bref",
+    "picture": {
+      "meaning": "✂️"
+    },
+    "meaning": "In short. People use it to end a story: *Bref*, *je suis parti*."
+  },
+  "decrocher": {
+    "headword": "décrocher",
+    "literal": "to unhook",
+    "picture": {
+      "meaning": "📞"
+    },
+    "meaning": "To pick up the phone. Phones once hung on a hook. It can also mean to land a job."
+  },
+  "raccrocher": {
+    "headword": "raccrocher",
+    "literal": "to hook back",
+    "picture": {
+      "meaning": "📞"
+    },
+    "meaning": "To hang up the phone."
+  },
+  "licencier": {
+    "headword": "licencier",
+    "picture": {
+      "meaning": "📦🚪"
+    },
+    "meaning": "To lay someone off, to dismiss them from a job.",
+    "mistake": "It has nothing to do with a license, which is *un permis*.",
+    "articles": [
+      "false-friends"
+    ]
+  },
+  "le-bail": {
+    "headword": "le bail",
+    "picture": {
+      "meaning": "🏠📄"
+    },
+    "meaning": "A lease for a home. The plural is *baux*.",
+    "mistake": "It is not “bail” in court, which is *une caution*.",
+    "articles": [
+      "false-friends"
+    ]
+  },
+  "prevenir": {
+    "headword": "prévenir",
+    "picture": {
+      "meaning": "⚠️"
+    },
+    "meaning": "To warn, or to let someone know in advance.",
+    "mistake": "It is less often “to prevent”, which is *empêcher*.",
+    "articles": [
+      "false-friends"
+    ]
+  },
+  "l-inconvenient": {
+    "headword": "l’inconvénient",
+    "picture": {
+      "meaning": "👎"
+    },
+    "meaning": "A drawback, the bad side of something.",
+    "mistake": "“Inconvenient” is *peu pratique*.",
+    "articles": [
+      "false-friends"
+    ]
+  },
+  "tranquille": {
+    "headword": "tranquille",
+    "picture": {
+      "meaning": "😌"
+    },
+    "meaning": "Quiet, calm. *Laisse-moi tranquille* means “leave me alone”.",
+    "mistake": "Say the *l*: trah(n)-KEEL."
+  },
+  "drole": {
+    "headword": "drôle",
+    "picture": {
+      "meaning": "😂"
+    },
+    "meaning": "Funny. *Un drôle de* + a noun means “a strange”: *un drôle de bruit*."
+  },
+  "curieux": {
+    "headword": "curieux",
+    "picture": {
+      "meaning": "🧐"
+    },
+    "meaning": "Curious. It can also mean strange, or nosy."
+  },
+  "particulier": {
+    "headword": "particulier",
+    "picture": {
+      "meaning": "🔎"
+    },
+    "meaning": "Particular or special. *Un particulier* is a private person, not a company."
   }
 }
