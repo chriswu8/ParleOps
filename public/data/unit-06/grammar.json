@@ -1,0 +1,34 @@
+{
+  "grammar": [
+    {
+      "title": "1. Telling the time",
+      "body": [
+        "Say Il est, then the number, then heure or heures. The word heures cannot be left out: Il est dix heures.",
+        "Add et quart, et demie or moins le quart. For minutes, just add the number: Il est huit heures dix. After the half hour, count back from the next hour with moins."
+      ],
+      "examples": [
+        {
+          "fr": "Il est cinq heures et quart.",
+          "en": "It’s quarter past five.",
+          "audio": "audio/04.07/01-question.mp3"
+        },
+        {
+          "fr": "Il est midi et demi.",
+          "en": "It’s half past twelve.",
+          "audio": "audio/04.07/03-answer.mp3"
+        },
+        {
+          "fr": "Il est dix heures moins dix.",
+          "en": "It’s ten to ten.",
+          "audio": "audio/04.07/06-answer.mp3"
+        },
+        {
+          "fr": "Il est huit heures dix.",
+          "en": "It’s ten past eight.",
+          "audio": "audio/04.07/02-question.mp3"
+        }
+      ]
+    }
+  ],
+  "expressions": []
+}
