@@ -45,7 +45,8 @@ function setTranslation(row, visible) {
   row.querySelector('.text-button').setAttribute('aria-expanded', String(visible));
 }
 
-export function renderDialogue({ setting, lines }) {
+export function renderDialogue({ setting, speakers = {}, lines: script }) {
+  const lines = script.map((line) => ({ ...line, voice: speakers[line.speaker] }));
   const rows = lines.map(renderLine);
   const highlight = (active) =>
     rows.forEach((row, index) => row.classList.toggle('is-active', index === active));
