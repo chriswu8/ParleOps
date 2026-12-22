@@ -1,0 +1,30 @@
+{
+  "grammar": [
+    {
+      "title": "1. Having something done: faire + verb",
+      "body": [
+        "When someone else does the work, use faire + the basic verb. It covers “have”, “make” and “get” in English.",
+        "Nothing comes between the two verbs except in commands. A noun goes after both: faire réparer la voiture."
+      ],
+      "examples": [
+        {
+          "fr": "Je fais réparer ma voiture.",
+          "en": "I’m having my car repaired."
+        },
+        {
+          "fr": "Ce film me fait pleurer.",
+          "en": "This film makes me cry."
+        },
+        {
+          "fr": "Elle fait travailler ses élèves.",
+          "en": "She makes her students work."
+        },
+        {
+          "fr": "Fais entrer le chat.",
+          "en": "Let the cat in."
+        }
+      ]
+    }
+  ],
+  "expressions": []
+}
