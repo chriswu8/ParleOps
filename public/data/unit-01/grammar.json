@@ -339,6 +339,27 @@
           "en": "Goodbye, ma’am!"
         }
       ]
+    },
+    {
+      "title": "Hard and soft c and g",
+      "body": [
+        "Before e, i and y, the letter c sounds like s and g sounds like the s in “measure”. Before a, o and u, c sounds like k and g like the g in “go”.",
+        "The little hook in ç keeps the s sound before a, o and u."
+      ],
+      "examples": [
+        {
+          "fr": "Ça va, Cécile ?",
+          "en": "How are you, Cécile?"
+        },
+        {
+          "fr": "le garçon et le café",
+          "en": "the boy and the coffee"
+        },
+        {
+          "fr": "Georges est à la gare.",
+          "en": "Georges is at the train station."
+        }
+      ]
     }
   ]
 }
