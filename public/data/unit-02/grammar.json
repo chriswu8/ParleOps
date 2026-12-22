@@ -343,6 +343,27 @@
           "audio": "audio/02.03/01.mp3"
         }
       ]
+    },
+    {
+      "title": "Giving and taking a compliment",
+      "body": [
+        "To praise someone’s home, say C’est très beau ! or C’est joli chez toi !",
+        "A French speaker often plays the compliment down, as Rachelle does: Il est petit, mais agréable."
+      ],
+      "examples": [
+        {
+          "fr": "C’est très beau !",
+          "en": "It’s beautiful!"
+        },
+        {
+          "fr": "C’est joli chez toi !",
+          "en": "Your place is lovely!"
+        },
+        {
+          "fr": "Merci, c’est gentil.",
+          "en": "Thank you, that’s kind."
+        }
+      ]
     }
   ]
 }
