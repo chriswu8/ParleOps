@@ -88,6 +88,9 @@
           "fr": "Il y a un café ici ?",
           "en": "Is there a café here?"
         }
+      ],
+      "articles": [
+        "il-with-nobody"
       ]
     },
     {
@@ -116,6 +119,9 @@
           "fr": "Ce n’est pas un chat.",
           "en": "That’s not a cat."
         }
+      ],
+      "articles": [
+        "ne-pas"
       ]
     },
     {
@@ -159,6 +165,9 @@
           "en": "the gray cats",
           "audio": "audio/01.06/03-answer.mp3"
         }
+      ],
+      "articles": [
+        "describing-words"
       ]
     },
     {
@@ -207,6 +216,9 @@
           "en": "The old hotel is excellent.",
           "audio": "audio/02.02/05.mp3"
         }
+      ],
+      "articles": [
+        "describing-words"
       ]
     },
     {
@@ -231,6 +243,9 @@
           "en": "He’s twenty-five years old.",
           "audio": "audio/02.11/02.mp3"
         }
+      ],
+      "articles": [
+        "avoir-where-english-says-to-be"
       ]
     },
     {
@@ -280,6 +295,9 @@
           "fr": "Elle a peur des araignées.",
           "en": "She’s afraid of spiders."
         }
+      ],
+      "articles": [
+        "avoir-where-english-says-to-be"
       ]
     },
     {
@@ -301,6 +319,9 @@
           "fr": "Tu es d’accord ?",
           "en": "Do you agree?"
         }
+      ],
+      "articles": [
+        "literal-and-natural"
       ]
     },
     {
@@ -407,6 +428,9 @@
           "en": "They have concrete ideas.",
           "audio": "audio/02.10/08-answer.mp3"
         }
+      ],
+      "articles": [
+        "linking-words"
       ]
     },
     {
@@ -452,6 +476,9 @@
           "fr": "La cuisine est grande.",
           "en": "The kitchen is big."
         }
+      ],
+      "articles": [
+        "silent-letters"
       ]
     },
     {
@@ -469,6 +496,9 @@
           "fr": "Il n’y a pas de café ici.",
           "en": "There’s no café here."
         }
+      ],
+      "articles": [
+        "casual-or-careful"
       ]
     },
     {
