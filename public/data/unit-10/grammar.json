@@ -270,6 +270,26 @@
           "voice": "female"
         }
       ]
+    },
+    {
+      "title": "11. Ago, for and during",
+      "body": [
+        "Il y a + time means “ago”. Pendant + time gives the length of something that is over."
+      ],
+      "examples": [
+        {
+          "fr": "Je l’ai vu il y a deux jours.",
+          "en": "I saw him two days ago."
+        },
+        {
+          "fr": "On a dansé pendant trois heures.",
+          "en": "We danced for three hours."
+        },
+        {
+          "fr": "Il y a longtemps, j’ai joué au foot.",
+          "en": "A long time ago, I played soccer."
+        }
+      ]
     }
   ],
   "expressions": [
