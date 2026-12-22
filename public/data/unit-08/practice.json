@@ -167,6 +167,60 @@
           "audio": "audio/05.05/15.mp3"
         }
       ]
+    },
+    {
+      "type": "repeat",
+      "title": "Repeat after me",
+      "instructions": "You hear each sentence twice, with a pause in between for you to speak. Try 0.75x first.",
+      "items": [
+        {
+          "fr": "Pouvez-vous lire ceci ?",
+          "en": "Can you read this?",
+          "tip": "Four quick beats, then let your voice rise.",
+          "audio": "audio/07.06/01.mp3"
+        },
+        {
+          "fr": "cette grosse valise",
+          "en": "this big suitcase",
+          "tip": "Valise ends in a z sound: vah-LEEZ.",
+          "audio": "audio/10.04/06.mp3"
+        },
+        {
+          "fr": "cet arbre ancien",
+          "en": "this old tree",
+          "tip": "Link everything: seh-tar-brah(n)-SYEH(N).",
+          "audio": "audio/10.04/05.mp3"
+        },
+        {
+          "fr": "Je pense que Monique est plus âgée que Martine.",
+          "en": "I think Monique is older than Martine.",
+          "tip": "Link plus and âgée with a z: plew-zah-ZHAY.",
+          "audio": "audio/10.07/12.mp3"
+        },
+        {
+          "fr": "Les rues sont moins larges que les avenues.",
+          "en": "The streets are less wide than the avenues.",
+          "tip": "Rues has the French u. Moins is MWEH(N).",
+          "audio": "audio/10.07/07.mp3"
+        },
+        {
+          "fr": "Qu’achètes-tu ?",
+          "en": "What are you buying?",
+          "tip": "Keep it short: kah-shet-TEW.",
+          "audio": "audio/05.05/08.mp3"
+        },
+        {
+          "fr": "des lunettes de soleil",
+          "en": "sunglasses",
+          "tip": "Soleil ends in a y sound: soh-LAY.",
+          "audio": "audio/05.10/13.mp3"
+        },
+        {
+          "fr": "C’est trop cher !",
+          "en": "It’s too expensive!",
+          "tip": "Trop is TROH, with no p."
+        }
+      ]
     }
   ]
 }
