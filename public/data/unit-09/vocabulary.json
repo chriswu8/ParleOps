@@ -601,6 +601,342 @@
           ]
         }
       ]
+    },
+    {
+      "title": "Europe",
+      "extra": true,
+      "words": [
+        {
+          "forms": [
+            {
+              "fr": "la Belgique",
+              "ipa": "la bɛlʒik",
+              "say": "lah bel-ZHEEK",
+              "gender": "f."
+            }
+          ],
+          "en": "Belgium",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Je vais en Belgique.",
+              "en": "I’m going to Belgium."
+            },
+            {
+              "fr": "La Belgique est petite.",
+              "en": "Belgium is small."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la Suisse",
+              "ipa": "la sɥis",
+              "say": "lah SWEESS",
+              "gender": "f."
+            }
+          ],
+          "en": "Switzerland",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Ils habitent en Suisse.",
+              "en": "They live in Switzerland."
+            },
+            {
+              "fr": "La Suisse a de belles montagnes.",
+              "en": "Switzerland has beautiful mountains."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "l’Allemagne",
+              "ipa": "lalmaɲ",
+              "say": "lahl-MAH-nyuh",
+              "gender": "f."
+            }
+          ],
+          "en": "Germany",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Il travaille en Allemagne.",
+              "en": "He works in Germany."
+            },
+            {
+              "fr": "Nous revenons d’Allemagne.",
+              "en": "We’re coming back from Germany."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "l’Angleterre",
+              "ipa": "lɑ̃ɡlətɛʁ",
+              "say": "lah(n)-gluh-TEHR",
+              "gender": "f."
+            }
+          ],
+          "en": "England",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Elle part en Angleterre.",
+              "en": "She’s leaving for England."
+            },
+            {
+              "fr": "Il pleut en Angleterre.",
+              "en": "It’s raining in England."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "l’Écosse",
+              "ipa": "lekɔs",
+              "say": "lay-KUSS",
+              "gender": "f."
+            }
+          ],
+          "en": "Scotland",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "J’adore l’Écosse.",
+              "en": "I love Scotland."
+            },
+            {
+              "fr": "On voyage en Écosse.",
+              "en": "We’re traveling in Scotland."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "l’Irlande",
+              "ipa": "liʁlɑ̃d",
+              "say": "leer-LAH(N)D",
+              "gender": "f."
+            }
+          ],
+          "en": "Ireland",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "L’Irlande est verte.",
+              "en": "Ireland is green."
+            },
+            {
+              "fr": "Ma famille vient d’Irlande.",
+              "en": "My family comes from Ireland."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "l’Espagne",
+              "ipa": "lɛspaɲ",
+              "say": "less-PAH-nyuh",
+              "gender": "f."
+            }
+          ],
+          "en": "Spain",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Il fait chaud en Espagne.",
+              "en": "It’s hot in Spain."
+            },
+            {
+              "fr": "Je reviens d’Espagne.",
+              "en": "I’m coming back from Spain."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "l’Italie",
+              "ipa": "litali",
+              "say": "lee-tah-LEE",
+              "gender": "f."
+            }
+          ],
+          "en": "Italy",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "On mange bien en Italie.",
+              "en": "You eat well in Italy."
+            },
+            {
+              "fr": "Je veux visiter l’Italie.",
+              "en": "I want to visit Italy."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la Grèce",
+              "ipa": "la ɡʁɛs",
+              "say": "lah GRESS",
+              "gender": "f."
+            }
+          ],
+          "en": "Greece",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Nous partons en Grèce.",
+              "en": "We’re leaving for Greece."
+            },
+            {
+              "fr": "La Grèce a beaucoup d’îles.",
+              "en": "Greece has a lot of islands."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "l’Autriche",
+              "ipa": "lotʁiʃ",
+              "say": "loh-TREESH",
+              "gender": "f."
+            }
+          ],
+          "en": "Austria",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Vienne est en Autriche.",
+              "en": "Vienna is in Austria."
+            },
+            {
+              "fr": "Il skie en Autriche.",
+              "en": "He skis in Austria."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la Pologne",
+              "ipa": "la pɔlɔɲ",
+              "say": "lah poh-LU-nyuh",
+              "gender": "f."
+            }
+          ],
+          "en": "Poland",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Ma grand-mère vient de Pologne.",
+              "en": "My grandmother comes from Poland."
+            },
+            {
+              "fr": "On va en Pologne en train.",
+              "en": "We’re going to Poland by train."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la République tchèque",
+              "ipa": "la ʁepyblik tʃɛk",
+              "say": "lah ray-pew-bleek TSHEK",
+              "gender": "f."
+            }
+          ],
+          "en": "the Czech Republic",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Prague est en République tchèque.",
+              "en": "Prague is in the Czech Republic."
+            },
+            {
+              "fr": "Je visite la République tchèque.",
+              "en": "I’m visiting the Czech Republic."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la Slovaquie",
+              "ipa": "la slɔvaki",
+              "say": "lah sloh-vah-KEE",
+              "gender": "f."
+            }
+          ],
+          "en": "Slovakia",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Il vient de Slovaquie.",
+              "en": "He comes from Slovakia."
+            },
+            {
+              "fr": "La Slovaquie est en Europe.",
+              "en": "Slovakia is in Europe."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la Russie",
+              "ipa": "la ʁysi",
+              "say": "lah rew-SEE",
+              "gender": "f."
+            }
+          ],
+          "en": "Russia",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "La Russie est immense.",
+              "en": "Russia is huge."
+            },
+            {
+              "fr": "Elle étudie en Russie.",
+              "en": "She’s studying in Russia."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la Turquie",
+              "ipa": "la tyʁki",
+              "say": "lah tewr-KEE",
+              "gender": "f."
+            }
+          ],
+          "en": "Turkey",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Nous allons en Turquie.",
+              "en": "We’re going to Turkey."
+            },
+            {
+              "fr": "La Turquie est belle.",
+              "en": "Turkey is beautiful."
+            }
+          ]
+        }
+      ]
     }
   ]
 }
