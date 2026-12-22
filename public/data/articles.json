@@ -2101,6 +2101,64 @@
       ],
       "mistake": "On *sommes*. Even when it means “we”, on takes the *il* form: on *est*, on a, on *va*.",
       "lesson": "unit-19/grammar/on-and-l-on"
+    },
+    {
+      "slug": "his-her-son-sa",
+      "title": "Son père: “his father” or “her father”?",
+      "summary": "Why son and sa follow the thing, not the owner.",
+      "group": "How French sentences work",
+      "body": [
+        {
+          "text": "In English, “his” and “her” tell you about the owner. In French, *son* and *sa* tell you about the thing that is owned."
+        },
+        {
+          "table": {
+            "headers": [
+              "French",
+              "It can mean"
+            ],
+            "rows": [
+              [
+                "son père",
+                "his father, her father"
+              ],
+              [
+                "sa mère",
+                "his mother, her mother"
+              ],
+              [
+                "ses clés",
+                "his keys, her keys"
+              ]
+            ]
+          }
+        },
+        {
+          "text": "*Père* is masculine, so it takes *son*, whoever the child is."
+        },
+        {
+          "examples": [
+            {
+              "fr": "Marc aime sa mère. Léa aime son père.",
+              "en": "Marc loves his mother. Léa loves her father."
+            }
+          ]
+        },
+        {
+          "heading": "Before a vowel"
+        },
+        {
+          "text": "*Sa* becomes *son* before a vowel sound, only to make it easier to say: *son amie*, *son école*. The noun stays feminine."
+        },
+        {
+          "heading": "To be clear"
+        },
+        {
+          "text": "Add *à lui* or *à elle*: *son livre à elle*, “her book”."
+        }
+      ],
+      "mistake": "Choosing *son* because the owner is a man. Look at the noun, not at the person.",
+      "lesson": "unit-07/grammar/my-your-his-her"
     }
   ]
 }
