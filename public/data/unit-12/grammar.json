@@ -86,6 +86,69 @@
           "audio": "audio/15.01/08.mp3"
         }
       ]
+    },
+    {
+      "title": "3. Would: the polite and the possible",
+      "body": [
+        "For “would”, take the same beginning as the future and add the endings of the imperfect: je voudrais, j’aimerais, je serais.",
+        "It makes a request softer and it describes what is only imagined."
+      ],
+      "table": {
+        "headers": [
+          "Person",
+          "aimer",
+          "être"
+        ],
+        "rows": [
+          [
+            "je",
+            "aimerais",
+            "serais"
+          ],
+          [
+            "tu",
+            "aimerais",
+            "serais"
+          ],
+          [
+            "il, elle, on",
+            "aimerait",
+            "serait"
+          ],
+          [
+            "nous",
+            "aimerions",
+            "serions"
+          ],
+          [
+            "vous",
+            "aimeriez",
+            "seriez"
+          ],
+          [
+            "ils, elles",
+            "aimeraient",
+            "seraient"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "fr": "J’aimerais sortir.",
+          "en": "I would like to go out.",
+          "audio": "audio/15.04/01.mp3"
+        },
+        {
+          "fr": "Ils voudraient voyager.",
+          "en": "They would like to travel.",
+          "audio": "audio/15.04/02.mp3"
+        },
+        {
+          "fr": "Nous viendrions volontiers.",
+          "en": "We would gladly come.",
+          "audio": "audio/15.04/04.mp3"
+        }
+      ]
     }
   ],
   "expressions": []
