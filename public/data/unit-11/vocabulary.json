@@ -2219,6 +2219,387 @@
           ]
         }
       ]
+    },
+    {
+      "title": "The head and face",
+      "extra": true,
+      "words": [
+        {
+          "forms": [
+            {
+              "fr": "la tête",
+              "ipa": "la tɛt",
+              "say": "lah TET",
+              "gender": "f."
+            }
+          ],
+          "en": "the head",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "J’avais mal à la tête.",
+              "en": "I had a headache."
+            },
+            {
+              "fr": "Il a baissé la tête.",
+              "en": "He lowered his head."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la figure",
+              "ipa": "la fiɡyʁ",
+              "say": "lah fee-GEWR",
+              "gender": "f."
+            }
+          ],
+          "en": "the face",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Elle se lavait la figure.",
+              "en": "She was washing her face."
+            },
+            {
+              "fr": "une figure ronde",
+              "en": "a round face"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "les yeux",
+              "ipa": "lez‿jø",
+              "say": "lay-ZYUH",
+              "gender": "m."
+            }
+          ],
+          "en": "the eyes",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Il avait les yeux bleus.",
+              "en": "He had blue eyes."
+            },
+            {
+              "fr": "Ferme les yeux.",
+              "en": "Close your eyes."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "l’œil",
+              "ipa": "lœj",
+              "say": "LUH-ee",
+              "gender": "m."
+            }
+          ],
+          "en": "the eye",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "J’ai mal à l’œil droit.",
+              "en": "My right eye hurts."
+            },
+            {
+              "fr": "un œil fermé",
+              "en": "one closed eye"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le sourcil",
+              "ipa": "lə suʁsi",
+              "say": "luh soor-SEE",
+              "gender": "m."
+            }
+          ],
+          "en": "the eyebrow",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "des sourcils noirs",
+              "en": "black eyebrows"
+            },
+            {
+              "fr": "Il a levé un sourcil.",
+              "en": "He raised an eyebrow."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le front",
+              "ipa": "lə fʁɔ̃",
+              "say": "luh FROH(N)",
+              "gender": "m."
+            }
+          ],
+          "en": "the forehead",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Elle avait le front chaud.",
+              "en": "Her forehead was hot."
+            },
+            {
+              "fr": "un grand front",
+              "en": "a high forehead"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le nez",
+              "ipa": "lə ne",
+              "say": "luh NAY",
+              "gender": "m.",
+              "audio": "audio/01.02/13-question.mp3"
+            }
+          ],
+          "en": "the nose",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Il avait le nez rouge.",
+              "en": "He had a red nose."
+            },
+            {
+              "fr": "un petit nez",
+              "en": "a small nose"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la bouche",
+              "ipa": "la buʃ",
+              "say": "lah BOOSH",
+              "gender": "f."
+            }
+          ],
+          "en": "the mouth",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Ouvrez la bouche.",
+              "en": "Open your mouth."
+            },
+            {
+              "fr": "Ne parle pas la bouche pleine.",
+              "en": "Don’t talk with your mouth full."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "les lèvres",
+              "ipa": "le lɛvʁ",
+              "say": "lay LEVR",
+              "gender": "f."
+            }
+          ],
+          "en": "the lips",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Ses lèvres étaient bleues de froid.",
+              "en": "Her lips were blue with cold."
+            },
+            {
+              "fr": "lire sur les lèvres",
+              "en": "to lip-read"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "les dents",
+              "ipa": "le dɑ̃",
+              "say": "lay DAH(N)",
+              "gender": "f."
+            }
+          ],
+          "en": "the teeth",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "J’avais mal aux dents.",
+              "en": "I had a toothache."
+            },
+            {
+              "fr": "de belles dents",
+              "en": "beautiful teeth"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la joue",
+              "ipa": "la ʒu",
+              "say": "lah ZHOO",
+              "gender": "f."
+            }
+          ],
+          "en": "the cheek",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Elle avait les joues roses.",
+              "en": "She had pink cheeks."
+            },
+            {
+              "fr": "une bise sur la joue",
+              "en": "a kiss on the cheek"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le menton",
+              "ipa": "lə mɑ̃tɔ̃",
+              "say": "luh mah(n)-TOH(N)",
+              "gender": "m."
+            }
+          ],
+          "en": "the chin",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Il a un menton carré.",
+              "en": "He has a square chin."
+            },
+            {
+              "fr": "J’ai de la confiture sur le menton.",
+              "en": "I have jam on my chin."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "l’oreille",
+              "ipa": "lɔʁɛj",
+              "say": "loh-RAY",
+              "gender": "f."
+            }
+          ],
+          "en": "the ear",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "J’ai mal aux oreilles.",
+              "en": "My ears hurt."
+            },
+            {
+              "fr": "un chien aux longues oreilles",
+              "en": "a dog with long ears"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la gorge",
+              "ipa": "la ɡɔʁʒ",
+              "say": "lah GORZH",
+              "gender": "f."
+            }
+          ],
+          "en": "the throat",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "J’avais mal à la gorge.",
+              "en": "I had a sore throat."
+            },
+            {
+              "fr": "J’ai la gorge sèche.",
+              "en": "My throat is dry."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le cou",
+              "ipa": "lə ku",
+              "say": "luh KOO",
+              "gender": "m."
+            }
+          ],
+          "en": "the neck",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "un foulard autour du cou",
+              "en": "a scarf around your neck"
+            },
+            {
+              "fr": "J’ai mal au cou.",
+              "en": "My neck hurts."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la tignasse",
+              "ipa": "la tiɲas",
+              "say": "lah tee-NYAHSS",
+              "gender": "f."
+            }
+          ],
+          "en": "the mop of hair",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Quelle tignasse !",
+              "en": "What a mop of hair!"
+            },
+            {
+              "fr": "Il avait une tignasse rousse.",
+              "en": "He had a mop of red hair."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le crâne",
+              "ipa": "lə kʁan",
+              "say": "luh KRAHN",
+              "gender": "m."
+            }
+          ],
+          "en": "the skull",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Il s’est cogné le crâne.",
+              "en": "He banged his skull."
+            },
+            {
+              "fr": "un mal de crâne",
+              "en": "a headache"
+            }
+          ]
+        }
+      ]
     }
   ]
 }
