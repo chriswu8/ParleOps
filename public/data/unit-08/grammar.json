@@ -349,6 +349,67 @@
           "en": "We’re discovering a new neighborhood."
         }
       ]
+    },
+    {
+      "title": "12. More spelling changes",
+      "body": [
+        "Verbs in -cer write ç before o: nous commençons. Verbs in -ger keep the e before o: nous mangeons. Both keep the soft sound.",
+        "Appeler and jeter double a letter when the ending is silent: j’appelle, je jette. Verbs in -yer change y to i: je nettoie, j’envoie."
+      ],
+      "table": {
+        "headers": [
+          "Person",
+          "préférer",
+          "appeler",
+          "envoyer"
+        ],
+        "rows": [
+          [
+            "je",
+            "préfère",
+            "appelle",
+            "envoie"
+          ],
+          [
+            "il, elle, on",
+            "préfère",
+            "appelle",
+            "envoie"
+          ],
+          [
+            "nous",
+            "préférons",
+            "appelons",
+            "envoyons"
+          ],
+          [
+            "vous",
+            "préférez",
+            "appelez",
+            "envoyez"
+          ],
+          [
+            "ils, elles",
+            "préfèrent",
+            "appellent",
+            "envoient"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "fr": "Nous commençons à midi.",
+          "en": "We start at noon."
+        },
+        {
+          "fr": "Je jette ce vieux sac.",
+          "en": "I’m throwing away this old bag."
+        },
+        {
+          "fr": "Il envoie un message.",
+          "en": "He’s sending a message."
+        }
+      ]
     }
   ],
   "expressions": [
