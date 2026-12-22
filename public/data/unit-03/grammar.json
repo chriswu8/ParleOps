@@ -434,6 +434,28 @@
           "en": "Have a good weekend!"
         }
       ]
+    },
+    {
+      "title": "Three more ways to ask",
+      "body": [
+        "N’est-ce pas ? at the end checks that you are right. It never changes. In everyday speech people often say non ? or hein ? instead.",
+        "In formal French, the verb and the person trade places with a hyphen: Parlez-vous français ? When two vowels meet, add -t-: Parle-t-elle français ?"
+      ],
+      "examples": [
+        {
+          "fr": "Tu travailles demain, n’est-ce pas ?",
+          "en": "You’re working tomorrow, aren’t you?"
+        },
+        {
+          "fr": "Aimez-vous la musique ?",
+          "en": "Do you like music?",
+          "audio": "audio/03.10/04.mp3"
+        },
+        {
+          "fr": "A-t-il un chien ?",
+          "en": "Does he have a dog?"
+        }
+      ]
     }
   ]
 }
