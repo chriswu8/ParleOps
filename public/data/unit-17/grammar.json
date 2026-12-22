@@ -265,6 +265,26 @@
           "en": "Happy new year, good health!"
         }
       ]
+    },
+    {
+      "title": "Je fais quoi ?",
+      "body": [
+        "In casual speech, the question word can stay at the end: Je fais quoi ? Tu vas où ? The careful form is Qu’est-ce que je fais ?"
+      ],
+      "examples": [
+        {
+          "fr": "Tu pars quand ?",
+          "en": "When are you leaving?"
+        },
+        {
+          "fr": "On mange quoi ?",
+          "en": "What are we eating?"
+        },
+        {
+          "fr": "Elle habite où ?",
+          "en": "Where does she live?"
+        }
+      ]
     }
   ]
 }
