@@ -3124,6 +3124,117 @@
           ]
         }
       ]
+    },
+    {
+      "title": "More verbs like dire, écrire and mettre",
+      "extra": true,
+      "words": [
+        {
+          "forms": [
+            {
+              "fr": "redire",
+              "ipa": "ʁədiʁ",
+              "say": "ruh-DEER"
+            }
+          ],
+          "en": "to say again",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Tu peux redire ton nom ?",
+              "en": "Can you say your name again?"
+            },
+            {
+              "fr": "Je redis la phrase.",
+              "en": "I’m repeating the sentence."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "inscrire",
+              "ipa": "ɛ̃skʁiʁ",
+              "say": "eh(n)ss-KREER"
+            }
+          ],
+          "en": "to write down, to enroll",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "J’inscris mon fils à l’école.",
+              "en": "I’m enrolling my son in school."
+            },
+            {
+              "fr": "Inscrivez votre nom ici.",
+              "en": "Write your name here."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "transcrire",
+              "ipa": "tʁɑ̃skʁiʁ",
+              "say": "trah(n)ss-KREER"
+            }
+          ],
+          "en": "to transcribe",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Elle transcrit la conversation.",
+              "en": "She’s transcribing the conversation."
+            },
+            {
+              "fr": "Transcrivez ces mots.",
+              "en": "Transcribe these words."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "remettre",
+              "ipa": "ʁəmɛtʁ",
+              "say": "ruh-METR"
+            }
+          ],
+          "en": "to put off, to hand in",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Je remets la visite à lundi.",
+              "en": "I’m putting off the visit until Monday."
+            },
+            {
+              "fr": "Il remet ses devoirs.",
+              "en": "He’s handing in his homework."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "soutenir",
+              "ipa": "sutniʁ",
+              "say": "soot-NEER"
+            }
+          ],
+          "en": "to support",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Ma famille me soutient.",
+              "en": "My family supports me."
+            },
+            {
+              "fr": "Nous soutenons notre fils.",
+              "en": "We support our son."
+            }
+          ]
+        }
+      ]
     }
   ]
 }
