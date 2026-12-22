@@ -11193,5 +11193,233 @@
     "articles": [
       "words-built-from-words"
     ]
+  },
+  "les-soldes": {
+    "headword": "les soldes",
+    "picture": {
+      "meaning": "🏷️"
+    },
+    "meaning": "The sales, a season of lower prices. In France, the winter and summer sales have official dates."
+  },
+  "le-petit-dejeuner": {
+    "headword": "le petit déjeuner",
+    "literal": "small lunch",
+    "words": [
+      {
+        "word": "petit",
+        "en": "small"
+      },
+      {
+        "word": "déjeuner",
+        "en": "lunch, meal that ends a fast"
+      }
+    ],
+    "picture": {
+      "meaning": "☕🥐"
+    },
+    "meaning": "Breakfast. *Déjeuner* first meant to stop fasting, so this is the small first meal.",
+    "mistake": "In Québec, breakfast is *le déjeuner*, lunch is *le dîner* and dinner is *le souper*.",
+    "articles": [
+      "france-and-quebec",
+      "words-built-from-words"
+    ]
+  },
+  "les-hors-d-oeuvre": {
+    "headword": "les hors-d’œuvre",
+    "literal": "outside of the work",
+    "words": [
+      {
+        "word": "hors",
+        "en": "outside"
+      },
+      {
+        "word": "d’",
+        "en": "of"
+      },
+      {
+        "word": "œuvre",
+        "en": "work"
+      }
+    ],
+    "picture": {
+      "meaning": "🥗"
+    },
+    "meaning": "Appetizers, small dishes before the main meal. They stand outside the main “work”.",
+    "mistake": "It never takes an s in French: *des hors-d’œuvre*.",
+    "articles": [
+      "words-built-from-words"
+    ]
+  },
+  "l-entree": {
+    "headword": "l’entrée",
+    "picture": {
+      "meaning": "🥗🚪"
+    },
+    "meaning": "The way in, and also the first course of a meal.",
+    "mistake": "In the United States, “entrée” is the main course. In France it comes before the main course.",
+    "articles": [
+      "false-friends"
+    ]
+  },
+  "service-compris": {
+    "headword": "service compris",
+    "literal": "service included",
+    "words": [
+      {
+        "word": "service",
+        "en": "service"
+      },
+      {
+        "word": "compris",
+        "en": "included"
+      }
+    ],
+    "picture": {
+      "meaning": "🧾✅"
+    },
+    "meaning": "The price already includes service, so a tip is a small extra."
+  },
+  "les-haricots-verts": {
+    "headword": "les haricots verts",
+    "words": [
+      {
+        "word": "haricots",
+        "en": "beans"
+      },
+      {
+        "word": "verts",
+        "en": "green"
+      }
+    ],
+    "picture": {
+      "meaning": "🫛"
+    },
+    "meaning": "Green beans.",
+    "mistake": "Do not link *les* and *haricots*. The h blocks the sound: lay ah-ree-KOH.",
+    "articles": [
+      "words-built-from-words"
+    ]
+  },
+  "les-petits-pois": {
+    "headword": "les petits pois",
+    "literal": "small peas",
+    "words": [
+      {
+        "word": "petits",
+        "en": "small"
+      },
+      {
+        "word": "pois",
+        "en": "peas"
+      }
+    ],
+    "picture": {
+      "meaning": "🟢"
+    },
+    "meaning": "Green peas.",
+    "articles": [
+      "words-built-from-words"
+    ]
+  },
+  "la-pomme-de-terre": {
+    "headword": "la pomme de terre",
+    "literal": "apple of earth",
+    "words": [
+      {
+        "word": "pomme",
+        "en": "apple"
+      },
+      {
+        "word": "de",
+        "en": "of"
+      },
+      {
+        "word": "terre",
+        "en": "earth"
+      }
+    ],
+    "picture": {
+      "literal": "🍎🌍",
+      "meaning": "🥔"
+    },
+    "meaning": "A potato. Think of it as an apple that grows in the ground.",
+    "usage": "People also say *la patate*, which is more casual in France and normal in Québec.",
+    "mistake": "Do not shorten it to *pomme* when you shop: that is an apple. For fries, *pommes frites* is fine.",
+    "articles": [
+      "words-built-from-words"
+    ]
+  },
+  "les-frites": {
+    "headword": "les frites",
+    "literal": "fried ones",
+    "picture": {
+      "meaning": "🍟"
+    },
+    "meaning": "French fries. The full name is *pommes de terre frites*, “fried potatoes”."
+  },
+  "le-pain-au-chocolat": {
+    "headword": "le pain au chocolat",
+    "literal": "bread with chocolate",
+    "words": [
+      {
+        "word": "pain",
+        "en": "bread"
+      },
+      {
+        "word": "au",
+        "en": "with, in the (à + le)"
+      },
+      {
+        "word": "chocolat",
+        "en": "chocolate"
+      }
+    ],
+    "picture": {
+      "meaning": "🥐🍫"
+    },
+    "meaning": "A flaky pastry with chocolate inside. In the southwest of France and in Québec, people say *une chocolatine*.",
+    "articles": [
+      "france-and-quebec",
+      "words-built-from-words"
+    ]
+  },
+  "le-petit-pain": {
+    "headword": "le petit pain",
+    "literal": "small bread",
+    "words": [
+      {
+        "word": "petit",
+        "en": "small"
+      },
+      {
+        "word": "pain",
+        "en": "bread"
+      }
+    ],
+    "picture": {
+      "meaning": "🥖"
+    },
+    "meaning": "A bread roll.",
+    "articles": [
+      "words-built-from-words"
+    ]
+  },
+  "et-quart": {
+    "headword": "et quart",
+    "literal": "and quarter",
+    "words": [
+      {
+        "word": "et",
+        "en": "and"
+      },
+      {
+        "word": "quart",
+        "en": "quarter"
+      }
+    ],
+    "picture": {
+      "meaning": "🕒"
+    },
+    "meaning": "A quarter past the hour: *trois heures et quart*."
   }
 }
