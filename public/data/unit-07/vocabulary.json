@@ -1,0 +1,199 @@
+{
+  "categories": [
+    {
+      "title": "Close family",
+      "words": [
+        {
+          "forms": [
+            {
+              "fr": "la famille",
+              "ipa": "la famij",
+              "say": "lah fah-MEE-yuh",
+              "gender": "f."
+            }
+          ],
+          "en": "the family",
+          "inDialogue": true,
+          "examples": [
+            {
+              "fr": "Où est votre famille ?",
+              "en": "Where is your family?",
+              "audio": "audio/03.13/02-question.mp3"
+            },
+            {
+              "fr": "Ma famille est à San Francisco.",
+              "en": "My family is in San Francisco.",
+              "audio": "audio/03.13/02-answer.mp3"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "les parents",
+              "ipa": "le paʁɑ̃",
+              "say": "lay pah-RAH(N)",
+              "gender": "m."
+            }
+          ],
+          "en": "the parents, the relatives",
+          "inDialogue": true,
+          "examples": [
+            {
+              "fr": "Mes parents sont canadiens. Ce sont des Québécois fiers.",
+              "en": "My parents are Canadian. They’re proud Québécois.",
+              "audio": "audio/02.04/02.mp3"
+            },
+            {
+              "fr": "Ses parents habitent à Lyon.",
+              "en": "His parents live in Lyon."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la mère",
+              "ipa": "la mɛʁ",
+              "say": "lah MEHR",
+              "gender": "f."
+            }
+          ],
+          "en": "the mother",
+          "inDialogue": true,
+          "examples": [
+            {
+              "fr": "Ma mère est médecin.",
+              "en": "My mother is a doctor."
+            },
+            {
+              "fr": "Écris à ta mère !",
+              "en": "Write to your mother!",
+              "audio": "audio/11.13/10-question.mp3"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le père",
+              "ipa": "lə pɛʁ",
+              "say": "luh PEHR",
+              "gender": "m."
+            }
+          ],
+          "en": "the father",
+          "inDialogue": true,
+          "examples": [
+            {
+              "fr": "Mon père est cuisinier.",
+              "en": "My father is a cook."
+            },
+            {
+              "fr": "Son père vient de Paris.",
+              "en": "His father comes from Paris."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le frère",
+              "ipa": "lə fʁɛʁ",
+              "say": "luh FREHR",
+              "gender": "m."
+            }
+          ],
+          "en": "the brother",
+          "inDialogue": true,
+          "examples": [
+            {
+              "fr": "Les frères de Paul sont riches !",
+              "en": "Paul’s brothers are rich!",
+              "audio": "audio/02.02/04.mp3"
+            },
+            {
+              "fr": "Mon frère a trente ans.",
+              "en": "My brother is thirty."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la sœur",
+              "ipa": "la sœʁ",
+              "say": "lah SUHR",
+              "gender": "f."
+            }
+          ],
+          "en": "the sister",
+          "inDialogue": true,
+          "examples": [
+            {
+              "fr": "Ma sœur se maquille.",
+              "en": "My sister is putting on makeup.",
+              "audio": "audio/12.02/02.mp3"
+            },
+            {
+              "fr": "Sa sœur est étudiante.",
+              "en": "His sister is a student."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le fils",
+              "ipa": "lə fis",
+              "say": "luh FEESS",
+              "gender": "m."
+            },
+            {
+              "fr": "la fille",
+              "ipa": "la fij",
+              "say": "lah FEE-yuh",
+              "gender": "f."
+            }
+          ],
+          "en": "the son, the daughter (la fille is also “the girl”)",
+          "inDialogue": true,
+          "examples": [
+            {
+              "fr": "Leur fils a dix ans.",
+              "en": "Their son is ten."
+            },
+            {
+              "fr": "La fille de ma fille est ma petite-fille.",
+              "en": "My daughter’s daughter is my granddaughter.",
+              "audio": "audio/10.12/05.mp3"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "l’enfant",
+              "ipa": "lɑ̃fɑ̃",
+              "say": "lah(n)-FAH(N)",
+              "gender": "m., f."
+            }
+          ],
+          "en": "the child",
+          "inDialogue": true,
+          "examples": [
+            {
+              "fr": "Les enfants sont un peu fatigués.",
+              "en": "The children are a little tired.",
+              "audio": "audio/02.07/11.mp3"
+            },
+            {
+              "fr": "Vous avez des enfants ?",
+              "en": "Do you have children?"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
