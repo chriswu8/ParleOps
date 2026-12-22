@@ -456,6 +456,27 @@
           "en": "Does he have a dog?"
         }
       ]
+    },
+    {
+      "title": "Because, since and while",
+      "body": [
+        "Parce que answers “why?”. Puisque gives a reason the listener already knows. Pendant que means two things happen at the same time.",
+        "All three become -qu’ before a vowel: parce qu’il, puisqu’elle."
+      ],
+      "examples": [
+        {
+          "fr": "Je reste parce que je suis malade.",
+          "en": "I’m staying because I’m sick."
+        },
+        {
+          "fr": "Puisque tu insistes, je viens.",
+          "en": "Since you insist, I’m coming."
+        },
+        {
+          "fr": "Il lit pendant qu’elle cuisine.",
+          "en": "He reads while she cooks."
+        }
+      ]
     }
   ]
 }
