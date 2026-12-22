@@ -235,6 +235,165 @@
           ]
         }
       ]
+    },
+    {
+      "title": "The night sky",
+      "extra": true,
+      "words": [
+        {
+          "forms": [
+            {
+              "fr": "la planète",
+              "ipa": "la planɛt",
+              "say": "lah plah-NET",
+              "gender": "f."
+            }
+          ],
+          "en": "the planet",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Il y a huit planètes.",
+              "en": "There are eight planets."
+            },
+            {
+              "fr": "notre planète",
+              "en": "our planet"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la Terre",
+              "ipa": "la tɛʁ",
+              "say": "lah TEHR",
+              "gender": "f."
+            }
+          ],
+          "en": "the Earth",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "La Terre est ronde.",
+              "en": "The Earth is round."
+            },
+            {
+              "fr": "la Terre vue de la Lune",
+              "en": "the Earth seen from the Moon"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "l’espace",
+              "ipa": "lɛspas",
+              "say": "less-PAHSS",
+              "gender": "m."
+            }
+          ],
+          "en": "space",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "un voyage dans l’espace",
+              "en": "a trip into space"
+            },
+            {
+              "fr": "Il rêve de l’espace.",
+              "en": "He dreams of space."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la fusée",
+              "ipa": "la fyze",
+              "say": "lah few-ZAY",
+              "gender": "f."
+            }
+          ],
+          "en": "the rocket",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "La fusée décolle.",
+              "en": "The rocket is taking off."
+            },
+            {
+              "fr": "une fusée rouge et blanche",
+              "en": "a red and white rocket"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "l’astronaute",
+              "ipa": "lastʁonot",
+              "say": "lahss-troh-NOHT"
+            }
+          ],
+          "en": "the astronaut",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Elle est astronaute.",
+              "en": "She’s an astronaut."
+            },
+            {
+              "fr": "L’astronaute flotte.",
+              "en": "The astronaut is floating."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le signe astrologique",
+              "ipa": "lə siɲ astʁɔlɔʒik",
+              "say": "luh see-nyuh ahss-troh-loh-ZHEEK",
+              "gender": "m."
+            }
+          ],
+          "en": "the star sign",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Quel est ton signe astrologique ?",
+              "en": "What’s your star sign?"
+            },
+            {
+              "fr": "Mon signe astrologique est Lion.",
+              "en": "My star sign is Leo."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "l’horoscope",
+              "ipa": "lɔʁɔskɔp",
+              "say": "loh-russ-KUP",
+              "gender": "m."
+            }
+          ],
+          "en": "the horoscope",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Tu lis ton horoscope ?",
+              "en": "Do you read your horoscope?"
+            },
+            {
+              "fr": "un horoscope amusant",
+              "en": "a funny horoscope"
+            }
+          ]
+        }
+      ]
     }
   ]
 }
