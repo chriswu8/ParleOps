@@ -177,5 +177,28 @@
       ]
     }
   ],
-  "expressions": []
+  "expressions": [
+    {
+      "title": "Endings you do not say",
+      "body": [
+        "The endings -e, -es and -ent on a verb are silent. Ils parlent sounds like il parle, so you often need the context to know if it is one person or several.",
+        "Never pronounce the -ent of a verb. It is only sounded in other words, such as souvent, where it is a nasal vowel."
+      ],
+      "examples": [
+        {
+          "fr": "Il parle beaucoup.",
+          "en": "He talks a lot."
+        },
+        {
+          "fr": "Ils parlent beaucoup.",
+          "en": "They talk a lot."
+        },
+        {
+          "fr": "Elles sont souvent au café.",
+          "en": "They are often at the café.",
+          "audio": "audio/02.07/06.mp3"
+        }
+      ]
+    }
+  ]
 }
