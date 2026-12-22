@@ -249,6 +249,334 @@
           ]
         }
       ]
+    },
+    {
+      "title": "Crime and justice",
+      "extra": true,
+      "words": [
+        {
+          "forms": [
+            {
+              "fr": "le vol",
+              "ipa": "lə vɔl",
+              "say": "luh VUL",
+              "gender": "m."
+            }
+          ],
+          "en": "the theft, the flight",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "un vol de vélo",
+              "en": "a bike theft"
+            },
+            {
+              "fr": "Il a déclaré le vol.",
+              "en": "He reported the theft."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le voleur",
+              "ipa": "lə vɔlœʁ",
+              "say": "luh voh-LUHR",
+              "gender": "m."
+            },
+            {
+              "fr": "la voleuse",
+              "ipa": "la vɔløz",
+              "say": "lah voh-LUHZ",
+              "gender": "f."
+            }
+          ],
+          "en": "the thief",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Au voleur !",
+              "en": "Stop, thief!"
+            },
+            {
+              "fr": "Le voleur a été arrêté.",
+              "en": "The thief was arrested."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le crime",
+              "ipa": "lə kʁim",
+              "say": "luh KREEM",
+              "gender": "m."
+            }
+          ],
+          "en": "the crime",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "le lieu du crime",
+              "en": "the scene of the crime"
+            },
+            {
+              "fr": "Il est accusé d’un crime.",
+              "en": "He is accused of a crime."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la victime",
+              "ipa": "la viktim",
+              "say": "lah veek-TEEM",
+              "gender": "f."
+            }
+          ],
+          "en": "the victim",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "La victime est une femme.",
+              "en": "The victim is a woman."
+            },
+            {
+              "fr": "Ils aident les victimes.",
+              "en": "They help the victims."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "l’enquête",
+              "ipa": "lɑ̃kɛt",
+              "say": "lah(n)-KET",
+              "gender": "f."
+            }
+          ],
+          "en": "the investigation",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "L’enquête continue.",
+              "en": "The investigation goes on."
+            },
+            {
+              "fr": "ouvrir une enquête",
+              "en": "to open an investigation"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la preuve",
+              "ipa": "la pʁøv",
+              "say": "lah PRUHV",
+              "gender": "f."
+            }
+          ],
+          "en": "the proof, the evidence",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Il n’y a aucune preuve.",
+              "en": "There is no evidence."
+            },
+            {
+              "fr": "C’est la preuve qu’il ment.",
+              "en": "It’s proof that he’s lying."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le procès",
+              "ipa": "lə pʁɔsɛ",
+              "say": "luh proh-SEH",
+              "gender": "m."
+            }
+          ],
+          "en": "the trial",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Le procès commence lundi.",
+              "en": "The trial starts on Monday."
+            },
+            {
+              "fr": "Elle a gagné son procès.",
+              "en": "She won her case."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le juge",
+              "ipa": "lə ʒyʒ",
+              "say": "luh ZHEWZH",
+              "gender": "m."
+            },
+            {
+              "fr": "la juge",
+              "ipa": "la ʒyʒ",
+              "say": "lah ZHEWZH",
+              "gender": "f."
+            }
+          ],
+          "en": "the judge",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Le juge écoute le témoin.",
+              "en": "The judge is listening to the witness."
+            },
+            {
+              "fr": "La juge a décidé.",
+              "en": "The judge has decided."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la loi",
+              "ipa": "la lwa",
+              "say": "lah LWAH",
+              "gender": "f."
+            }
+          ],
+          "en": "the law",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "C’est contre la loi.",
+              "en": "It’s against the law."
+            },
+            {
+              "fr": "voter une loi",
+              "en": "to pass a law"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "coupable",
+              "ipa": "kupabl",
+              "say": "koo-PAHBL"
+            }
+          ],
+          "en": "guilty",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Il est coupable.",
+              "en": "He is guilty."
+            },
+            {
+              "fr": "Je me sens coupable.",
+              "en": "I feel guilty."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "innocent",
+              "ipa": "inɔsɑ̃",
+              "say": "ee-noh-SAH(N)"
+            },
+            {
+              "fr": "innocente",
+              "ipa": "inɔsɑ̃t",
+              "say": "ee-noh-SAH(N)T"
+            }
+          ],
+          "en": "innocent",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Elle est innocente.",
+              "en": "She is innocent."
+            },
+            {
+              "fr": "Il se dit innocent.",
+              "en": "He says he’s innocent."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "l’amende",
+              "ipa": "lamɑ̃d",
+              "say": "lah-MAH(N)D",
+              "gender": "f."
+            }
+          ],
+          "en": "the fine",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "une amende de cent euros",
+              "en": "a hundred-euro fine"
+            },
+            {
+              "fr": "J’ai eu une amende.",
+              "en": "I got a fine."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la prison",
+              "ipa": "la pʁizɔ̃",
+              "say": "lah pree-ZOH(N)",
+              "gender": "f."
+            }
+          ],
+          "en": "the prison",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Il sort de prison.",
+              "en": "He’s getting out of prison."
+            },
+            {
+              "fr": "deux ans de prison",
+              "en": "two years in prison"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "arrêter",
+              "ipa": "aʁɛte",
+              "say": "ah-reh-TAY"
+            }
+          ],
+          "en": "to arrest, to stop",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "La police l’a arrêté.",
+              "en": "The police arrested him."
+            },
+            {
+              "fr": "Arrête de crier !",
+              "en": "Stop shouting!"
+            }
+          ]
+        }
+      ]
     }
   ]
 }
