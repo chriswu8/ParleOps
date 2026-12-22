@@ -2695,5 +2695,635 @@
       "coup",
       "casual-or-careful"
     ]
+  },
+  "un-coup-d-oeil": {
+    "headword": "un coup d’œil",
+    "literal": "a strike of eye",
+    "words": [
+      {
+        "word": "coup",
+        "en": "hit"
+      },
+      {
+        "word": "d’",
+        "en": "of"
+      },
+      {
+        "word": "œil",
+        "en": "eye"
+      }
+    ],
+    "picture": {
+      "literal": "👁️💥",
+      "meaning": "👀📄"
+    },
+    "meaning": "A quick look. Your eye touches something and moves on.",
+    "usage": "Use it with *jeter*: *jeter un coup d’œil à*. It works at work and at home.",
+    "scene": {
+      "situation": "A colleague has finished a report.",
+      "lines": [
+        {
+          "speaker": "A",
+          "fr": "Tu peux jeter un coup d’œil à mon texte ?",
+          "en": "Can you take a quick look at my text?",
+          "voice": "female"
+        },
+        {
+          "speaker": "B",
+          "fr": "Oui, donne.",
+          "en": "Sure, give it to me.",
+          "voice": "male"
+        }
+      ],
+      "why": "She wants a fast check, not a careful study."
+    },
+    "example": {
+      "fr": "D’un coup d’œil, il a tout compris.",
+      "en": "At a glance, he understood everything."
+    },
+    "mistake": "*Œil* is one eye. The plural is *yeux*, but the phrase stays *coup d’œil*.",
+    "articles": [
+      "coup"
+    ]
+  },
+  "un-coup-de-soleil": {
+    "headword": "un coup de soleil",
+    "literal": "a strike of sun",
+    "words": [
+      {
+        "word": "coup",
+        "en": "hit"
+      },
+      {
+        "word": "de",
+        "en": "of"
+      },
+      {
+        "word": "soleil",
+        "en": "sun"
+      }
+    ],
+    "picture": {
+      "literal": "☀️💥",
+      "meaning": "🦞🧴"
+    },
+    "meaning": "A sunburn. The sun has “hit” your skin.",
+    "usage": "Use it with *prendre*, *attraper* or *avoir*.",
+    "scene": {
+      "situation": "Someone comes back red from the beach.",
+      "lines": [
+        {
+          "speaker": "A",
+          "fr": "Aïe, ne me touche pas !",
+          "en": "Ouch, don’t touch me!",
+          "voice": "female"
+        },
+        {
+          "speaker": "B",
+          "fr": "Tu as pris un coup de soleil !",
+          "en": "You got sunburned!",
+          "voice": "male"
+        }
+      ],
+      "why": "Her skin is red and it hurts."
+    },
+    "example": {
+      "fr": "Mets un chapeau, tu vas attraper un coup de soleil.",
+      "en": "Put on a hat, you’re going to get sunburned."
+    },
+    "mistake": "It is not a sunny day (*une journée de soleil*) or sunstroke (*une insolation*).",
+    "articles": [
+      "coup"
+    ]
+  },
+  "tout-a-coup": {
+    "headword": "tout à coup",
+    "literal": "all at strike",
+    "words": [
+      {
+        "word": "tout",
+        "en": "all"
+      },
+      {
+        "word": "à",
+        "en": "at"
+      },
+      {
+        "word": "coup",
+        "en": "hit"
+      }
+    ],
+    "picture": {
+      "literal": "⏱️💥",
+      "meaning": "😲"
+    },
+    "meaning": "Suddenly. Something happens in one instant, like a hit.",
+    "usage": "Use it in stories, to start the surprising part.",
+    "scene": {
+      "situation": "Someone is telling a scary story.",
+      "lines": [
+        {
+          "speaker": "A",
+          "fr": "On dormait dans la tente. Et tout à coup...",
+          "en": "We were sleeping in the tent. And suddenly...",
+          "voice": "female"
+        },
+        {
+          "speaker": "B",
+          "fr": "Quoi ? Quoi ?",
+          "en": "What? What?",
+          "voice": "male"
+        }
+      ],
+      "why": "It tells the listener that a surprise is coming."
+    },
+    "example": {
+      "fr": "Tout à coup, le chien a aboyé.",
+      "en": "Suddenly the dog barked."
+    },
+    "mistake": "Do not mix it up with *tout à fait* (absolutely) or *tout à l’heure* (in a moment, a moment ago).",
+    "articles": [
+      "coup"
+    ]
+  },
+  "ca-vaut-le-coup": {
+    "headword": "ça vaut le coup",
+    "literal": "that is worth the strike",
+    "words": [
+      {
+        "word": "ça",
+        "en": "that, it"
+      },
+      {
+        "word": "vaut",
+        "en": "is worth (from valoir)"
+      },
+      {
+        "word": "le",
+        "en": "the"
+      },
+      {
+        "word": "coup",
+        "en": "hit, go, try"
+      }
+    ],
+    "picture": {
+      "literal": "🎯💥",
+      "meaning": "👍🎟️"
+    },
+    "meaning": "It is worth it. *Coup* here is a try: the try is worth making.",
+    "usage": "Use it to recommend something that costs time, money or effort.",
+    "scene": {
+      "situation": "Two tourists wonder about a long climb.",
+      "lines": [
+        {
+          "speaker": "A",
+          "fr": "C’est haut ! On monte ?",
+          "en": "It’s high! Shall we go up?",
+          "voice": "female"
+        },
+        {
+          "speaker": "B",
+          "fr": "Oui, la vue vaut le coup !",
+          "en": "Yes, the view is worth it!",
+          "voice": "male"
+        }
+      ],
+      "why": "The climb is hard, but the view makes up for it."
+    },
+    "example": {
+      "fr": "Ce livre est long, mais il vaut le coup.",
+      "en": "This book is long, but it’s worth it."
+    },
+    "mistake": "The *l* and t in *vaut* are silent: VOH. For “it’s not worth it”, say *ça ne vaut pas le coup*.",
+    "articles": [
+      "coup"
+    ]
+  },
+  "tenir-le-coup": {
+    "headword": "tenir le coup",
+    "literal": "to hold the strike",
+    "words": [
+      {
+        "word": "tenir",
+        "en": "to hold"
+      },
+      {
+        "word": "le",
+        "en": "the"
+      },
+      {
+        "word": "coup",
+        "en": "hit"
+      }
+    ],
+    "picture": {
+      "literal": "🥊🧱",
+      "meaning": "💪😮‍💨"
+    },
+    "meaning": "To keep going when things are hard. You take the hit and stay standing.",
+    "usage": "Use it to encourage someone who is tired or having a hard time.",
+    "scene": {
+      "situation": "It is the last week of exams.",
+      "lines": [
+        {
+          "speaker": "A",
+          "fr": "Je suis épuisée.",
+          "en": "I’m exhausted.",
+          "voice": "female"
+        },
+        {
+          "speaker": "B",
+          "fr": "Tiens le coup, c’est bientôt fini !",
+          "en": "Hang in there, it’s nearly over!",
+          "voice": "male"
+        }
+      ],
+      "why": "She is tired but close to the end."
+    },
+    "example": {
+      "fr": "Avec du café, je tiens le coup.",
+      "en": "With coffee, I manage."
+    },
+    "articles": [
+      "coup"
+    ]
+  },
+  "faire-la-grasse-matinee": {
+    "headword": "faire la grasse matinée",
+    "literal": "to make the fat morning",
+    "words": [
+      {
+        "word": "faire",
+        "en": "to make, to do"
+      },
+      {
+        "word": "la",
+        "en": "the"
+      },
+      {
+        "word": "grasse",
+        "en": "fat"
+      },
+      {
+        "word": "matinée",
+        "en": "morning"
+      }
+    ],
+    "picture": {
+      "literal": "🍔🌅",
+      "meaning": "😴⏰"
+    },
+    "meaning": "To stay in bed late on purpose. A “fat” morning is a thick, long one.",
+    "usage": "Use it for weekends and holidays, when there is no alarm.",
+    "scene": {
+      "situation": "It is Sunday, eleven o’clock.",
+      "lines": [
+        {
+          "speaker": "A",
+          "fr": "Tu dors encore ?",
+          "en": "Are you still sleeping?",
+          "voice": "female"
+        },
+        {
+          "speaker": "B",
+          "fr": "Oui, le dimanche, je fais la grasse matinée.",
+          "en": "Yes, on Sundays I sleep in.",
+          "voice": "male"
+        }
+      ],
+      "why": "There is nothing to get up for on Sunday."
+    },
+    "example": {
+      "fr": "Pas d’école demain : grasse matinée pour tous !",
+      "en": "No school tomorrow: everyone can sleep in!"
+    },
+    "mistake": "It is for sleeping late by choice. If the alarm did not ring, say *je me suis réveillé en retard*.",
+    "articles": [
+      "faire-makes-and-does"
+    ]
+  },
+  "passer-une-nuit-blanche": {
+    "headword": "passer une nuit blanche",
+    "literal": "to spend a white night",
+    "words": [
+      {
+        "word": "passer",
+        "en": "to pass, to spend"
+      },
+      {
+        "word": "une",
+        "en": "a"
+      },
+      {
+        "word": "nuit",
+        "en": "night"
+      },
+      {
+        "word": "blanche",
+        "en": "white, blank"
+      }
+    ],
+    "picture": {
+      "literal": "⬜🌙",
+      "meaning": "👁️☕"
+    },
+    "meaning": "To spend a whole night without sleeping. The night is “blank”: no sleep on it.",
+    "usage": "Use it for work, worry, a party or a crying baby.",
+    "scene": {
+      "situation": "A student looks very tired.",
+      "lines": [
+        {
+          "speaker": "A",
+          "fr": "Tu as l’air fatigué !",
+          "en": "You look tired!",
+          "voice": "female"
+        },
+        {
+          "speaker": "B",
+          "fr": "J’ai passé une nuit blanche avant l’examen.",
+          "en": "I was up all night before the exam.",
+          "voice": "male"
+        }
+      ],
+      "why": "He studied all night and never slept."
+    },
+    "example": {
+      "fr": "Le bébé a pleuré, on a passé une nuit blanche.",
+      "en": "The baby cried, we didn’t sleep all night."
+    },
+    "mistake": "For a night when you slept badly, say *une mauvaise nuit*.",
+    "articles": [
+      "learn-an-idiom"
+    ]
+  },
+  "dormir-comme-un-loir": {
+    "headword": "dormir comme un loir",
+    "literal": "to sleep like a dormouse",
+    "words": [
+      {
+        "word": "dormir",
+        "en": "to sleep"
+      },
+      {
+        "word": "comme",
+        "en": "like, as"
+      },
+      {
+        "word": "un",
+        "en": "a"
+      },
+      {
+        "word": "loir",
+        "en": "dormouse"
+      }
+    ],
+    "picture": {
+      "literal": "🐭💤",
+      "meaning": "😴🛏️"
+    },
+    "meaning": "To sleep very deeply. A dormouse is a small animal that sleeps for much of the year.",
+    "usage": "Use it the morning after a very good night.",
+    "scene": {
+      "situation": "A guest comes to breakfast.",
+      "lines": [
+        {
+          "speaker": "A",
+          "fr": "Bien dormi ?",
+          "en": "Sleep well?",
+          "voice": "female"
+        },
+        {
+          "speaker": "B",
+          "fr": "Oui, j’ai dormi comme un loir !",
+          "en": "Yes, I slept like a log!",
+          "voice": "male"
+        }
+      ],
+      "why": "He slept deeply and nothing woke him."
+    },
+    "example": {
+      "fr": "Le chat dort comme un loir.",
+      "en": "The cat is sound asleep."
+    },
+    "mistake": "*Loir* is an animal. *La Loire*, with an e, is a river.",
+    "articles": [
+      "learn-an-idiom"
+    ]
+  },
+  "dormir-debout": {
+    "headword": "dormir debout",
+    "literal": "to sleep standing up",
+    "words": [
+      {
+        "word": "dormir",
+        "en": "to sleep"
+      },
+      {
+        "word": "debout",
+        "en": "standing up"
+      }
+    ],
+    "picture": {
+      "literal": "🧍💤",
+      "meaning": "🥱"
+    },
+    "meaning": "To be so tired that you could fall asleep on your feet.",
+    "usage": "Use it about tiredness. *Une histoire à dormir debout* is different: a story nobody can believe.",
+    "scene": {
+      "situation": "It is midnight and a friend wants to watch another film.",
+      "lines": [
+        {
+          "speaker": "A",
+          "fr": "Encore un film ?",
+          "en": "Another film?",
+          "voice": "female"
+        },
+        {
+          "speaker": "B",
+          "fr": "Non, je dors debout !",
+          "en": "No, I’m asleep on my feet!",
+          "voice": "male"
+        }
+      ],
+      "why": "He is far too tired for a film."
+    },
+    "example": {
+      "fr": "Va te coucher, tu dors debout.",
+      "en": "Go to bed, you’re asleep on your feet."
+    },
+    "mistake": "*Debout* never changes: *elles dorment debout*.",
+    "articles": [
+      "learn-an-idiom"
+    ]
+  },
+  "la-nuit-porte-conseil": {
+    "headword": "la nuit porte conseil",
+    "literal": "the night brings advice",
+    "words": [
+      {
+        "word": "la",
+        "en": "the"
+      },
+      {
+        "word": "nuit",
+        "en": "night"
+      },
+      {
+        "word": "porte",
+        "en": "carries, brings"
+      },
+      {
+        "word": "conseil",
+        "en": "advice"
+      }
+    ],
+    "picture": {
+      "literal": "🌙📜",
+      "meaning": "🛏️💡"
+    },
+    "meaning": "Wait until morning before you decide. After a night’s sleep, you see things more clearly.",
+    "usage": "Say it to someone who has a hard choice to make.",
+    "scene": {
+      "situation": "A friend cannot decide about a job offer.",
+      "lines": [
+        {
+          "speaker": "A",
+          "fr": "J’accepte ou je refuse ?",
+          "en": "Do I accept or refuse?",
+          "voice": "female"
+        },
+        {
+          "speaker": "B",
+          "fr": "Attends demain. La nuit porte conseil.",
+          "en": "Wait until tomorrow. Sleep on it.",
+          "voice": "male"
+        }
+      ],
+      "why": "It is a big decision, so there is no need to answer tonight."
+    },
+    "example": {
+      "fr": "Ne réponds pas ce soir : la nuit porte conseil.",
+      "en": "Don’t answer tonight, sleep on it."
+    },
+    "articles": [
+      "learn-an-idiom"
+    ]
+  },
+  "mieux-vaut-tard-que-jamais": {
+    "headword": "mieux vaut tard que jamais",
+    "literal": "better is worth late than never",
+    "words": [
+      {
+        "word": "mieux",
+        "en": "better"
+      },
+      {
+        "word": "vaut",
+        "en": "is worth"
+      },
+      {
+        "word": "tard",
+        "en": "late"
+      },
+      {
+        "word": "que",
+        "en": "than, that"
+      },
+      {
+        "word": "jamais",
+        "en": "never"
+      }
+    ],
+    "picture": {
+      "literal": "⏰➡️",
+      "meaning": "🎁😅"
+    },
+    "meaning": "It is better to do something late than not at all. It is the same proverb as in English.",
+    "usage": "Say it when someone finally does something. It can be kind or a little teasing.",
+    "scene": {
+      "situation": "A birthday card arrives two weeks late.",
+      "lines": [
+        {
+          "speaker": "A",
+          "fr": "Ta carte est arrivée ce matin !",
+          "en": "Your card arrived this morning!",
+          "voice": "female"
+        },
+        {
+          "speaker": "B",
+          "fr": "Mieux vaut tard que jamais !",
+          "en": "Better late than never!",
+          "voice": "male"
+        }
+      ],
+      "why": "The card is late, but it came."
+    },
+    "example": {
+      "fr": "À soixante ans, elle apprend à nager. Mieux vaut tard que jamais !",
+      "en": "At sixty she’s learning to swim. Better late than never!"
+    },
+    "mistake": "It is *vaut* (is worth), not *faut* (must).",
+    "articles": [
+      "learn-an-idiom"
+    ]
+  },
+  "chaque-chose-en-son-temps": {
+    "headword": "chaque chose en son temps",
+    "literal": "each thing in its time",
+    "words": [
+      {
+        "word": "chaque",
+        "en": "each"
+      },
+      {
+        "word": "chose",
+        "en": "thing"
+      },
+      {
+        "word": "en",
+        "en": "in"
+      },
+      {
+        "word": "son",
+        "en": "one’s (his, her)"
+      },
+      {
+        "word": "temps",
+        "en": "time"
+      }
+    ],
+    "picture": {
+      "literal": "🧩⏳",
+      "meaning": "🧘📋"
+    },
+    "meaning": "Do not rush. Everything will be done at the right moment.",
+    "usage": "Say it to calm someone who wants everything now.",
+    "scene": {
+      "situation": "A child wants to open the presents before dinner.",
+      "lines": [
+        {
+          "speaker": "A",
+          "fr": "Les cadeaux ! Les cadeaux !",
+          "en": "Presents! Presents!",
+          "voice": "female"
+        },
+        {
+          "speaker": "B",
+          "fr": "Chaque chose en son temps. On mange d’abord.",
+          "en": "All in good time. We eat first.",
+          "voice": "male"
+        }
+      ],
+      "why": "The presents will come, but dinner is first."
+    },
+    "example": {
+      "fr": "Apprends d’abord à marcher, chaque chose en son temps.",
+      "en": "Learn to walk first, all in good time."
+    },
+    "mistake": "*Chaque* is always followed by a singular noun: *chaque chose*, never *chaque choses*.",
+    "articles": [
+      "learn-an-idiom"
+    ]
   }
 }
