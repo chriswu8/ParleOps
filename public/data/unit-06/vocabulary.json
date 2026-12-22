@@ -89,6 +89,214 @@
           ]
         }
       ]
+    },
+    {
+      "title": "Telling the time",
+      "words": [
+        {
+          "forms": [
+            {
+              "fr": "l’heure",
+              "ipa": "lœʁ",
+              "say": "LUHR",
+              "gender": "f."
+            }
+          ],
+          "en": "the hour, the time",
+          "inDialogue": true,
+          "examples": [
+            {
+              "fr": "Quelle heure est-il ?",
+              "en": "What time is it?"
+            },
+            {
+              "fr": "Nous pouvons venir à l’heure aujourd’hui.",
+              "en": "We can come on time today.",
+              "audio": "audio/07.05/02.mp3"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "midi",
+              "ipa": "midi",
+              "say": "mee-DEE",
+              "gender": "m."
+            }
+          ],
+          "en": "noon",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Il est midi.",
+              "en": "It’s noon.",
+              "audio": "audio/04.07/03-question.mp3"
+            },
+            {
+              "fr": "Il est midi et demi.",
+              "en": "It’s half past twelve.",
+              "audio": "audio/04.07/03-answer.mp3"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "minuit",
+              "ipa": "minɥi",
+              "say": "mee-NWEE",
+              "gender": "m."
+            }
+          ],
+          "en": "midnight",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Il est minuit.",
+              "en": "It’s midnight."
+            },
+            {
+              "fr": "La fête finit à minuit.",
+              "en": "The party ends at midnight."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "et demie",
+              "ipa": "e dəmi",
+              "say": "ay duh-MEE"
+            }
+          ],
+          "en": "half past",
+          "inDialogue": true,
+          "examples": [
+            {
+              "fr": "Il est une heure et demie.",
+              "en": "It’s half past one.",
+              "audio": "audio/04.07/04-question.mp3"
+            },
+            {
+              "fr": "Il est huit heures et demie.",
+              "en": "It’s half past eight."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "et quart",
+              "ipa": "e kaʁ",
+              "say": "ay KAR"
+            }
+          ],
+          "en": "quarter past",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Il est cinq heures et quart.",
+              "en": "It’s quarter past five.",
+              "audio": "audio/04.07/01-question.mp3"
+            },
+            {
+              "fr": "Il est trois heures et quart.",
+              "en": "It’s quarter past three.",
+              "audio": "audio/04.07/05-answer.mp3"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "moins le quart",
+              "ipa": "mwɛ̃ lə kaʁ",
+              "say": "mweh(n) luh KAR"
+            }
+          ],
+          "en": "quarter to",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Il est six heures moins le quart.",
+              "en": "It’s quarter to six.",
+              "audio": "audio/04.07/01-answer.mp3"
+            },
+            {
+              "fr": "Il est trois heures moins le quart.",
+              "en": "It’s quarter to three.",
+              "audio": "audio/04.07/05-question.mp3"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "tôt",
+              "ipa": "to",
+              "say": "TOH"
+            }
+          ],
+          "en": "early",
+          "inDialogue": true,
+          "examples": [
+            {
+              "fr": "C’est trop tôt !",
+              "en": "It’s too early!"
+            },
+            {
+              "fr": "Le matin, je m’entraîne tôt.",
+              "en": "In the morning, I train early.",
+              "audio": "audio/12.04/02-question.mp3"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "tard",
+              "ipa": "taʁ",
+              "say": "TAR"
+            }
+          ],
+          "en": "late",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Je vais te parler plus tard.",
+              "en": "I’ll talk to you later.",
+              "audio": "audio/09.07/09.mp3"
+            },
+            {
+              "fr": "Il est tard.",
+              "en": "It’s late."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "demain",
+              "ipa": "dəmɛ̃",
+              "say": "duh-MEH(N)"
+            }
+          ],
+          "en": "tomorrow",
+          "inDialogue": true,
+          "examples": [
+            {
+              "fr": "Est-ce que tu invites Paul demain ?",
+              "en": "Are you inviting Paul tomorrow?",
+              "audio": "audio/09.05/06-question.mp3"
+            },
+            {
+              "fr": "Demain, je suis libre.",
+              "en": "Tomorrow, I’m free."
+            }
+          ]
+        }
+      ]
     }
   ]
 }
