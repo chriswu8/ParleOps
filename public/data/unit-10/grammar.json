@@ -207,6 +207,27 @@
           "en": "We laughed a lot yesterday."
         }
       ]
+    },
+    {
+      "title": "8. La lettre ? Je l’ai écrite.",
+      "body": [
+        "With avoir, the past form changes only when the object comes first. Then it matches that object: les fleurs, je les ai achetées.",
+        "You usually hear nothing. With a few verbs you do hear a final sound: mise, prise, faite, écrite, ouverte. Lui and leur never cause a change."
+      ],
+      "examples": [
+        {
+          "fr": "Mes clés ? Je les ai perdues.",
+          "en": "My keys? I lost them."
+        },
+        {
+          "fr": "La photo ? Il l’a prise hier.",
+          "en": "The photo? He took it yesterday."
+        },
+        {
+          "fr": "Je leur ai parlé.",
+          "en": "I spoke to them."
+        }
+      ]
     }
   ],
   "expressions": [
