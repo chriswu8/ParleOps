@@ -205,6 +205,27 @@
           "en": "It’s the café where we met."
         }
       ]
+    },
+    {
+      "title": "6. Dont, and lequel after a preposition",
+      "body": [
+        "Dont replaces de + a thing or person: avoir besoin de, parler de, se servir de. It also means “whose”.",
+        "After other prepositions, use lequel, laquelle, lesquels or lesquelles for things, and qui for people: l’ami avec qui je travaille."
+      ],
+      "examples": [
+        {
+          "fr": "C’est l’outil dont j’ai besoin.",
+          "en": "It’s the tool I need."
+        },
+        {
+          "fr": "L’ami dont je t’ai parlé arrive.",
+          "en": "The friend I told you about is coming."
+        },
+        {
+          "fr": "la chaise sur laquelle il est assis",
+          "en": "the chair he’s sitting on"
+        }
+      ]
     }
   ],
   "expressions": []
