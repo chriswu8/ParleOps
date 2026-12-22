@@ -214,6 +214,27 @@
           "audio": "audio/05.08/13.mp3"
         }
       ]
+    },
+    {
+      "title": "7. This one, that one: celui",
+      "body": [
+        "Celui, celle, ceux and celles replace a noun you have already mentioned. Add -ci for the near one and -là for the far one.",
+        "Before de they show whose it is: celui de Marc. Ceci, cela and ça mean “this” and “that” with no noun at all."
+      ],
+      "examples": [
+        {
+          "fr": "Je préfère celui-ci.",
+          "en": "I prefer this one."
+        },
+        {
+          "fr": "Mes chaussures et celles de Marc",
+          "en": "My shoes and Marc’s"
+        },
+        {
+          "fr": "Ça coûte combien ?",
+          "en": "How much does that cost?"
+        }
+      ]
     }
   ],
   "expressions": [
