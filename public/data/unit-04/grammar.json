@@ -244,6 +244,27 @@
           "en": "Is it on the left or on the right?"
         }
       ]
+    },
+    {
+      "title": "Stopping a stranger politely",
+      "body": [
+        "Start with Pardon or Excusez-moi, then madame or monsieur, and only then ask your question.",
+        "To answer merci, say Je vous en prie to a stranger and De rien to a friend. In Québec you will also hear Bienvenue."
+      ],
+      "examples": [
+        {
+          "fr": "Pardon, madame. Où est le métro ?",
+          "en": "Excuse me, ma’am. Where is the subway?"
+        },
+        {
+          "fr": "Je vous en prie, monsieur.",
+          "en": "You’re welcome, sir."
+        },
+        {
+          "fr": "De rien !",
+          "en": "You’re welcome! (informal)"
+        }
+      ]
     }
   ]
 }
