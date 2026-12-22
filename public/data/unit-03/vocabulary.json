@@ -1672,6 +1672,320 @@
           ]
         }
       ]
+    },
+    {
+      "title": "Places and buildings",
+      "extra": true,
+      "words": [
+        {
+          "forms": [
+            {
+              "fr": "le lieu",
+              "ipa": "lə ljø",
+              "say": "luh LYUH",
+              "gender": "m."
+            }
+          ],
+          "en": "the place",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "C’est un lieu tranquille.",
+              "en": "It’s a quiet place."
+            },
+            {
+              "fr": "un lieu public",
+              "en": "a public place"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le pays",
+              "ipa": "lə pei",
+              "say": "luh pay-EE",
+              "gender": "m."
+            }
+          ],
+          "en": "the country",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "C’est un grand pays.",
+              "en": "It’s a big country."
+            },
+            {
+              "fr": "J’adore ce pays.",
+              "en": "I love this country."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le bâtiment",
+              "ipa": "lə batimɑ̃",
+              "say": "luh bah-tee-MAH(N)",
+              "gender": "m."
+            }
+          ],
+          "en": "the building",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Le bâtiment est moderne.",
+              "en": "The building is modern."
+            },
+            {
+              "fr": "J’habite dans ce bâtiment.",
+              "en": "I live in this building."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "l’étage",
+              "ipa": "letaʒ",
+              "say": "lay-TAHZH",
+              "gender": "m."
+            }
+          ],
+          "en": "the floor, the story",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "J’habite au premier étage.",
+              "en": "I live on the second floor."
+            },
+            {
+              "fr": "Il y a dix étages.",
+              "en": "There are ten floors."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "l’escalier",
+              "ipa": "lɛskalje",
+              "say": "less-kah-LYAY",
+              "gender": "m."
+            }
+          ],
+          "en": "the stairs",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "L’escalier est étroit.",
+              "en": "The stairs are narrow."
+            },
+            {
+              "fr": "Il est dans l’escalier.",
+              "en": "He’s on the stairs."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "l’ascenseur",
+              "ipa": "lasɑ̃sœʁ",
+              "say": "lah-sah(n)-SUHR",
+              "gender": "m."
+            }
+          ],
+          "en": "the elevator",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "L’ascenseur est lent.",
+              "en": "The elevator is slow."
+            },
+            {
+              "fr": "Il n’y a pas d’ascenseur.",
+              "en": "There’s no elevator."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "l’entrée",
+              "ipa": "lɑ̃tʁe",
+              "say": "lah(n)-TRAY",
+              "gender": "f."
+            }
+          ],
+          "en": "the entrance, the first course",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "L’entrée est à gauche.",
+              "en": "The entrance is on the left."
+            },
+            {
+              "fr": "Je t’attends à l’entrée.",
+              "en": "I’m waiting for you at the entrance."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la sortie",
+              "ipa": "la sɔʁti",
+              "say": "lah sor-TEE",
+              "gender": "f."
+            }
+          ],
+          "en": "the exit",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Où est la sortie ?",
+              "en": "Where is the exit?"
+            },
+            {
+              "fr": "La sortie est là-bas.",
+              "en": "The exit is over there."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "l’église",
+              "ipa": "leɡliz",
+              "say": "lay-GLEEZ",
+              "gender": "f."
+            }
+          ],
+          "en": "the church",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "L’église est ancienne.",
+              "en": "The church is old."
+            },
+            {
+              "fr": "Il y a une église dans ma rue.",
+              "en": "There’s a church on my street."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "l’avenue",
+              "ipa": "lavny",
+              "say": "lahv-NEW",
+              "gender": "f."
+            }
+          ],
+          "en": "the avenue",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "une belle avenue",
+              "en": "a beautiful avenue"
+            },
+            {
+              "fr": "J’habite avenue du Parc.",
+              "en": "I live on Avenue du Parc."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le musée",
+              "ipa": "lə myze",
+              "say": "luh mew-ZAY",
+              "gender": "m."
+            }
+          ],
+          "en": "the museum",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Le musée ferme à six heures.",
+              "en": "The museum closes at six."
+            },
+            {
+              "fr": "J’adore ce musée.",
+              "en": "I love this museum."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le théâtre",
+              "ipa": "lə teatʁ",
+              "say": "luh tay-AHTR",
+              "gender": "m."
+            }
+          ],
+          "en": "the theater",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "J’aime le théâtre.",
+              "en": "I like the theater."
+            },
+            {
+              "fr": "Le théâtre est à côté.",
+              "en": "The theater is next door."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "l’autobus",
+              "ipa": "lotobys",
+              "say": "loh-toh-BEWSS",
+              "gender": "m."
+            }
+          ],
+          "en": "the bus",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "L’autobus arrive.",
+              "en": "The bus is coming."
+            },
+            {
+              "fr": "Je cherche l’autobus.",
+              "en": "I’m looking for the bus."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "les bagages",
+              "ipa": "le baɡaʒ",
+              "say": "lay bah-GAHZH",
+              "gender": "m."
+            }
+          ],
+          "en": "the luggage",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Mes bagages sont lourds.",
+              "en": "My luggage is heavy."
+            },
+            {
+              "fr": "Où sont tes bagages ?",
+              "en": "Where is your luggage?"
+            }
+          ]
+        }
+      ]
     }
   ]
 }
