@@ -117,6 +117,31 @@
           "en": "Until he comes back, rest."
         }
       ]
+    },
+    {
+      "title": "4. Before doing, after having done",
+      "body": [
+        "When the same person does both actions, skip que and use the basic verb. After après, use avoir or être + the past participle.",
+        "Sans, pour, afin de and au lieu de also take the basic verb. English uses “-ing” here, French never does."
+      ],
+      "examples": [
+        {
+          "fr": "Lave-toi les mains avant de manger.",
+          "en": "Wash your hands before eating."
+        },
+        {
+          "fr": "Après avoir dîné, ils ont dansé.",
+          "en": "After having dinner, they danced."
+        },
+        {
+          "fr": "Après être rentrée, elle a dormi.",
+          "en": "After getting home, she slept."
+        },
+        {
+          "fr": "Il est parti sans dire au revoir.",
+          "en": "He left without saying goodbye."
+        }
+      ]
     }
   ],
   "expressions": []
