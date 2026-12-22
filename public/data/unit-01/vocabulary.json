@@ -1169,6 +1169,378 @@
           ]
         }
       ]
+    },
+    {
+      "title": "What someone is like",
+      "extra": true,
+      "words": [
+        {
+          "forms": [
+            {
+              "fr": "intelligent",
+              "ipa": "ɛ̃tɛliʒɑ̃",
+              "say": "eh(n)-teh-lee-ZHAH(N)"
+            },
+            {
+              "fr": "intelligente",
+              "ipa": "ɛ̃tɛliʒɑ̃t",
+              "say": "eh(n)-teh-lee-ZHAH(N)T"
+            }
+          ],
+          "en": "intelligent",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Il est intelligent.",
+              "en": "He’s intelligent."
+            },
+            {
+              "fr": "Mon amie est intelligente.",
+              "en": "My friend is intelligent."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "sympathique",
+              "ipa": "sɛ̃patik",
+              "say": "seh(n)-pah-TEEK"
+            }
+          ],
+          "en": "nice, likable",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Marc est sympathique.",
+              "en": "Marc is nice."
+            },
+            {
+              "fr": "Les voisins sont sympathiques.",
+              "en": "The neighbors are nice."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "timide",
+              "ipa": "timid",
+              "say": "tee-MEED"
+            }
+          ],
+          "en": "shy",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Le garçon est timide.",
+              "en": "The boy is shy."
+            },
+            {
+              "fr": "Je suis un peu timide.",
+              "en": "I’m a little shy."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "sociable",
+              "ipa": "sɔsjabl",
+              "say": "soh-SYAHBL"
+            }
+          ],
+          "en": "friendly, outgoing",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Rachelle est sociable.",
+              "en": "Rachelle is outgoing."
+            },
+            {
+              "fr": "Son chien est sociable.",
+              "en": "His dog is friendly."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "sincère",
+              "ipa": "sɛ̃sɛʁ",
+              "say": "seh(n)-SEHR"
+            }
+          ],
+          "en": "sincere",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "C’est un ami sincère.",
+              "en": "He’s a sincere friend."
+            },
+            {
+              "fr": "Vous êtes sincère ?",
+              "en": "Are you sincere?"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "content",
+              "ipa": "kɔ̃tɑ̃",
+              "say": "koh(n)-TAH(N)"
+            },
+            {
+              "fr": "contente",
+              "ipa": "kɔ̃tɑ̃t",
+              "say": "koh(n)-TAH(N)T"
+            }
+          ],
+          "en": "happy, pleased",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Il est content.",
+              "en": "He’s pleased."
+            },
+            {
+              "fr": "Elle est contente ici.",
+              "en": "She’s happy here."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "triste",
+              "ipa": "tʁist",
+              "say": "TREEST"
+            }
+          ],
+          "en": "sad",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Pourquoi es-tu triste ?",
+              "en": "Why are you sad?"
+            },
+            {
+              "fr": "C’est un film triste.",
+              "en": "It’s a sad movie."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "fatigué",
+              "ipa": "fatiɡe",
+              "say": "fah-tee-GAY"
+            },
+            {
+              "fr": "fatiguée",
+              "ipa": "fatiɡe",
+              "say": "fah-tee-GAY"
+            }
+          ],
+          "en": "tired",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "David est fatigué.",
+              "en": "David is tired."
+            },
+            {
+              "fr": "Elle est très fatiguée.",
+              "en": "She’s very tired."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "fort",
+              "ipa": "fɔʁ",
+              "say": "FOR"
+            },
+            {
+              "fr": "forte",
+              "ipa": "fɔʁt",
+              "say": "FORT"
+            }
+          ],
+          "en": "strong",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Il est grand et fort.",
+              "en": "He’s tall and strong."
+            },
+            {
+              "fr": "Elle est forte en maths.",
+              "en": "She’s good at math."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "costaud",
+              "ipa": "kɔsto",
+              "say": "kuss-TOH"
+            },
+            {
+              "fr": "costaude",
+              "ipa": "kɔstod",
+              "say": "kuss-TOHD"
+            }
+          ],
+          "en": "sturdy, well built",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Mon frère est costaud.",
+              "en": "My brother is sturdy."
+            },
+            {
+              "fr": "Elle est petite mais costaude.",
+              "en": "She’s small but sturdy."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "mince",
+              "ipa": "mɛ̃s",
+              "say": "MEH(N)SS"
+            }
+          ],
+          "en": "thin, slim",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Elle est grande et mince.",
+              "en": "She’s tall and slim."
+            },
+            {
+              "fr": "Il est mince.",
+              "en": "He’s thin."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "gros",
+              "ipa": "ɡʁo",
+              "say": "GROH"
+            },
+            {
+              "fr": "grosse",
+              "ipa": "ɡʁos",
+              "say": "GROHSS"
+            }
+          ],
+          "en": "fat, big",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "C’est un gros chat.",
+              "en": "It’s a fat cat."
+            },
+            {
+              "fr": "une grosse valise",
+              "en": "a big suitcase"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "riche",
+              "ipa": "ʁiʃ",
+              "say": "REESH"
+            }
+          ],
+          "en": "rich",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Ils sont riches.",
+              "en": "They’re rich."
+            },
+            {
+              "fr": "Le dessert est trop riche.",
+              "en": "The dessert is too rich."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "pauvre",
+              "ipa": "povʁ",
+              "say": "POHVR"
+            }
+          ],
+          "en": "poor",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "C’est un pays pauvre.",
+              "en": "It’s a poor country."
+            },
+            {
+              "fr": "Pauvre David !",
+              "en": "Poor David!"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "avare",
+              "ipa": "avaʁ",
+              "say": "ah-VAR"
+            }
+          ],
+          "en": "stingy",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Il est riche mais avare.",
+              "en": "He’s rich but stingy."
+            },
+            {
+              "fr": "Ne sois pas avare !",
+              "en": "Don’t be stingy!"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "idéaliste",
+              "ipa": "idealist",
+              "say": "ee-day-ah-LEEST"
+            }
+          ],
+          "en": "idealistic",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Les étudiants sont idéalistes.",
+              "en": "The students are idealistic."
+            },
+            {
+              "fr": "Elle est idéaliste.",
+              "en": "She’s idealistic."
+            }
+          ]
+        }
+      ]
     }
   ]
 }
