@@ -300,5 +300,27 @@
       ]
     }
   ],
-  "expressions": []
+  "expressions": [
+    {
+      "title": "Introducing people",
+      "body": [
+        "Say Je vous présente or Je te présente + the name. Answer with Enchanté, and to an Enchanté you can reply Moi de même.",
+        "To keep talking, ask Que faites-vous dans la vie ? or À quoi vous intéressez-vous ?"
+      ],
+      "examples": [
+        {
+          "fr": "Je te présente mon frère.",
+          "en": "Meet my brother."
+        },
+        {
+          "fr": "Depuis quand êtes-vous à Montréal ?",
+          "en": "How long have you been in Montréal?"
+        },
+        {
+          "fr": "À quoi vous intéressez-vous ?",
+          "en": "What are you interested in?"
+        }
+      ]
+    }
+  ]
 }
