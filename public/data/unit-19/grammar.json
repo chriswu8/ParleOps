@@ -235,5 +235,26 @@
       ]
     }
   ],
-  "expressions": []
+  "expressions": [
+    {
+      "title": "Agreeing and disagreeing",
+      "body": [
+        "Tu as raison and Je suis d’accord are safe. To disagree politely, start with a small yes: Oui, mais... or Je comprends, cependant...."
+      ],
+      "examples": [
+        {
+          "fr": "Je suis tout à fait d’accord.",
+          "en": "I completely agree."
+        },
+        {
+          "fr": "Je ne partage pas votre avis.",
+          "en": "I don’t share your opinion."
+        },
+        {
+          "fr": "Ça se discute.",
+          "en": "That’s debatable."
+        }
+      ]
+    }
+  ]
 }
