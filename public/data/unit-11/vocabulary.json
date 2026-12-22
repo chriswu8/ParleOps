@@ -1905,6 +1905,320 @@
           ]
         }
       ]
+    },
+    {
+      "title": "Flowers and plants",
+      "extra": true,
+      "words": [
+        {
+          "forms": [
+            {
+              "fr": "l’herbe",
+              "ipa": "lɛʁb",
+              "say": "LEHRB",
+              "gender": "f."
+            }
+          ],
+          "en": "the grass",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "On marchait dans l’herbe.",
+              "en": "We walked in the grass."
+            },
+            {
+              "fr": "L’herbe est haute.",
+              "en": "The grass is tall."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le gazon",
+              "ipa": "lə ɡazɔ̃",
+              "say": "luh gah-ZOH(N)",
+              "gender": "m."
+            }
+          ],
+          "en": "the lawn",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Papa coupait le gazon.",
+              "en": "Dad used to mow the lawn."
+            },
+            {
+              "fr": "un gazon bien vert",
+              "en": "a nice green lawn"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la rose",
+              "ipa": "la ʁoz",
+              "say": "lah ROHZ",
+              "gender": "f."
+            }
+          ],
+          "en": "the rose",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Elle aimait les roses.",
+              "en": "She loved roses."
+            },
+            {
+              "fr": "une rose rouge",
+              "en": "a red rose"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la marguerite",
+              "ipa": "la maʁɡəʁit",
+              "say": "lah mar-guh-REET",
+              "gender": "f."
+            }
+          ],
+          "en": "the daisy",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "un bouquet de marguerites",
+              "en": "a bouquet of daisies"
+            },
+            {
+              "fr": "Des marguerites poussaient ici.",
+              "en": "Daisies used to grow here."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la tulipe",
+              "ipa": "la tylip",
+              "say": "lah tew-LEEP",
+              "gender": "f."
+            }
+          ],
+          "en": "the tulip",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "des tulipes jaunes",
+              "en": "yellow tulips"
+            },
+            {
+              "fr": "La tulipe est ma fleur préférée.",
+              "en": "The tulip is my favorite flower."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "l’iris",
+              "ipa": "liʁis",
+              "say": "lee-REESS",
+              "gender": "m."
+            }
+          ],
+          "en": "the iris",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "un iris bleu",
+              "en": "a blue iris"
+            },
+            {
+              "fr": "Les iris étaient près de l’eau.",
+              "en": "The irises were near the water."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le lilas",
+              "ipa": "lə lila",
+              "say": "luh lee-LAH",
+              "gender": "m."
+            }
+          ],
+          "en": "the lilac",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Le lilas sentait bon.",
+              "en": "The lilac smelled good."
+            },
+            {
+              "fr": "du lilas blanc",
+              "en": "white lilac"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le lys",
+              "ipa": "lə lis",
+              "say": "luh LEESS",
+              "gender": "m."
+            }
+          ],
+          "en": "the lily",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "un lys blanc",
+              "en": "a white lily"
+            },
+            {
+              "fr": "Le lys est une fleur royale.",
+              "en": "The lily is a royal flower."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "l’orchidée",
+              "ipa": "lɔʁkide",
+              "say": "lor-kee-DAY",
+              "gender": "f."
+            }
+          ],
+          "en": "the orchid",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "une orchidée rare",
+              "en": "a rare orchid"
+            },
+            {
+              "fr": "Mamie avait trois orchidées.",
+              "en": "Grandma had three orchids."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le cactus",
+              "ipa": "lə kaktys",
+              "say": "luh kahk-TEWSS",
+              "gender": "m."
+            }
+          ],
+          "en": "the cactus",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Le cactus n’a pas besoin d’eau.",
+              "en": "The cactus doesn’t need water."
+            },
+            {
+              "fr": "un petit cactus",
+              "en": "a small cactus"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la tige",
+              "ipa": "la tiʒ",
+              "say": "lah TEEZH",
+              "gender": "f."
+            }
+          ],
+          "en": "the stem",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "une fleur à longue tige",
+              "en": "a long-stemmed flower"
+            },
+            {
+              "fr": "La tige est cassée.",
+              "en": "The stem is broken."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le pétale",
+              "ipa": "lə petal",
+              "say": "luh pay-TAHL",
+              "gender": "m."
+            }
+          ],
+          "en": "the petal",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "un pétale de rose",
+              "en": "a rose petal"
+            },
+            {
+              "fr": "Les pétales tombaient.",
+              "en": "The petals were falling."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la vigne",
+              "ipa": "la viɲ",
+              "say": "lah VEE-nyuh",
+              "gender": "f."
+            }
+          ],
+          "en": "the vine",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Il travaillait dans la vigne.",
+              "en": "He used to work in the vineyard."
+            },
+            {
+              "fr": "une feuille de vigne",
+              "en": "a vine leaf"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le vignoble",
+              "ipa": "lə viɲɔbl",
+              "say": "luh vee-NYUBL",
+              "gender": "m."
+            }
+          ],
+          "en": "the vineyard",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "On visitait un vignoble.",
+              "en": "We were visiting a vineyard."
+            },
+            {
+              "fr": "le vignoble de Bordeaux",
+              "en": "the Bordeaux vineyards"
+            }
+          ]
+        }
+      ]
     }
   ]
 }
