@@ -172,6 +172,35 @@
           "en": "It rained so much that the street is under water."
         }
       ]
+    },
+    {
+      "title": "6. Il with no one behind it",
+      "body": [
+        "Some verbs only take il, and it stands for nothing. Il pleut and il faut are two you know. Here are more.",
+        "Il paraît que means “I hear that”. Il s’agit de means “it is about” or “it is a matter of”."
+      ],
+      "examples": [
+        {
+          "fr": "Il reste deux places.",
+          "en": "There are two seats left."
+        },
+        {
+          "fr": "Il manque une chaise.",
+          "en": "There’s one chair missing."
+        },
+        {
+          "fr": "Il s’agit d’un accident.",
+          "en": "It’s about an accident."
+        },
+        {
+          "fr": "Il paraît qu’il va neiger.",
+          "en": "I hear it’s going to snow."
+        },
+        {
+          "fr": "Il vaut mieux attendre.",
+          "en": "It’s better to wait."
+        }
+      ]
     }
   ],
   "expressions": []
