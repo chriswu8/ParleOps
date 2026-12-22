@@ -1016,6 +1016,291 @@
           ]
         }
       ]
+    },
+    {
+      "title": "Idioms about work and money",
+      "extra": true,
+      "words": [
+        {
+          "forms": [
+            {
+              "fr": "être aux anges",
+              "ipa": "ɛtʁ oz‿ɑ̃ʒ",
+              "say": "etr oh-ZAH(N)ZH"
+            }
+          ],
+          "en": "to be over the moon",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Elle est aux anges !",
+              "en": "She’s over the moon!"
+            },
+            {
+              "fr": "J’étais aux anges.",
+              "en": "I was over the moon."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "mettre la main à la pâte",
+              "ipa": "mɛtʁ la mɛ̃ a la pat",
+              "say": "metr lah meh(n) ah lah PAHT"
+            }
+          ],
+          "en": "to pitch in",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Tout le monde met la main à la pâte.",
+              "en": "Everyone pitches in."
+            },
+            {
+              "fr": "Viens mettre la main à la pâte !",
+              "en": "Come and pitch in!"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "jeter l’argent par les fenêtres",
+              "ipa": "ʒəte laʁʒɑ̃ paʁ le fənɛtʁ",
+              "say": "zhuh-tay lar-zhah(n) par lay fuh-NETR"
+            }
+          ],
+          "en": "to throw money away",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Il jette l’argent par les fenêtres.",
+              "en": "He throws money away."
+            },
+            {
+              "fr": "Arrête de jeter l’argent par les fenêtres !",
+              "en": "Stop throwing money away!"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "être fauché",
+              "ipa": "ɛtʁ foʃe",
+              "say": "etr foh-SHAY"
+            },
+            {
+              "fr": "être fauchée",
+              "ipa": "ɛtʁ foʃe",
+              "say": "etr foh-SHAY"
+            }
+          ],
+          "en": "to be broke",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Je suis fauché ce mois-ci.",
+              "en": "I’m broke this month. (a man speaking)",
+              "voice": "male"
+            },
+            {
+              "fr": "Elle est toujours fauchée.",
+              "en": "She’s always broke."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "pour une bouchée de pain",
+              "ipa": "puʁ yn buʃe də pɛ̃",
+              "say": "poor ewn boo-shay duh PEH(N)"
+            }
+          ],
+          "en": "for next to nothing",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Il l’a eu pour une bouchée de pain.",
+              "en": "He got it for next to nothing."
+            },
+            {
+              "fr": "une maison pour une bouchée de pain",
+              "en": "a house for a song"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "l’argent ne fait pas le bonheur",
+              "ipa": "laʁʒɑ̃ nə fɛ pa lə bɔnœʁ",
+              "say": "lar-zhah(n) nuh feh pah luh boh-NUHR"
+            }
+          ],
+          "en": "money can’t buy happiness",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "L’argent ne fait pas le bonheur, mais il aide.",
+              "en": "Money can’t buy happiness, but it helps."
+            },
+            {
+              "fr": "On dit que l’argent ne fait pas le bonheur.",
+              "en": "They say money can’t buy happiness."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "faire le pont",
+              "ipa": "fɛʁ lə pɔ̃",
+              "say": "fehr luh POH(N)"
+            }
+          ],
+          "en": "to take a long weekend",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "On fait le pont en mai.",
+              "en": "We’re taking a long weekend in May."
+            },
+            {
+              "fr": "Tu fais le pont ?",
+              "en": "Are you taking the extra day off?"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "mettre la charrue avant les bœufs",
+              "ipa": "mɛtʁ la ʃaʁy avɑ̃ le bø",
+              "say": "metr lah shah-rew ah-vah(n) lay BUH"
+            }
+          ],
+          "en": "to put the cart before the horse",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Ne mets pas la charrue avant les bœufs.",
+              "en": "Don’t put the cart before the horse."
+            },
+            {
+              "fr": "Il a mis la charrue avant les bœufs.",
+              "en": "He put the cart before the horse."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "connaître comme sa poche",
+              "ipa": "kɔnɛtʁ kɔm sa pɔʃ",
+              "say": "koh-netr kum sah PUSH"
+            }
+          ],
+          "en": "to know like the back of your hand",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Je connais Montréal comme ma poche.",
+              "en": "I know Montréal like the back of my hand."
+            },
+            {
+              "fr": "Elle connaît la ville comme sa poche.",
+              "en": "She knows the city inside out."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "prendre son temps",
+              "ipa": "pʁɑ̃dʁ sɔ̃ tɑ̃",
+              "say": "prah(n)dr soh(n) TAH(N)"
+            }
+          ],
+          "en": "to take your time",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Prends ton temps !",
+              "en": "Take your time!"
+            },
+            {
+              "fr": "Elle a pris son temps.",
+              "en": "She took her time."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "mettre les points sur les i",
+              "ipa": "mɛtʁ le pwɛ̃ syʁ le i",
+              "say": "metr lay pweh(n) sewr lay EE"
+            }
+          ],
+          "en": "to spell things out",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Je vais mettre les points sur les i.",
+              "en": "I’m going to spell it out."
+            },
+            {
+              "fr": "Il a mis les points sur les i.",
+              "en": "He made things very clear."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "tourner autour du pot",
+              "ipa": "tuʁne otuʁ dy po",
+              "say": "toor-nay oh-toor dew POH"
+            }
+          ],
+          "en": "to beat around the bush",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Arrête de tourner autour du pot !",
+              "en": "Stop beating around the bush!"
+            },
+            {
+              "fr": "Il tourne autour du pot.",
+              "en": "He’s beating around the bush."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "être au courant",
+              "ipa": "ɛtʁ o kuʁɑ̃",
+              "say": "etr oh koo-RAH(N)"
+            }
+          ],
+          "en": "to know about it",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Tu es au courant ?",
+              "en": "Have you heard?"
+            },
+            {
+              "fr": "Je n’étais pas au courant.",
+              "en": "I didn’t know about it."
+            }
+          ]
+        }
+      ]
     }
   ]
 }
