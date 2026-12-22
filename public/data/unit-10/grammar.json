@@ -211,6 +211,28 @@
           "en": "I read your message."
         }
       ]
+    },
+    {
+      "title": "Linking with être",
+      "body": [
+        "Est and sont often link to the next word: il est allé is ee-leh-tah-LAY, and ils sont allés is eel soh(n)-tah-LAY.",
+        "You will also hear them without the link in relaxed speech. Both are fine."
+      ],
+      "examples": [
+        {
+          "fr": "Il est allé à Paris.",
+          "en": "He went to Paris."
+        },
+        {
+          "fr": "Ils sont allés au parc.",
+          "en": "They went to the park."
+        },
+        {
+          "fr": "Laure et Sami y sont allés.",
+          "en": "Laure and Sami went there.",
+          "audio": "audio/13.09/04-answer.mp3"
+        }
+      ]
     }
   ]
 }
