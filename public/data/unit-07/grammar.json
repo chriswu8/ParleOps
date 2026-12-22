@@ -252,6 +252,29 @@
           "audio": "audio/07.02/03.mp3"
         }
       ]
+    },
+    {
+      "title": "The sound in sœur",
+      "body": [
+        "Say “eh” and round your lips: SUHR. You also hear it in heure, jeune, leur and professeur.",
+        "The œ is one letter, called e dans l’o."
+      ],
+      "examples": [
+        {
+          "fr": "Ma sœur se maquille.",
+          "en": "My sister is putting on makeup.",
+          "audio": "audio/12.02/02.mp3"
+        },
+        {
+          "fr": "Elle est jeune.",
+          "en": "She is young."
+        },
+        {
+          "fr": "leur chien",
+          "en": "their dog",
+          "audio": "audio/10.01/04.mp3"
+        }
+      ]
     }
   ]
 }
