@@ -1,0 +1,94 @@
+{
+  "categories": [
+    {
+      "title": "Numbers",
+      "words": [
+        {
+          "forms": [
+            {
+              "fr": "un, deux, trois, quatre, cinq, six",
+              "ipa": "ɛ̃ dø tʁwa katʁ sɛ̃k sis",
+              "say": "eh(n), duh, trwah, katr, seh(n)k, seess",
+              "audio": "audio/04.01/01.mp3"
+            }
+          ],
+          "en": "1 to 6",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "J’ai trois livres.",
+              "en": "I have three books."
+            },
+            {
+              "fr": "Il y a six chaises.",
+              "en": "There are six chairs."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "sept, huit, neuf, dix",
+              "ipa": "sɛt ɥit nœf dis",
+              "say": "set, weet, nuhf, deess"
+            }
+          ],
+          "en": "7 to 10",
+          "inDialogue": true,
+          "examples": [
+            {
+              "fr": "Il est sept heures.",
+              "en": "It’s seven o’clock."
+            },
+            {
+              "fr": "Il a dix ans.",
+              "en": "He’s ten years old."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "onze, douze, treize, quatorze, quinze, seize",
+              "ipa": "ɔ̃z duz tʁɛz katɔʁz kɛ̃z sɛz",
+              "say": "oh(n)z, dooz, trez, kah-torz, keh(n)z, sez"
+            }
+          ],
+          "en": "11 to 16",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Elle a quinze ans.",
+              "en": "She’s fifteen years old."
+            },
+            {
+              "fr": "Il est onze heures.",
+              "en": "It’s eleven o’clock."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "vingt, trente, quarante, cinquante, soixante",
+              "ipa": "vɛ̃ tʁɑ̃t kaʁɑ̃t sɛ̃kɑ̃t swasɑ̃t",
+              "say": "veh(n), trah(n)t, kah-RAH(N)T, seh(n)-KAH(N)T, swah-SAH(N)T"
+            }
+          ],
+          "en": "20, 30, 40, 50, 60",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "J’ai vingt ans.",
+              "en": "I’m twenty years old."
+            },
+            {
+              "fr": "C’est à trente minutes.",
+              "en": "It’s thirty minutes away."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
