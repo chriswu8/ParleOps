@@ -8,7 +8,7 @@ Work from the top. Each item should land as several small commits.
 - [x] Unit 2: Autour de moi
 - [x] Unit 3: Ma semaine
 - [x] Unit 4: En ville
-- [ ] Unit 5: À table
+- [x] Unit 5: À table
 - [ ] Unit 6: Le temps qui passe
 - [ ] Unit 7: En famille
 - [ ] Unit 8: Au marché

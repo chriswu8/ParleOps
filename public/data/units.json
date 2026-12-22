@@ -33,7 +33,7 @@
       "number": 5,
       "title": "À table",
       "summary": "Order food and drinks, and talk about quantities.",
-      "ready": false
+      "ready": true
     },
     {
       "id": "unit-06",
