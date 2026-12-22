@@ -161,6 +161,28 @@
           "audio": "audio/07.06/10.mp3"
         }
       ]
+    },
+    {
+      "title": "6. Dates and years",
+      "body": [
+        "Say le + number + month: le trois mai. Only the first of the month is different: le premier mai. Months and days take no capital letter.",
+        "Read a year as one long number: 1995 is mille neuf cent quatre-vingt-quinze, and 2026 is deux mille vingt-six. Use en for “in” a month or year."
+      ],
+      "examples": [
+        {
+          "fr": "Nous sommes le dix juin.",
+          "en": "It’s June tenth."
+        },
+        {
+          "fr": "Je suis né en 1995.",
+          "en": "I was born in 1995. (a man speaking)",
+          "voice": "male"
+        },
+        {
+          "fr": "La fête est le premier juillet.",
+          "en": "The party is on July first."
+        }
+      ]
     }
   ],
   "expressions": [
