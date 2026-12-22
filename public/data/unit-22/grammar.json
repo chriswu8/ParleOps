@@ -230,6 +230,71 @@
           "en": "He has beautiful children."
         }
       ]
+    },
+    {
+      "title": "6. Longer prepositions",
+      "body": [
+        "Many prepositions are little phrases that end in de or à. With le and les they join: à cause du bruit, grâce aux amis."
+      ],
+      "table": {
+        "headers": [
+          "Phrase",
+          "Meaning"
+        ],
+        "rows": [
+          [
+            "au-dessus de, au-dessous de",
+            "above, below"
+          ],
+          [
+            "au bord de",
+            "at the edge of, by"
+          ],
+          [
+            "au milieu de",
+            "in the middle of"
+          ],
+          [
+            "autour de",
+            "around"
+          ],
+          [
+            "à la place de",
+            "instead of"
+          ],
+          [
+            "auprès de",
+            "with, close to (a person)"
+          ],
+          [
+            "au sein de",
+            "within (a group)"
+          ],
+          [
+            "face à",
+            "facing"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "fr": "Le chat est au-dessus de l’armoire.",
+          "en": "The cat is on top of the wardrobe."
+        },
+        {
+          "fr": "Il habite au bord de la mer.",
+          "en": "He lives by the sea."
+        },
+        {
+          "fr": "Je suis venu à la place de Marc.",
+          "en": "I came instead of Marc. (a man speaking)",
+          "voice": "male"
+        },
+        {
+          "fr": "Selon l’âge, le prix change.",
+          "en": "The price changes depending on age."
+        }
+      ]
     }
   ],
   "expressions": []
