@@ -62,6 +62,30 @@
           "audio": "audio/15.01/01.mp3"
         }
       ]
+    },
+    {
+      "title": "2. Futures with a new start",
+      "body": [
+        "The most common verbs change their beginning, but keep the same endings. There is always an r just before the ending.",
+        "Learn them as a set: je serai (être), j’aurai (avoir), j’irai (aller), je ferai (faire), je viendrai (venir), je pourrai (pouvoir), je verrai (voir)."
+      ],
+      "examples": [
+        {
+          "fr": "vous serez déjà à Boston",
+          "en": "you will already be in Boston",
+          "audio": "audio/15.01/05.mp3"
+        },
+        {
+          "fr": "mon amie viendra me voir",
+          "en": "my friend will come to see me",
+          "audio": "audio/15.01/04.mp3"
+        },
+        {
+          "fr": "tu pourras me prêter la voiture",
+          "en": "you will be able to lend me the car",
+          "audio": "audio/15.01/08.mp3"
+        }
+      ]
     }
   ],
   "expressions": []
