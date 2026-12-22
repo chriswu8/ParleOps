@@ -166,6 +166,61 @@
           "audio": "audio/12.01/06.mp3"
         }
       ]
+    },
+    {
+      "type": "repeat",
+      "title": "Repeat after me",
+      "instructions": "You hear each sentence twice, with a pause in between for you to speak. Try 0.75x first.",
+      "items": [
+        {
+          "fr": "Je me réveille tard le week-end.",
+          "en": "I wake up late on weekends.",
+          "tip": "Réveille ends in a y sound: ray-VAY.",
+          "audio": "audio/12.01/01.mp3"
+        },
+        {
+          "fr": "nous étions à la cuisine",
+          "en": "we were in the kitchen",
+          "tip": "Étions is ay-TYOH(N). Link it to nous with a z.",
+          "audio": "audio/14.02/07.mp3"
+        },
+        {
+          "fr": "C’était vraiment une école spéciale.",
+          "en": "It was really a special school.",
+          "tip": "Start with say-TEH, two short beats.",
+          "audio": "audio/14.03/07.mp3"
+        },
+        {
+          "fr": "Quand je suis arrivée à Paris, il faisait beau.",
+          "en": "When I arrived in Paris, the weather was nice.",
+          "tip": "Faisait starts like “fuh”: fuh-ZEH.",
+          "audio": "audio/14.05/01.mp3"
+        },
+        {
+          "fr": "Les enfants s’amusent après les cours.",
+          "en": "The children have fun after class.",
+          "tip": "The -ent of s’amusent is silent: sah-MEWZ.",
+          "audio": "audio/12.01/08.mp3"
+        },
+        {
+          "fr": "Je ne regarde jamais les actualités.",
+          "en": "I never watch the news.",
+          "tip": "Jamais ends in an open eh.",
+          "audio": "audio/11.02/04-answer.mp3"
+        },
+        {
+          "fr": "Lave-toi les mains !",
+          "en": "Wash your hands!",
+          "tip": "Mains is just MEH(N).",
+          "audio": "audio/12.06/03.mp3"
+        },
+        {
+          "fr": "Nous nous reposions quand Éric a appelé.",
+          "en": "We were resting when Éric called.",
+          "tip": "Link quand and Éric with a t sound.",
+          "audio": "audio/14.05/02.mp3"
+        }
+      ]
     }
   ]
 }
