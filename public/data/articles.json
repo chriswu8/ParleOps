@@ -803,6 +803,66 @@
       ],
       "mistake": "*Quel temps est-il ?* for the clock. Say *quelle heure est-il ?*",
       "lesson": "unit-21/grammar/an-or-annee-jour-or-journee"
+    },
+    {
+      "slug": "masculine-and-feminine",
+      "title": "Why a table is feminine",
+      "summary": "What gender means, how to guess it and how to learn it.",
+      "group": "How French sentences work",
+      "body": [
+        {
+          "text": "Every French noun belongs to one of two groups, called masculine and feminine. For things, this is only a label. Nobody thinks that a table is like a woman."
+        },
+        {
+          "table": {
+            "headers": [
+              "Small word",
+              "Masculine",
+              "Feminine"
+            ],
+            "rows": [
+              [
+                "the",
+                "le livre",
+                "la table"
+              ],
+              [
+                "a",
+                "un livre",
+                "une table"
+              ],
+              [
+                "my",
+                "mon livre",
+                "ma table"
+              ]
+            ]
+          }
+        },
+        {
+          "text": "The group matters because the small words around the noun must match it."
+        },
+        {
+          "heading": "Endings that help you guess"
+        },
+        {
+          "list": [
+            "Often feminine: -tion, -té, -ette, -ance, -ure. *La nation*, *la santé*, *la fourchette*.",
+            "Often masculine: -age, -ment, -eau, -isme. *Le voyage*, *le gâteau*, *l’appartement*."
+          ]
+        },
+        {
+          "text": "There are exceptions, such as *une page*, *la plage* and *l’eau*, which are feminine."
+        },
+        {
+          "heading": "How to learn it"
+        },
+        {
+          "text": "Never learn a noun alone. Learn *une table*, not table. The small word is part of the word."
+        }
+      ],
+      "mistake": "Thinking that the group follows the person. *Une personne* is feminine even when that person is a man.",
+      "lesson": "unit-01/grammar/masculine-and-feminine-nouns"
     }
   ]
 }
