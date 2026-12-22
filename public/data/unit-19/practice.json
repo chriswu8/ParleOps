@@ -118,6 +118,38 @@
           "hint": "I agree with you."
         }
       ]
+    },
+    {
+      "type": "repeat",
+      "title": "Repeat after me",
+      "instructions": "You hear each sentence twice, with a pause in between for you to speak. Try 0.75x first.",
+      "items": [
+        {
+          "fr": "Je ne suis pas d’accord.",
+          "en": "I don’t agree.",
+          "tip": "The final d in d’accord is silent."
+        },
+        {
+          "fr": "Qu’est-ce que tu en penses ?",
+          "en": "What do you think about it?",
+          "tip": "Tu en runs together: tew-ah(n)."
+        },
+        {
+          "fr": "Au fait, tu viens ?",
+          "en": "By the way, are you coming?",
+          "tip": "Here you can say the t: oh-FET."
+        },
+        {
+          "fr": "C’est moi qui ai fait le dessert.",
+          "en": "I’m the one who made the dessert.",
+          "tip": "Dessert has an s sound, not z."
+        },
+        {
+          "fr": "Bref, c’est non.",
+          "en": "In short, it’s no.",
+          "tip": "Keep bref short, with a clear f."
+        }
+      ]
     }
   ]
 }
