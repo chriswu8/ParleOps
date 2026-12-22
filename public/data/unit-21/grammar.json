@@ -184,6 +184,74 @@
           "en": "My knees hurt."
         }
       ]
+    },
+    {
+      "title": "4. Before or after: the meaning changes",
+      "body": [
+        "Some adjectives mean one thing before the noun and another after it. After the noun, the meaning is usually the literal one."
+      ],
+      "table": {
+        "headers": [
+          "Adjective",
+          "Before",
+          "After"
+        ],
+        "rows": [
+          [
+            "ancien",
+            "former",
+            "very old"
+          ],
+          [
+            "cher",
+            "dear",
+            "expensive"
+          ],
+          [
+            "grand (homme)",
+            "great",
+            "tall"
+          ],
+          [
+            "pauvre",
+            "to be pitied",
+            "without money"
+          ],
+          [
+            "propre",
+            "own",
+            "clean"
+          ],
+          [
+            "dernier (mois)",
+            "final",
+            "last, just past"
+          ],
+          [
+            "seul",
+            "only one",
+            "alone"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "fr": "C’est mon ancien quartier.",
+          "en": "It’s my old neighborhood. (I moved)"
+        },
+        {
+          "fr": "un meuble ancien",
+          "en": "an antique piece of furniture"
+        },
+        {
+          "fr": "Pauvre homme !",
+          "en": "Poor man! (I feel sorry for him)"
+        },
+        {
+          "fr": "un homme pauvre",
+          "en": "a poor man (no money)"
+        }
+      ]
     }
   ],
   "expressions": []
