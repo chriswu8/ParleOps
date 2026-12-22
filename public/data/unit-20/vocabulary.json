@@ -609,6 +609,249 @@
           ]
         }
       ]
+    },
+    {
+      "title": "Feelings in a story",
+      "extra": true,
+      "words": [
+        {
+          "forms": [
+            {
+              "fr": "la joie",
+              "ipa": "la ʒwa",
+              "say": "lah ZHWAH",
+              "gender": "f."
+            }
+          ],
+          "en": "joy",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "pleurer de joie",
+              "en": "to cry with joy"
+            },
+            {
+              "fr": "Quelle joie de te voir !",
+              "en": "What a joy to see you!"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la tristesse",
+              "ipa": "la tʁistɛs",
+              "say": "lah treess-TESS",
+              "gender": "f."
+            }
+          ],
+          "en": "sadness",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "une grande tristesse",
+              "en": "great sadness"
+            },
+            {
+              "fr": "Il cache sa tristesse.",
+              "en": "He hides his sadness."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la colère",
+              "ipa": "la kɔlɛʁ",
+              "say": "lah koh-LEHR",
+              "gender": "f."
+            }
+          ],
+          "en": "anger",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Elle est en colère.",
+              "en": "She’s angry."
+            },
+            {
+              "fr": "une grosse colère",
+              "en": "a fit of rage"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la peur",
+              "ipa": "la pœʁ",
+              "say": "lah PUHR",
+              "gender": "f."
+            }
+          ],
+          "en": "fear",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "trembler de peur",
+              "en": "to tremble with fear"
+            },
+            {
+              "fr": "La peur donne des ailes.",
+              "en": "Fear gives you wings."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la surprise",
+              "ipa": "la syʁpʁiz",
+              "say": "lah sewr-PREEZ",
+              "gender": "f."
+            }
+          ],
+          "en": "surprise",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Quelle surprise !",
+              "en": "What a surprise!"
+            },
+            {
+              "fr": "une fête surprise",
+              "en": "a surprise party"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la honte",
+              "ipa": "la ɔ̃t",
+              "say": "lah OH(N)T",
+              "gender": "f."
+            }
+          ],
+          "en": "shame",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "rougir de honte",
+              "en": "to blush with shame"
+            },
+            {
+              "fr": "Quelle honte !",
+              "en": "How shameful!"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "déçu",
+              "ipa": "desy",
+              "say": "day-SEW"
+            },
+            {
+              "fr": "déçue",
+              "ipa": "desy",
+              "say": "day-SEW"
+            }
+          ],
+          "en": "disappointed",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Il est déçu du résultat.",
+              "en": "He’s disappointed with the result."
+            },
+            {
+              "fr": "Elle a l’air déçue.",
+              "en": "She looks disappointed."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "inquiet",
+              "ipa": "ɛ̃kjɛ",
+              "say": "eh(n)-KYEH"
+            },
+            {
+              "fr": "inquiète",
+              "ipa": "ɛ̃kjɛt",
+              "say": "eh(n)-KYET"
+            }
+          ],
+          "en": "worried",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Mamie est inquiète.",
+              "en": "Grandma is worried."
+            },
+            {
+              "fr": "un regard inquiet",
+              "en": "a worried look"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "soulagé",
+              "ipa": "sulaʒe",
+              "say": "soo-lah-ZHAY"
+            },
+            {
+              "fr": "soulagée",
+              "ipa": "sulaʒe",
+              "say": "soo-lah-ZHAY"
+            }
+          ],
+          "en": "relieved",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Je suis soulagée.",
+              "en": "I’m relieved. (a woman speaking)",
+              "voice": "female"
+            },
+            {
+              "fr": "Il est soulagé qu’on soit là.",
+              "en": "He’s relieved that we’re here."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "jaloux",
+              "ipa": "ʒalu",
+              "say": "zhah-LOO"
+            },
+            {
+              "fr": "jalouse",
+              "ipa": "ʒaluz",
+              "say": "zhah-LOOZ"
+            }
+          ],
+          "en": "jealous",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "un frère jaloux",
+              "en": "a jealous brother"
+            },
+            {
+              "fr": "Elle est jalouse de moi.",
+              "en": "She’s jealous of me."
+            }
+          ]
+        }
+      ]
     }
   ]
 }
