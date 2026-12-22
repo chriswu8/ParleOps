@@ -276,6 +276,27 @@
           "en": "It’s the most beautiful dress in the store."
         }
       ]
+    },
+    {
+      "title": "10. To him, to her, to them: lui, leur",
+      "body": [
+        "Use lui and leur when the verb takes à before a person: parler à, donner à, téléphoner à, demander à, répondre à.",
+        "They go before the verb. Lui means “to him” or “to her”. Me, te, nous and vous do not change."
+      ],
+      "examples": [
+        {
+          "fr": "Je lui montre la veste.",
+          "en": "I’m showing him the jacket."
+        },
+        {
+          "fr": "Tu leur téléphones ?",
+          "en": "Are you phoning them?"
+        },
+        {
+          "fr": "La vendeuse nous parle.",
+          "en": "The saleswoman is talking to us."
+        }
+      ]
     }
   ],
   "expressions": [
