@@ -1,0 +1,233 @@
+{
+  "setting": "Rachelle’s grandmother is visiting Montréal. She looks at an old photo and tells David about her childhood.",
+  "speakers": {
+    "Rachelle": "female",
+    "David": "male",
+    "Mamie": "female"
+  },
+  "lines": [
+    {
+      "speaker": "David",
+      "fr": "C’est vous sur la photo, madame ?",
+      "en": "Is that you in the photo, ma’am?",
+      "guide": [
+        {
+          "word": "sur la photo",
+          "ipa": "syʁ la foto",
+          "say": "sewr lah foh-TOH"
+        }
+      ]
+    },
+    {
+      "speaker": "Mamie",
+      "fr": "Oui, c’est moi ! J’avais dix ans.",
+      "en": "Yes, that’s me! I was ten years old.",
+      "guide": [
+        {
+          "word": "J’avais",
+          "ipa": "ʒavɛ",
+          "say": "zhah-VEH"
+        }
+      ]
+    },
+    {
+      "speaker": "David",
+      "fr": "Où habitiez-vous ?",
+      "en": "Where did you live?",
+      "guide": [
+        {
+          "word": "habitiez",
+          "ipa": "abitje",
+          "say": "ah-bee-TYAY"
+        }
+      ]
+    },
+    {
+      "speaker": "Mamie",
+      "fr": "Nous habitions à la campagne, dans une petite maison.",
+      "en": "We lived in the country, in a small house.",
+      "guide": [
+        {
+          "word": "habitions",
+          "ipa": "abitjɔ̃",
+          "say": "ah-bee-TYOH(N)"
+        },
+        {
+          "word": "campagne",
+          "ipa": "kɑ̃paɲ",
+          "say": "kah(n)-PAH-nyuh"
+        }
+      ]
+    },
+    {
+      "speaker": "Mamie",
+      "fr": "Il y avait des vaches, des poules et un grand jardin.",
+      "en": "There were cows, hens and a big garden.",
+      "guide": [
+        {
+          "word": "Il y avait",
+          "ipa": "il‿ij‿avɛ",
+          "say": "eel-ee-yah-VEH"
+        },
+        {
+          "word": "vaches",
+          "ipa": "vaʃ",
+          "say": "VAHSH"
+        },
+        {
+          "word": "poules",
+          "ipa": "pul",
+          "say": "POOL"
+        }
+      ]
+    },
+    {
+      "speaker": "Rachelle",
+      "fr": "Mamie se levait à cinq heures tous les matins !",
+      "en": "Grandma used to get up at five every morning!",
+      "guide": [
+        {
+          "word": "se levait",
+          "ipa": "sə ləvɛ",
+          "say": "suh luh-VEH"
+        },
+        {
+          "word": "tous les matins",
+          "ipa": "tu le matɛ̃",
+          "say": "too lay mah-TEH(N)"
+        }
+      ]
+    },
+    {
+      "speaker": "Mamie",
+      "fr": "C’est vrai. Je me lavais, je m’habillais et je marchais jusqu’à l’école.",
+      "en": "That’s true. I washed, I got dressed and I walked to school.",
+      "guide": [
+        {
+          "word": "m’habillais",
+          "ipa": "mabijɛ",
+          "say": "mah-bee-YEH"
+        },
+        {
+          "word": "marchais",
+          "ipa": "maʁʃɛ",
+          "say": "mar-SHEH"
+        },
+        {
+          "word": "l’école",
+          "ipa": "lekɔl",
+          "say": "lay-KUL"
+        }
+      ]
+    },
+    {
+      "speaker": "David",
+      "fr": "C’était difficile ?",
+      "en": "Was it hard?",
+      "guide": [
+        {
+          "word": "C’était",
+          "ipa": "setɛ",
+          "say": "say-TEH"
+        },
+        {
+          "word": "difficile",
+          "ipa": "difisil",
+          "say": "dee-fee-SEEL"
+        }
+      ]
+    },
+    {
+      "speaker": "Mamie",
+      "fr": "En hiver, oui ! Mais nous étions heureux.",
+      "en": "In winter, yes! But we were happy.",
+      "guide": [
+        {
+          "word": "étions",
+          "ipa": "etjɔ̃",
+          "say": "ay-TYOH(N)"
+        },
+        {
+          "word": "heureux",
+          "ipa": "œʁø",
+          "say": "uh-RUH"
+        }
+      ]
+    },
+    {
+      "speaker": "Rachelle",
+      "fr": "Et le soir, qu’est-ce que vous faisiez ?",
+      "en": "And in the evening, what did you do?",
+      "guide": [
+        {
+          "word": "faisiez",
+          "ipa": "fəzje",
+          "say": "fuh-ZYAY"
+        }
+      ]
+    },
+    {
+      "speaker": "Mamie",
+      "fr": "Mon père jouait du violon, et tout le monde chantait.",
+      "en": "My father played the violin, and everyone sang.",
+      "guide": [
+        {
+          "word": "jouait",
+          "ipa": "ʒwɛ",
+          "say": "ZHWEH"
+        },
+        {
+          "word": "violon",
+          "ipa": "vjɔlɔ̃",
+          "say": "vyoh-LOH(N)"
+        },
+        {
+          "word": "chantait",
+          "ipa": "ʃɑ̃tɛ",
+          "say": "shah(n)-TEH"
+        }
+      ]
+    },
+    {
+      "speaker": "Mamie",
+      "fr": "Un soir, un jeune homme est entré. C’était ton grand-père !",
+      "en": "One evening, a young man came in. It was your grandfather!",
+      "guide": [
+        {
+          "word": "jeune homme",
+          "ipa": "ʒœn‿ɔm",
+          "say": "zhuh-NUM"
+        },
+        {
+          "word": "est entré",
+          "ipa": "ɛt‿ɑ̃tʁe",
+          "say": "eh-tah(n)-TRAY"
+        }
+      ]
+    },
+    {
+      "speaker": "Rachelle",
+      "fr": "Oh, Mamie ! Tu ne m’as jamais dit ça !",
+      "en": "Oh, Grandma! You never told me that!",
+      "guide": [
+        {
+          "word": "jamais",
+          "ipa": "ʒamɛ",
+          "say": "zhah-MEH"
+        }
+      ]
+    },
+    {
+      "speaker": "David",
+      "fr": "Quelle belle histoire !",
+      "en": "What a beautiful story!",
+      "guide": [
+        {
+          "word": "histoire",
+          "ipa": "istwaʁ",
+          "say": "eess-TWAR"
+        }
+      ]
+    }
+  ]
+}
