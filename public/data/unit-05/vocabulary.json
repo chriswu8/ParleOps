@@ -622,6 +622,325 @@
           ]
         }
       ]
+    },
+    {
+      "title": "Meals and courses",
+      "extra": true,
+      "words": [
+        {
+          "forms": [
+            {
+              "fr": "le petit déjeuner",
+              "ipa": "lə pəti deʒœne",
+              "say": "luh puh-tee day-zhuh-NAY",
+              "gender": "m."
+            }
+          ],
+          "en": "breakfast",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Le petit déjeuner est à huit heures.",
+              "en": "Breakfast is at eight."
+            },
+            {
+              "fr": "Je prends le petit déjeuner.",
+              "en": "I’m having breakfast."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le déjeuner",
+              "ipa": "lə deʒœne",
+              "say": "luh day-zhuh-NAY",
+              "gender": "m."
+            }
+          ],
+          "en": "lunch",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Le déjeuner est prêt.",
+              "en": "Lunch is ready."
+            },
+            {
+              "fr": "On mange quoi au déjeuner ?",
+              "en": "What are we eating for lunch?"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le goûter",
+              "ipa": "lə ɡute",
+              "say": "luh goo-TAY",
+              "gender": "m."
+            }
+          ],
+          "en": "the afternoon snack",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Les enfants prennent un goûter.",
+              "en": "The children have an afternoon snack."
+            },
+            {
+              "fr": "Le goûter est à quatre heures.",
+              "en": "The snack is at four."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le dîner",
+              "ipa": "lə dine",
+              "say": "luh dee-NAY",
+              "gender": "m."
+            }
+          ],
+          "en": "dinner",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Le dîner est délicieux.",
+              "en": "Dinner is delicious."
+            },
+            {
+              "fr": "Je prépare le dîner.",
+              "en": "I’m making dinner."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "l’apéritif",
+              "ipa": "lapeʁitif",
+              "say": "lah-pay-ree-TEEF",
+              "gender": "m."
+            }
+          ],
+          "en": "the drink before dinner",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "On prend l’apéritif ?",
+              "en": "Shall we have a drink before dinner?"
+            },
+            {
+              "fr": "Un apéritif, madame ?",
+              "en": "A drink before dinner, ma’am?"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "les hors-d’œuvre",
+              "ipa": "le ɔʁdœvʁ",
+              "say": "lay or-DUHVR",
+              "gender": "m."
+            }
+          ],
+          "en": "the appetizers",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Les hors-d’œuvre sont excellents.",
+              "en": "The appetizers are excellent."
+            },
+            {
+              "fr": "Il prépare des hors-d’œuvre.",
+              "en": "He’s making appetizers."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le plat",
+              "ipa": "lə pla",
+              "say": "luh PLAH",
+              "gender": "m."
+            }
+          ],
+          "en": "the dish, the course",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "C’est mon plat préféré.",
+              "en": "It’s my favorite dish."
+            },
+            {
+              "fr": "Le plat est chaud.",
+              "en": "The dish is hot."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le plat principal",
+              "ipa": "lə pla pʁɛ̃sipal",
+              "say": "luh plah preh(n)-see-PAHL",
+              "gender": "m."
+            }
+          ],
+          "en": "the main course",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Comme plat principal, je prends le poulet.",
+              "en": "For the main course, I’ll have the chicken."
+            },
+            {
+              "fr": "Le plat principal arrive.",
+              "en": "The main course is coming."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le menu du jour",
+              "ipa": "lə məny dy ʒuʁ",
+              "say": "luh muh-new dew ZHOOR",
+              "gender": "m."
+            }
+          ],
+          "en": "the daily special menu",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Je prends le menu du jour.",
+              "en": "I’ll have the daily menu."
+            },
+            {
+              "fr": "Quel est le menu du jour ?",
+              "en": "What’s on the daily menu?"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le dessert",
+              "ipa": "lə dɛsɛʁ",
+              "say": "luh deh-SEHR",
+              "gender": "m."
+            }
+          ],
+          "en": "dessert",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Un dessert, monsieur ?",
+              "en": "Dessert, sir?"
+            },
+            {
+              "fr": "J’adore les desserts.",
+              "en": "I love desserts."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la boisson",
+              "ipa": "la bwasɔ̃",
+              "say": "lah bwah-SOH(N)",
+              "gender": "f."
+            }
+          ],
+          "en": "the drink",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Et comme boisson ?",
+              "en": "And to drink?"
+            },
+            {
+              "fr": "une boisson froide",
+              "en": "a cold drink"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le client",
+              "ipa": "lə klijɑ̃",
+              "say": "luh klee-YAH(N)",
+              "gender": "m."
+            },
+            {
+              "fr": "la cliente",
+              "ipa": "la klijɑ̃t",
+              "say": "lah klee-YAH(N)T",
+              "gender": "f."
+            }
+          ],
+          "en": "the customer",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Le client attend l’addition.",
+              "en": "The customer is waiting for the check."
+            },
+            {
+              "fr": "La cliente veut un café.",
+              "en": "The customer wants a coffee."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le pourboire",
+              "ipa": "lə puʁbwaʁ",
+              "say": "luh poor-BWAR",
+              "gender": "m."
+            }
+          ],
+          "en": "the tip",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Il laisse un pourboire.",
+              "en": "He leaves a tip."
+            },
+            {
+              "fr": "Le pourboire est compris ?",
+              "en": "Is the tip included?"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "service compris",
+              "ipa": "sɛʁvis kɔ̃pʁi",
+              "say": "sehr-veess koh(n)-PREE"
+            }
+          ],
+          "en": "tip included",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "C’est vingt euros, service compris.",
+              "en": "It’s twenty euros, tip included."
+            },
+            {
+              "fr": "Service compris ?",
+              "en": "Is the tip included?"
+            }
+          ]
+        }
+      ]
     }
   ]
 }
