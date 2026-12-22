@@ -199,6 +199,140 @@
           ]
         }
       ]
+    },
+    {
+      "title": "People",
+      "words": [
+        {
+          "forms": [
+            {
+              "fr": "monsieur",
+              "ipa": "məsjø",
+              "say": "muh-SYUH",
+              "gender": "m."
+            }
+          ],
+          "en": "sir, Mr., gentleman",
+          "inDialogue": true,
+          "examples": [
+            {
+              "fr": "Bonjour, monsieur !",
+              "en": "Hello, sir!"
+            },
+            {
+              "fr": "Monsieur Martin est professeur.",
+              "en": "Mr. Martin is a teacher."
+            },
+            {
+              "fr": "La dame et le monsieur sont suédois.",
+              "en": "The lady and the gentleman are Swedish.",
+              "audio": "audio/02.02/08.mp3"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "madame",
+              "ipa": "madam",
+              "say": "mah-DAHM",
+              "gender": "f."
+            }
+          ],
+          "en": "ma’am, Mrs., Ms.",
+          "inDialogue": true,
+          "examples": [
+            {
+              "fr": "Merci, madame.",
+              "en": "Thank you, ma’am."
+            },
+            {
+              "fr": "Madame Roy est de Montréal.",
+              "en": "Ms. Roy is from Montréal."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "l’ami",
+              "ipa": "lami",
+              "say": "lah-MEE",
+              "gender": "m.",
+              "audio": "audio/01.01/01.mp3"
+            },
+            {
+              "fr": "l’amie",
+              "ipa": "lami",
+              "say": "lah-MEE",
+              "gender": "f."
+            }
+          ],
+          "en": "the friend",
+          "inDialogue": true,
+          "examples": [
+            {
+              "fr": "C’est un ami.",
+              "en": "He’s a friend."
+            },
+            {
+              "fr": "Nadia est une amie.",
+              "en": "Nadia is a friend."
+            },
+            {
+              "fr": "Nous sommes les amis de Robert.",
+              "en": "We are Robert’s friends.",
+              "audio": "audio/02.02/06.mp3"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "l’homme",
+              "ipa": "lɔm",
+              "say": "LUM",
+              "gender": "m.",
+              "audio": "audio/01.01/02.mp3"
+            }
+          ],
+          "en": "the man",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "L’homme est français.",
+              "en": "The man is French."
+            },
+            {
+              "fr": "C’est un homme sympathique.",
+              "en": "He’s a nice man."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la femme",
+              "ipa": "la fam",
+              "say": "lah FAHM",
+              "gender": "f.",
+              "audio": "audio/01.03/20.mp3"
+            }
+          ],
+          "en": "the woman, the wife",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "La femme est canadienne.",
+              "en": "The woman is Canadian."
+            },
+            {
+              "fr": "C’est une femme sympathique.",
+              "en": "She’s a nice woman."
+            }
+          ]
+        }
+      ]
     }
   ]
 }
