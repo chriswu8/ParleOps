@@ -164,6 +164,26 @@
           "en": "I met someone interesting."
         }
       ]
+    },
+    {
+      "title": "6. Myself, yourself: moi-même",
+      "body": [
+        "Add -même to moi, toi, lui, elle, soi, nous, vous, eux or elles to stress who does something. In the plural write -mêmes."
+      ],
+      "examples": [
+        {
+          "fr": "J’ai fait ce pain moi-même.",
+          "en": "I made this bread myself."
+        },
+        {
+          "fr": "Ils ont peint la maison eux-mêmes.",
+          "en": "They painted the house themselves."
+        },
+        {
+          "fr": "Il faut le faire soi-même.",
+          "en": "You have to do it yourself."
+        }
+      ]
     }
   ],
   "expressions": []
