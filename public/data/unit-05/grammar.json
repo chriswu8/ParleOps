@@ -210,6 +210,27 @@
           "en": "And for dessert?"
         }
       ]
+    },
+    {
+      "title": "Vin, pain and faim",
+      "body": [
+        "In, ain and aim all make the same nasal vowel, written eh(n) in this course. Spread your lips a little and keep your tongue away from the roof of your mouth.",
+        "Compare it with the rounder sound in bon and poisson."
+      ],
+      "examples": [
+        {
+          "fr": "Je mange du pain le matin.",
+          "en": "I eat bread in the morning."
+        },
+        {
+          "fr": "un verre de vin rouge",
+          "en": "a glass of red wine"
+        },
+        {
+          "fr": "J’ai très faim !",
+          "en": "I’m very hungry!"
+        }
+      ]
     }
   ]
 }
