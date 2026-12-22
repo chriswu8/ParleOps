@@ -1,0 +1,231 @@
+{
+  "setting": "David and Rachelle have dinner at a small restaurant near the park.",
+  "speakers": {
+    "Rachelle": "female",
+    "David": "male",
+    "Le serveur": "male"
+  },
+  "lines": [
+    {
+      "speaker": "Le serveur",
+      "fr": "Bonsoir ! Une table pour deux ?",
+      "en": "Good evening! A table for two?",
+      "guide": [
+        {
+          "word": "pour deux",
+          "ipa": "puʁ dø",
+          "say": "poor DUH"
+        }
+      ]
+    },
+    {
+      "speaker": "Rachelle",
+      "fr": "Oui, s’il vous plaît.",
+      "en": "Yes, please.",
+      "guide": [
+        {
+          "word": "s’il vous plaît",
+          "ipa": "sil vu plɛ",
+          "say": "seel voo PLEH"
+        }
+      ]
+    },
+    {
+      "speaker": "Le serveur",
+      "fr": "Voici la carte. Vous voulez boire quelque chose ?",
+      "en": "Here’s the menu. Would you like something to drink?",
+      "guide": [
+        {
+          "word": "Voici",
+          "ipa": "vwasi",
+          "say": "vwah-SEE"
+        },
+        {
+          "word": "carte",
+          "ipa": "kaʁt",
+          "say": "KART"
+        },
+        {
+          "word": "voulez",
+          "ipa": "vule",
+          "say": "voo-LAY"
+        },
+        {
+          "word": "quelque chose",
+          "ipa": "kɛlkə ʃoz",
+          "say": "kel-kuh SHOHZ"
+        }
+      ]
+    },
+    {
+      "speaker": "Rachelle",
+      "fr": "Je voudrais un verre de vin rouge.",
+      "en": "I’d like a glass of red wine.",
+      "guide": [
+        {
+          "word": "Je voudrais",
+          "ipa": "ʒə vudʁɛ",
+          "say": "zhuh voo-DREH"
+        },
+        {
+          "word": "verre",
+          "ipa": "vɛʁ",
+          "say": "VEHR"
+        },
+        {
+          "word": "vin",
+          "ipa": "vɛ̃",
+          "say": "VEH(N)"
+        }
+      ]
+    },
+    {
+      "speaker": "David",
+      "fr": "Et pour moi, de l’eau, s’il vous plaît.",
+      "en": "And for me, some water, please.",
+      "guide": [
+        {
+          "word": "pour moi",
+          "ipa": "puʁ mwa",
+          "say": "poor MWAH"
+        },
+        {
+          "word": "de l’eau",
+          "ipa": "də lo",
+          "say": "duh LOH"
+        }
+      ]
+    },
+    {
+      "speaker": "Rachelle",
+      "fr": "Qu’est-ce que tu prends ?",
+      "en": "What are you having?",
+      "guide": [
+        {
+          "word": "prends",
+          "ipa": "pʁɑ̃",
+          "say": "PRAH(N)"
+        }
+      ]
+    },
+    {
+      "speaker": "David",
+      "fr": "J’ai très faim ! Je prends le poulet avec des frites.",
+      "en": "I’m very hungry! I’m having the chicken with fries.",
+      "guide": [
+        {
+          "word": "poulet",
+          "ipa": "pulɛ",
+          "say": "poo-LEH"
+        },
+        {
+          "word": "frites",
+          "ipa": "fʁit",
+          "say": "FREET"
+        }
+      ]
+    },
+    {
+      "speaker": "Rachelle",
+      "fr": "Moi, je ne mange pas de viande. Je prends du poisson.",
+      "en": "I don’t eat meat. I’m having fish.",
+      "guide": [
+        {
+          "word": "mange",
+          "ipa": "mɑ̃ʒ",
+          "say": "MAH(N)ZH"
+        },
+        {
+          "word": "viande",
+          "ipa": "vjɑ̃d",
+          "say": "VYAH(N)D"
+        },
+        {
+          "word": "poisson",
+          "ipa": "pwasɔ̃",
+          "say": "pwah-SOH(N)"
+        }
+      ]
+    },
+    {
+      "speaker": "Le serveur",
+      "fr": "Vous avez choisi ?",
+      "en": "Have you decided?",
+      "guide": [
+        {
+          "word": "choisi",
+          "ipa": "ʃwazi",
+          "say": "shwah-ZEE"
+        }
+      ]
+    },
+    {
+      "speaker": "David",
+      "fr": "Oui. Un poulet-frites et un poisson, s’il vous plaît.",
+      "en": "Yes. One chicken and fries and one fish, please."
+    },
+    {
+      "speaker": "Le serveur",
+      "fr": "Et comme dessert ?",
+      "en": "And for dessert?",
+      "guide": [
+        {
+          "word": "comme dessert",
+          "ipa": "kɔm desɛʁ",
+          "say": "kum day-SEHR"
+        }
+      ]
+    },
+    {
+      "speaker": "Rachelle",
+      "fr": "Il y a de la tarte aux pommes ?",
+      "en": "Is there apple pie?",
+      "guide": [
+        {
+          "word": "tarte aux pommes",
+          "ipa": "taʁt‿o pɔm",
+          "say": "tar-toh PUM"
+        }
+      ]
+    },
+    {
+      "speaker": "Le serveur",
+      "fr": "Non, mais nous avons du gâteau au chocolat.",
+      "en": "No, but we have chocolate cake.",
+      "guide": [
+        {
+          "word": "gâteau",
+          "ipa": "ɡato",
+          "say": "gah-TOH"
+        },
+        {
+          "word": "chocolat",
+          "ipa": "ʃɔkɔla",
+          "say": "shoh-koh-LAH"
+        }
+      ]
+    },
+    {
+      "speaker": "Rachelle",
+      "fr": "Parfait ! Un gâteau et deux cafés.",
+      "en": "Perfect! One cake and two coffees."
+    },
+    {
+      "speaker": "David",
+      "fr": "C’est délicieux ! L’addition, s’il vous plaît.",
+      "en": "It’s delicious! The check, please.",
+      "guide": [
+        {
+          "word": "délicieux",
+          "ipa": "delisjø",
+          "say": "day-lee-SYUH"
+        },
+        {
+          "word": "L’addition",
+          "ipa": "ladisjɔ̃",
+          "say": "lah-dee-SYOH(N)"
+        }
+      ]
+    }
+  ]
+}
