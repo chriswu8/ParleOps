@@ -127,6 +127,63 @@
           "en": "A little house by the lake."
         }
       ]
+    },
+    {
+      "title": "3. Plurals that do not just take -s",
+      "body": [
+        "Most words in -al change to -aux. Words in -eau, -au and -eu take -x. Seven words in -ou do too, like bijoux, genoux and choux.",
+        "A few change completely, and some lose a sound in the plural: un œuf, des œufs (duh-ZUH)."
+      ],
+      "table": {
+        "headers": [
+          "One",
+          "Several"
+        ],
+        "rows": [
+          [
+            "le cheval, le journal",
+            "les chevaux, les journaux"
+          ],
+          [
+            "le travail",
+            "les travaux"
+          ],
+          [
+            "l’œil",
+            "les yeux"
+          ],
+          [
+            "le bijou, le genou",
+            "les bijoux, les genoux"
+          ],
+          [
+            "le festival, le bal",
+            "les festivals, les bals"
+          ],
+          [
+            "monsieur, madame",
+            "messieurs, mesdames"
+          ],
+          [
+            "le grand-père",
+            "les grands-pères"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "fr": "Les journaux sont sur la table.",
+          "en": "The newspapers are on the table."
+        },
+        {
+          "fr": "Elle a de beaux yeux.",
+          "en": "She has beautiful eyes."
+        },
+        {
+          "fr": "Mes genoux me font mal.",
+          "en": "My knees hurt."
+        }
+      ]
     }
   ],
   "expressions": []
