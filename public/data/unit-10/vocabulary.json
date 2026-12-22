@@ -1,0 +1,142 @@
+{
+  "categories": [
+    {
+      "title": "When it happened",
+      "words": [
+        {
+          "forms": [
+            {
+              "fr": "hier",
+              "ipa": "jɛʁ",
+              "say": "YEHR"
+            }
+          ],
+          "en": "yesterday",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "J’ai vu mes neveux hier.",
+              "en": "I saw my nephews yesterday.",
+              "audio": "audio/13.09/01-question.mp3"
+            },
+            {
+              "fr": "Hier, j’ai travaillé.",
+              "en": "Yesterday, I worked."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "hier soir",
+              "ipa": "jɛʁ swaʁ",
+              "say": "yehr SWAR"
+            }
+          ],
+          "en": "last night, yesterday evening",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Hier soir, elle a vu un beau coucher de soleil.",
+              "en": "Last night, she saw a beautiful sunset.",
+              "audio": "audio/13.06/07.mp3"
+            },
+            {
+              "fr": "Hier soir, j’ai mangé chez Marc.",
+              "en": "Last night, I ate at Marc’s place."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "il y a",
+              "ipa": "il‿ij‿a",
+              "say": "eel-ee-YAH"
+            }
+          ],
+          "en": "ago (before a length of time)",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Il y a une semaine tu es allé au théâtre.",
+              "en": "A week ago you went to the theater.",
+              "audio": "audio/13.07/02.mp3"
+            },
+            {
+              "fr": "Ils se sont connus il y a un an.",
+              "en": "They met a year ago.",
+              "audio": "audio/13.10/08.mp3"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "déjà",
+              "ipa": "deʒa",
+              "say": "day-ZHAH"
+            }
+          ],
+          "en": "already, ever",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Avez-vous déjà été en France ?",
+              "en": "Have you ever been to France?",
+              "audio": "audio/13.06/05.mp3"
+            },
+            {
+              "fr": "J’ai déjà mangé.",
+              "en": "I’ve already eaten."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "pendant",
+              "ipa": "pɑ̃dɑ̃",
+              "say": "pah(n)-DAH(N)"
+            }
+          ],
+          "en": "for, during",
+          "inDialogue": true,
+          "examples": [
+            {
+              "fr": "Il a dormi pendant dix heures.",
+              "en": "He slept for ten hours."
+            },
+            {
+              "fr": "J’ai étudié pendant le voyage.",
+              "en": "I studied during the trip."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "passé",
+              "ipa": "pase",
+              "say": "pah-SAY"
+            }
+          ],
+          "en": "last, past",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Qu’avez-vous fait le week-end passé ?",
+              "en": "What did you do last weekend?",
+              "audio": "audio/13.11/05-question.mp3"
+            },
+            {
+              "fr": "L’année passée tu as suivi un cours d’italien.",
+              "en": "Last year you took an Italian course.",
+              "audio": "audio/13.06/04.mp3"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
