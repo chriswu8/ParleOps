@@ -3156,6 +3156,331 @@
           ]
         }
       ]
+    },
+    {
+      "title": "More daily routine",
+      "extra": true,
+      "words": [
+        {
+          "forms": [
+            {
+              "fr": "se brosser les dents",
+              "ipa": "sə bʁɔse le dɑ̃",
+              "say": "suh broh-say lay DAH(N)",
+              "audio": "audio/12.14/01-question.mp3"
+            }
+          ],
+          "en": "to brush your teeth",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Je me brosse les dents.",
+              "en": "I’m brushing my teeth."
+            },
+            {
+              "fr": "Brosse-toi les dents !",
+              "en": "Brush your teeth!"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "se doucher",
+              "ipa": "sə duʃe",
+              "say": "suh doo-SHAY"
+            }
+          ],
+          "en": "to take a shower",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Je me douche le matin.",
+              "en": "I shower in the morning."
+            },
+            {
+              "fr": "Il se douchait à l’eau froide.",
+              "en": "He used to take cold showers."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "se baigner",
+              "ipa": "sə bɛɲe",
+              "say": "suh beh-NYAY"
+            }
+          ],
+          "en": "to bathe, to go swimming",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "On se baignait dans le lac.",
+              "en": "We used to swim in the lake."
+            },
+            {
+              "fr": "Le bébé se baigne.",
+              "en": "The baby is having a bath."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "se raser",
+              "ipa": "sə ʁaze",
+              "say": "suh rah-ZAY"
+            }
+          ],
+          "en": "to shave",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Papa se rase tous les jours.",
+              "en": "Dad shaves every day.",
+              "audio": "audio/12.01/06.mp3"
+            },
+            {
+              "fr": "Il se rasait le dimanche.",
+              "en": "He used to shave on Sundays."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "se peigner",
+              "ipa": "sə pɛɲe",
+              "say": "suh peh-NYAY"
+            }
+          ],
+          "en": "to comb your hair",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Elle se peigne.",
+              "en": "She’s combing her hair."
+            },
+            {
+              "fr": "Peigne-toi !",
+              "en": "Comb your hair!"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "se maquiller",
+              "ipa": "sə makije",
+              "say": "suh mah-kee-YAY"
+            }
+          ],
+          "en": "to put on makeup",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Elle se maquille avant de sortir.",
+              "en": "She puts on makeup before going out."
+            },
+            {
+              "fr": "Je ne me maquille pas.",
+              "en": "I don’t wear makeup."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "se déshabiller",
+              "ipa": "sə dezabije",
+              "say": "suh day-zah-bee-YAY"
+            }
+          ],
+          "en": "to get undressed",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Il se déshabille et se couche.",
+              "en": "He gets undressed and goes to bed."
+            },
+            {
+              "fr": "Déshabillez-vous.",
+              "en": "Get undressed."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "s’endormir",
+              "ipa": "sɑ̃dɔʁmiʁ",
+              "say": "sah(n)-dor-MEER",
+              "audio": "audio/12.14/08-question.mp3"
+            }
+          ],
+          "en": "to fall asleep",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Je m’endors devant la télé.",
+              "en": "I fall asleep in front of the TV.",
+              "audio": "audio/12.04/05-question.mp3"
+            },
+            {
+              "fr": "Elle s’endormait tôt.",
+              "en": "She used to fall asleep early."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "se reposer",
+              "ipa": "sə ʁəpoze",
+              "say": "suh ruh-poh-ZAY"
+            }
+          ],
+          "en": "to rest",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Repose-toi un peu.",
+              "en": "Rest a little."
+            },
+            {
+              "fr": "On se reposait le dimanche.",
+              "en": "We used to rest on Sundays."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "se promener",
+              "ipa": "sə pʁɔmne",
+              "say": "suh prum-NAY"
+            }
+          ],
+          "en": "to take a walk",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "On se promenait le soir.",
+              "en": "We used to take walks in the evening."
+            },
+            {
+              "fr": "Tu te promènes ?",
+              "en": "Are you taking a walk?"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "se préparer",
+              "ipa": "sə pʁepaʁe",
+              "say": "suh pray-pah-RAY"
+            }
+          ],
+          "en": "to get ready",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Je me prépare.",
+              "en": "I’m getting ready."
+            },
+            {
+              "fr": "Préparez-vous !",
+              "en": "Get ready!"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "se regarder",
+              "ipa": "sə ʁəɡaʁde",
+              "say": "suh ruh-gar-DAY"
+            }
+          ],
+          "en": "to look at yourself",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Il se regarde dans la glace.",
+              "en": "He’s looking at himself in the mirror."
+            },
+            {
+              "fr": "Ils se regardent.",
+              "en": "They’re looking at each other."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "s’installer",
+              "ipa": "sɛ̃stale",
+              "say": "seh(n)ss-tah-LAY"
+            }
+          ],
+          "en": "to settle in, to sit down",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Installe-toi !",
+              "en": "Make yourself comfortable!"
+            },
+            {
+              "fr": "Elle s’est installée à Lyon.",
+              "en": "She settled in Lyon."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "s’entraîner",
+              "ipa": "sɑ̃tʁɛne",
+              "say": "sah(n)-treh-NAY"
+            }
+          ],
+          "en": "to train, to work out",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Je m’entraîne le mardi.",
+              "en": "I work out on Tuesdays."
+            },
+            {
+              "fr": "Il s’entraînait beaucoup.",
+              "en": "He used to train a lot."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "s’ennuyer",
+              "ipa": "sɑ̃nɥije",
+              "say": "sah(n)-nwee-YAY"
+            }
+          ],
+          "en": "to get bored",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Je ne m’ennuyais jamais.",
+              "en": "I never got bored."
+            },
+            {
+              "fr": "Tu t’ennuies ?",
+              "en": "Are you bored?"
+            }
+          ]
+        }
+      ]
     }
   ]
 }
