@@ -1974,6 +1974,605 @@
           ]
         }
       ]
+    },
+    {
+      "title": "At the airport and the station",
+      "extra": true,
+      "words": [
+        {
+          "forms": [
+            {
+              "fr": "l’aéroport",
+              "ipa": "laeʁɔpɔʁ",
+              "say": "lah-ay-roh-POR",
+              "gender": "m."
+            }
+          ],
+          "en": "the airport",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "L’aéroport est loin de la ville.",
+              "en": "The airport is far from the city."
+            },
+            {
+              "fr": "Je vais à l’aéroport en taxi.",
+              "en": "I’m taking a taxi to the airport."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la porte d’embarquement",
+              "ipa": "la pɔʁt dɑ̃baʁkəmɑ̃",
+              "say": "lah port dah(n)-bar-kuh-MAH(N)",
+              "gender": "f."
+            }
+          ],
+          "en": "the boarding gate",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Où est la porte d’embarquement ?",
+              "en": "Where is the boarding gate?"
+            },
+            {
+              "fr": "La porte d’embarquement est fermée.",
+              "en": "The boarding gate is closed."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la carte d’embarquement",
+              "ipa": "la kaʁt dɑ̃baʁkəmɑ̃",
+              "say": "lah kart dah(n)-bar-kuh-MAH(N)",
+              "gender": "f."
+            }
+          ],
+          "en": "the boarding pass",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Votre carte d’embarquement, s’il vous plaît.",
+              "en": "Your boarding pass, please."
+            },
+            {
+              "fr": "J’ai perdu ma carte d’embarquement.",
+              "en": "I lost my boarding pass."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la carte d’identité",
+              "ipa": "la kaʁt didɑ̃tite",
+              "say": "lah kart dee-dah(n)-tee-TAY",
+              "gender": "f."
+            }
+          ],
+          "en": "the identity card",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Voici ma carte d’identité.",
+              "en": "Here is my identity card."
+            },
+            {
+              "fr": "Vous avez une carte d’identité ?",
+              "en": "Do you have an identity card?"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la douane",
+              "ipa": "la dwan",
+              "say": "lah DWAHN",
+              "gender": "f."
+            }
+          ],
+          "en": "customs",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "On passe la douane.",
+              "en": "We’re going through customs."
+            },
+            {
+              "fr": "La douane est à droite.",
+              "en": "Customs is on the right."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le siège",
+              "ipa": "lə sjɛʒ",
+              "say": "luh SYEZH",
+              "gender": "m."
+            }
+          ],
+          "en": "the seat",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Mon siège est près de la fenêtre.",
+              "en": "My seat is near the window."
+            },
+            {
+              "fr": "Ce siège est libre ?",
+              "en": "Is this seat free?"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la ceinture de sécurité",
+              "ipa": "la sɛ̃tyʁ də sekyʁite",
+              "say": "lah seh(n)-tewr duh say-kew-ree-TAY",
+              "gender": "f."
+            }
+          ],
+          "en": "the seat belt",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Attachez votre ceinture de sécurité.",
+              "en": "Fasten your seat belt."
+            },
+            {
+              "fr": "Ma ceinture de sécurité est trop courte.",
+              "en": "My seat belt is too short."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le charter",
+              "ipa": "lə ʃaʁtɛʁ",
+              "say": "luh shar-TEHR",
+              "gender": "m."
+            }
+          ],
+          "en": "the charter flight",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Le charter part à minuit.",
+              "en": "The charter flight leaves at midnight."
+            },
+            {
+              "fr": "un charter pour le Maroc",
+              "en": "a charter flight to Morocco"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le chariot",
+              "ipa": "lə ʃaʁjo",
+              "say": "luh shah-RYOH",
+              "gender": "m."
+            }
+          ],
+          "en": "the luggage cart",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Je cherche un chariot.",
+              "en": "I’m looking for a cart."
+            },
+            {
+              "fr": "Mets les valises sur le chariot.",
+              "en": "Put the suitcases on the cart."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le TGV",
+              "ipa": "lə teʒeve",
+              "say": "luh tay-zhay-VAY",
+              "gender": "m."
+            }
+          ],
+          "en": "the high-speed train",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Le TGV est très rapide.",
+              "en": "The high-speed train is very fast."
+            },
+            {
+              "fr": "On prend le TGV pour Lyon.",
+              "en": "We’re taking the high-speed train to Lyon."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le quai",
+              "ipa": "lə ke",
+              "say": "luh KAY",
+              "gender": "m."
+            }
+          ],
+          "en": "the platform",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Le train est au quai trois.",
+              "en": "The train is at platform three."
+            },
+            {
+              "fr": "J’attends sur le quai.",
+              "en": "I’m waiting on the platform."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le compartiment",
+              "ipa": "lə kɔ̃paʁtimɑ̃",
+              "say": "luh koh(n)-par-tee-MAH(N)",
+              "gender": "m."
+            }
+          ],
+          "en": "the compartment",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Notre compartiment est plein.",
+              "en": "Our compartment is full."
+            },
+            {
+              "fr": "un compartiment tranquille",
+              "en": "a quiet compartment"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la salle d’attente",
+              "ipa": "la sal datɑ̃t",
+              "say": "lah sahl dah-TAH(N)T",
+              "gender": "f."
+            }
+          ],
+          "en": "the waiting room",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Il dort dans la salle d’attente.",
+              "en": "He’s sleeping in the waiting room."
+            },
+            {
+              "fr": "La salle d’attente est au fond.",
+              "en": "The waiting room is at the back."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la consigne",
+              "ipa": "la kɔ̃siɲ",
+              "say": "lah koh(n)-SEE-nyuh",
+              "gender": "f."
+            }
+          ],
+          "en": "the baggage check",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Je laisse ma valise à la consigne.",
+              "en": "I’m leaving my suitcase at the baggage check."
+            },
+            {
+              "fr": "Où est la consigne ?",
+              "en": "Where is the baggage check?"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "composter le billet",
+              "ipa": "kɔ̃pɔste lə bijɛ",
+              "say": "koh(n)-puss-tay luh bee-YEH"
+            }
+          ],
+          "en": "to stamp the ticket",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Il faut composter le billet.",
+              "en": "You have to stamp the ticket."
+            },
+            {
+              "fr": "N’oublie pas de composter ton billet !",
+              "en": "Don’t forget to stamp your ticket!"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "un aller-retour",
+              "ipa": "ɛ̃n‿ale ʁətuʁ",
+              "say": "eh(n)-nah-lay ruh-TOOR",
+              "gender": "m."
+            }
+          ],
+          "en": "a round-trip ticket",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Un aller-retour pour Nice, s’il vous plaît.",
+              "en": "A round trip to Nice, please."
+            },
+            {
+              "fr": "L’aller-retour est moins cher.",
+              "en": "The round trip is cheaper."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la première classe",
+              "ipa": "la pʁəmjɛʁ klas",
+              "say": "lah pruh-myehr KLAHSS",
+              "gender": "f."
+            }
+          ],
+          "en": "first class",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Je voyage en première classe.",
+              "en": "I travel in first class."
+            },
+            {
+              "fr": "Un billet de première classe.",
+              "en": "A first-class ticket."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la deuxième classe",
+              "ipa": "la døzjɛm klas",
+              "say": "lah duh-zyem KLAHSS",
+              "gender": "f."
+            }
+          ],
+          "en": "second class",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "deux billets de deuxième classe",
+              "en": "two second-class tickets"
+            },
+            {
+              "fr": "La deuxième classe est pleine.",
+              "en": "Second class is full."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "l’horaire",
+              "ipa": "lɔʁɛʁ",
+              "say": "loh-REHR",
+              "gender": "m."
+            }
+          ],
+          "en": "the schedule",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Tu as l’horaire des trains ?",
+              "en": "Do you have the train schedule?"
+            },
+            {
+              "fr": "L’horaire change en été.",
+              "en": "The schedule changes in summer."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le tarif",
+              "ipa": "lə taʁif",
+              "say": "luh tah-REEF",
+              "gender": "m."
+            }
+          ],
+          "en": "the fare, the price",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Quel est le tarif ?",
+              "en": "What is the fare?"
+            },
+            {
+              "fr": "un tarif réduit",
+              "en": "a reduced fare"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "l’arrêt d’autobus",
+              "ipa": "laʁɛ dotobys",
+              "say": "lah-reh doh-toh-BEWSS",
+              "gender": "m."
+            }
+          ],
+          "en": "the bus stop",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "L’arrêt d’autobus est en face.",
+              "en": "The bus stop is across the street."
+            },
+            {
+              "fr": "J’attends à l’arrêt d’autobus.",
+              "en": "I’m waiting at the bus stop."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "l’autocar",
+              "ipa": "lotokaʁ",
+              "say": "loh-toh-KAR",
+              "gender": "m."
+            }
+          ],
+          "en": "the coach, the intercity bus",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "L’autocar part à huit heures.",
+              "en": "The coach leaves at eight."
+            },
+            {
+              "fr": "Il y a un autocar pour Québec.",
+              "en": "There’s a coach to Québec City."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la location de voitures",
+              "ipa": "la lɔkasjɔ̃ də vwatyʁ",
+              "say": "lah loh-kah-syoh(n) duh vwah-TEWR",
+              "gender": "f."
+            }
+          ],
+          "en": "the car rental",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "la location de voitures à l’aéroport",
+              "en": "the car rental at the airport"
+            },
+            {
+              "fr": "La location de voitures est chère.",
+              "en": "Car rental is expensive."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la carte routière",
+              "ipa": "la kaʁt ʁutjɛʁ",
+              "say": "lah kart roo-TYEHR",
+              "gender": "f."
+            }
+          ],
+          "en": "the road map",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "une carte routière du Québec",
+              "en": "a road map of Québec"
+            },
+            {
+              "fr": "Regarde sur la carte routière.",
+              "en": "Look on the road map."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le plan",
+              "ipa": "lə plɑ̃",
+              "say": "luh PLAH(N)",
+              "gender": "m."
+            }
+          ],
+          "en": "the city map",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Je voudrais un plan de la ville.",
+              "en": "I’d like a map of the city."
+            },
+            {
+              "fr": "On est où sur le plan ?",
+              "en": "Where are we on the map?"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le syndicat d’initiative",
+              "ipa": "lə sɛ̃dika dinisjativ",
+              "say": "luh seh(n)-dee-kah dee-nee-syah-TEEV",
+              "gender": "m."
+            }
+          ],
+          "en": "the tourist office",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Le syndicat d’initiative est fermé.",
+              "en": "The tourist office is closed."
+            },
+            {
+              "fr": "Demandez au syndicat d’initiative.",
+              "en": "Ask at the tourist office."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le voyage d’affaires",
+              "ipa": "lə vwajaʒ dafɛʁ",
+              "say": "luh vwah-yahzh dah-FEHR",
+              "gender": "m."
+            }
+          ],
+          "en": "the business trip",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Il est en voyage d’affaires.",
+              "en": "He’s on a business trip."
+            },
+            {
+              "fr": "un long voyage d’affaires",
+              "en": "a long business trip"
+            }
+          ]
+        }
+      ]
     }
   ]
 }
