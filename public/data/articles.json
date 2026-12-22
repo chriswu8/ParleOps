@@ -1762,6 +1762,73 @@
       ],
       "mistake": "Using the scene past for one finished action: *hier*, *je mangeais une pizza* sounds unfinished, and the listener waits for the rest. Say *hier*, *j’ai mangé une pizza*.",
       "lesson": "unit-11/grammar/the-scene-and-the-event"
+    },
+    {
+      "slug": "subjunctive",
+      "title": "Il faut que tu viennes: a verb form for wishes",
+      "summary": "What the subjunctive is, without the fear.",
+      "group": "How French sentences work",
+      "body": [
+        {
+          "text": "After some phrases, the next verb takes a special form called the subjunctive. It shows that you are talking about a need, a wish, a feeling or a doubt, not reporting a fact."
+        },
+        {
+          "table": {
+            "headers": [
+              "A fact",
+              "A need or wish"
+            ],
+            "rows": [
+              [
+                "Je sais que tu viens.",
+                "Je veux que tu viennes."
+              ],
+              [
+                "Je pense qu’il est là.",
+                "Il faut qu’il soit là."
+              ]
+            ]
+          }
+        },
+        {
+          "examples": [
+            {
+              "fr": "Il faut que je parte.",
+              "en": "I have to go.",
+              "literal": "It is necessary that I leave."
+            },
+            {
+              "fr": "Je suis content que tu sois là.",
+              "en": "I’m glad you’re here."
+            }
+          ]
+        },
+        {
+          "heading": "How to start"
+        },
+        {
+          "text": "Learn a few triggers, and learn them with *que*: *il faut que*, *je veux que*, *pour que*, *avant que*, *bien que*."
+        },
+        {
+          "text": "For most verbs, *je*, *tu*, *il* and *ils* sound like the *ils* form of the present: *ils partent*, *que je parte*. Four common verbs are special: *sois* (*être*), *aie* (*avoir*), *aille* (*aller*), *fasse* (*faire*)."
+        },
+        {
+          "heading": "When you do not need it"
+        },
+        {
+          "text": "If the same person does both things, use the plain verb."
+        },
+        {
+          "examples": [
+            {
+              "fr": "Je veux partir.",
+              "en": "I want to leave."
+            }
+          ]
+        }
+      ],
+      "mistake": "*Je veux que je parte*. Same person, so say *je veux partir*.",
+      "lesson": "unit-13/grammar/a-new-verb-form-the-subjunctive"
     }
   ]
 }
