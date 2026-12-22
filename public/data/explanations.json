@@ -4036,5 +4036,657 @@
     "articles": [
       "y-and-en"
     ]
+  },
+  "raconter-des-salades": {
+    "headword": "raconter des salades",
+    "literal": "to tell salads",
+    "words": [
+      {
+        "word": "raconter",
+        "en": "to tell"
+      },
+      {
+        "word": "des",
+        "en": "some"
+      },
+      {
+        "word": "salades",
+        "en": "salads"
+      }
+    ],
+    "picture": {
+      "literal": "🥗🗣️",
+      "meaning": "🤥"
+    },
+    "meaning": "To tell lies or invented stories. A salad is a mix, and so is a story with false bits in it.",
+    "usage": "Use it with friends. The neutral word for lying is *mentir*.",
+    "register": "casual",
+    "scene": {
+      "situation": "A child says the dog ate the cake.",
+      "lines": [
+        {
+          "speaker": "B",
+          "fr": "C’est le chien qui a mangé le gâteau !",
+          "en": "It was the dog who ate the cake!",
+          "voice": "male"
+        },
+        {
+          "speaker": "A",
+          "fr": "Ne me raconte pas de salades !",
+          "en": "Don’t give me that nonsense!",
+          "voice": "female"
+        }
+      ],
+      "why": "There is chocolate on his face, so she does not believe him."
+    },
+    "example": {
+      "fr": "Ce vendeur raconte des salades.",
+      "en": "That salesman is making things up."
+    },
+    "mistake": "After *ne... pas*, *des* becomes *de*: *pas de salades*.",
+    "articles": [
+      "casual-or-careful"
+    ]
+  },
+  "tomber-dans-les-pommes": {
+    "headword": "tomber dans les pommes",
+    "literal": "to fall in the apples",
+    "words": [
+      {
+        "word": "tomber",
+        "en": "to fall"
+      },
+      {
+        "word": "dans",
+        "en": "in"
+      },
+      {
+        "word": "les",
+        "en": "the"
+      },
+      {
+        "word": "pommes",
+        "en": "apples"
+      }
+    ],
+    "picture": {
+      "literal": "🍎🍏",
+      "meaning": "😵🛋️"
+    },
+    "meaning": "To faint. Nobody knows for sure where the apples come from, so just picture someone falling into a pile of them.",
+    "usage": "Everyday French for losing consciousness. A doctor would say *s’évanouir*.",
+    "scene": {
+      "situation": "Someone sees blood at the hospital.",
+      "lines": [
+        {
+          "speaker": "A",
+          "fr": "Tu es tout blanc. Ça va ?",
+          "en": "You’re very pale. Are you okay?",
+          "voice": "female"
+        },
+        {
+          "speaker": "B",
+          "fr": "Non, je vais tomber dans les pommes...",
+          "en": "No, I’m going to faint...",
+          "voice": "male"
+        }
+      ],
+      "why": "He feels dizzy at the sight of blood."
+    },
+    "example": {
+      "fr": "Il faisait si chaud qu’elle est tombée dans les pommes.",
+      "en": "It was so hot that she fainted."
+    },
+    "mistake": "*Tomber* takes *être* in the past: *il est tombé*, *elle est tombée*.",
+    "articles": [
+      "learn-an-idiom"
+    ]
+  },
+  "etre-dans-le-petrin": {
+    "headword": "être dans le pétrin",
+    "literal": "to be in the kneading trough",
+    "words": [
+      {
+        "word": "être",
+        "en": "to be"
+      },
+      {
+        "word": "dans",
+        "en": "in"
+      },
+      {
+        "word": "le",
+        "en": "the"
+      },
+      {
+        "word": "pétrin",
+        "en": "trough for kneading dough"
+      }
+    ],
+    "picture": {
+      "literal": "🥖🪣",
+      "meaning": "😰🆘"
+    },
+    "meaning": "To be in trouble with no easy way out. A *pétrin* is the box where bakers mix dough. Once you are stuck in dough, you cannot get out.",
+    "usage": "Use it for practical problems: money, work, a broken car.",
+    "scene": {
+      "situation": "The car has broken down far from town.",
+      "lines": [
+        {
+          "speaker": "A",
+          "fr": "Plus d’essence et pas de téléphone !",
+          "en": "No gas and no phone!",
+          "voice": "female"
+        },
+        {
+          "speaker": "B",
+          "fr": "On est dans le pétrin.",
+          "en": "We’re in a jam.",
+          "voice": "male"
+        }
+      ],
+      "why": "They are stuck and cannot call anyone."
+    },
+    "example": {
+      "fr": "Son mensonge l’a mis dans le pétrin.",
+      "en": "His lie got him into trouble."
+    },
+    "articles": [
+      "learn-an-idiom"
+    ]
+  },
+  "mettre-de-l-eau-dans-son-vin": {
+    "headword": "mettre de l’eau dans son vin",
+    "literal": "to put some water in one’s wine",
+    "words": [
+      {
+        "word": "mettre",
+        "en": "to put"
+      },
+      {
+        "word": "de",
+        "en": "some"
+      },
+      {
+        "word": "l’",
+        "en": "the"
+      },
+      {
+        "word": "eau",
+        "en": "water"
+      },
+      {
+        "word": "dans",
+        "en": "in"
+      },
+      {
+        "word": "son",
+        "en": "one’s (his, her)"
+      },
+      {
+        "word": "vin",
+        "en": "wine"
+      }
+    ],
+    "picture": {
+      "literal": "💧🍷",
+      "meaning": "🤝😌"
+    },
+    "meaning": "To become less demanding and accept a compromise. Water makes strong wine milder.",
+    "usage": "Use it when two people disagree and one or both must give a little.",
+    "scene": {
+      "situation": "Two roommates argue about noise.",
+      "lines": [
+        {
+          "speaker": "A",
+          "fr": "Il ne veut rien changer !",
+          "en": "He won’t change anything!",
+          "voice": "female"
+        },
+        {
+          "speaker": "B",
+          "fr": "Il faut que chacun mette de l’eau dans son vin.",
+          "en": "Everyone has to compromise a little.",
+          "voice": "male"
+        }
+      ],
+      "why": "If both ask for less, they can live together."
+    },
+    "example": {
+      "fr": "Avec l’âge, mon père a mis de l’eau dans son vin.",
+      "en": "With age, my father has mellowed."
+    },
+    "mistake": "It is not about drinking less. Match the owner: *mon vin*, *ton vin*, *son vin*.",
+    "articles": [
+      "learn-an-idiom"
+    ]
+  },
+  "la-cerise-sur-le-gateau": {
+    "headword": "la cerise sur le gâteau",
+    "literal": "the cherry on the cake",
+    "words": [
+      {
+        "word": "la",
+        "en": "the"
+      },
+      {
+        "word": "cerise",
+        "en": "cherry"
+      },
+      {
+        "word": "sur",
+        "en": "on"
+      },
+      {
+        "word": "le",
+        "en": "the"
+      },
+      {
+        "word": "gâteau",
+        "en": "cake"
+      }
+    ],
+    "picture": {
+      "literal": "🍒🎂",
+      "meaning": "➕🎁"
+    },
+    "meaning": "A last good thing on top of other good things. English puts icing there.",
+    "usage": "Use it for a pleasant extra. It can be ironic, for one more problem.",
+    "scene": {
+      "situation": "Someone describes a new job.",
+      "lines": [
+        {
+          "speaker": "A",
+          "fr": "Bon salaire, bons horaires...",
+          "en": "Good pay, good hours...",
+          "voice": "female"
+        },
+        {
+          "speaker": "B",
+          "fr": "Et la cerise sur le gâteau : la plage est à côté !",
+          "en": "And the icing on the cake: the beach is next door!",
+          "voice": "male"
+        }
+      ],
+      "why": "The job was already good, and the beach is an extra."
+    },
+    "example": {
+      "fr": "Il a plu, et la cerise sur le gâteau, j’ai perdu mes clés.",
+      "en": "It rained, and to top it all off, I lost my keys."
+    },
+    "mistake": "Do not translate “icing”. In French it is always the cherry.",
+    "articles": [
+      "learn-an-idiom"
+    ]
+  },
+  "ce-n-est-pas-la-mer-a-boire": {
+    "headword": "ce n’est pas la mer à boire",
+    "literal": "it is not the sea to drink",
+    "words": [
+      {
+        "word": "ce",
+        "en": "it, that"
+      },
+      {
+        "word": "n’",
+        "en": "not (first part)"
+      },
+      {
+        "word": "est",
+        "en": "is"
+      },
+      {
+        "word": "pas",
+        "en": "not (second part)"
+      },
+      {
+        "word": "la",
+        "en": "the"
+      },
+      {
+        "word": "mer",
+        "en": "sea"
+      },
+      {
+        "word": "à",
+        "en": "to, at"
+      },
+      {
+        "word": "boire",
+        "en": "to drink"
+      }
+    ],
+    "picture": {
+      "literal": "🌊🥤",
+      "meaning": "👌🙂"
+    },
+    "meaning": "It is not that difficult. Drinking the sea is impossible, and this is not.",
+    "usage": "Say it to encourage someone who thinks a task is too hard.",
+    "scene": {
+      "situation": "Someone has five emails to write.",
+      "lines": [
+        {
+          "speaker": "A",
+          "fr": "Cinq courriels ! Je n’y arriverai jamais.",
+          "en": "Five emails! I’ll never manage.",
+          "voice": "female"
+        },
+        {
+          "speaker": "B",
+          "fr": "Allez, ce n’est pas la mer à boire.",
+          "en": "Come on, it’s not that hard.",
+          "voice": "male"
+        }
+      ],
+      "why": "Five emails feel like a lot, but they take ten minutes."
+    },
+    "example": {
+      "fr": "Apprendre dix mots, ce n’est pas la mer à boire.",
+      "en": "Learning ten words is no big deal."
+    },
+    "mistake": "You will hear it only with “not”. In casual speech, *ne* disappears: *c’est pas la mer à boire*.",
+    "articles": [
+      "ne-pas"
+    ]
+  },
+  "c-est-du-gateau": {
+    "headword": "c’est du gâteau",
+    "literal": "it is some cake",
+    "words": [
+      {
+        "word": "c’",
+        "en": "it, that"
+      },
+      {
+        "word": "est",
+        "en": "is"
+      },
+      {
+        "word": "du",
+        "en": "some (de + le)"
+      },
+      {
+        "word": "gâteau",
+        "en": "cake"
+      }
+    ],
+    "picture": {
+      "literal": "🍰",
+      "meaning": "😎✅"
+    },
+    "meaning": "It is very easy. Eating cake takes no effort, and English says “a piece of cake”.",
+    "usage": "Use it with friends to say a task is simple.",
+    "scene": {
+      "situation": "Someone is learning to change a tire.",
+      "lines": [
+        {
+          "speaker": "A",
+          "fr": "C’est difficile ?",
+          "en": "Is it hard?",
+          "voice": "female"
+        },
+        {
+          "speaker": "B",
+          "fr": "Non, c’est du gâteau !",
+          "en": "No, it’s a piece of cake!",
+          "voice": "male"
+        }
+      ],
+      "why": "He has done it many times."
+    },
+    "example": {
+      "fr": "Avec cette recette, c’est du gâteau.",
+      "en": "With this recipe it’s a piece of cake."
+    },
+    "mistake": "Say *du gâteau*, “some cake”, not *un morceau de gâteau*.",
+    "articles": [
+      "learn-an-idiom"
+    ]
+  },
+  "avoir-du-pain-sur-la-planche": {
+    "headword": "avoir du pain sur la planche",
+    "literal": "to have some bread on the board",
+    "words": [
+      {
+        "word": "avoir",
+        "en": "to have"
+      },
+      {
+        "word": "du",
+        "en": "some (de + le)"
+      },
+      {
+        "word": "pain",
+        "en": "bread"
+      },
+      {
+        "word": "sur",
+        "en": "on"
+      },
+      {
+        "word": "la",
+        "en": "the"
+      },
+      {
+        "word": "planche",
+        "en": "board"
+      }
+    ],
+    "picture": {
+      "literal": "🍞🪵",
+      "meaning": "📚⏰"
+    },
+    "meaning": "To have a lot of work to do. Loaves lined up on a board are waiting to be dealt with.",
+    "usage": "Use it at the start of a long day or a big project.",
+    "scene": {
+      "situation": "A couple looks at the messy new house.",
+      "lines": [
+        {
+          "speaker": "A",
+          "fr": "Il faut tout repeindre.",
+          "en": "Everything has to be repainted.",
+          "voice": "female"
+        },
+        {
+          "speaker": "B",
+          "fr": "On a du pain sur la planche !",
+          "en": "We’ve got our work cut out!",
+          "voice": "male"
+        }
+      ],
+      "why": "There is a lot to do before they can live there."
+    },
+    "example": {
+      "fr": "Avec trois enfants, j’ai du pain sur la planche.",
+      "en": "With three children, I have a lot on my plate."
+    },
+    "mistake": "It is not a good thing or a stock of food. It means work is waiting.",
+    "articles": [
+      "learn-an-idiom"
+    ]
+  },
+  "une-faim-de-loup": {
+    "headword": "une faim de loup",
+    "literal": "a hunger of wolf",
+    "words": [
+      {
+        "word": "faim",
+        "en": "hunger"
+      },
+      {
+        "word": "de",
+        "en": "of"
+      },
+      {
+        "word": "loup",
+        "en": "wolf"
+      }
+    ],
+    "picture": {
+      "literal": "🐺🍖",
+      "meaning": "🍽️😋"
+    },
+    "meaning": "A very big hunger. A wolf eats fast and a lot.",
+    "usage": "Use it with *avoir*: *j’ai une faim de loup*. It is friendly and never rude.",
+    "scene": {
+      "situation": "Hikers get back to the house.",
+      "lines": [
+        {
+          "speaker": "A",
+          "fr": "On mange ?",
+          "en": "Shall we eat?",
+          "voice": "female"
+        },
+        {
+          "speaker": "B",
+          "fr": "Vite ! J’ai une faim de loup !",
+          "en": "Quickly! I’m starving!",
+          "voice": "male"
+        }
+      ],
+      "why": "They have walked all day without a meal."
+    },
+    "example": {
+      "fr": "Après le sport, elle a une faim de loup.",
+      "en": "After exercise she’s starving."
+    },
+    "mistake": "French “has” hunger. Never say *je suis une faim de loup*.",
+    "articles": [
+      "learn-an-idiom"
+    ]
+  },
+  "c-est-la-fin-des-haricots": {
+    "headword": "c’est la fin des haricots",
+    "literal": "it is the end of the beans",
+    "words": [
+      {
+        "word": "c’",
+        "en": "it, that"
+      },
+      {
+        "word": "est",
+        "en": "is"
+      },
+      {
+        "word": "la",
+        "en": "the"
+      },
+      {
+        "word": "fin",
+        "en": "end"
+      },
+      {
+        "word": "des",
+        "en": "of the (de + les)"
+      },
+      {
+        "word": "haricots",
+        "en": "beans"
+      }
+    ],
+    "picture": {
+      "literal": "🫘🔚",
+      "meaning": "😱🙃"
+    },
+    "meaning": "Everything is lost. If even the beans are gone, there is nothing left. Today it is mostly a joke about small disasters.",
+    "usage": "Use it with a smile for a problem that is not really serious.",
+    "scene": {
+      "situation": "The coffee machine at work has broken.",
+      "lines": [
+        {
+          "speaker": "A",
+          "fr": "La machine à café est en panne !",
+          "en": "The coffee machine is broken!",
+          "voice": "female"
+        },
+        {
+          "speaker": "B",
+          "fr": "Alors là, c’est la fin des haricots.",
+          "en": "Well, that’s the end of the world.",
+          "voice": "male"
+        }
+      ],
+      "why": "He is pretending that no coffee is a real disaster."
+    },
+    "example": {
+      "fr": "Plus de chocolat ? C’est la fin des haricots !",
+      "en": "No more chocolate? It’s all over!"
+    },
+    "mistake": "*Fin* (end) sounds like *faim* (hunger). Do not link *des* and *haricots*: the h blocks it.",
+    "articles": [
+      "au-aux-du-des"
+    ]
+  },
+  "avoir-faim": {
+    "headword": "avoir faim",
+    "literal": "to have hunger",
+    "words": [
+      {
+        "word": "avoir",
+        "en": "to have"
+      },
+      {
+        "word": "faim",
+        "en": "hunger"
+      }
+    ],
+    "picture": {
+      "literal": "🍽️",
+      "meaning": "😋"
+    },
+    "meaning": "To be hungry. French treats hunger as something you have, like a book or a cold.",
+    "scene": {
+      "situation": "It is one o’clock and nobody has eaten.",
+      "lines": [
+        {
+          "speaker": "A",
+          "fr": "Tu as faim ?",
+          "en": "Are you hungry?",
+          "voice": "female"
+        },
+        {
+          "speaker": "B",
+          "fr": "Oui, j’ai très faim !",
+          "en": "Yes, I’m very hungry!",
+          "voice": "male"
+        }
+      ],
+      "why": "He answers with *avoir* too, because the hunger is his."
+    },
+    "example": {
+      "fr": "Les enfants ont toujours faim.",
+      "en": "The children are always hungry."
+    },
+    "mistake": "Never say *je suis faim*. *Je suis femme* sounds almost the same and means “I am a woman”.",
+    "articles": [
+      "avoir-where-english-says-to-be"
+    ]
+  },
+  "avoir-soif": {
+    "headword": "avoir soif",
+    "literal": "to have thirst",
+    "words": [
+      {
+        "word": "avoir",
+        "en": "to have"
+      },
+      {
+        "word": "soif",
+        "en": "thirst"
+      }
+    ],
+    "picture": {
+      "literal": "🥤",
+      "meaning": "😋"
+    },
+    "meaning": "To be thirsty. As with hunger, French “has” thirst.",
+    "example": {
+      "fr": "Après la course, on avait très soif.",
+      "en": "After the race we were very thirsty."
+    },
+    "mistake": "Say the final f: SWAHF. Do not say *je suis soif*.",
+    "articles": [
+      "avoir-where-english-says-to-be"
+    ]
   }
 }
