@@ -432,6 +432,155 @@
           ]
         }
       ]
+    },
+    {
+      "title": "Past forms with être",
+      "words": [
+        {
+          "forms": [
+            {
+              "fr": "allé",
+              "ipa": "ale",
+              "say": "ah-LAY",
+              "gender": "m."
+            },
+            {
+              "fr": "allée",
+              "ipa": "ale",
+              "say": "ah-LAY",
+              "gender": "f."
+            }
+          ],
+          "en": "gone (aller)",
+          "inDialogue": true,
+          "examples": [
+            {
+              "fr": "Il est allé à Paris.",
+              "en": "He went to Paris."
+            },
+            {
+              "fr": "Elle est allée au marché.",
+              "en": "She went to the market."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "parti",
+              "ipa": "paʁti",
+              "say": "par-TEE",
+              "gender": "m."
+            },
+            {
+              "fr": "partie",
+              "ipa": "paʁti",
+              "say": "par-TEE",
+              "gender": "f."
+            }
+          ],
+          "en": "left (partir)",
+          "inDialogue": true,
+          "examples": [
+            {
+              "fr": "Il y a six mois nous sommes parties en France.",
+              "en": "Six months ago we left for France. (women speaking)",
+              "audio": "audio/13.07/03.mp3"
+            },
+            {
+              "fr": "Il est parti ce matin.",
+              "en": "He left this morning."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "sorti",
+              "ipa": "sɔʁti",
+              "say": "sor-TEE",
+              "gender": "m."
+            },
+            {
+              "fr": "sortie",
+              "ipa": "sɔʁti",
+              "say": "sor-TEE",
+              "gender": "f."
+            }
+          ],
+          "en": "gone out (sortir)",
+          "inDialogue": true,
+          "examples": [
+            {
+              "fr": "Il y a trois jours je suis sortie avec Sylvain.",
+              "en": "Three days ago I went out with Sylvain. (a woman speaking)",
+              "voice": "female",
+              "audio": "audio/13.07/01.mp3"
+            },
+            {
+              "fr": "Ils sont sortis hier soir.",
+              "en": "They went out last night."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "resté",
+              "ipa": "ʁɛste",
+              "say": "ress-TAY",
+              "gender": "m."
+            },
+            {
+              "fr": "restée",
+              "ipa": "ʁɛste",
+              "say": "ress-TAY",
+              "gender": "f."
+            }
+          ],
+          "en": "stayed (rester)",
+          "inDialogue": true,
+          "examples": [
+            {
+              "fr": "Elle est restée chez elle.",
+              "en": "She stayed home."
+            },
+            {
+              "fr": "Nous sommes restés trois jours.",
+              "en": "We stayed three days."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "venu",
+              "ipa": "vəny",
+              "say": "vuh-NEW",
+              "gender": "m."
+            },
+            {
+              "fr": "venue",
+              "ipa": "vəny",
+              "say": "vuh-NEW",
+              "gender": "f."
+            }
+          ],
+          "en": "come (venir)",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Puis, les voisins sont venus leur dire au revoir.",
+              "en": "Then the neighbors came to say goodbye to them.",
+              "audio": "audio/13.08/06.mp3"
+            },
+            {
+              "fr": "Elle est venue hier.",
+              "en": "She came yesterday."
+            }
+          ]
+        }
+      ]
     }
   ]
 }
