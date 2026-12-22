@@ -255,6 +255,27 @@
           "en": "Which ones are on sale?"
         }
       ]
+    },
+    {
+      "title": "9. As much, more, the most",
+      "body": [
+        "With things, add de: plus de, moins de, autant de. With actions, put plus, moins or autant after the verb.",
+        "For “the most”, use le, la or les + plus. After it, “in” is de: le plus grand magasin de la ville."
+      ],
+      "examples": [
+        {
+          "fr": "J’ai autant de sacs que toi.",
+          "en": "I have as many bags as you."
+        },
+        {
+          "fr": "Elle travaille plus que moi.",
+          "en": "She works more than I do."
+        },
+        {
+          "fr": "C’est la plus belle robe du magasin.",
+          "en": "It’s the most beautiful dress in the store."
+        }
+      ]
     }
   ],
   "expressions": [
