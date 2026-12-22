@@ -988,6 +988,210 @@
           ]
         }
       ]
+    },
+    {
+      "title": "Spices and nuts",
+      "extra": true,
+      "words": [
+        {
+          "forms": [
+            {
+              "fr": "l’épice",
+              "ipa": "lepis",
+              "say": "lay-PEESS",
+              "gender": "f."
+            }
+          ],
+          "en": "the spice",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "un pain d’épices",
+              "en": "gingerbread"
+            },
+            {
+              "fr": "J’aime les épices.",
+              "en": "I like spices."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la cannelle",
+              "ipa": "la kanɛl",
+              "say": "lah kah-NEL",
+              "gender": "f."
+            }
+          ],
+          "en": "the cinnamon",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "une pomme à la cannelle",
+              "en": "a cinnamon apple"
+            },
+            {
+              "fr": "Ajoute de la cannelle.",
+              "en": "Add some cinnamon."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le gingembre",
+              "ipa": "lə ʒɛ̃ʒɑ̃bʁ",
+              "say": "luh zheh(n)-ZHAH(N)BR",
+              "gender": "m."
+            }
+          ],
+          "en": "the ginger",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "un thé au gingembre",
+              "en": "a ginger tea"
+            },
+            {
+              "fr": "un peu de gingembre frais",
+              "en": "a little fresh ginger"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la vanille",
+              "ipa": "la vanij",
+              "say": "lah vah-NEE-yuh",
+              "gender": "f."
+            }
+          ],
+          "en": "the vanilla",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "une glace à la vanille",
+              "en": "a vanilla ice cream"
+            },
+            {
+              "fr": "Ça sent la vanille.",
+              "en": "It smells of vanilla."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le basilic",
+              "ipa": "lə bazilik",
+              "say": "luh bah-zee-LEEK",
+              "gender": "m."
+            }
+          ],
+          "en": "the basil",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "des tomates au basilic",
+              "en": "tomatoes with basil"
+            },
+            {
+              "fr": "Le basilic pousse au soleil.",
+              "en": "Basil grows in the sun."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le persil",
+              "ipa": "lə pɛʁsil",
+              "say": "luh pehr-SEEL",
+              "gender": "m."
+            }
+          ],
+          "en": "the parsley",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Coupe le persil.",
+              "en": "Chop the parsley."
+            },
+            {
+              "fr": "du persil frais",
+              "en": "fresh parsley"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la noisette",
+              "ipa": "la nwazɛt",
+              "say": "lah nwah-ZET",
+              "gender": "f."
+            }
+          ],
+          "en": "the hazelnut",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "du chocolat aux noisettes",
+              "en": "chocolate with hazelnuts"
+            },
+            {
+              "fr": "des yeux noisette",
+              "en": "hazel eyes"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "l’amande",
+              "ipa": "lamɑ̃d",
+              "say": "lah-MAH(N)D",
+              "gender": "f."
+            }
+          ],
+          "en": "the almond",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "du lait d’amande",
+              "en": "almond milk"
+            },
+            {
+              "fr": "une tarte aux amandes",
+              "en": "an almond tart"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la cacahuète",
+              "ipa": "la kakaɥɛt",
+              "say": "lah kah-kah-WET",
+              "gender": "f."
+            }
+          ],
+          "en": "the peanut",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "des cacahuètes salées",
+              "en": "salted peanuts"
+            },
+            {
+              "fr": "le beurre de cacahuète",
+              "en": "peanut butter"
+            }
+          ]
+        }
+      ]
     }
   ]
 }
