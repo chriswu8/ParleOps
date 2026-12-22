@@ -131,7 +131,7 @@
       "number": 19,
       "title": "À mon avis",
       "summary": "Give your opinion, compare ideas and disagree politely.",
-      "ready": false
+      "ready": true
     },
     {
       "id": "unit-20",
