@@ -371,6 +371,26 @@
           "en": "How cold it is!"
         }
       ]
+    },
+    {
+      "title": "Hearing the story past",
+      "body": [
+        "The endings of the passé simple are short and clear: -a, -it, -ut. The plural ends in -èrent, -irent or -urent, and you hear the r but not the -ent."
+      ],
+      "examples": [
+        {
+          "fr": "Il parla, ils parlèrent.",
+          "en": "He spoke, they spoke."
+        },
+        {
+          "fr": "Il partit, ils partirent.",
+          "en": "He left, they left."
+        },
+        {
+          "fr": "Il fut, ils furent.",
+          "en": "He was, they were."
+        }
+      ]
     }
   ]
 }
