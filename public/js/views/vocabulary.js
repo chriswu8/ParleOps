@@ -28,7 +28,27 @@ function renderWord(word) {
   );
 }
 
+function wordList(words) {
+  return h('ul', { class: 'word-list' }, words.map(renderWord));
+}
+
+function renderCategory({ title, words }) {
+  return h('section', {}, h('h2', {}, title), wordList(words));
+}
+
+// Extra categories stay closed, and their words are only built when one is opened.
+function renderExtraCategory({ title, words }) {
+  const details = h(
+    'details',
+    { class: 'more-words' },
+    h('summary', {}, title, ' ', h('span', { class: 'count' }, `${words.length} words`)),
+  );
+  details.addEventListener('toggle', () => details.append(wordList(words)), { once: true });
+  return details;
+}
+
 export function renderVocabulary({ categories }) {
+  const extra = categories.filter((category) => category.extra);
   return [
     h(
       'p',
@@ -36,13 +56,15 @@ export function renderVocabulary({ categories }) {
       'An asterisk (*) marks a word from the dialogue. In the simple spelling, ',
       'capitals show the syllable to lean on and (n) means the vowel goes through your nose.',
     ),
-    ...categories.map(({ title, words }) =>
-      h(
-        'section',
-        {},
-        h('h2', {}, title),
-        h('ul', { class: 'word-list' }, words.map(renderWord)),
-      ),
-    ),
+    ...categories.filter((category) => !category.extra).map(renderCategory),
+    extra.length > 0
+      ? h(
+          'section',
+          {},
+          h('h2', {}, 'More words'),
+          h('p', { class: 'setting' }, 'Open a group when you want to go further.'),
+          extra.map(renderExtraCategory),
+        )
+      : null,
   ];
 }

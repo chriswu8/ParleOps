@@ -182,6 +182,22 @@
   font-size: 0.9rem;
 }
 
+.more-words {
+  border-bottom: 1px solid var(--line);
+}
+
+.more-words summary {
+  padding: 0.9rem 0;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.more-words .count {
+  font-size: 0.9rem;
+  font-weight: 400;
+  color: var(--muted);
+}
+
 /* Grammar */
 .point {
   padding: 1.25rem 0;
