@@ -272,6 +272,80 @@
       ],
       "mistake": "Using *jouer* for every activity. *Jouer à* is for games: *jouer au tennis*. Swimming and yoga use *faire*: *faire du yoga*.",
       "lesson": "unit-06/grammar/faire-and-vouloir"
+    },
+    {
+      "slug": "coup",
+      "title": "Coup: a little word with many jobs",
+      "summary": "From a hit to a hand, a call, a look and a try.",
+      "group": "Meaning behind the words",
+      "body": [
+        {
+          "text": "*Un coup* is a hit or a strike. The p is silent: KOO. In set phrases it usually means something quick or sudden, so the thing after it happens in one short moment."
+        },
+        {
+          "table": {
+            "headers": [
+              "French",
+              "Word for word",
+              "Real meaning"
+            ],
+            "rows": [
+              [
+                "un coup de main",
+                "a strike of hand",
+                "a bit of help"
+              ],
+              [
+                "un coup de fil",
+                "a strike of wire",
+                "a phone call"
+              ],
+              [
+                "un coup d’œil",
+                "a strike of eye",
+                "a quick look"
+              ],
+              [
+                "un coup de soleil",
+                "a strike of sun",
+                "a sunburn"
+              ],
+              [
+                "un coup de foudre",
+                "a strike of lightning",
+                "love at first sight"
+              ],
+              [
+                "tout à coup",
+                "all at strike",
+                "suddenly"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Coup as a try"
+        },
+        {
+          "text": "*Coup* can also be a go at something, as in a game."
+        },
+        {
+          "examples": [
+            {
+              "fr": "Ça vaut le coup.",
+              "en": "It’s worth it.",
+              "literal": "That is worth the go."
+            },
+            {
+              "fr": "Tiens le coup !",
+              "en": "Hang in there!",
+              "literal": "Hold the hit!"
+            }
+          ]
+        }
+      ],
+      "mistake": "*Un coup de main* has no violence in it. But *donner un coup de poing* (fist) is a real punch.",
+      "lesson": "unit-16/vocabulary/un-coup-de-main"
     }
   ]
 }
