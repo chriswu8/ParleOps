@@ -252,6 +252,27 @@
           "en": "You don’t like it? Yes, I do!"
         }
       ]
+    },
+    {
+      "title": "Casual or polite?",
+      "body": [
+        "The same idea has a casual and a careful version. In casual speech, ne disappears and tu becomes t’ before a vowel.",
+        "Use the casual words with friends. With people you call vous, stay with the careful ones."
+      ],
+      "examples": [
+        {
+          "fr": "T’as pas faim ?",
+          "en": "You’re not hungry? (casual)"
+        },
+        {
+          "fr": "Vous n’avez pas faim ?",
+          "en": "You’re not hungry? (careful)"
+        },
+        {
+          "fr": "J’sais pas.",
+          "en": "I don’t know. (casual)"
+        }
+      ]
     }
   ]
 }
