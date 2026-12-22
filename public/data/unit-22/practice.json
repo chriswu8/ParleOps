@@ -117,6 +117,38 @@
           "hint": "As for me, I’m staying."
         }
       ]
+    },
+    {
+      "type": "repeat",
+      "title": "Repeat after me",
+      "instructions": "You hear each sentence twice, with a pause in between for you to speak. Try 0.75x first.",
+      "items": [
+        {
+          "fr": "le projet auquel je pense",
+          "en": "the project I’m thinking of",
+          "tip": "Auquel is oh-KEL."
+        },
+        {
+          "fr": "Je n’ai ni frère ni sœur.",
+          "en": "I have neither a brother nor a sister.",
+          "tip": "Keep each ni short and light."
+        },
+        {
+          "fr": "Ils sont tous là.",
+          "en": "They’re all here.",
+          "tip": "Say the s in tous."
+        },
+        {
+          "fr": "Quant à moi, je reste.",
+          "en": "As for me, I’m staying.",
+          "tip": "Link quant and à with a t: kah(n)-tah."
+        },
+        {
+          "fr": "Je suis aux anges !",
+          "en": "I’m over the moon!",
+          "tip": "Link aux and anges with a z: oh-ZAH(N)ZH."
+        }
+      ]
     }
   ]
 }
