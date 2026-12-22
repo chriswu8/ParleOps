@@ -1986,6 +1986,650 @@
           ]
         }
       ]
+    },
+    {
+      "title": "More describing words",
+      "extra": true,
+      "words": [
+        {
+          "forms": [
+            {
+              "fr": "aimable",
+              "ipa": "ɛmabl",
+              "say": "eh-MAHBL"
+            }
+          ],
+          "en": "nice, kind",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Vous êtes très aimable.",
+              "en": "You’re very kind."
+            },
+            {
+              "fr": "une voisine aimable",
+              "en": "a nice neighbor"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "amical",
+              "ipa": "amikal",
+              "say": "ah-mee-KAHL"
+            },
+            {
+              "fr": "amicale",
+              "ipa": "amikal",
+              "say": "ah-mee-KAHL"
+            }
+          ],
+          "en": "friendly",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "un message amical",
+              "en": "a friendly message"
+            },
+            {
+              "fr": "une visite amicale",
+              "en": "a friendly visit"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "affectueux",
+              "ipa": "afɛktɥø",
+              "say": "ah-fek-TWUH"
+            },
+            {
+              "fr": "affectueuse",
+              "ipa": "afɛktɥøz",
+              "say": "ah-fek-TWUHZ"
+            }
+          ],
+          "en": "affectionate",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "un chien affectueux",
+              "en": "an affectionate dog"
+            },
+            {
+              "fr": "Elle est affectueuse.",
+              "en": "She’s affectionate."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "fidèle",
+              "ipa": "fidɛl",
+              "say": "fee-DEL"
+            }
+          ],
+          "en": "faithful",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "un ami fidèle",
+              "en": "a faithful friend"
+            },
+            {
+              "fr": "Le chien est fidèle.",
+              "en": "The dog is faithful."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "fier",
+              "ipa": "fjɛʁ",
+              "say": "FYEHR"
+            },
+            {
+              "fr": "fière",
+              "ipa": "fjɛʁ",
+              "say": "FYEHR"
+            }
+          ],
+          "en": "proud",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Il est fier de sa fille.",
+              "en": "He’s proud of his daughter."
+            },
+            {
+              "fr": "Elle est fière de toi.",
+              "en": "She’s proud of you."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "curieux",
+              "ipa": "kyʁjø",
+              "say": "kew-RYUH"
+            },
+            {
+              "fr": "curieuse",
+              "ipa": "kyʁjøz",
+              "say": "kew-RYUHZ"
+            }
+          ],
+          "en": "curious, odd",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Le chat est curieux.",
+              "en": "The cat is curious."
+            },
+            {
+              "fr": "une question curieuse",
+              "en": "an odd question"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "paresseux",
+              "ipa": "paʁɛsø",
+              "say": "pah-reh-SUH"
+            },
+            {
+              "fr": "paresseuse",
+              "ipa": "paʁɛsøz",
+              "say": "pah-reh-SUHZ"
+            }
+          ],
+          "en": "lazy",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Mon chat est paresseux.",
+              "en": "My cat is lazy."
+            },
+            {
+              "fr": "Elle n’est pas paresseuse.",
+              "en": "She isn’t lazy."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "faible",
+              "ipa": "fɛbl",
+              "say": "FEBL"
+            }
+          ],
+          "en": "weak",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Je suis faible en maths.",
+              "en": "I’m weak in math."
+            },
+            {
+              "fr": "une lumière faible",
+              "en": "a weak light"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "aveugle",
+              "ipa": "avœɡl",
+              "say": "ah-VUHGL"
+            }
+          ],
+          "en": "blind",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Mon vieux chien est aveugle.",
+              "en": "My old dog is blind."
+            },
+            {
+              "fr": "un chanteur aveugle",
+              "en": "a blind singer"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "sourd",
+              "ipa": "suʁ",
+              "say": "SOOR"
+            },
+            {
+              "fr": "sourde",
+              "ipa": "suʁd",
+              "say": "SOORD"
+            }
+          ],
+          "en": "deaf",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Il est sourd.",
+              "en": "He’s deaf."
+            },
+            {
+              "fr": "Ma voisine est un peu sourde.",
+              "en": "My neighbor is a little deaf."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "bas",
+              "ipa": "ba",
+              "say": "BAH"
+            },
+            {
+              "fr": "basse",
+              "ipa": "bas",
+              "say": "BAHSS"
+            }
+          ],
+          "en": "low",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Le prix est bas.",
+              "en": "The price is low."
+            },
+            {
+              "fr": "une table basse",
+              "en": "a low table"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "court",
+              "ipa": "kuʁ",
+              "say": "KOOR"
+            },
+            {
+              "fr": "courte",
+              "ipa": "kuʁt",
+              "say": "KOORT"
+            }
+          ],
+          "en": "short",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "un film court",
+              "en": "a short movie"
+            },
+            {
+              "fr": "une robe courte",
+              "en": "a short dress"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "large",
+              "ipa": "laʁʒ",
+              "say": "LARZH"
+            }
+          ],
+          "en": "wide",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "une rue large",
+              "en": "a wide street"
+            },
+            {
+              "fr": "Le lit est large.",
+              "en": "The bed is wide."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "étroit",
+              "ipa": "etʁwa",
+              "say": "ay-TRWAH"
+            },
+            {
+              "fr": "étroite",
+              "ipa": "etʁwat",
+              "say": "ay-TRWAHT"
+            }
+          ],
+          "en": "narrow",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "un escalier étroit",
+              "en": "a narrow staircase",
+              "audio": "audio/03.14/08.mp3"
+            },
+            {
+              "fr": "une rue étroite",
+              "en": "a narrow street"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "profond",
+              "ipa": "pʁɔfɔ̃",
+              "say": "proh-FOH(N)"
+            },
+            {
+              "fr": "profonde",
+              "ipa": "pʁɔfɔ̃d",
+              "say": "proh-FOH(N)D"
+            }
+          ],
+          "en": "deep",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "un lac profond",
+              "en": "a deep lake"
+            },
+            {
+              "fr": "L’eau est profonde.",
+              "en": "The water is deep."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "lourd",
+              "ipa": "luʁ",
+              "say": "LOOR"
+            },
+            {
+              "fr": "lourde",
+              "ipa": "luʁd",
+              "say": "LOORD"
+            }
+          ],
+          "en": "heavy",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Le sac est lourd.",
+              "en": "The bag is heavy."
+            },
+            {
+              "fr": "La valise est lourde.",
+              "en": "The suitcase is heavy."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "dur",
+              "ipa": "dyʁ",
+              "say": "DEWR"
+            },
+            {
+              "fr": "dure",
+              "ipa": "dyʁ",
+              "say": "DEWR"
+            }
+          ],
+          "en": "hard",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Le lit est dur.",
+              "en": "The bed is hard."
+            },
+            {
+              "fr": "La vie est dure.",
+              "en": "Life is hard."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "doux",
+              "ipa": "du",
+              "say": "DOO"
+            },
+            {
+              "fr": "douce",
+              "ipa": "dus",
+              "say": "DOOSS"
+            }
+          ],
+          "en": "soft, gentle, mild",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Le chat est doux.",
+              "en": "The cat is soft."
+            },
+            {
+              "fr": "une musique douce",
+              "en": "soft music"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "lent",
+              "ipa": "lɑ̃",
+              "say": "LAH(N)"
+            },
+            {
+              "fr": "lente",
+              "ipa": "lɑ̃t",
+              "say": "LAH(N)T"
+            }
+          ],
+          "en": "slow",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Le train est lent.",
+              "en": "The train is slow."
+            },
+            {
+              "fr": "une chanson lente",
+              "en": "a slow song"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "rapide",
+              "ipa": "ʁapid",
+              "say": "rah-PEED"
+            }
+          ],
+          "en": "fast",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "un vélo rapide",
+              "en": "a fast bike"
+            },
+            {
+              "fr": "Le métro est rapide.",
+              "en": "The subway is fast."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "dangereux",
+              "ipa": "dɑ̃ʒʁø",
+              "say": "dah(n)zh-RUH"
+            },
+            {
+              "fr": "dangereuse",
+              "ipa": "dɑ̃ʒʁøz",
+              "say": "dah(n)zh-RUHZ"
+            }
+          ],
+          "en": "dangerous",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "C’est dangereux !",
+              "en": "It’s dangerous!"
+            },
+            {
+              "fr": "une rue dangereuse",
+              "en": "a dangerous street"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "étrange",
+              "ipa": "etʁɑ̃ʒ",
+              "say": "ay-TRAH(N)ZH"
+            }
+          ],
+          "en": "strange",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "un bruit étrange",
+              "en": "a strange noise",
+              "audio": "audio/03.14/04.mp3"
+            },
+            {
+              "fr": "C’est étrange.",
+              "en": "That’s strange."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "particulier",
+              "ipa": "paʁtikylje",
+              "say": "par-tee-kew-LYAY"
+            },
+            {
+              "fr": "particulière",
+              "ipa": "paʁtikyljɛʁ",
+              "say": "par-tee-kew-LYEHR"
+            }
+          ],
+          "en": "special, particular",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "un jour particulier",
+              "en": "a special day"
+            },
+            {
+              "fr": "une école particulière",
+              "en": "an unusual school"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "spécial",
+              "ipa": "spesjal",
+              "say": "spay-SYAHL"
+            },
+            {
+              "fr": "spéciale",
+              "ipa": "spesjal",
+              "say": "spay-SYAHL"
+            }
+          ],
+          "en": "special",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "un menu spécial",
+              "en": "a special menu"
+            },
+            {
+              "fr": "une journée spéciale",
+              "en": "a special day"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "passionnant",
+              "ipa": "pasjɔnɑ̃",
+              "say": "pah-syoh-NAH(N)"
+            },
+            {
+              "fr": "passionnante",
+              "ipa": "pasjɔnɑ̃t",
+              "say": "pah-syoh-NAH(N)T"
+            }
+          ],
+          "en": "exciting",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "un livre passionnant",
+              "en": "an exciting book"
+            },
+            {
+              "fr": "une vie passionnante",
+              "en": "an exciting life"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "tranquille",
+              "ipa": "tʁɑ̃kil",
+              "say": "trah(n)-KEEL"
+            }
+          ],
+          "en": "quiet, calm",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "un quartier tranquille",
+              "en": "a quiet neighborhood"
+            },
+            {
+              "fr": "Je suis tranquille ici.",
+              "en": "I have peace and quiet here."
+            }
+          ]
+        }
+      ]
     }
   ]
 }
