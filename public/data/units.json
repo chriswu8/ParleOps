@@ -83,6 +83,13 @@
       "title": "Demain",
       "summary": "Talk about the future and what you would like.",
       "ready": true
+    },
+    {
+      "id": "unit-13",
+      "number": 13,
+      "title": "Entre amis",
+      "summary": "Meet new people, invite them over, and say what you want, hope and doubt.",
+      "ready": false
     }
   ]
 }

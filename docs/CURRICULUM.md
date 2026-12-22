@@ -21,3 +21,4 @@ The chapter numbers refer to *Easy French Step-by-Step*.
 | 10 | Yesterday | passé composé | Ch. 13 |
 | 11 | Memories | imperfect | Ch. 12, 14 |
 | 12 | Tomorrow | future and conditional | Ch. 15 |
+| 13 | Friends and a new home | subjunctive, relative pronouns | Ch. 8, 11, 16 |
