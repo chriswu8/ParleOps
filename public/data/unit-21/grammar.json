@@ -420,5 +420,26 @@
       ]
     }
   ],
-  "expressions": []
+  "expressions": [
+    {
+      "title": "Bon, bien, meilleur, mieux",
+      "body": [
+        "Bon and meilleur describe a thing. Bien and mieux describe how something is done. C’est bon is about taste, c’est bien is about approval."
+      ],
+      "examples": [
+        {
+          "fr": "Ce gâteau est bon, mais le tien est meilleur.",
+          "en": "This cake is good, but yours is better."
+        },
+        {
+          "fr": "Tu chantes bien, mais elle chante mieux.",
+          "en": "You sing well, but she sings better."
+        },
+        {
+          "fr": "C’est bien, continue !",
+          "en": "That’s good, keep going!"
+        }
+      ]
+    }
+  ]
 }
