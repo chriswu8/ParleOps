@@ -232,6 +232,55 @@
           "audio": "audio/02.11/02.mp3"
         }
       ]
+    },
+    {
+      "title": "7. Avoir where English says “to be”",
+      "body": [
+        "French uses avoir for many feelings: avoir peur (to be afraid), avoir sommeil (to be sleepy), avoir raison (to be right), avoir tort (to be wrong), avoir de la chance (to be lucky).",
+        "Some need de before the next word: avoir besoin de, avoir envie de, avoir peur de, avoir honte de, avoir l’habitude de."
+      ],
+      "table": {
+        "headers": [
+          "French",
+          "Meaning"
+        ],
+        "rows": [
+          [
+            "avoir mal à",
+            "to have a pain in"
+          ],
+          [
+            "avoir l’air",
+            "to look, to seem"
+          ],
+          [
+            "avoir lieu",
+            "to take place"
+          ],
+          [
+            "avoir envie de",
+            "to feel like"
+          ],
+          [
+            "avoir besoin de",
+            "to need"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "fr": "J’ai besoin d’une chaise.",
+          "en": "I need a chair."
+        },
+        {
+          "fr": "Tu as envie de manger ?",
+          "en": "Do you feel like eating?"
+        },
+        {
+          "fr": "Elle a peur des araignées.",
+          "en": "She’s afraid of spiders."
+        }
+      ]
     }
   ],
   "expressions": [
