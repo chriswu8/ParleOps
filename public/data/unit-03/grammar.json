@@ -175,6 +175,59 @@
           "audio": "audio/03.08/07-answer.mp3"
         }
       ]
+    },
+    {
+      "title": "7. Verbs like finir",
+      "body": [
+        "Many verbs in -ir follow this pattern: choisir, grandir, remplir, réfléchir, réussir. You hear -iss- in the plural forms."
+      ],
+      "table": {
+        "headers": [
+          "Person",
+          "finir"
+        ],
+        "rows": [
+          [
+            "je",
+            "finis"
+          ],
+          [
+            "tu",
+            "finis"
+          ],
+          [
+            "il, elle, on",
+            "finit"
+          ],
+          [
+            "nous",
+            "finissons"
+          ],
+          [
+            "vous",
+            "finissez"
+          ],
+          [
+            "ils, elles",
+            "finissent"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "fr": "Je finis mes devoirs.",
+          "en": "I’m finishing my homework."
+        },
+        {
+          "fr": "Vous choisissez un film.",
+          "en": "You’re choosing a movie."
+        },
+        {
+          "fr": "Les enfants grandissent.",
+          "en": "The children are growing up.",
+          "audio": "audio/04.09/05.mp3"
+        }
+      ]
     }
   ],
   "expressions": [
