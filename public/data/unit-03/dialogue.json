@@ -1,5 +1,9 @@
 {
   "setting": "It is Monday. David and Rachelle meet again at the café, and they decide to say tu from now on.",
+  "speakers": {
+    "David": "male",
+    "Rachelle": "female"
+  },
   "lines": [
     {
       "speaker": "David",
