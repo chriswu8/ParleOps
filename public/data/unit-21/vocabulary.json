@@ -1348,6 +1348,180 @@
           ]
         }
       ]
+    },
+    {
+      "title": "Idioms about colors",
+      "extra": true,
+      "words": [
+        {
+          "forms": [
+            {
+              "fr": "rouge comme une tomate",
+              "ipa": "ʁuʒ kɔm yn tɔmat",
+              "say": "roozh kum ewn toh-MAHT"
+            }
+          ],
+          "en": "red as a tomato",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Il est rouge comme une tomate.",
+              "en": "He’s red as a tomato."
+            },
+            {
+              "fr": "Elle est devenue rouge comme une tomate.",
+              "en": "She turned as red as a beet."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "voir la vie en rose",
+              "ipa": "vwaʁ la vi ɑ̃ ʁoz",
+              "say": "vwar lah vee ah(n) ROHZ"
+            }
+          ],
+          "en": "to see life through rose-colored glasses",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Il voit la vie en rose.",
+              "en": "He sees the bright side of everything."
+            },
+            {
+              "fr": "Depuis mai, elle voit la vie en rose.",
+              "en": "Since May, she’s been on cloud nine."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "être vert de jalousie",
+              "ipa": "ɛtʁ vɛʁ də ʒaluzi",
+              "say": "etr vehr duh zhah-loo-ZEE"
+            }
+          ],
+          "en": "to be green with envy",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Mon frère est vert de jalousie.",
+              "en": "My brother is green with envy."
+            },
+            {
+              "fr": "Il était vert de jalousie.",
+              "en": "He was green with envy."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "avoir la main verte",
+              "ipa": "avwaʁ la mɛ̃ vɛʁt",
+              "say": "ah-vwar lah meh(n) VEHRT"
+            }
+          ],
+          "en": "to have a green thumb",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Mamie a la main verte.",
+              "en": "Grandma has a green thumb."
+            },
+            {
+              "fr": "Je n’ai pas la main verte.",
+              "en": "I don’t have a green thumb."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "broyer du noir",
+              "ipa": "bʁwaje dy nwaʁ",
+              "say": "brwah-yay dew NWAR"
+            }
+          ],
+          "en": "to brood, to be gloomy",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Arrête de broyer du noir.",
+              "en": "Stop brooding."
+            },
+            {
+              "fr": "Il broie du noir depuis lundi.",
+              "en": "He’s been gloomy since Monday."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "donner carte blanche à",
+              "ipa": "dɔne kaʁt blɑ̃ʃ a",
+              "say": "doh-nay kart BLAH(N)SH ah"
+            }
+          ],
+          "en": "to give a free hand to",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Je te donne carte blanche.",
+              "en": "I give you a free hand."
+            },
+            {
+              "fr": "On lui a donné carte blanche.",
+              "en": "They gave him a free hand."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "avoir une peur bleue de",
+              "ipa": "avwaʁ yn pœʁ blø də",
+              "say": "ah-vwar ewn puhr BLUH duh"
+            }
+          ],
+          "en": "to be scared stiff of",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "J’ai une peur bleue des araignées.",
+              "en": "I’m terrified of spiders."
+            },
+            {
+              "fr": "Elle a une peur bleue de l’avion.",
+              "en": "She’s scared stiff of flying."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "rire jaune",
+              "ipa": "ʁiʁ ʒon",
+              "say": "reer ZHOHN"
+            }
+          ],
+          "en": "to give a forced laugh",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Il a ri jaune.",
+              "en": "He gave a forced laugh."
+            },
+            {
+              "fr": "Je ris jaune.",
+              "en": "I’m laughing, but I don’t find it funny."
+            }
+          ]
+        }
+      ]
     }
   ]
 }
