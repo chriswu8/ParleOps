@@ -244,6 +244,493 @@
           ]
         }
       ]
+    },
+    {
+      "title": "More false friends",
+      "extra": true,
+      "words": [
+        {
+          "forms": [
+            {
+              "fr": "actuellement",
+              "ipa": "aktɥɛlmɑ̃",
+              "say": "ahk-twel-MAH(N)"
+            }
+          ],
+          "en": "currently (not actually)",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Il est actuellement en France.",
+              "en": "He’s currently in France."
+            },
+            {
+              "fr": "Actuellement, je cherche un emploi.",
+              "en": "I’m currently looking for a job."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "éventuellement",
+              "ipa": "evɑ̃tɥɛlmɑ̃",
+              "say": "ay-vah(n)-twel-MAH(N)"
+            }
+          ],
+          "en": "possibly (not eventually)",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Je pourrais éventuellement venir.",
+              "en": "I could possibly come."
+            },
+            {
+              "fr": "éventuellement demain",
+              "en": "possibly tomorrow"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la monnaie",
+              "ipa": "la mɔnɛ",
+              "say": "lah moh-NEH",
+              "gender": "f."
+            }
+          ],
+          "en": "the change, the currency (not money in general)",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Vous avez la monnaie ?",
+              "en": "Do you have change?"
+            },
+            {
+              "fr": "Gardez la monnaie.",
+              "en": "Keep the change."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le coin",
+              "ipa": "lə kwɛ̃",
+              "say": "luh KWEH(N)",
+              "gender": "m."
+            }
+          ],
+          "en": "the corner (not the coin)",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "le café du coin",
+              "en": "the café on the corner"
+            },
+            {
+              "fr": "au coin de la rue",
+              "en": "on the street corner"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "assister à",
+              "ipa": "asiste a",
+              "say": "ah-seess-TAY ah"
+            }
+          ],
+          "en": "to attend (not to assist)",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "J’ai assisté au concert.",
+              "en": "I attended the concert."
+            },
+            {
+              "fr": "Elle assiste à la réunion.",
+              "en": "She’s attending the meeting."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la déception",
+              "ipa": "la desɛpsjɔ̃",
+              "say": "lah day-sep-SYOH(N)",
+              "gender": "f."
+            }
+          ],
+          "en": "the disappointment (not deception)",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Quelle déception !",
+              "en": "What a disappointment!"
+            },
+            {
+              "fr": "une grande déception",
+              "en": "a big disappointment"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la location",
+              "ipa": "la lɔkasjɔ̃",
+              "say": "lah loh-kah-SYOH(N)",
+              "gender": "f."
+            }
+          ],
+          "en": "the rental (not the location)",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "une voiture de location",
+              "en": "a rental car"
+            },
+            {
+              "fr": "La location est chère.",
+              "en": "The rent is expensive."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la veste",
+              "ipa": "la vɛst",
+              "say": "lah VEST",
+              "gender": "f."
+            }
+          ],
+          "en": "the jacket (not the vest)",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Mets ta veste.",
+              "en": "Put on your jacket."
+            },
+            {
+              "fr": "une veste en cuir",
+              "en": "a leather jacket"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le raisin",
+              "ipa": "lə ʁɛzɛ̃",
+              "say": "luh reh-ZEH(N)",
+              "gender": "m."
+            }
+          ],
+          "en": "the grapes (not the raisin)",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "du raisin blanc",
+              "en": "white grapes"
+            },
+            {
+              "fr": "un jus de raisin",
+              "en": "a grape juice"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la prune",
+              "ipa": "la pʁyn",
+              "say": "lah PREWN",
+              "gender": "f."
+            }
+          ],
+          "en": "the plum (not the prune)",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "une tarte aux prunes",
+              "en": "a plum tart"
+            },
+            {
+              "fr": "Ces prunes sont mûres.",
+              "en": "These plums are ripe."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la figure",
+              "ipa": "la fiɡyʁ",
+              "say": "lah fee-GEWR",
+              "gender": "f."
+            }
+          ],
+          "en": "the face",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Lave-toi la figure.",
+              "en": "Wash your face."
+            },
+            {
+              "fr": "Il est tombé sur la figure.",
+              "en": "He fell on his face."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "large",
+              "ipa": "laʁʒ",
+              "say": "LARZH"
+            }
+          ],
+          "en": "wide (not large)",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "une rue large",
+              "en": "a wide street"
+            },
+            {
+              "fr": "Ce pantalon est trop large.",
+              "en": "These pants are too loose."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la cave",
+              "ipa": "la kav",
+              "say": "lah KAHV",
+              "gender": "f."
+            }
+          ],
+          "en": "the cellar (not the cave)",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "une cave à vin",
+              "en": "a wine cellar"
+            },
+            {
+              "fr": "La cave est humide.",
+              "en": "The cellar is damp."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le collège",
+              "ipa": "lə kɔlɛʒ",
+              "say": "luh koh-LEZH",
+              "gender": "m."
+            }
+          ],
+          "en": "the middle school (not college)",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Mon fils entre au collège.",
+              "en": "My son is starting middle school."
+            },
+            {
+              "fr": "un professeur de collège",
+              "en": "a middle school teacher"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la lecture",
+              "ipa": "la lɛktyʁ",
+              "say": "lah lek-TEWR",
+              "gender": "f."
+            }
+          ],
+          "en": "reading (not a lecture)",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "J’aime la lecture.",
+              "en": "I like reading."
+            },
+            {
+              "fr": "la lecture du journal",
+              "en": "reading the newspaper"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "passer un examen",
+              "ipa": "pase ɛ̃n‿ɛɡzamɛ̃",
+              "say": "pah-say eh(n)-neg-zah-MEH(N)"
+            }
+          ],
+          "en": "to take an exam (not to pass)",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Je passe un examen demain.",
+              "en": "I’m taking an exam tomorrow."
+            },
+            {
+              "fr": "Elle a passé trois examens.",
+              "en": "She took three exams."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "ignorer",
+              "ipa": "iɲɔʁe",
+              "say": "ee-nyoh-RAY"
+            }
+          ],
+          "en": "to not know (also to ignore)",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "J’ignore son nom.",
+              "en": "I don’t know his name."
+            },
+            {
+              "fr": "J’ignorais que tu chantais.",
+              "en": "I didn’t know you sang."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le hasard",
+              "ipa": "lə azaʁ",
+              "say": "luh ah-ZAR",
+              "gender": "m."
+            }
+          ],
+          "en": "chance, luck (not hazard)",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "par hasard",
+              "en": "by chance"
+            },
+            {
+              "fr": "Quel hasard !",
+              "en": "What a coincidence!"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le reportage",
+              "ipa": "lə ʁəpɔʁtaʒ",
+              "say": "luh ruh-por-TAHZH",
+              "gender": "m."
+            }
+          ],
+          "en": "the news report",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "un reportage sur le Québec",
+              "en": "a report on Québec"
+            },
+            {
+              "fr": "J’ai vu ce reportage.",
+              "en": "I saw that report."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "achever",
+              "ipa": "aʃve",
+              "say": "ahsh-VAY"
+            }
+          ],
+          "en": "to finish (not to achieve)",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Il a achevé son travail.",
+              "en": "He finished his work."
+            },
+            {
+              "fr": "achever la lecture",
+              "en": "to finish reading"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "blesser",
+              "ipa": "blɛse",
+              "say": "bleh-SAY"
+            }
+          ],
+          "en": "to hurt, to injure (not to bless)",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Tes mots m’ont blessé.",
+              "en": "Your words hurt me. (a man speaking)",
+              "voice": "male"
+            },
+            {
+              "fr": "Il s’est blessé au pied.",
+              "en": "He injured his foot."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "compréhensif",
+              "ipa": "kɔ̃pʁeɑ̃sif",
+              "say": "koh(n)-pray-ah(n)-SEEF"
+            },
+            {
+              "fr": "compréhensive",
+              "ipa": "kɔ̃pʁeɑ̃siv",
+              "say": "koh(n)-pray-ah(n)-SEEV"
+            }
+          ],
+          "en": "understanding (not comprehensive)",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "un patron compréhensif",
+              "en": "an understanding boss"
+            },
+            {
+              "fr": "Elle est très compréhensive.",
+              "en": "She’s very understanding."
+            }
+          ]
+        }
+      ]
     }
   ]
 }
