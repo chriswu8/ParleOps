@@ -1,19 +1,9 @@
 // Text to speech through the browser's Web Speech API.
 import { settings } from './settings.js';
+import { pickVoice } from './voices.js';
 
 const synth = window.speechSynthesis;
 let current = null; // Chrome drops the end event if the utterance is collected.
-
-function frenchVoice(lang) {
-  const voices = synth.getVoices().map((voice) => ({
-    voice,
-    lang: voice.lang.replace('_', '-').toLowerCase(),
-  }));
-  const match =
-    voices.find((entry) => entry.lang === lang.toLowerCase()) ??
-    voices.find((entry) => entry.lang.startsWith('fr'));
-  return match?.voice;
-}
 
 // Voices load late in some browsers, so wait briefly for the first list.
 function voicesReady() {
@@ -24,11 +14,11 @@ function voicesReady() {
   });
 }
 
-export async function speakText(text, isCancelled) {
+export async function speakText(text, isCancelled, gender) {
   if (!synth) throw new Error('This browser has no text to speech.');
   await voicesReady();
   if (isCancelled()) return;
-  const voice = frenchVoice(settings.lang);
+  const voice = pickVoice(synth.getVoices(), settings.lang, gender);
   if (!voice) {
     throw new Error('No French voice is installed. Add one in your system language settings.');
   }
