@@ -1980,6 +1980,61 @@
       ],
       "mistake": "*Je cherche pour mes clés*. The “for” is already inside *chercher*.",
       "lesson": "unit-09/grammar/verb-verb-a-de-or-nothing"
+    },
+    {
+      "slug": "il-with-nobody",
+      "title": "Il pleut, il faut, il y a: the “it” that is nobody",
+      "summary": "When il does not mean “he”.",
+      "group": "How French sentences work",
+      "body": [
+        {
+          "text": "*Il* usually means “he” or “it”. But some verbs need a subject even though nobody does the action. *Il* fills the empty place, like “it” in “it is raining”."
+        },
+        {
+          "examples": [
+            {
+              "fr": "Il pleut.",
+              "en": "It’s raining."
+            },
+            {
+              "fr": "Il est six heures.",
+              "en": "It’s six o’clock."
+            },
+            {
+              "fr": "Il faut partir.",
+              "en": "We have to leave.",
+              "literal": "It is necessary to leave."
+            },
+            {
+              "fr": "Il y a un problème.",
+              "en": "There’s a problem.",
+              "literal": "It there has a problem."
+            }
+          ]
+        },
+        {
+          "heading": "Il faut can mean anyone"
+        },
+        {
+          "text": "*Il faut* never changes, so the listener works out who must act. To name the person, add *que*: *il faut que tu partes*."
+        },
+        {
+          "heading": "Il y a for time"
+        },
+        {
+          "text": "Before a length of time, *il* y a means “ago”."
+        },
+        {
+          "examples": [
+            {
+              "fr": "Je l’ai vu il y a deux jours.",
+              "en": "I saw him two days ago."
+            }
+          ]
+        }
+      ],
+      "mistake": "Asking who *il* is in *il faut* or *il* y a. It is no one.",
+      "lesson": "unit-16/grammar/il-with-no-one-behind-it"
     }
   ]
 }
