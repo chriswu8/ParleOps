@@ -2887,6 +2887,96 @@
           ]
         }
       ]
+    },
+    {
+      "title": "Time and order",
+      "extra": true,
+      "words": [
+        {
+          "forms": [
+            {
+              "fr": "avant",
+              "ipa": "avɑ̃",
+              "say": "ah-VAH(N)"
+            }
+          ],
+          "en": "before",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "On mange avant le film.",
+              "en": "We’re eating before the movie."
+            },
+            {
+              "fr": "Appelle-moi avant de partir.",
+              "en": "Call me before you leave."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "après",
+              "ipa": "apʁɛ",
+              "say": "ah-PREH"
+            }
+          ],
+          "en": "after",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Après le ski, un café !",
+              "en": "After skiing, a coffee!"
+            },
+            {
+              "fr": "On sort après le dîner.",
+              "en": "We’re going out after dinner."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "jusqu’à",
+              "ipa": "ʒyska",
+              "say": "zhewss-KAH"
+            }
+          ],
+          "en": "until",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Je travaille jusqu’à six heures.",
+              "en": "I work until six."
+            },
+            {
+              "fr": "Il reste jusqu’à dimanche.",
+              "en": "He’s staying until Sunday."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "depuis",
+              "ipa": "dəpɥi",
+              "say": "duh-PWEE"
+            }
+          ],
+          "en": "for, since",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Il neige depuis deux jours.",
+              "en": "It’s been snowing for two days."
+            },
+            {
+              "fr": "Je suis ici depuis lundi.",
+              "en": "I’ve been here since Monday."
+            }
+          ]
+        }
+      ]
     }
   ]
 }
