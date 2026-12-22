@@ -70,6 +70,55 @@
           "answer": "He didn’t pay."
         }
       ]
+    },
+    {
+      "type": "fill",
+      "title": "Fill in the blank",
+      "instructions": "Type the missing word. Missing accents are accepted, and the correct spelling is shown.",
+      "items": [
+        {
+          "fr": "Quand tu auras fini, on mangera.",
+          "en": "When you’ve finished, we’ll eat.",
+          "prompt": "Quand tu ___ fini, on mangera.",
+          "answer": "auras",
+          "hint": "When you’ve finished, we’ll eat. (avoir)"
+        },
+        {
+          "fr": "Je suis ravi qu’il soit venu.",
+          "en": "I’m delighted that he came.",
+          "prompt": "Je suis ravi qu’il ___ venu.",
+          "answer": "soit",
+          "hint": "I’m delighted that he came. (être)"
+        },
+        {
+          "fr": "J’aurais dû t’appeler.",
+          "en": "I should have called you.",
+          "prompt": "J’aurais ___ t’appeler.",
+          "answer": "dû",
+          "hint": "I should have called you. (devoir)"
+        },
+        {
+          "fr": "Après avoir dîné, ils ont dansé.",
+          "en": "After having dinner, they danced.",
+          "prompt": "Après ___ dîné, ils ont dansé.",
+          "answer": "avoir",
+          "hint": "After having dinner, they danced."
+        },
+        {
+          "fr": "Lave-toi les mains avant de manger.",
+          "en": "Wash your hands before eating.",
+          "prompt": "Lave-toi les mains avant ___ manger.",
+          "answer": "de",
+          "hint": "Wash your hands before eating."
+        },
+        {
+          "fr": "Aide-moi au lieu de rire !",
+          "en": "Help me instead of laughing!",
+          "prompt": "Aide-moi au ___ de rire !",
+          "answer": "lieu",
+          "hint": "Help me instead of laughing!"
+        }
+      ]
     }
   ]
 }
