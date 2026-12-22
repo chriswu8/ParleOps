@@ -96,6 +96,76 @@
           "audio": "audio/14.05/01.mp3"
         }
       ]
+    },
+    {
+      "type": "fill",
+      "title": "Fill in the blank",
+      "instructions": "Type the missing word. Missing accents are accepted, and the correct spelling is shown.",
+      "items": [
+        {
+          "fr": "Nous étions à la cuisine.",
+          "en": "We were in the kitchen.",
+          "prompt": "Nous ___ à la cuisine.",
+          "answer": "étions",
+          "hint": "We were in the kitchen. (être)",
+          "audio": "audio/14.02/07.mp3"
+        },
+        {
+          "fr": "J’avais dix ans.",
+          "en": "I was ten years old.",
+          "prompt": "J’___ dix ans.",
+          "answer": "avais",
+          "hint": "I was ten years old. (avoir)"
+        },
+        {
+          "fr": "Quand je suis arrivée à Paris, il faisait beau.",
+          "en": "When I arrived in Paris, the weather was nice.",
+          "prompt": "Quand je suis arrivée à Paris, il ___ beau.",
+          "answer": "faisait",
+          "hint": "When I arrived in Paris, the weather was nice. (faire)",
+          "audio": "audio/14.05/01.mp3"
+        },
+        {
+          "fr": "Je me réveille tard le week-end.",
+          "en": "I wake up late on weekends.",
+          "prompt": "Je ___ réveille tard le week-end.",
+          "answer": "me",
+          "hint": "I wake up late on weekends.",
+          "audio": "audio/12.01/01.mp3"
+        },
+        {
+          "fr": "Nous nous couchons assez tard.",
+          "en": "We go to bed quite late.",
+          "prompt": "Nous ___ couchons assez tard.",
+          "answer": "nous",
+          "hint": "We go to bed quite late.",
+          "audio": "audio/12.02/03.mp3"
+        },
+        {
+          "fr": "Je ne regarde jamais les actualités.",
+          "en": "I never watch the news.",
+          "prompt": "Je ne regarde ___ les actualités.",
+          "answer": "jamais",
+          "hint": "I never watch the news.",
+          "audio": "audio/11.02/04-answer.mp3"
+        },
+        {
+          "fr": "Il n’y a personne au téléphone.",
+          "en": "There’s nobody on the phone.",
+          "prompt": "Il n’y a ___ au téléphone.",
+          "answer": "personne",
+          "hint": "There’s nobody on the phone.",
+          "audio": "audio/11.02/10-answer.mp3"
+        },
+        {
+          "fr": "Papa se rase tous les jours.",
+          "en": "Dad shaves every day.",
+          "prompt": "Papa se rase ___ les jours.",
+          "answer": "tous",
+          "hint": "Dad shaves every day.",
+          "audio": "audio/12.01/06.mp3"
+        }
+      ]
     }
   ]
 }
