@@ -2699,6 +2699,181 @@
           ]
         }
       ]
+    },
+    {
+      "title": "More -er verbs",
+      "extra": true,
+      "words": [
+        {
+          "forms": [
+            {
+              "fr": "aimer mieux",
+              "ipa": "ɛme mjø",
+              "say": "eh-may MYUH"
+            }
+          ],
+          "en": "to prefer",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "J’aime mieux le thé.",
+              "en": "I prefer tea."
+            },
+            {
+              "fr": "Elle aime mieux danser.",
+              "en": "She prefers to dance."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "expliquer",
+              "ipa": "ɛksplike",
+              "say": "eks-plee-KAY"
+            }
+          ],
+          "en": "to explain",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Le professeur explique la phrase.",
+              "en": "The teacher explains the sentence."
+            },
+            {
+              "fr": "Tu expliques bien.",
+              "en": "You explain well."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "fermer",
+              "ipa": "fɛʁme",
+              "say": "fehr-MAY"
+            }
+          ],
+          "en": "to close",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Je ferme la porte.",
+              "en": "I’m closing the door."
+            },
+            {
+              "fr": "Le magasin ferme à six heures.",
+              "en": "The store closes at six."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "louer",
+              "ipa": "lwe",
+              "say": "LWAY"
+            }
+          ],
+          "en": "to rent",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Nous louons un appartement.",
+              "en": "We’re renting an apartment."
+            },
+            {
+              "fr": "Il loue une voiture.",
+              "en": "He’s renting a car."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "rêver",
+              "ipa": "ʁɛve",
+              "say": "reh-VAY"
+            }
+          ],
+          "en": "to dream",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Je rêve de voyager.",
+              "en": "I dream of traveling."
+            },
+            {
+              "fr": "Tu rêves !",
+              "en": "You’re dreaming!",
+              "audio": "audio/03.02/09.mp3"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "trouver",
+              "ipa": "tʁuve",
+              "say": "troo-VAY"
+            }
+          ],
+          "en": "to find",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Je ne trouve pas mes clés.",
+              "en": "I can’t find my keys."
+            },
+            {
+              "fr": "Comment trouves-tu le film ?",
+              "en": "What do you think of the movie?"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "utiliser",
+              "ipa": "ytilize",
+              "say": "ew-tee-lee-ZAY"
+            }
+          ],
+          "en": "to use",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "J’utilise l’ordinateur.",
+              "en": "I’m using the computer."
+            },
+            {
+              "fr": "Elle utilise mon stylo.",
+              "en": "She’s using my pen."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "quitter",
+              "ipa": "kite",
+              "say": "kee-TAY"
+            }
+          ],
+          "en": "to leave (a place or person)",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Il quitte la maison à huit heures.",
+              "en": "He leaves the house at eight."
+            },
+            {
+              "fr": "Je quitte mon travail.",
+              "en": "I’m leaving my job."
+            }
+          ]
+        }
+      ]
     }
   ]
 }
