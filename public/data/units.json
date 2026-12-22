@@ -138,7 +138,7 @@
       "number": 20,
       "title": "Il était une fois",
       "summary": "Follow a story in book French, and tell your own.",
-      "ready": false
+      "ready": true
     },
     {
       "id": "unit-21",
