@@ -1,0 +1,100 @@
+{
+  "exercises": [
+    {
+      "type": "listen",
+      "title": "Listen and identify",
+      "instructions": "Play each sentence, then choose what you heard or what it means.",
+      "items": [
+        {
+          "fr": "Ils aiment la musique.",
+          "en": "They like music.",
+          "answer": "Ils aiment",
+          "choices": [
+            "Il aime",
+            "Ils aiment"
+          ]
+        },
+        {
+          "fr": "Qui arrive samedi ?",
+          "en": "Who is arriving on Saturday?",
+          "answer": "samedi",
+          "choices": [
+            "jeudi",
+            "samedi",
+            "mardi"
+          ],
+          "audio": "audio/03.11/01.mp3"
+        },
+        {
+          "fr": "Nous étudions après les cours.",
+          "en": "We study after class.",
+          "answer": "Nous étudions",
+          "choices": [
+            "Vous étudiez",
+            "Nous étudions",
+            "J’étudie"
+          ],
+          "audio": "audio/03.05/02.mp3"
+        },
+        {
+          "fr": "Quand étudies-tu ?",
+          "en": "When do you study?",
+          "answer": "Quand étudies-tu ?",
+          "choices": [
+            "Où étudies-tu ?",
+            "Quand étudies-tu ?",
+            "Est-ce que tu étudies ?"
+          ],
+          "audio": "audio/03.12/10.mp3"
+        },
+        {
+          "fr": "Je lis le soir.",
+          "en": "I read in the evening.",
+          "answer": "le soir",
+          "choices": [
+            "le matin",
+            "le soir",
+            "le samedi"
+          ],
+          "audio": "audio/07.03/01.mp3"
+        },
+        {
+          "fr": "J’écoute la radio le matin.",
+          "en": "I listen to the radio in the morning.",
+          "answer": "I listen to the radio in the morning.",
+          "choices": [
+            "I watch TV in the morning.",
+            "I listen to the radio in the evening.",
+            "I listen to the radio in the morning."
+          ],
+          "choiceLang": "en",
+          "audio": "audio/03.05/01.mp3"
+        },
+        {
+          "fr": "On n’aime pas travailler le samedi.",
+          "en": "We don’t like working on Saturdays.",
+          "answer": "We don’t like working on Saturdays.",
+          "choices": [
+            "We don’t work this Saturday.",
+            "We don’t like working on Saturdays.",
+            "We like working on Saturdays."
+          ],
+          "choiceLang": "en",
+          "audio": "audio/03.05/03.mp3"
+        },
+        {
+          "fr": "Nous n’étudions pas beaucoup.",
+          "en": "We don’t study much.",
+          "answer": "We don’t study much.",
+          "choices": [
+            "We study a lot.",
+            "You don’t study much.",
+            "We don’t study much."
+          ],
+          "choiceLang": "en",
+          "audio": "audio/03.06/05.mp3"
+        }
+      ]
+    }
+  ]
+}
