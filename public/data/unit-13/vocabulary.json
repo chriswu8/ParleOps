@@ -1796,6 +1796,474 @@
           ]
         }
       ]
+    },
+    {
+      "title": "Tools",
+      "extra": true,
+      "words": [
+        {
+          "forms": [
+            {
+              "fr": "la caisse à outils",
+              "ipa": "la kɛs a uti",
+              "say": "lah kess ah oo-TEE",
+              "gender": "f."
+            }
+          ],
+          "en": "the toolbox",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Marc apporte sa caisse à outils.",
+              "en": "Marc is bringing his toolbox."
+            },
+            {
+              "fr": "La caisse à outils est lourde.",
+              "en": "The toolbox is heavy."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le marteau",
+              "ipa": "lə maʁto",
+              "say": "luh mar-TOH",
+              "gender": "m."
+            }
+          ],
+          "en": "the hammer",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Passe-moi le marteau.",
+              "en": "Hand me the hammer."
+            },
+            {
+              "fr": "un marteau et des clous",
+              "en": "a hammer and nails"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le clou",
+              "ipa": "lə klu",
+              "say": "luh KLOO",
+              "gender": "m."
+            }
+          ],
+          "en": "the nail",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Il faut un clou plus long.",
+              "en": "We need a longer nail."
+            },
+            {
+              "fr": "une boîte de clous",
+              "en": "a box of nails"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le tournevis",
+              "ipa": "lə tuʁnəvis",
+              "say": "luh toor-nuh-VEESS",
+              "gender": "m."
+            }
+          ],
+          "en": "the screwdriver",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Tu as un tournevis ?",
+              "en": "Do you have a screwdriver?"
+            },
+            {
+              "fr": "un petit tournevis",
+              "en": "a small screwdriver"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la vis",
+              "ipa": "la vis",
+              "say": "lah VEESS",
+              "gender": "f."
+            }
+          ],
+          "en": "the screw",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Il manque une vis.",
+              "en": "There’s a screw missing."
+            },
+            {
+              "fr": "une vis de deux centimètres",
+              "en": "a two-centimeter screw"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la clé anglaise",
+              "ipa": "la kle ɑ̃ɡlɛz",
+              "say": "lah klay ah(n)-GLEZ",
+              "gender": "f."
+            }
+          ],
+          "en": "the wrench",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Où est la clé anglaise ?",
+              "en": "Where is the wrench?"
+            },
+            {
+              "fr": "une grosse clé anglaise",
+              "en": "a big wrench"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la pince",
+              "ipa": "la pɛ̃s",
+              "say": "lah PEH(N)SS",
+              "gender": "f."
+            }
+          ],
+          "en": "the pliers",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "J’ai besoin d’une pince.",
+              "en": "I need pliers."
+            },
+            {
+              "fr": "une pince solide",
+              "en": "sturdy pliers"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la perceuse",
+              "ipa": "la pɛʁsøz",
+              "say": "lah pehr-SUHZ",
+              "gender": "f."
+            }
+          ],
+          "en": "the drill",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "La perceuse fait du bruit.",
+              "en": "The drill is noisy."
+            },
+            {
+              "fr": "une perceuse sans fil",
+              "en": "a cordless drill"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la scie",
+              "ipa": "la si",
+              "say": "lah SEE",
+              "gender": "f."
+            }
+          ],
+          "en": "the saw",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "une scie à bois",
+              "en": "a wood saw"
+            },
+            {
+              "fr": "Attention à la scie !",
+              "en": "Watch out for the saw!"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le rabot",
+              "ipa": "lə ʁabo",
+              "say": "luh rah-BOH",
+              "gender": "m."
+            }
+          ],
+          "en": "the plane (tool)",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "un rabot de menuisier",
+              "en": "a carpenter’s plane"
+            },
+            {
+              "fr": "Il utilise un rabot.",
+              "en": "He’s using a plane."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "l’étau",
+              "ipa": "leto",
+              "say": "lay-TOH",
+              "gender": "m."
+            }
+          ],
+          "en": "the vise",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Mets la planche dans l’étau.",
+              "en": "Put the board in the vise."
+            },
+            {
+              "fr": "un étau solide",
+              "en": "a sturdy vise"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la hache",
+              "ipa": "la aʃ",
+              "say": "lah AHSH",
+              "gender": "f."
+            }
+          ],
+          "en": "the ax",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "une hache pour le bois",
+              "en": "an ax for the wood"
+            },
+            {
+              "fr": "La hache est dangereuse.",
+              "en": "The ax is dangerous."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "les ciseaux",
+              "ipa": "le sizo",
+              "say": "lay see-ZOH",
+              "gender": "m."
+            }
+          ],
+          "en": "the scissors",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Où sont les ciseaux ?",
+              "en": "Where are the scissors?"
+            },
+            {
+              "fr": "des ciseaux pointus",
+              "en": "pointed scissors"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le scotch",
+              "ipa": "lə skɔtʃ",
+              "say": "luh SKUTSH",
+              "gender": "m."
+            }
+          ],
+          "en": "the tape",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "un rouleau de scotch",
+              "en": "a roll of tape"
+            },
+            {
+              "fr": "Tu as du scotch ?",
+              "en": "Do you have any tape?"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "l’échelle",
+              "ipa": "leʃɛl",
+              "say": "lay-SHEL",
+              "gender": "f."
+            }
+          ],
+          "en": "the ladder",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Tiens l’échelle !",
+              "en": "Hold the ladder!"
+            },
+            {
+              "fr": "une échelle de trois mètres",
+              "en": "a three-meter ladder"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "l’escabeau",
+              "ipa": "lɛskabo",
+              "say": "less-kah-BOH",
+              "gender": "m."
+            }
+          ],
+          "en": "the stepladder",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Monte sur l’escabeau.",
+              "en": "Get up on the stepladder."
+            },
+            {
+              "fr": "un petit escabeau",
+              "en": "a small stepladder"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la peinture",
+              "ipa": "la pɛ̃tyʁ",
+              "say": "lah peh(n)-TEWR",
+              "gender": "f."
+            }
+          ],
+          "en": "the paint, the painting",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "un pot de peinture blanche",
+              "en": "a can of white paint"
+            },
+            {
+              "fr": "La peinture est encore fraîche.",
+              "en": "The paint is still wet."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le pinceau",
+              "ipa": "lə pɛ̃so",
+              "say": "luh peh(n)-SOH",
+              "gender": "m."
+            }
+          ],
+          "en": "the paintbrush",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "un pinceau fin",
+              "en": "a fine brush"
+            },
+            {
+              "fr": "Lave les pinceaux.",
+              "en": "Wash the brushes."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le rouleau",
+              "ipa": "lə ʁulo",
+              "say": "luh roo-LOH",
+              "gender": "m."
+            }
+          ],
+          "en": "the roller, the roll",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Prends le rouleau pour le mur.",
+              "en": "Take the roller for the wall."
+            },
+            {
+              "fr": "un rouleau de papier",
+              "en": "a roll of paper"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la salopette",
+              "ipa": "la salɔpɛt",
+              "say": "lah sah-loh-PET",
+              "gender": "f."
+            }
+          ],
+          "en": "the overalls",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "David porte une salopette.",
+              "en": "David is wearing overalls."
+            },
+            {
+              "fr": "une salopette tachée",
+              "en": "stained overalls"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "l’atelier",
+              "ipa": "latəlje",
+              "say": "lah-tuh-LYAY",
+              "gender": "m."
+            }
+          ],
+          "en": "the workshop",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "L’atelier de Marc est au sous-sol.",
+              "en": "Marc’s workshop is in the basement."
+            },
+            {
+              "fr": "un atelier bien rangé",
+              "en": "a tidy workshop"
+            }
+          ]
+        }
+      ]
     }
   ]
 }
