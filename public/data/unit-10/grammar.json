@@ -228,6 +228,26 @@
           "en": "I spoke to them."
         }
       ]
+    },
+    {
+      "title": "9. Verbs that use être or avoir",
+      "body": [
+        "Monter, descendre, sortir, rentrer and passer normally use être. When something is moved or a direct object follows, they use avoir."
+      ],
+      "examples": [
+        {
+          "fr": "Elle est sortie hier soir.",
+          "en": "She went out last night."
+        },
+        {
+          "fr": "Elle a sorti le chien.",
+          "en": "She took the dog out."
+        },
+        {
+          "fr": "J’ai monté les valises.",
+          "en": "I took the suitcases up."
+        }
+      ]
     }
   ],
   "expressions": [
