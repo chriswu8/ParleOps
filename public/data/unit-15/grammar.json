@@ -105,6 +105,65 @@
           "en": "I told you not to touch!"
         }
       ]
+    },
+    {
+      "title": "5. Something good, nobody else",
+      "body": [
+        "Quelqu’un, quelque chose, personne and rien need de before an adjective, and the adjective never changes.",
+        "Personne and rien can start a sentence. Keep ne before the verb: Personne ne vient."
+      ],
+      "table": {
+        "headers": [
+          "Word",
+          "Meaning",
+          "Verb"
+        ],
+        "rows": [
+          [
+            "chacun, chacune",
+            "each one",
+            "chacun fait"
+          ],
+          [
+            "certains, plusieurs",
+            "some, several",
+            "certains font"
+          ],
+          [
+            "aucun, aucune",
+            "none, not one",
+            "aucun ne fait"
+          ],
+          [
+            "la plupart",
+            "most",
+            "la plupart font"
+          ],
+          [
+            "n’importe qui",
+            "anyone at all",
+            "n’importe qui fait"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "fr": "J’ai mangé quelque chose de bon.",
+          "en": "I ate something good."
+        },
+        {
+          "fr": "Il n’y a rien de nouveau.",
+          "en": "There’s nothing new."
+        },
+        {
+          "fr": "Personne n’a répondu.",
+          "en": "Nobody answered."
+        },
+        {
+          "fr": "J’ai rencontré quelqu’un d’intéressant.",
+          "en": "I met someone interesting."
+        }
+      ]
     }
   ],
   "expressions": []
