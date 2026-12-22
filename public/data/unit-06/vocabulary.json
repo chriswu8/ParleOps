@@ -2691,6 +2691,202 @@
           ]
         }
       ]
+    },
+    {
+      "title": "Other phrases with faire",
+      "extra": true,
+      "words": [
+        {
+          "forms": [
+            {
+              "fr": "faire attention à",
+              "ipa": "fɛʁ atɑ̃sjɔ̃ a",
+              "say": "fehr ah-tah(n)-SYOH(N) ah"
+            }
+          ],
+          "en": "to pay attention to, to watch out for",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Fais attention !",
+              "en": "Be careful!"
+            },
+            {
+              "fr": "Faites attention à la marche.",
+              "en": "Watch the step."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "faire la connaissance de",
+              "ipa": "fɛʁ la kɔnɛsɑ̃s də",
+              "say": "fehr lah koh-neh-SAH(N)SS duh"
+            }
+          ],
+          "en": "to meet (for the first time)",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Je suis content de faire ta connaissance.",
+              "en": "I’m glad to meet you. (a man speaking)",
+              "voice": "male"
+            },
+            {
+              "fr": "Elle fait la connaissance de Marc.",
+              "en": "She meets Marc."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "faire partie de",
+              "ipa": "fɛʁ paʁti də",
+              "say": "fehr par-TEE duh"
+            }
+          ],
+          "en": "to belong to",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Je fais partie d’un club.",
+              "en": "I belong to a club."
+            },
+            {
+              "fr": "Il fait partie de l’équipe.",
+              "en": "He’s part of the team."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "faire plaisir à",
+              "ipa": "fɛʁ plɛziʁ a",
+              "say": "fehr pleh-ZEER ah"
+            }
+          ],
+          "en": "to please",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Ça me fait plaisir.",
+              "en": "That makes me happy."
+            },
+            {
+              "fr": "Je veux faire plaisir à Mamie.",
+              "en": "I want to please Grandma."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "faire peur à",
+              "ipa": "fɛʁ pœʁ a",
+              "say": "fehr PUHR ah"
+            }
+          ],
+          "en": "to scare",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Tu me fais peur !",
+              "en": "You’re scaring me!"
+            },
+            {
+              "fr": "L’orage fait peur au chien.",
+              "en": "The storm scares the dog."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "faire du bien à",
+              "ipa": "fɛʁ dy bjɛ̃ a",
+              "say": "fehr dew BYEH(N) ah"
+            }
+          ],
+          "en": "to do someone good",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Le soleil me fait du bien.",
+              "en": "The sun does me good."
+            },
+            {
+              "fr": "Un café va te faire du bien.",
+              "en": "A coffee will do you good."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "faire mal à",
+              "ipa": "fɛʁ mal a",
+              "say": "fehr MAHL ah"
+            }
+          ],
+          "en": "to hurt",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Ça fait mal !",
+              "en": "That hurts!"
+            },
+            {
+              "fr": "Mes chaussures me font mal.",
+              "en": "My shoes hurt."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "faire de la peine à",
+              "ipa": "fɛʁ də la pɛn a",
+              "say": "fehr duh lah PEN ah"
+            }
+          ],
+          "en": "to upset, to make sad",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Ça me fait de la peine.",
+              "en": "That makes me sad."
+            },
+            {
+              "fr": "Je ne veux pas te faire de peine.",
+              "en": "I don’t want to upset you."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "faire de son mieux",
+              "ipa": "fɛʁ də sɔ̃ mjø",
+              "say": "fehr duh soh(n) MYUH"
+            }
+          ],
+          "en": "to do one’s best",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Je fais de mon mieux.",
+              "en": "I’m doing my best."
+            },
+            {
+              "fr": "Fais de ton mieux !",
+              "en": "Do your best!"
+            }
+          ]
+        }
+      ]
     }
   ]
 }
