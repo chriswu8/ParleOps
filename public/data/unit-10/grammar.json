@@ -167,5 +167,28 @@
       ]
     }
   ],
-  "expressions": []
+  "expressions": [
+    {
+      "title": "Je mange or j’ai mangé?",
+      "body": [
+        "The final é must be clear, because it carries the past. Je mange ends on a consonant: MAH(N)ZH. J’ai mangé ends in “ay”: mah(n)-ZHAY.",
+        "Say the é with a small smile and do not let it slide the way the English “ay” does."
+      ],
+      "examples": [
+        {
+          "fr": "Je mange une pomme.",
+          "en": "I’m eating an apple."
+        },
+        {
+          "fr": "J’ai mangé une pomme.",
+          "en": "I ate an apple."
+        },
+        {
+          "fr": "Il a beaucoup mangé au petit déjeuner.",
+          "en": "He ate a lot at breakfast.",
+          "audio": "audio/13.06/06.mp3"
+        }
+      ]
+    }
+  ]
 }
