@@ -226,6 +226,26 @@
           "en": "the chair he’s sitting on"
         }
       ]
+    },
+    {
+      "title": "7. What: ce qui, ce que, ce dont",
+      "body": [
+        "When “what” means “the thing that”, use ce qui before a verb, ce que before a person, and ce dont with verbs that need de."
+      ],
+      "examples": [
+        {
+          "fr": "Ce qui m’intéresse, c’est la musique.",
+          "en": "What interests me is music."
+        },
+        {
+          "fr": "Je ne comprends pas ce que tu dis.",
+          "en": "I don’t understand what you’re saying."
+        },
+        {
+          "fr": "Voilà ce dont on a besoin.",
+          "en": "That’s what we need."
+        }
+      ]
     }
   ],
   "expressions": []
