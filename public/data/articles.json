@@ -2290,6 +2290,67 @@
       ],
       "mistake": "Saying the -*ent* of *ils parlent*. In a verb with *ils* it is silent. In other words, such as *souvent*, it is a nasal vowel.",
       "lesson": "unit-01/grammar/silent-final-consonants"
+    },
+    {
+      "slug": "linking-words",
+      "title": "Les amis: why you hear a z",
+      "summary": "Liaison, when a silent letter comes back to life.",
+      "group": "Sound and spelling",
+      "body": [
+        {
+          "text": "A silent letter at the end of a word can come back when the next word starts with a vowel sound. The two words then run together. This is called liaison."
+        },
+        {
+          "table": {
+            "headers": [
+              "You see",
+              "You hear"
+            ],
+            "rows": [
+              [
+                "les amis",
+                "lay-zah-MEE"
+              ],
+              [
+                "un ami",
+                "uh(n)-nah-MEE"
+              ],
+              [
+                "vous avez",
+                "voo-zah-VAY"
+              ],
+              [
+                "petit ami",
+                "puh-tee-tah-MEE"
+              ]
+            ]
+          }
+        },
+        {
+          "text": "S and x sound like z. *D* sounds like t: *un grand homme*."
+        },
+        {
+          "heading": "Where you always do it"
+        },
+        {
+          "list": [
+            "After small words: *les*, *des*, *un*, *mon*, *vous*, *nous*, *ils*, on.",
+            "After short words such as *très*, *en*, *dans* and *chez*."
+          ]
+        },
+        {
+          "heading": "Where you never do it"
+        },
+        {
+          "list": [
+            "After *et*: *un homme et une femme*.",
+            "After a noun that is alone in front of a verb: *Léon est là*.",
+            "Before a blocking h: *les haricots*, *les héros*."
+          ]
+        }
+      ],
+      "mistake": "Linking *les* and *haricots*. Say lay ah-ree-KOH.",
+      "lesson": "unit-01/grammar/liaison-linking-words-together"
     }
   ]
 }
