@@ -619,6 +619,596 @@
           ]
         }
       ]
+    },
+    {
+      "title": "More shops",
+      "extra": true,
+      "words": [
+        {
+          "forms": [
+            {
+              "fr": "le magasin de vêtements",
+              "ipa": "lə maɡazɛ̃ də vɛtmɑ̃",
+              "say": "luh mah-gah-zeh(n) duh vet-MAH(N)",
+              "gender": "m."
+            }
+          ],
+          "en": "the clothing store",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Le magasin de vêtements est fermé.",
+              "en": "The clothing store is closed."
+            },
+            {
+              "fr": "Je travaille dans un magasin de vêtements.",
+              "en": "I work in a clothing store."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le magasin de chaussures",
+              "ipa": "lə maɡazɛ̃ də ʃosyʁ",
+              "say": "luh mah-gah-zeh(n) duh shoh-SEWR",
+              "gender": "m."
+            }
+          ],
+          "en": "the shoe store",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Il y a un magasin de chaussures ici.",
+              "en": "There’s a shoe store here."
+            },
+            {
+              "fr": "Le magasin de chaussures est à gauche.",
+              "en": "The shoe store is on the left."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le magasin de fruits et légumes",
+              "ipa": "lə maɡazɛ̃ də fʁɥi e leɡym",
+              "say": "luh mah-gah-zeh(n) duh frwee ay lay-GEWM",
+              "gender": "m."
+            }
+          ],
+          "en": "the produce store",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Le magasin de fruits et légumes ouvre tôt.",
+              "en": "The produce store opens early."
+            },
+            {
+              "fr": "Allez au magasin de fruits et légumes.",
+              "en": "Go to the produce store."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le magasin d’informatique",
+              "ipa": "lə maɡazɛ̃ dɛ̃fɔʁmatik",
+              "say": "luh mah-gah-zeh(n) deh(n)-for-mah-TEEK",
+              "gender": "m."
+            }
+          ],
+          "en": "the computer store",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Où est le magasin d’informatique ?",
+              "en": "Where is the computer store?"
+            },
+            {
+              "fr": "Il va au magasin d’informatique.",
+              "en": "He’s going to the computer store."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le grand magasin",
+              "ipa": "lə ɡʁɑ̃ maɡazɛ̃",
+              "say": "luh grah(n) mah-gah-ZEH(N)",
+              "gender": "m."
+            }
+          ],
+          "en": "the department store",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "J’adore ce grand magasin.",
+              "en": "I love this department store."
+            },
+            {
+              "fr": "Le grand magasin est au centre-ville.",
+              "en": "The department store is downtown."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le supermarché",
+              "ipa": "lə sypɛʁmaʁʃe",
+              "say": "luh sew-pehr-mar-SHAY",
+              "gender": "m."
+            }
+          ],
+          "en": "the supermarket",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Nous allons au supermarché.",
+              "en": "We’re going to the supermarket."
+            },
+            {
+              "fr": "Le supermarché est loin.",
+              "en": "The supermarket is far away."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "l’hypermarché",
+              "ipa": "lipɛʁmaʁʃe",
+              "say": "lee-pehr-mar-SHAY",
+              "gender": "m."
+            }
+          ],
+          "en": "the big-box store",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "L’hypermarché est très grand.",
+              "en": "The big-box store is very large."
+            },
+            {
+              "fr": "On va à l’hypermarché en voiture.",
+              "en": "We go to the big-box store by car."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "l’épicerie",
+              "ipa": "lepisʁi",
+              "say": "lay-peess-REE",
+              "gender": "f."
+            }
+          ],
+          "en": "the grocery store",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "L’épicerie est au coin.",
+              "en": "The grocery store is on the corner."
+            },
+            {
+              "fr": "Je vais à l’épicerie.",
+              "en": "I’m going to the grocery store."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la boucherie",
+              "ipa": "la buʃʁi",
+              "say": "lah boosh-REE",
+              "gender": "f."
+            }
+          ],
+          "en": "the butcher shop",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "La boucherie est à côté.",
+              "en": "The butcher shop is next door."
+            },
+            {
+              "fr": "Elle va à la boucherie.",
+              "en": "She’s going to the butcher shop."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la charcuterie",
+              "ipa": "la ʃaʁkytʁi",
+              "say": "lah shar-kew-TREE",
+              "gender": "f."
+            }
+          ],
+          "en": "the delicatessen",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "La charcuterie vend du jambon.",
+              "en": "The delicatessen sells ham."
+            },
+            {
+              "fr": "Il y a une bonne charcuterie ici.",
+              "en": "There’s a good delicatessen here."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la pâtisserie",
+              "ipa": "la patisʁi",
+              "say": "lah pah-teess-REE",
+              "gender": "f."
+            }
+          ],
+          "en": "the pastry shop, the pastry",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "La pâtisserie est ouverte.",
+              "en": "The pastry shop is open."
+            },
+            {
+              "fr": "J’adore cette pâtisserie.",
+              "en": "I love this pastry shop."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la confiserie",
+              "ipa": "la kɔ̃fizʁi",
+              "say": "lah koh(n)-feez-REE",
+              "gender": "f."
+            }
+          ],
+          "en": "the candy store",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Les enfants aiment la confiserie.",
+              "en": "The children like the candy store."
+            },
+            {
+              "fr": "La confiserie est en face.",
+              "en": "The candy store is across the street."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le marchand de vins",
+              "ipa": "lə maʁʃɑ̃ də vɛ̃",
+              "say": "luh mar-shah(n) duh VEH(N)",
+              "gender": "m."
+            }
+          ],
+          "en": "the wine merchant",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Le marchand de vins est sympathique.",
+              "en": "The wine merchant is nice."
+            },
+            {
+              "fr": "Va chez le marchand de vins !",
+              "en": "Go to the wine merchant!"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le fleuriste",
+              "ipa": "lə flœʁist",
+              "say": "luh fluh-REEST",
+              "gender": "m."
+            },
+            {
+              "fr": "la fleuriste",
+              "ipa": "la flœʁist",
+              "say": "lah fluh-REEST",
+              "gender": "f."
+            }
+          ],
+          "en": "the florist",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Le fleuriste a des roses.",
+              "en": "The florist has roses."
+            },
+            {
+              "fr": "La fleuriste ferme à midi.",
+              "en": "The florist closes at noon."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le coiffeur",
+              "ipa": "lə kwafœʁ",
+              "say": "luh kwah-FUHR",
+              "gender": "m."
+            },
+            {
+              "fr": "la coiffeuse",
+              "ipa": "la kwaføz",
+              "say": "lah kwah-FUHZ",
+              "gender": "f."
+            }
+          ],
+          "en": "the hairdresser",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Je vais chez le coiffeur.",
+              "en": "I’m going to the hairdresser."
+            },
+            {
+              "fr": "La coiffeuse parle beaucoup.",
+              "en": "The hairdresser talks a lot."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "l’opticien",
+              "ipa": "lɔptisjɛ̃",
+              "say": "lup-tee-SYEH(N)",
+              "gender": "m."
+            }
+          ],
+          "en": "the optician",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Je cherche un opticien.",
+              "en": "I’m looking for an optician."
+            },
+            {
+              "fr": "L’opticien est près de la gare.",
+              "en": "The optician is near the train station."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la papeterie",
+              "ipa": "la papətʁi",
+              "say": "lah pah-puh-TREE",
+              "gender": "f."
+            }
+          ],
+          "en": "the stationery store",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "La papeterie vend des cahiers.",
+              "en": "The stationery store sells notebooks."
+            },
+            {
+              "fr": "Il y a une papeterie rue Hugo.",
+              "en": "There’s a stationery store on Rue Hugo."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la droguerie",
+              "ipa": "la dʁɔɡʁi",
+              "say": "lah droh-GREE",
+              "gender": "f."
+            }
+          ],
+          "en": "the store for household supplies",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "La droguerie est ouverte le samedi.",
+              "en": "The household supply store is open on Saturdays."
+            },
+            {
+              "fr": "On trouve du savon à la droguerie.",
+              "en": "You can find soap at the household supply store."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la quincaillerie",
+              "ipa": "la kɛ̃kajʁi",
+              "say": "lah keh(n)-kah-ee-REE",
+              "gender": "f."
+            }
+          ],
+          "en": "the hardware store",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Je vais à la quincaillerie.",
+              "en": "I’m going to the hardware store."
+            },
+            {
+              "fr": "La quincaillerie est loin d’ici.",
+              "en": "The hardware store is far from here."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la blanchisserie",
+              "ipa": "la blɑ̃ʃisʁi",
+              "say": "lah blah(n)-sheess-REE",
+              "gender": "f."
+            }
+          ],
+          "en": "the laundry",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "La blanchisserie est au coin de la rue.",
+              "en": "The laundry is on the street corner."
+            },
+            {
+              "fr": "Il va à la blanchisserie.",
+              "en": "He’s going to the laundry."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la teinturerie",
+              "ipa": "la tɛ̃tyʁʁi",
+              "say": "lah teh(n)-tewr-REE",
+              "gender": "f."
+            }
+          ],
+          "en": "the dry cleaner’s",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Mon manteau est à la teinturerie.",
+              "en": "My coat is at the dry cleaner’s."
+            },
+            {
+              "fr": "Où est la teinturerie ?",
+              "en": "Where is the dry cleaner’s?"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le tailleur",
+              "ipa": "lə tajœʁ",
+              "say": "luh tah-YUHR",
+              "gender": "m."
+            }
+          ],
+          "en": "the tailor",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Le tailleur travaille bien.",
+              "en": "The tailor does good work."
+            },
+            {
+              "fr": "Je vais chez le tailleur.",
+              "en": "I’m going to the tailor."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le cordonnier",
+              "ipa": "lə kɔʁdɔnje",
+              "say": "luh kor-doh-NYAY",
+              "gender": "m."
+            }
+          ],
+          "en": "the shoemaker",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Le cordonnier répare mes chaussures.",
+              "en": "The shoemaker repairs my shoes."
+            },
+            {
+              "fr": "Il y a un cordonnier dans la gare.",
+              "en": "There’s a shoemaker in the station."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "l’agence de voyages",
+              "ipa": "laʒɑ̃s də vwajaʒ",
+              "say": "lah-zhah(n)ss duh vwah-YAHZH",
+              "gender": "f."
+            }
+          ],
+          "en": "the travel agency",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "L’agence de voyages est en face.",
+              "en": "The travel agency is across the street."
+            },
+            {
+              "fr": "Elle travaille dans une agence de voyages.",
+              "en": "She works at a travel agency."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le rabais",
+              "ipa": "lə ʁabɛ",
+              "say": "luh rah-BEH",
+              "gender": "m."
+            }
+          ],
+          "en": "the discount",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Il y a un rabais aujourd’hui.",
+              "en": "There’s a discount today."
+            },
+            {
+              "fr": "Je cherche un rabais.",
+              "en": "I’m looking for a discount."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "les soldes",
+              "ipa": "le sɔld",
+              "say": "lay SULD",
+              "gender": "m."
+            }
+          ],
+          "en": "the sales",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Les soldes commencent lundi.",
+              "en": "The sales start on Monday."
+            },
+            {
+              "fr": "J’adore les soldes.",
+              "en": "I love the sales."
+            }
+          ]
+        }
+      ]
     }
   ]
 }
