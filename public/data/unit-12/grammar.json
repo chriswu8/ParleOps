@@ -197,6 +197,26 @@
           "audio": "audio/11.10/02-question.mp3"
         }
       ]
+    },
+    {
+      "title": "6. When I arrive: the future after quand",
+      "body": [
+        "After quand, lorsque, dès que and aussitôt que, French uses the future if you are talking about the future. English uses the present."
+      ],
+      "examples": [
+        {
+          "fr": "Quand tu arriveras, on mangera.",
+          "en": "When you arrive, we’ll eat."
+        },
+        {
+          "fr": "Je t’appellerai dès que je saurai.",
+          "en": "I’ll call you as soon as I know."
+        },
+        {
+          "fr": "Lorsqu’il fera beau, nous sortirons.",
+          "en": "When the weather is nice, we’ll go out."
+        }
+      ]
     }
   ],
   "expressions": [
