@@ -201,6 +201,30 @@
           "en": "It’s better to wait."
         }
       ]
+    },
+    {
+      "title": "7. By, from, until: exact times",
+      "body": [
+        "D’ici means “between now and”. Dès means “as early as”. À partir de means “from... on”. En attendant means “in the meantime” or “while waiting for”."
+      ],
+      "examples": [
+        {
+          "fr": "Je finis d’ici vendredi.",
+          "en": "I’ll finish by Friday."
+        },
+        {
+          "fr": "Il se lève dès six heures.",
+          "en": "He gets up as early as six."
+        },
+        {
+          "fr": "Le musée est ouvert à partir de dix heures.",
+          "en": "The museum is open from ten o’clock on."
+        },
+        {
+          "fr": "En attendant le bus, je lis.",
+          "en": "While waiting for the bus, I read."
+        }
+      ]
     }
   ],
   "expressions": []
