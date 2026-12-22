@@ -166,6 +166,61 @@
           "audio": "audio/07.04/04.mp3"
         }
       ]
+    },
+    {
+      "type": "repeat",
+      "title": "Repeat after me",
+      "instructions": "You hear each sentence twice, with a pause in between for you to speak. Try 0.75x first.",
+      "items": [
+        {
+          "fr": "Il est deux heures.",
+          "en": "It’s two o’clock.",
+          "tip": "Link with a z: duh-ZUHR.",
+          "audio": "audio/04.07/04-answer.mp3"
+        },
+        {
+          "fr": "Il est neuf heures vingt.",
+          "en": "It’s twenty past nine.",
+          "tip": "The f becomes a v: nuh-VUHR.",
+          "audio": "audio/04.07/06-question.mp3"
+        },
+        {
+          "fr": "Quel temps fait-il aujourd’hui ?",
+          "en": "What’s the weather like today?",
+          "tip": "Temps is just TAH(N).",
+          "audio": "audio/06.14/03-question.mp3"
+        },
+        {
+          "fr": "Aujourd’hui, il fait beau, mais il fait frais.",
+          "en": "Today it’s nice out, but it’s cool.",
+          "tip": "Take it in three groups, one for each comma.",
+          "audio": "audio/06.13/02.mp3"
+        },
+        {
+          "fr": "Je vais arriver cet après-midi.",
+          "en": "I’m going to arrive this afternoon.",
+          "tip": "Link cet and après: seh-tah-PREH.",
+          "audio": "audio/06.03/01.mp3"
+        },
+        {
+          "fr": "Je préfère le printemps.",
+          "en": "I prefer spring.",
+          "tip": "Printemps has two different nasal vowels: preh(n), then tah(n).",
+          "audio": "audio/03.01/05.mp3"
+        },
+        {
+          "fr": "Nous conduisons lentement quand il neige.",
+          "en": "We drive slowly when it snows.",
+          "tip": "Link quand and il with a t sound: kah(n)-TEEL.",
+          "audio": "audio/08.06/06.mp3"
+        },
+        {
+          "fr": "Tu veux faire une promenade avec nous ?",
+          "en": "Do you want to take a walk with us?",
+          "tip": "Round your lips for tu, then again for veux.",
+          "audio": "audio/07.08/03.mp3"
+        }
+      ]
     }
   ]
 }
