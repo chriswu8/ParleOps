@@ -284,6 +284,26 @@
           "en": "All’s well that ends well."
         }
       ]
+    },
+    {
+      "title": "Reacting to news",
+      "body": [
+        "Quelle horreur ! and C’est affreux are for bad news. Tant mieux ! means “good!” and Tant pis ! means “oh well”."
+      ],
+      "examples": [
+        {
+          "fr": "Personne n’est blessé ? Tant mieux !",
+          "en": "Nobody’s hurt? Good!"
+        },
+        {
+          "fr": "Il n’y a plus de gâteau. Tant pis !",
+          "en": "There’s no cake left. Oh well!"
+        },
+        {
+          "fr": "Quelle horreur !",
+          "en": "How awful!"
+        }
+      ]
     }
   ]
 }
