@@ -3476,6 +3476,122 @@
           ]
         }
       ]
+    },
+    {
+      "title": "In town, in the evening",
+      "extra": true,
+      "words": [
+        {
+          "forms": [
+            {
+              "fr": "le centre-ville",
+              "ipa": "lə sɑ̃tʁvil",
+              "say": "luh sah(n)tr-VEEL",
+              "gender": "m."
+            }
+          ],
+          "en": "downtown",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "J’habite au centre-ville.",
+              "en": "I live downtown."
+            },
+            {
+              "fr": "Le centre-ville est animé.",
+              "en": "Downtown is lively."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le rez-de-chaussée",
+              "ipa": "lə ʁe də ʃose",
+              "say": "luh ray duh shoh-SAY",
+              "gender": "m."
+            }
+          ],
+          "en": "the ground floor",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Le café est au rez-de-chaussée.",
+              "en": "The café is on the ground floor."
+            },
+            {
+              "fr": "J’habite au rez-de-chaussée.",
+              "en": "I live on the ground floor."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le jour de fête",
+              "ipa": "lə ʒuʁ də fɛt",
+              "say": "luh zhoor duh FET",
+              "gender": "m."
+            }
+          ],
+          "en": "the holiday",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "C’est un jour de fête.",
+              "en": "It’s a holiday."
+            },
+            {
+              "fr": "Les magasins ferment les jours de fête.",
+              "en": "Stores close on holidays."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "les conseils",
+              "ipa": "le kɔ̃sɛj",
+              "say": "lay koh(n)-SAY",
+              "gender": "m."
+            }
+          ],
+          "en": "advice",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "J’écoute tes conseils.",
+              "en": "I listen to your advice."
+            },
+            {
+              "fr": "Ce sont de bons conseils.",
+              "en": "That’s good advice."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la faculté",
+              "ipa": "la fakylte",
+              "say": "lah fah-kewl-TAY",
+              "gender": "f."
+            }
+          ],
+          "en": "the university department",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "la faculté de médecine",
+              "en": "the medical school"
+            },
+            {
+              "fr": "Elle étudie à la faculté.",
+              "en": "She studies at the university."
+            }
+          ]
+        }
+      ]
     }
   ]
 }
