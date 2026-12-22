@@ -306,6 +306,223 @@
           ]
         }
       ]
+    },
+    {
+      "title": "Steps in an argument",
+      "extra": true,
+      "words": [
+        {
+          "forms": [
+            {
+              "fr": "tout d’abord",
+              "ipa": "tu dabɔʁ",
+              "say": "too dah-BOR"
+            }
+          ],
+          "en": "first of all",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Tout d’abord, merci d’être venus.",
+              "en": "First of all, thank you for coming."
+            },
+            {
+              "fr": "Tout d’abord, regardons le prix.",
+              "en": "First of all, let’s look at the price."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "premièrement",
+              "ipa": "pʁəmjɛʁmɑ̃",
+              "say": "pruh-myehr-MAH(N)"
+            }
+          ],
+          "en": "firstly",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Premièrement, c’est loin.",
+              "en": "Firstly, it’s far."
+            },
+            {
+              "fr": "Premièrement, il faut un plan.",
+              "en": "Firstly, we need a plan."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "de plus",
+              "ipa": "də ply",
+              "say": "duh PLEW"
+            }
+          ],
+          "en": "moreover",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "De plus, c’est gratuit.",
+              "en": "Moreover, it’s free."
+            },
+            {
+              "fr": "Il est tard. De plus, il neige.",
+              "en": "It’s late. Moreover, it’s snowing."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "d’un côté",
+              "ipa": "dɛ̃ kote",
+              "say": "deh(n) koh-TAY"
+            }
+          ],
+          "en": "on one hand",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "D’un côté, c’est pratique.",
+              "en": "On one hand, it’s practical."
+            },
+            {
+              "fr": "D’un côté oui, de l’autre non.",
+              "en": "On one hand yes, on the other no."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "par contre",
+              "ipa": "paʁ kɔ̃tʁ",
+              "say": "par KOH(N)TR"
+            }
+          ],
+          "en": "on the other hand",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Par contre, j’aime le jazz.",
+              "en": "On the other hand, I like jazz."
+            },
+            {
+              "fr": "Il est petit. Par contre, il court vite.",
+              "en": "He’s short. On the other hand, he runs fast."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "au contraire",
+              "ipa": "o kɔ̃tʁɛʁ",
+              "say": "oh koh(n)-TREHR"
+            }
+          ],
+          "en": "on the contrary",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Au contraire, c’est simple !",
+              "en": "On the contrary, it’s simple!"
+            },
+            {
+              "fr": "Je ne suis pas fâché, au contraire.",
+              "en": "I’m not angry, quite the opposite. (a man speaking)",
+              "voice": "male"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "par exemple",
+              "ipa": "paʁ ɛɡzɑ̃pl",
+              "say": "par eg-ZAH(N)PL"
+            }
+          ],
+          "en": "for example",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "J’aime les fruits, par exemple les poires.",
+              "en": "I like fruit, pears for example."
+            },
+            {
+              "fr": "Prenons par exemple ce livre.",
+              "en": "Let’s take this book, for example."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "c’est-à-dire",
+              "ipa": "sɛtadiʁ",
+              "say": "seh-tah-DEER"
+            }
+          ],
+          "en": "that is to say",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "demain, c’est-à-dire lundi",
+              "en": "tomorrow, that is to say Monday"
+            },
+            {
+              "fr": "C’est-à-dire ?",
+              "en": "Meaning?"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "autrement dit",
+              "ipa": "otʁəmɑ̃ di",
+              "say": "oh-truh-mah(n) DEE"
+            }
+          ],
+          "en": "in other words",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Autrement dit, tu refuses.",
+              "en": "In other words, you refuse."
+            },
+            {
+              "fr": "Autrement dit, c’est fini.",
+              "en": "In other words, it’s over."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "en conclusion",
+              "ipa": "ɑ̃ kɔ̃klyzjɔ̃",
+              "say": "ah(n) koh(n)-klew-ZYOH(N)"
+            }
+          ],
+          "en": "in conclusion",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "En conclusion, tout va bien.",
+              "en": "In conclusion, all is well."
+            },
+            {
+              "fr": "En conclusion, il faut agir.",
+              "en": "In conclusion, we must act."
+            }
+          ]
+        }
+      ]
     }
   ]
 }
