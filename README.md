@@ -43,6 +43,8 @@ An example can also set `"voice": "male"` when the sentence is said by a man.
 | `public/data/units.json` | The list of units |
 | `public/data/unit-01/` | One JSON file for each section of the unit |
 | `public/data/expressions.json` | Fixed expressions that open a tip when clicked |
+| `public/data/explanations.json` | What words and expressions really mean |
+| `public/data/articles.json` | The supporting articles |
 | `public/js/player.js` | Plays a recording, or falls back to text to speech |
 | `public/js/voices.js` | Picks a French voice by gender and accent |
 | `public/js/views/` | One file for each page |
@@ -73,3 +75,31 @@ dialogue, example and speaking drill.
   last part is the word or title in lowercase with hyphens. `npm test` checks that
   the link works.
 - If two expressions start at the same word, the one listed first wins.
+
+## Explain a word or expression
+
+Add an entry to `public/data/explanations.json`. The key is the headword in
+lowercase with hyphens. The word list and the expression tip both read it, so write
+it once. Only `headword` and `meaning` are required, and the app shows only the
+fields an entry has. Use `etre-aux-anges` as the model.
+
+| Field | Contents |
+| --- | --- |
+| `literal` | What the words say. Leave it out when it matches the translation |
+| `picture` | Emoji for the `literal` side and the `meaning` side |
+| `meaning` | The real meaning in simple English |
+| `words` | Each French word with its English |
+| `usage`, `register` | When to use it, and `casual` when it is only for friends |
+| `scene` | A `situation`, a few `lines`, and `why` the expression fits |
+| `example` | One more sentence besides those in the lesson |
+| `mistake` | What learners often get wrong |
+| `articles` | Up to two article slugs |
+
+Put asterisks around French words inside an English text: `Say *aux*, not *à les*.`
+
+## Add an article
+
+Add it to `public/data/articles.json`. Its page is `#/articles/<slug>`. Each block of
+`body` has one key: `text`, `heading`, `list`, `table`, `examples` or `picture`.
+To link to it, add the slug to `articles` on an explanation, a grammar point or a
+vocabulary group.
