@@ -285,6 +285,26 @@
           "en": "Where does she live?"
         }
       ]
+    },
+    {
+      "title": "Joining aura and aurait",
+      "body": [
+        "Aura and aurait sound almost alike: oh-RAH and oh-REH. Listen to the last vowel. Before a vowel, link the t in aurait or ont."
+      ],
+      "examples": [
+        {
+          "fr": "Il aura fini.",
+          "en": "He will have finished."
+        },
+        {
+          "fr": "Il aurait fini.",
+          "en": "He would have finished."
+        },
+        {
+          "fr": "Ils auront oublié.",
+          "en": "They will have forgotten."
+        }
+      ]
     }
   ]
 }
