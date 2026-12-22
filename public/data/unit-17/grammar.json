@@ -1,0 +1,65 @@
+{
+  "grammar": [
+    {
+      "title": "1. Will have done: the future perfect",
+      "body": [
+        "Use it for something that will be finished before another future moment. Put avoir or être in the future and add the past participle.",
+        "English often says “when I have finished”. French says quand j’aurai fini, because it is still in the future."
+      ],
+      "table": {
+        "headers": [
+          "Person",
+          "finir",
+          "partir"
+        ],
+        "rows": [
+          [
+            "je",
+            "j’aurai fini",
+            "je serai parti(e)"
+          ],
+          [
+            "tu",
+            "tu auras fini",
+            "tu seras parti(e)"
+          ],
+          [
+            "il, elle",
+            "il aura fini",
+            "elle sera partie"
+          ],
+          [
+            "nous",
+            "nous aurons fini",
+            "nous serons partis"
+          ],
+          [
+            "vous",
+            "vous aurez fini",
+            "vous serez parti(e)(s)"
+          ],
+          [
+            "ils, elles",
+            "ils auront fini",
+            "elles seront parties"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "fr": "J’aurai fini avant midi.",
+          "en": "I will have finished before noon."
+        },
+        {
+          "fr": "Quand tu seras rentré, on mangera.",
+          "en": "When you’ve come home, we’ll eat."
+        },
+        {
+          "fr": "Elle aura oublié !",
+          "en": "She must have forgotten!"
+        }
+      ]
+    }
+  ],
+  "expressions": []
+}
