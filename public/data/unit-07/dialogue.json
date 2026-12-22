@@ -1,0 +1,242 @@
+{
+  "setting": "After the ski trip, David visits Rachelle. He looks at the family photos on her wall.",
+  "speakers": {
+    "Rachelle": "female",
+    "David": "male"
+  },
+  "lines": [
+    {
+      "speaker": "David",
+      "fr": "C’est ta famille ?",
+      "en": "Is this your family?",
+      "guide": [
+        {
+          "word": "ta famille",
+          "ipa": "ta famij",
+          "say": "tah fah-MEE-yuh"
+        }
+      ]
+    },
+    {
+      "speaker": "Rachelle",
+      "fr": "Oui ! Voici mes parents. Ils habitent à Québec.",
+      "en": "Yes! Here are my parents. They live in Québec City.",
+      "guide": [
+        {
+          "word": "mes parents",
+          "ipa": "me paʁɑ̃",
+          "say": "may pah-RAH(N)"
+        }
+      ]
+    },
+    {
+      "speaker": "David",
+      "fr": "Ta mère est très élégante.",
+      "en": "Your mother is very elegant.",
+      "guide": [
+        {
+          "word": "mère",
+          "ipa": "mɛʁ",
+          "say": "MEHR"
+        },
+        {
+          "word": "élégante",
+          "ipa": "eleɡɑ̃t",
+          "say": "ay-lay-GAH(N)T"
+        }
+      ]
+    },
+    {
+      "speaker": "Rachelle",
+      "fr": "Elle est avocate. Et mon père est cuisinier.",
+      "en": "She’s a lawyer. And my father is a cook.",
+      "guide": [
+        {
+          "word": "avocate",
+          "ipa": "avɔkat",
+          "say": "ah-voh-KAHT"
+        },
+        {
+          "word": "père",
+          "ipa": "pɛʁ",
+          "say": "PEHR"
+        },
+        {
+          "word": "cuisinier",
+          "ipa": "kɥizinje",
+          "say": "kwee-zee-NYAY"
+        }
+      ]
+    },
+    {
+      "speaker": "David",
+      "fr": "Tu as des frères et sœurs ?",
+      "en": "Do you have brothers and sisters?",
+      "guide": [
+        {
+          "word": "frères",
+          "ipa": "fʁɛʁ",
+          "say": "FREHR"
+        },
+        {
+          "word": "sœurs",
+          "ipa": "sœʁ",
+          "say": "SUHR"
+        }
+      ]
+    },
+    {
+      "speaker": "Rachelle",
+      "fr": "J’ai un frère, Luc, et une sœur, Julie.",
+      "en": "I have a brother, Luc, and a sister, Julie."
+    },
+    {
+      "speaker": "David",
+      "fr": "Quel âge a ton frère ?",
+      "en": "How old is your brother?",
+      "guide": [
+        {
+          "word": "Quel âge",
+          "ipa": "kɛl‿ɑʒ",
+          "say": "keh-LAHZH"
+        }
+      ]
+    },
+    {
+      "speaker": "Rachelle",
+      "fr": "Il a trente ans. Il est marié, et voilà ses enfants.",
+      "en": "He’s thirty. He’s married, and there are his children.",
+      "guide": [
+        {
+          "word": "trente ans",
+          "ipa": "tʁɑ̃t‿ɑ̃",
+          "say": "trah(n)-TAH(N)"
+        },
+        {
+          "word": "marié",
+          "ipa": "maʁje",
+          "say": "mah-RYAY"
+        },
+        {
+          "word": "ses enfants",
+          "ipa": "sez‿ɑ̃fɑ̃",
+          "say": "say-zah(n)-FAH(N)"
+        }
+      ]
+    },
+    {
+      "speaker": "David",
+      "fr": "Et cette dame ? C’est ta grand-mère ?",
+      "en": "And this lady? Is she your grandmother?",
+      "guide": [
+        {
+          "word": "cette dame",
+          "ipa": "sɛt dam",
+          "say": "set DAHM"
+        },
+        {
+          "word": "grand-mère",
+          "ipa": "ɡʁɑ̃mɛʁ",
+          "say": "grah(n)-MEHR"
+        }
+      ]
+    },
+    {
+      "speaker": "Rachelle",
+      "fr": "Oui, c’est Mamie. Elle a quatre-vingts ans !",
+      "en": "Yes, that’s Grandma. She’s eighty!",
+      "guide": [
+        {
+          "word": "Mamie",
+          "ipa": "mami",
+          "say": "mah-MEE"
+        },
+        {
+          "word": "quatre-vingts ans",
+          "ipa": "katʁəvɛ̃z‿ɑ̃",
+          "say": "kah-truh-veh(n)-ZAH(N)"
+        }
+      ]
+    },
+    {
+      "speaker": "Rachelle",
+      "fr": "Son chien s’appelle Olive. Et ta famille, David ?",
+      "en": "Her dog is called Olive. And your family, David?",
+      "guide": [
+        {
+          "word": "Son chien",
+          "ipa": "sɔ̃ ʃjɛ̃",
+          "say": "soh(n) SHYEH(N)"
+        }
+      ]
+    },
+    {
+      "speaker": "David",
+      "fr": "Mes parents sont divorcés. Ma mère vient de New York.",
+      "en": "My parents are divorced. My mother comes from New York.",
+      "guide": [
+        {
+          "word": "divorcés",
+          "ipa": "divɔʁse",
+          "say": "dee-vor-SAY"
+        },
+        {
+          "word": "vient",
+          "ipa": "vjɛ̃",
+          "say": "VYEH(N)"
+        }
+      ]
+    },
+    {
+      "speaker": "David",
+      "fr": "Je suis fils unique, mais j’ai beaucoup de cousins !",
+      "en": "I’m an only child, but I have a lot of cousins!",
+      "guide": [
+        {
+          "word": "fils unique",
+          "ipa": "fis ynik",
+          "say": "feess ew-NEEK"
+        },
+        {
+          "word": "cousins",
+          "ipa": "kuzɛ̃",
+          "say": "koo-ZEH(N)"
+        }
+      ]
+    },
+    {
+      "speaker": "Rachelle",
+      "fr": "Ils viennent bientôt à Montréal ?",
+      "en": "Are they coming to Montréal soon?",
+      "guide": [
+        {
+          "word": "viennent",
+          "ipa": "vjɛn",
+          "say": "VYEN"
+        },
+        {
+          "word": "bientôt",
+          "ipa": "bjɛ̃to",
+          "say": "byeh(n)-TOH"
+        }
+      ]
+    },
+    {
+      "speaker": "David",
+      "fr": "Oui, notre famille adore voyager.",
+      "en": "Yes, our family loves to travel.",
+      "guide": [
+        {
+          "word": "notre",
+          "ipa": "nɔtʁ",
+          "say": "NUTR"
+        },
+        {
+          "word": "voyager",
+          "ipa": "vwajaʒe",
+          "say": "vwah-yah-ZHAY"
+        }
+      ]
+    }
+  ]
+}
