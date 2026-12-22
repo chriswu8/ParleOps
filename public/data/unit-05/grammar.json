@@ -212,6 +212,27 @@
           "en": "Sugar? I don’t take any."
         }
       ]
+    },
+    {
+      "title": "7. Verbs like prendre",
+      "body": [
+        "Comprendre, apprendre and surprendre follow prendre: je comprends, nous comprenons, ils comprennent.",
+        "Apprendre à + verb means “to learn to”."
+      ],
+      "examples": [
+        {
+          "fr": "Je ne comprends pas le menu.",
+          "en": "I don’t understand the menu."
+        },
+        {
+          "fr": "Nous apprenons à cuisiner.",
+          "en": "We’re learning to cook."
+        },
+        {
+          "fr": "Ils apprennent le français.",
+          "en": "They’re learning French."
+        }
+      ]
     }
   ],
   "expressions": [
