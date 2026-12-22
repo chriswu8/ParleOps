@@ -1009,6 +1009,231 @@
           ]
         }
       ]
+    },
+    {
+      "title": "Laundry and bedding",
+      "extra": true,
+      "words": [
+        {
+          "forms": [
+            {
+              "fr": "la lessive",
+              "ipa": "la lɛsiv",
+              "say": "lah leh-SEEV",
+              "gender": "f."
+            }
+          ],
+          "en": "the laundry, the detergent",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "La lessive est sèche.",
+              "en": "The laundry is dry."
+            },
+            {
+              "fr": "un paquet de lessive",
+              "en": "a box of detergent"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la machine à laver",
+              "ipa": "la maʃin a lave",
+              "say": "lah mah-sheen ah lah-VAY",
+              "gender": "f."
+            }
+          ],
+          "en": "the washing machine",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "La machine à laver est au sous-sol.",
+              "en": "The washing machine is in the basement."
+            },
+            {
+              "fr": "une machine à laver neuve",
+              "en": "a new washing machine"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le sèche-linge",
+              "ipa": "lə sɛʃlɛ̃ʒ",
+              "say": "luh sesh-LEH(N)ZH",
+              "gender": "m."
+            }
+          ],
+          "en": "the clothes dryer",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Le sèche-linge est cassé.",
+              "en": "The dryer is broken."
+            },
+            {
+              "fr": "Mets les draps au sèche-linge.",
+              "en": "Put the sheets in the dryer."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le fer à repasser",
+              "ipa": "lə fɛʁ a ʁəpase",
+              "say": "luh fehr ah ruh-pah-SAY",
+              "gender": "m."
+            }
+          ],
+          "en": "the iron",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Le fer à repasser est chaud.",
+              "en": "The iron is hot."
+            },
+            {
+              "fr": "Je n’ai pas de fer à repasser.",
+              "en": "I don’t have an iron."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la planche à repasser",
+              "ipa": "la plɑ̃ʃ a ʁəpase",
+              "say": "lah plah(n)sh ah ruh-pah-SAY",
+              "gender": "f."
+            }
+          ],
+          "en": "the ironing board",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "La planche à repasser est derrière la porte.",
+              "en": "The ironing board is behind the door."
+            },
+            {
+              "fr": "une planche à repasser pliante",
+              "en": "a folding ironing board"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "repasser",
+              "ipa": "ʁəpase",
+              "say": "ruh-pah-SAY"
+            }
+          ],
+          "en": "to iron",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Il repasse sa chemise.",
+              "en": "He’s ironing his shirt."
+            },
+            {
+              "fr": "Je déteste repasser.",
+              "en": "I hate ironing."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la machine à coudre",
+              "ipa": "la maʃin a kudʁ",
+              "say": "lah mah-sheen ah KOODR",
+              "gender": "f."
+            }
+          ],
+          "en": "the sewing machine",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "la machine à coudre de Mamie",
+              "en": "Grandma’s sewing machine"
+            },
+            {
+              "fr": "Elle a une machine à coudre.",
+              "en": "She has a sewing machine."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la literie",
+              "ipa": "la litʁi",
+              "say": "lah lee-TREE",
+              "gender": "f."
+            }
+          ],
+          "en": "the bedding",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Il faut acheter de la literie.",
+              "en": "We need to buy bedding."
+            },
+            {
+              "fr": "une literie confortable",
+              "en": "comfortable bedding"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le drap",
+              "ipa": "lə dʁa",
+              "say": "luh DRAH",
+              "gender": "m."
+            }
+          ],
+          "en": "the sheet",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "des draps propres",
+              "en": "clean sheets"
+            },
+            {
+              "fr": "Je change les draps.",
+              "en": "I’m changing the sheets."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la couverture",
+              "ipa": "la kuvɛʁtyʁ",
+              "say": "lah koo-vehr-TEWR",
+              "gender": "f."
+            }
+          ],
+          "en": "the blanket",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "une couverture chaude",
+              "en": "a warm blanket"
+            },
+            {
+              "fr": "Tu veux une couverture ?",
+              "en": "Do you want a blanket?"
+            }
+          ]
+        }
+      ]
     }
   ]
 }
