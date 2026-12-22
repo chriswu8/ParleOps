@@ -120,6 +120,29 @@
           "audio": "audio/06.06/05.mp3"
         }
       ]
+    },
+    {
+      "title": "4. C’est or il est?",
+      "body": [
+        "Use c’est before a name or a noun with un, une, le, la or mon: C’est ma sœur. Use il est or elle est before a describing word or a bare job: Elle est avocate.",
+        "For several people, use ce sont and ils sont."
+      ],
+      "examples": [
+        {
+          "fr": "Robert est ingénieur. C’est un ingénieur très créatif. Nous sommes fiers de lui.",
+          "en": "Robert is an engineer. He’s a very creative engineer. We’re proud of him.",
+          "audio": "audio/02.05/04.mp3"
+        },
+        {
+          "fr": "Jeanne est architecte. Elle est travailleuse.",
+          "en": "Jeanne is an architect. She’s hardworking.",
+          "audio": "audio/02.04/01.mp3"
+        },
+        {
+          "fr": "C’est ma sœur.",
+          "en": "That’s my sister."
+        }
+      ]
     }
   ],
   "expressions": []
