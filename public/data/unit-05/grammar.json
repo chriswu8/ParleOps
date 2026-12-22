@@ -231,6 +231,29 @@
           "en": "I’m very hungry!"
         }
       ]
+    },
+    {
+      "title": "Un œuf, des œufs",
+      "body": [
+        "The f of œuf is sounded when there is one egg: eh(n)-NUHF. In the plural both the f and the s are silent: day-ZUH.",
+        "The word for ox, bœuf, does the same."
+      ],
+      "examples": [
+        {
+          "fr": "une douzaine d’œufs",
+          "en": "a dozen eggs",
+          "audio": "audio/09.04/01.mp3"
+        },
+        {
+          "fr": "Je mange un œuf.",
+          "en": "I’m eating an egg."
+        },
+        {
+          "fr": "N’achetez-vous pas d’œufs ?",
+          "en": "Aren’t you buying eggs?",
+          "audio": "audio/05.05/11.mp3"
+        }
+      ]
     }
   ]
 }
