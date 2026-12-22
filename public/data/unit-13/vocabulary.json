@@ -2264,6 +2264,210 @@
           ]
         }
       ]
+    },
+    {
+      "title": "In the yard",
+      "extra": true,
+      "words": [
+        {
+          "forms": [
+            {
+              "fr": "la tondeuse",
+              "ipa": "la tɔ̃døz",
+              "say": "lah toh(n)-DUHZ",
+              "gender": "f."
+            }
+          ],
+          "en": "the lawn mower",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "La tondeuse ne démarre pas.",
+              "en": "The lawn mower won’t start."
+            },
+            {
+              "fr": "une tondeuse électrique",
+              "en": "an electric mower"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le râteau",
+              "ipa": "lə ʁato",
+              "say": "luh rah-TOH",
+              "gender": "m."
+            }
+          ],
+          "en": "the rake",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "un râteau pour les feuilles",
+              "en": "a rake for the leaves"
+            },
+            {
+              "fr": "Le râteau est dehors.",
+              "en": "The rake is outside."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la houe",
+              "ipa": "la u",
+              "say": "lah OO",
+              "gender": "f."
+            }
+          ],
+          "en": "the hoe",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "une vieille houe",
+              "en": "an old hoe"
+            },
+            {
+              "fr": "Il travaille avec une houe.",
+              "en": "He’s working with a hoe."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la fourche",
+              "ipa": "la fuʁʃ",
+              "say": "lah FOORSH",
+              "gender": "f."
+            }
+          ],
+          "en": "the pitchfork",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "La fourche est dans le garage.",
+              "en": "The pitchfork is in the garage."
+            },
+            {
+              "fr": "une fourche de jardin",
+              "en": "a garden fork"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le déplantoir",
+              "ipa": "lə deplɑ̃twaʁ",
+              "say": "luh day-plah(n)-TWAR",
+              "gender": "m."
+            }
+          ],
+          "en": "the trowel",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "un petit déplantoir",
+              "en": "a small trowel"
+            },
+            {
+              "fr": "Prends le déplantoir pour les fleurs.",
+              "en": "Take the trowel for the flowers."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le sécateur",
+              "ipa": "lə sekatœʁ",
+              "say": "luh say-kah-TUHR",
+              "gender": "m."
+            }
+          ],
+          "en": "the pruning shears",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Coupe les roses avec le sécateur.",
+              "en": "Cut the roses with the pruning shears."
+            },
+            {
+              "fr": "un bon sécateur",
+              "en": "good pruning shears"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la brouette",
+              "ipa": "la bʁwɛt",
+              "say": "lah BRWET",
+              "gender": "f."
+            }
+          ],
+          "en": "the wheelbarrow",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "une brouette pleine de terre",
+              "en": "a wheelbarrow full of soil"
+            },
+            {
+              "fr": "La brouette est lourde.",
+              "en": "The wheelbarrow is heavy."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "l’arrosoir",
+              "ipa": "laʁozwaʁ",
+              "say": "lah-roh-ZWAR",
+              "gender": "m."
+            }
+          ],
+          "en": "the watering can",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Remplis l’arrosoir.",
+              "en": "Fill the watering can."
+            },
+            {
+              "fr": "un arrosoir vert",
+              "en": "a green watering can"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le pot de fleurs",
+              "ipa": "lə po də flœʁ",
+              "say": "luh poh duh FLUHR",
+              "gender": "m."
+            }
+          ],
+          "en": "the flowerpot",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Il y a un pot de fleurs à la fenêtre.",
+              "en": "There’s a flowerpot at the window."
+            },
+            {
+              "fr": "Le chat a cassé le pot de fleurs.",
+              "en": "The cat broke the flowerpot."
+            }
+          ]
+        }
+      ]
     }
   ]
 }
