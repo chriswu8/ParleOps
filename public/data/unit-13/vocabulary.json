@@ -3219,6 +3219,117 @@
           ]
         }
       ]
+    },
+    {
+      "title": "Verbs like craindre",
+      "extra": true,
+      "words": [
+        {
+          "forms": [
+            {
+              "fr": "peindre",
+              "ipa": "pɛ̃dʁ",
+              "say": "PEH(N)DR"
+            }
+          ],
+          "en": "to paint",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Je peins la cuisine.",
+              "en": "I’m painting the kitchen."
+            },
+            {
+              "fr": "Nous peignons les murs en blanc.",
+              "en": "We’re painting the walls white."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "éteindre",
+              "ipa": "etɛ̃dʁ",
+              "say": "ay-TEH(N)DR"
+            }
+          ],
+          "en": "to turn off",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Éteins la télé !",
+              "en": "Turn off the TV!"
+            },
+            {
+              "fr": "J’éteins la lumière.",
+              "en": "I’m turning off the light."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "se plaindre de",
+              "ipa": "sə plɛ̃dʁ də",
+              "say": "suh PLEH(N)DR duh"
+            }
+          ],
+          "en": "to complain about",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Il se plaint du bruit.",
+              "en": "He’s complaining about the noise."
+            },
+            {
+              "fr": "Je ne me plains pas.",
+              "en": "I’m not complaining."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "plaindre",
+              "ipa": "plɛ̃dʁ",
+              "say": "PLEH(N)DR"
+            }
+          ],
+          "en": "to feel sorry for",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Je te plains.",
+              "en": "I feel sorry for you."
+            },
+            {
+              "fr": "On plaint ce pauvre chien.",
+              "en": "We feel sorry for that poor dog."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "feindre de",
+              "ipa": "fɛ̃dʁ də",
+              "say": "FEH(N)DR duh"
+            }
+          ],
+          "en": "to pretend to",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Il feint de dormir.",
+              "en": "He’s pretending to sleep."
+            },
+            {
+              "fr": "Elle feint d’écouter.",
+              "en": "She’s pretending to listen."
+            }
+          ]
+        }
+      ]
     }
   ]
 }
