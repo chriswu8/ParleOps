@@ -14,7 +14,7 @@ Work from the top. Each item should land as several small commits.
 - [x] Unit 8: Au marché
 - [x] Unit 9: Bon voyage
 - [x] Unit 10: Hier
-- [ ] Unit 11: Souvenirs
+- [x] Unit 11: Souvenirs
 - [ ] Unit 12: Demain
 
 ## App

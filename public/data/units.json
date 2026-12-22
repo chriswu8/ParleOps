@@ -75,7 +75,7 @@
       "number": 11,
       "title": "Souvenirs",
       "summary": "Describe how things used to be.",
-      "ready": false
+      "ready": true
     },
     {
       "id": "unit-12",
