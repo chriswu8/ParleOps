@@ -460,6 +460,27 @@
           "en": "Oh no, it’s already late!"
         }
       ]
+    },
+    {
+      "title": "Fixing a mistake",
+      "body": [
+        "To correct yourself, say Je veux dire or Enfin. To ask if a word is right, say Ça se dit ? or On dit comment ?"
+      ],
+      "examples": [
+        {
+          "fr": "Lundi, je veux dire mardi.",
+          "en": "Monday, I mean Tuesday."
+        },
+        {
+          "fr": "Ça se dit, en français ?",
+          "en": "Do you say that in French?"
+        },
+        {
+          "fr": "Je me suis trompé de mot.",
+          "en": "I used the wrong word. (a man speaking)",
+          "voice": "male"
+        }
+      ]
     }
   ]
 }
