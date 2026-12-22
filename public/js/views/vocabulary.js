@@ -1,5 +1,7 @@
+import { articleLinks } from '../articles.js';
 import { h } from '../dom.js';
 import { exampleLine } from '../example-line.js';
+import { explain, explanationFor, howItWorks, meaning } from '../explanations.js';
 import { readAloud } from '../read-aloud.js';
 import { itemId } from '../slug.js';
 
@@ -18,31 +20,48 @@ function wordForm(form, inDialogue) {
 
 const wordId = ({ forms }) => itemId(forms[0].fr);
 
-function renderWord(word) {
+// An article already linked from the group is not linked again under each word.
+function renderWord(word, groupArticles, targetId) {
+  const id = wordId(word);
+  const explanation = explanationFor(word.forms[0].fr);
+  const examples = explanation.example
+    ? [...word.examples, explanation.example]
+    : word.examples;
   return h(
     'li',
-    { class: 'word', id: wordId(word) },
+    { class: 'word', id },
     h(
       'div',
       { class: 'word-head' },
       word.forms.map((form) => wordForm(form, word.inDialogue)),
-      h('p', { class: 'meaning' }, word.en),
+      meaning(word.en, explanation),
     ),
-    h('ul', { class: 'examples' }, word.examples.map(exampleLine)),
+    h(
+      'div',
+      { class: 'explanation' },
+      explain(explanation),
+      howItWorks(explanation, id === targetId),
+    ),
+    h('ul', { class: 'examples' }, examples.map(exampleLine)),
+    articleLinks(explanation.articles?.filter((slug) => !groupArticles.includes(slug))),
   );
 }
 
-function wordList(words) {
-  return h('ul', { class: 'word-list' }, words.map(renderWord));
+function groupContent({ words, articles = [] }, targetId) {
+  return [
+    articleLinks(articles),
+    h('ul', { class: 'word-list' }, words.map((word) => renderWord(word, articles, targetId))),
+  ].filter(Boolean);
 }
 
-function renderCategory({ title, words }) {
-  return h('section', {}, h('h2', {}, title), wordList(words));
+function renderCategory(category, targetId) {
+  return h('section', {}, h('h2', {}, category.title), groupContent(category, targetId));
 }
 
 // Extra categories stay closed, and their words are only built when one is opened.
 // The one that holds the linked word starts open.
-function renderExtraCategory({ title, words }, targetId) {
+function renderExtraCategory(category, targetId) {
+  const { title, words } = category;
   const details = h(
     'details',
     { class: 'more-words' },
@@ -50,9 +69,11 @@ function renderExtraCategory({ title, words }, targetId) {
   );
   if (words.some((word) => wordId(word) === targetId)) {
     details.open = true;
-    details.append(wordList(words));
+    details.append(...groupContent(category, targetId));
   } else {
-    details.addEventListener('toggle', () => details.append(wordList(words)), { once: true });
+    details.addEventListener('toggle', () => details.append(...groupContent(category)), {
+      once: true,
+    });
   }
   return details;
 }
@@ -76,7 +97,10 @@ export function renderVocabulary({ categories }, targetId) {
       'An asterisk (*) marks a word from the dialogue. In the simple spelling, ',
       'capitals show the syllable to lean on and (n) means the vowel goes through your nose.',
     ),
-    ...categories.filter((category) => !category.extra).map(renderCategory),
+    articleLinks(['reading-the-guide']) ?? '',
+    ...categories
+      .filter((category) => !category.extra)
+      .map((category) => renderCategory(category, targetId)),
     ...(extra.length > 0 ? [renderExtraCategories(extra, targetId)] : []),
   ];
 }
