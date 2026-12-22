@@ -2600,6 +2600,562 @@
           ]
         }
       ]
+    },
+    {
+      "title": "The body",
+      "extra": true,
+      "words": [
+        {
+          "forms": [
+            {
+              "fr": "le corps",
+              "ipa": "lə kɔʁ",
+              "say": "luh KOR",
+              "gender": "m."
+            }
+          ],
+          "en": "the body",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "tout le corps",
+              "en": "the whole body"
+            },
+            {
+              "fr": "Le corps a besoin d’eau.",
+              "en": "The body needs water."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "l’épaule",
+              "ipa": "lepol",
+              "say": "lay-POHL",
+              "gender": "f."
+            }
+          ],
+          "en": "the shoulder",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "J’ai mal à l’épaule.",
+              "en": "My shoulder hurts."
+            },
+            {
+              "fr": "un sac sur l’épaule",
+              "en": "a bag on one’s shoulder"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le bras",
+              "ipa": "lə bʁa",
+              "say": "luh BRAH",
+              "gender": "m."
+            }
+          ],
+          "en": "the arm",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Il s’est cassé le bras.",
+              "en": "He broke his arm."
+            },
+            {
+              "fr": "dans tes bras",
+              "en": "in your arms"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le coude",
+              "ipa": "lə kud",
+              "say": "luh KOOD",
+              "gender": "m."
+            }
+          ],
+          "en": "the elbow",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "J’ai mal au coude.",
+              "en": "My elbow hurts."
+            },
+            {
+              "fr": "Pas de coudes sur la table !",
+              "en": "No elbows on the table!"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le poignet",
+              "ipa": "lə pwaɲɛ",
+              "say": "luh pwah-NYEH",
+              "gender": "m."
+            }
+          ],
+          "en": "the wrist",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Elle a une montre au poignet.",
+              "en": "She has a watch on her wrist."
+            },
+            {
+              "fr": "J’ai mal au poignet.",
+              "en": "My wrist hurts."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la main",
+              "ipa": "la mɛ̃",
+              "say": "lah MEH(N)",
+              "gender": "f."
+            }
+          ],
+          "en": "the hand",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Donne-moi la main.",
+              "en": "Give me your hand."
+            },
+            {
+              "fr": "J’avais froid aux mains.",
+              "en": "My hands were cold."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le doigt",
+              "ipa": "lə dwa",
+              "say": "luh DWAH",
+              "gender": "m."
+            }
+          ],
+          "en": "the finger",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Je me suis coupé le doigt.",
+              "en": "I cut my finger."
+            },
+            {
+              "fr": "compter sur ses doigts",
+              "en": "to count on one’s fingers"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le pouce",
+              "ipa": "lə pus",
+              "say": "luh POOSS",
+              "gender": "m."
+            }
+          ],
+          "en": "the thumb",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Il suçait son pouce.",
+              "en": "He used to suck his thumb."
+            },
+            {
+              "fr": "J’ai mal au pouce.",
+              "en": "My thumb hurts."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "l’ongle",
+              "ipa": "lɔ̃ɡl",
+              "say": "LOH(N)GL",
+              "gender": "m."
+            }
+          ],
+          "en": "the nail",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "des ongles courts",
+              "en": "short nails"
+            },
+            {
+              "fr": "Elle se coupe les ongles.",
+              "en": "She’s cutting her nails."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la poitrine",
+              "ipa": "la pwatʁin",
+              "say": "lah pwah-TREEN",
+              "gender": "f."
+            }
+          ],
+          "en": "the chest",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "J’ai une douleur dans la poitrine.",
+              "en": "I have a pain in my chest."
+            },
+            {
+              "fr": "une poitrine large",
+              "en": "a broad chest"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "les seins",
+              "ipa": "le sɛ̃",
+              "say": "lay SEH(N)",
+              "gender": "m."
+            }
+          ],
+          "en": "the breasts",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "un examen des seins",
+              "en": "a breast exam"
+            },
+            {
+              "fr": "Elle a mal aux seins.",
+              "en": "Her breasts hurt."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "les côtes",
+              "ipa": "le kot",
+              "say": "lay KOHT",
+              "gender": "f."
+            }
+          ],
+          "en": "the ribs",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Il s’est cassé deux côtes.",
+              "en": "He broke two ribs."
+            },
+            {
+              "fr": "J’ai mal aux côtes.",
+              "en": "My ribs hurt."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le cœur",
+              "ipa": "lə kœʁ",
+              "say": "luh KUHR",
+              "gender": "m."
+            }
+          ],
+          "en": "the heart",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Mon cœur battait vite.",
+              "en": "My heart was beating fast."
+            },
+            {
+              "fr": "de tout mon cœur",
+              "en": "with all my heart"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "l’estomac",
+              "ipa": "lɛstɔma",
+              "say": "less-toh-MAH",
+              "gender": "m."
+            }
+          ],
+          "en": "the stomach",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "J’ai mal à l’estomac.",
+              "en": "My stomach hurts."
+            },
+            {
+              "fr": "un estomac vide",
+              "en": "an empty stomach"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le ventre",
+              "ipa": "lə vɑ̃tʁ",
+              "say": "luh VAH(N)TR",
+              "gender": "m."
+            }
+          ],
+          "en": "the belly",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Il avait mal au ventre.",
+              "en": "He had a stomachache."
+            },
+            {
+              "fr": "Le chien dort sur le ventre.",
+              "en": "The dog sleeps on its belly."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le nombril",
+              "ipa": "lə nɔ̃bʁil",
+              "say": "luh noh(n)-BREEL",
+              "gender": "m."
+            }
+          ],
+          "en": "the navel",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Le bébé regarde son nombril.",
+              "en": "The baby is looking at his navel."
+            },
+            {
+              "fr": "un tatouage près du nombril",
+              "en": "a tattoo near the navel"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le dos",
+              "ipa": "lə do",
+              "say": "luh DOH",
+              "gender": "m."
+            }
+          ],
+          "en": "the back",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "J’ai mal au dos.",
+              "en": "My back hurts."
+            },
+            {
+              "fr": "Il dormait sur le dos.",
+              "en": "He slept on his back."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la hanche",
+              "ipa": "la ɑ̃ʃ",
+              "say": "lah AH(N)SH",
+              "gender": "f."
+            }
+          ],
+          "en": "the hip",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Mamie a mal à la hanche.",
+              "en": "Grandma’s hip hurts."
+            },
+            {
+              "fr": "les mains sur les hanches",
+              "en": "hands on hips"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la jambe",
+              "ipa": "la ʒɑ̃b",
+              "say": "lah ZHAH(N)B",
+              "gender": "f."
+            }
+          ],
+          "en": "the leg",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Il a de longues jambes.",
+              "en": "He has long legs."
+            },
+            {
+              "fr": "J’ai mal aux jambes.",
+              "en": "My legs hurt."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la cuisse",
+              "ipa": "la kɥis",
+              "say": "lah KWEESS",
+              "gender": "f."
+            }
+          ],
+          "en": "the thigh",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "J’ai mal à la cuisse.",
+              "en": "My thigh hurts."
+            },
+            {
+              "fr": "une cuisse de poulet",
+              "en": "a chicken leg"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le genou",
+              "ipa": "lə ʒənu",
+              "say": "luh zhuh-NOO",
+              "gender": "m."
+            }
+          ],
+          "en": "the knee",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Elle est tombée sur le genou.",
+              "en": "She fell on her knee."
+            },
+            {
+              "fr": "Le chat était sur mes genoux.",
+              "en": "The cat was on my lap."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la cheville",
+              "ipa": "la ʃəvil",
+              "say": "lah shuh-VEEL",
+              "gender": "f."
+            }
+          ],
+          "en": "the ankle",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Il s’est foulé la cheville.",
+              "en": "He sprained his ankle."
+            },
+            {
+              "fr": "J’ai mal à la cheville.",
+              "en": "My ankle hurts."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le pied",
+              "ipa": "lə pje",
+              "say": "luh PYAY",
+              "gender": "m."
+            }
+          ],
+          "en": "the foot",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "J’avais mal aux pieds.",
+              "en": "My feet hurt."
+            },
+            {
+              "fr": "un pied nu",
+              "en": "a bare foot"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le talon",
+              "ipa": "lə talɔ̃",
+              "say": "luh tah-LOH(N)",
+              "gender": "m."
+            }
+          ],
+          "en": "the heel",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "J’ai mal au talon.",
+              "en": "My heel hurts."
+            },
+            {
+              "fr": "des chaussures à talons",
+              "en": "high-heeled shoes"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "l’orteil",
+              "ipa": "lɔʁtɛj",
+              "say": "lor-TAY",
+              "gender": "m."
+            }
+          ],
+          "en": "the toe",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "le gros orteil",
+              "en": "the big toe"
+            },
+            {
+              "fr": "Je me suis cogné l’orteil.",
+              "en": "I stubbed my toe."
+            }
+          ]
+        }
+      ]
     }
   ]
 }
