@@ -3325,5 +3325,716 @@
     "articles": [
       "learn-an-idiom"
     ]
+  },
+  "quand-les-poules-auront-des-dents": {
+    "headword": "quand les poules auront des dents",
+    "literal": "when hens will have teeth",
+    "words": [
+      {
+        "word": "quand",
+        "en": "when"
+      },
+      {
+        "word": "les",
+        "en": "the"
+      },
+      {
+        "word": "poules",
+        "en": "hens"
+      },
+      {
+        "word": "auront",
+        "en": "will have"
+      },
+      {
+        "word": "des",
+        "en": "some"
+      },
+      {
+        "word": "dents",
+        "en": "teeth"
+      }
+    ],
+    "picture": {
+      "literal": "🐔🦷",
+      "meaning": "🚫😏"
+    },
+    "meaning": "Never. Hens have no teeth and will never grow any.",
+    "usage": "Use it as a joke when you think something will not happen.",
+    "scene": {
+      "situation": "A roommate promises to clean the kitchen.",
+      "lines": [
+        {
+          "speaker": "A",
+          "fr": "Il va faire la vaisselle ?",
+          "en": "Is he going to do the dishes?",
+          "voice": "female"
+        },
+        {
+          "speaker": "B",
+          "fr": "Oui, quand les poules auront des dents !",
+          "en": "Yes, when pigs fly!",
+          "voice": "male"
+        }
+      ],
+      "why": "In the past, the roommate has never done it."
+    },
+    "example": {
+      "fr": "Je lui prêterai ma voiture quand les poules auront des dents.",
+      "en": "I’ll lend him my car when pigs fly."
+    },
+    "mistake": "French uses the future *auront* after *quand*. English uses the present: “when hens have teeth”.",
+    "articles": [
+      "learn-an-idiom"
+    ]
+  },
+  "couter-les-yeux-de-la-tete": {
+    "headword": "coûter les yeux de la tête",
+    "literal": "to cost the eyes of the head",
+    "words": [
+      {
+        "word": "coûter",
+        "en": "to cost"
+      },
+      {
+        "word": "les",
+        "en": "the"
+      },
+      {
+        "word": "yeux",
+        "en": "eyes"
+      },
+      {
+        "word": "de",
+        "en": "of"
+      },
+      {
+        "word": "la",
+        "en": "the"
+      },
+      {
+        "word": "tête",
+        "en": "head"
+      }
+    ],
+    "picture": {
+      "literal": "👀💸",
+      "meaning": "🏷️😱"
+    },
+    "meaning": "To be far too expensive. The price is so high that you would pay with your eyes.",
+    "usage": "Use it to complain about a price. English pays with an arm and a leg.",
+    "scene": {
+      "situation": "A friend shows a designer bag.",
+      "lines": [
+        {
+          "speaker": "A",
+          "fr": "Tu as vu le prix ?",
+          "en": "Did you see the price?",
+          "voice": "female"
+        },
+        {
+          "speaker": "B",
+          "fr": "Oui, il coûte les yeux de la tête !",
+          "en": "Yes, it costs an arm and a leg!",
+          "voice": "male"
+        }
+      ],
+      "why": "The bag costs much more than he would ever pay."
+    },
+    "example": {
+      "fr": "Les loyers coûtent les yeux de la tête ici.",
+      "en": "Rents cost a fortune here."
+    },
+    "mistake": "Say it with *coûter*. Do not translate “arm and leg” into French.",
+    "articles": [
+      "learn-an-idiom"
+    ]
+  },
+  "avoir-le-bras-long": {
+    "headword": "avoir le bras long",
+    "literal": "to have the long arm",
+    "words": [
+      {
+        "word": "avoir",
+        "en": "to have"
+      },
+      {
+        "word": "le",
+        "en": "the"
+      },
+      {
+        "word": "bras",
+        "en": "arm"
+      },
+      {
+        "word": "long",
+        "en": "long"
+      }
+    ],
+    "picture": {
+      "literal": "💪📏",
+      "meaning": "📞🤵"
+    },
+    "meaning": "To know powerful people who can help you. Your arm “reaches” far.",
+    "usage": "Use it about someone with influence. It can hint that things are not quite fair.",
+    "scene": {
+      "situation": "A man got a table in a full restaurant.",
+      "lines": [
+        {
+          "speaker": "A",
+          "fr": "Comment il a eu une table ?",
+          "en": "How did he get a table?",
+          "voice": "female"
+        },
+        {
+          "speaker": "B",
+          "fr": "Il a le bras long...",
+          "en": "He has connections...",
+          "voice": "male"
+        }
+      ],
+      "why": "The restaurant was full, so he must know someone."
+    },
+    "example": {
+      "fr": "Avec un oncle ministre, elle a le bras long.",
+      "en": "With an uncle who’s a minister, she has connections."
+    },
+    "mistake": "It says nothing about real arms, and long does not change place: *le bras long*, not *le long bras*.",
+    "articles": [
+      "learn-an-idiom"
+    ]
+  },
+  "casser-les-pieds-a": {
+    "headword": "casser les pieds à",
+    "literal": "to break the feet for someone",
+    "words": [
+      {
+        "word": "casser",
+        "en": "to break"
+      },
+      {
+        "word": "les",
+        "en": "the"
+      },
+      {
+        "word": "pieds",
+        "en": "feet"
+      },
+      {
+        "word": "à",
+        "en": "to, at"
+      }
+    ],
+    "picture": {
+      "literal": "🦶🔨",
+      "meaning": "🙄😤"
+    },
+    "meaning": "To annoy or bore someone.",
+    "usage": "Say it with friends and family only. It is rude to strangers. *Embêter* is a softer verb.",
+    "register": "casual",
+    "scene": {
+      "situation": "A child asks the same question for the tenth time.",
+      "lines": [
+        {
+          "speaker": "A",
+          "fr": "On arrive quand ? On arrive quand ?",
+          "en": "When do we get there? When do we get there?",
+          "voice": "female"
+        },
+        {
+          "speaker": "B",
+          "fr": "Arrête, tu me casses les pieds !",
+          "en": "Stop, you’re getting on my nerves!",
+          "voice": "male"
+        }
+      ],
+      "why": "He has heard the question ten times and has lost patience."
+    },
+    "example": {
+      "fr": "Ce bruit me casse les pieds.",
+      "en": "This noise is getting on my nerves."
+    },
+    "mistake": "French uses *me*, *te* or *lui* for the person, and *les* before *pieds*: *il me casse les pieds*, not *il casse mes pieds*.",
+    "articles": [
+      "casual-or-careful"
+    ]
+  },
+  "donner-sa-langue-au-chat": {
+    "headword": "donner sa langue au chat",
+    "literal": "to give one’s tongue to the cat",
+    "words": [
+      {
+        "word": "donner",
+        "en": "to give"
+      },
+      {
+        "word": "sa",
+        "en": "one’s (his, her)"
+      },
+      {
+        "word": "langue",
+        "en": "tongue, language"
+      },
+      {
+        "word": "au",
+        "en": "to the, at the (à + le)"
+      },
+      {
+        "word": "chat",
+        "en": "cat"
+      }
+    ],
+    "picture": {
+      "literal": "👅🐈",
+      "meaning": "🤷❓"
+    },
+    "meaning": "To stop guessing and ask for the answer. You hand over your tongue because you have nothing left to say.",
+    "usage": "Use it in guessing games and riddles.",
+    "scene": {
+      "situation": "Someone is asking a riddle.",
+      "lines": [
+        {
+          "speaker": "A",
+          "fr": "Alors, tu as trouvé ?",
+          "en": "So, have you got it?",
+          "voice": "female"
+        },
+        {
+          "speaker": "B",
+          "fr": "Non, je donne ma langue au chat.",
+          "en": "No, I give up, tell me.",
+          "voice": "male"
+        }
+      ],
+      "why": "He cannot find the answer and wants to hear it."
+    },
+    "example": {
+      "fr": "Tu donnes ta langue au chat ? C’est la lettre E !",
+      "en": "Do you give up? It’s the letter E!"
+    },
+    "mistake": "It is not the English “cat got your tongue”, which asks why someone is silent. Say *ma langue* for yourself.",
+    "articles": [
+      "learn-an-idiom"
+    ]
+  },
+  "avoir-un-chat-dans-la-gorge": {
+    "headword": "avoir un chat dans la gorge",
+    "literal": "to have a cat in the throat",
+    "words": [
+      {
+        "word": "avoir",
+        "en": "to have"
+      },
+      {
+        "word": "un",
+        "en": "a"
+      },
+      {
+        "word": "chat",
+        "en": "cat"
+      },
+      {
+        "word": "dans",
+        "en": "in"
+      },
+      {
+        "word": "la",
+        "en": "the"
+      },
+      {
+        "word": "gorge",
+        "en": "throat"
+      }
+    ],
+    "picture": {
+      "literal": "🐈👄",
+      "meaning": "😶‍🌫️🍯"
+    },
+    "meaning": "To be hoarse, with a voice that does not come out right. English puts a frog there.",
+    "usage": "Say it when you must clear your throat before you speak.",
+    "scene": {
+      "situation": "A speaker coughs at the start of a talk.",
+      "lines": [
+        {
+          "speaker": "A",
+          "fr": "Bonj... hum ! Pardon.",
+          "en": "Hell... ahem! Sorry.",
+          "voice": "female"
+        },
+        {
+          "speaker": "B",
+          "fr": "Tu as un chat dans la gorge ? Bois un peu.",
+          "en": "Do you have a frog in your throat? Drink something.",
+          "voice": "male"
+        }
+      ],
+      "why": "Her voice will not come out clearly."
+    },
+    "example": {
+      "fr": "Je ne peux pas chanter, j’ai un chat dans la gorge.",
+      "en": "I can’t sing, I have a frog in my throat."
+    },
+    "mistake": "Do not say *une grenouille dans la gorge*. Nobody would understand the joke.",
+    "articles": [
+      "learn-an-idiom"
+    ]
+  },
+  "en-avoir-plein-le-dos": {
+    "headword": "en avoir plein le dos",
+    "literal": "to have one’s back full of it",
+    "words": [
+      {
+        "word": "en",
+        "en": "of it"
+      },
+      {
+        "word": "avoir",
+        "en": "to have"
+      },
+      {
+        "word": "plein",
+        "en": "full"
+      },
+      {
+        "word": "le",
+        "en": "the"
+      },
+      {
+        "word": "dos",
+        "en": "back"
+      }
+    ],
+    "picture": {
+      "literal": "🎒😣",
+      "meaning": "😤✋"
+    },
+    "meaning": "To be fed up. It is as if you carried too much on your back.",
+    "usage": "Say it to friends when you have had enough. *En avoir marre* means the same.",
+    "register": "casual",
+    "scene": {
+      "situation": "A worker has stayed late every night.",
+      "lines": [
+        {
+          "speaker": "A",
+          "fr": "Encore des heures supplémentaires ?",
+          "en": "Overtime again?",
+          "voice": "female"
+        },
+        {
+          "speaker": "B",
+          "fr": "Oui, j’en ai plein le dos !",
+          "en": "Yes, I’m fed up!",
+          "voice": "male"
+        }
+      ],
+      "why": "He has worked late too often and cannot take more."
+    },
+    "example": {
+      "fr": "On en a plein le dos de ce bruit.",
+      "en": "We’re fed up with this noise."
+    },
+    "mistake": "It is not about back pain. For that, say *j’ai mal au dos*.",
+    "articles": [
+      "y-and-en",
+      "casual-or-careful"
+    ]
+  },
+  "mettre-les-pieds-dans-le-plat": {
+    "headword": "mettre les pieds dans le plat",
+    "literal": "to put the feet in the dish",
+    "words": [
+      {
+        "word": "mettre",
+        "en": "to put"
+      },
+      {
+        "word": "les",
+        "en": "the"
+      },
+      {
+        "word": "pieds",
+        "en": "feet"
+      },
+      {
+        "word": "dans",
+        "en": "in"
+      },
+      {
+        "word": "le",
+        "en": "the"
+      },
+      {
+        "word": "plat",
+        "en": "dish"
+      }
+    ],
+    "picture": {
+      "literal": "🦶🍲",
+      "meaning": "😳🤐"
+    },
+    "meaning": "To say something awkward without care, often on a subject people were avoiding.",
+    "usage": "Use it after someone says the wrong thing. English says “to put your foot in it”.",
+    "scene": {
+      "situation": "At dinner, a guest asks a divorced friend about her husband.",
+      "lines": [
+        {
+          "speaker": "A",
+          "fr": "Et ton mari, il va bien ?",
+          "en": "And your husband, is he well?",
+          "voice": "female"
+        },
+        {
+          "speaker": "B",
+          "fr": "Oh là là, elle a mis les pieds dans le plat...",
+          "en": "Oh dear, she put her foot in it...",
+          "voice": "male"
+        }
+      ],
+      "why": "Everyone else at the table knew about the divorce."
+    },
+    "example": {
+      "fr": "Je mets toujours les pieds dans le plat.",
+      "en": "I always put my foot in it."
+    },
+    "mistake": "French uses both feet: *les pieds*. The t in *plat* is silent.",
+    "articles": [
+      "learn-an-idiom"
+    ]
+  },
+  "prendre-ses-jambes-a-son-cou": {
+    "headword": "prendre ses jambes à son cou",
+    "literal": "to take one’s legs to one’s neck",
+    "words": [
+      {
+        "word": "prendre",
+        "en": "to take"
+      },
+      {
+        "word": "ses",
+        "en": "one’s (his, her)"
+      },
+      {
+        "word": "jambes",
+        "en": "legs"
+      },
+      {
+        "word": "à",
+        "en": "to, at"
+      },
+      {
+        "word": "son",
+        "en": "one’s (his, her)"
+      },
+      {
+        "word": "cou",
+        "en": "neck"
+      }
+    ],
+    "picture": {
+      "literal": "🦵🧣",
+      "meaning": "🏃💨"
+    },
+    "meaning": "To run away as fast as you can. Imagine legs going so high that they reach the neck.",
+    "usage": "Use it in stories when someone escapes from danger.",
+    "scene": {
+      "situation": "Two children have broken a window.",
+      "lines": [
+        {
+          "speaker": "A",
+          "fr": "Et après ?",
+          "en": "And then?",
+          "voice": "female"
+        },
+        {
+          "speaker": "B",
+          "fr": "On a pris nos jambes à notre cou !",
+          "en": "We ran for it!",
+          "voice": "male"
+        }
+      ],
+      "why": "They were scared of being caught, so they ran."
+    },
+    "example": {
+      "fr": "En voyant le chien, il a pris ses jambes à son cou.",
+      "en": "When he saw the dog, he took to his heels."
+    },
+    "mistake": "Match both small words to the person: *mes jambes à mon cou*, *tes jambes à ton cou*.",
+    "articles": [
+      "learn-an-idiom"
+    ]
+  },
+  "etre-tire-par-les-cheveux": {
+    "headword": "être tiré par les cheveux",
+    "literal": "to be pulled by the hair",
+    "words": [
+      {
+        "word": "être",
+        "en": "to be"
+      },
+      {
+        "word": "tiré",
+        "en": "pulled"
+      },
+      {
+        "word": "par",
+        "en": "through, by"
+      },
+      {
+        "word": "les",
+        "en": "the"
+      },
+      {
+        "word": "cheveux",
+        "en": "hairs"
+      }
+    ],
+    "picture": {
+      "literal": "💇🤏",
+      "meaning": "🤨📖"
+    },
+    "meaning": "To be hard to believe or badly connected. The idea has been dragged in by force.",
+    "usage": "Use it for a story, an excuse, an explanation or a film plot.",
+    "scene": {
+      "situation": "A student explains why the homework is missing.",
+      "lines": [
+        {
+          "speaker": "A",
+          "fr": "Un aigle a pris mon cahier.",
+          "en": "An eagle took my notebook.",
+          "voice": "female"
+        },
+        {
+          "speaker": "B",
+          "fr": "C’est un peu tiré par les cheveux !",
+          "en": "That’s a bit far-fetched!",
+          "voice": "male"
+        }
+      ],
+      "why": "The excuse is too strange to be true."
+    },
+    "example": {
+      "fr": "La fin du film est tirée par les cheveux.",
+      "en": "The end of the film is far-fetched."
+    },
+    "mistake": "It describes ideas, not people. Match the noun: *une histoire tirée*, *un film tiré*.",
+    "articles": [
+      "learn-an-idiom"
+    ]
+  },
+  "avoir-la-tete-dans-les-etoiles": {
+    "headword": "avoir la tête dans les étoiles",
+    "literal": "to have the head in the stars",
+    "words": [
+      {
+        "word": "avoir",
+        "en": "to have"
+      },
+      {
+        "word": "la",
+        "en": "the"
+      },
+      {
+        "word": "tête",
+        "en": "head"
+      },
+      {
+        "word": "dans",
+        "en": "in"
+      },
+      {
+        "word": "les",
+        "en": "the"
+      },
+      {
+        "word": "étoiles",
+        "en": "stars"
+      }
+    ],
+    "picture": {
+      "literal": "⭐😌",
+      "meaning": "💭🚀"
+    },
+    "meaning": "To be a dreamer, more in your imagination than in daily life.",
+    "usage": "Use it kindly for someone creative or absent-minded.",
+    "scene": {
+      "situation": "A girl spends her evenings drawing planets.",
+      "lines": [
+        {
+          "speaker": "A",
+          "fr": "Elle dessine encore ?",
+          "en": "Is she drawing again?",
+          "voice": "female"
+        },
+        {
+          "speaker": "B",
+          "fr": "Oui, elle a la tête dans les étoiles.",
+          "en": "Yes, she’s a dreamer.",
+          "voice": "male"
+        }
+      ],
+      "why": "She is always imagining other worlds."
+    },
+    "example": {
+      "fr": "Avec la tête dans les étoiles, il oublie tout.",
+      "en": "With his head in the stars, he forgets everything."
+    },
+    "mistake": "French says *la tête*, not *sa tête*, because it is clear whose head it is.",
+    "articles": [
+      "learn-an-idiom"
+    ]
+  },
+  "en-faire-tout-un-fromage": {
+    "headword": "en faire tout un fromage",
+    "literal": "to make a whole cheese of it",
+    "words": [
+      {
+        "word": "en",
+        "en": "of it"
+      },
+      {
+        "word": "faire",
+        "en": "to make, to do"
+      },
+      {
+        "word": "tout un",
+        "en": "a whole"
+      },
+      {
+        "word": "fromage",
+        "en": "cheese"
+      }
+    ],
+    "picture": {
+      "literal": "🧀",
+      "meaning": "😱🌶️"
+    },
+    "meaning": "To make a big fuss about something small. From a little milk, someone makes a whole cheese.",
+    "usage": "Use it to tell someone that they are exaggerating.",
+    "scene": {
+      "situation": "A man has one drop of coffee on his shirt.",
+      "lines": [
+        {
+          "speaker": "B",
+          "fr": "Ma chemise est fichue !",
+          "en": "My shirt is ruined!",
+          "voice": "male"
+        },
+        {
+          "speaker": "A",
+          "fr": "N’en fais pas tout un fromage, c’est une goutte !",
+          "en": "Don’t make a big deal of it, it’s one drop!",
+          "voice": "female"
+        }
+      ],
+      "why": "The problem is tiny and his reaction is huge."
+    },
+    "example": {
+      "fr": "Elle a fait tout un fromage de cette erreur.",
+      "en": "She made a big fuss about that mistake."
+    },
+    "mistake": "The *en* stands for “of it”. Keep it when you do not name the thing.",
+    "articles": [
+      "y-and-en"
+    ]
   }
 }
