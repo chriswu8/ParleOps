@@ -233,6 +233,28 @@
           "audio": "audio/13.09/04-answer.mp3"
         }
       ]
+    },
+    {
+      "title": "False friends at the table",
+      "body": [
+        "Je suis plein does not mean “I’m full” in polite French. It can mean “I’m drunk”. Say J’ai bien mangé or Je n’ai plus faim.",
+        "Watch for others: j’ai visité is for places. For people, say j’ai rendu visite à or je suis allé voir."
+      ],
+      "examples": [
+        {
+          "fr": "J’ai bien mangé, merci.",
+          "en": "I’ve eaten well, thank you."
+        },
+        {
+          "fr": "Je n’ai plus faim.",
+          "en": "I’m not hungry anymore."
+        },
+        {
+          "fr": "Je suis allé voir Mamie.",
+          "en": "I went to see Grandma. (a man speaking)",
+          "voice": "male"
+        }
+      ]
     }
   ]
 }
