@@ -167,6 +167,29 @@
           "audio": "audio/07.06/06.mp3"
         }
       ]
+    },
+    {
+      "title": "5. It and them: le, la, les",
+      "body": [
+        "To avoid repeating a noun, use le, la, l’ or les. These little words go right before the verb: Je prends le manteau becomes Je le prends.",
+        "In the negative, ne goes before them: Je ne le prends pas."
+      ],
+      "examples": [
+        {
+          "fr": "Je le prends.",
+          "en": "I’ll take it."
+        },
+        {
+          "fr": "Oui, je l’invite demain.",
+          "en": "Yes, I’m inviting him tomorrow.",
+          "audio": "audio/09.05/06-answer.mp3"
+        },
+        {
+          "fr": "Non, je ne les appelle pas.",
+          "en": "No, I’m not calling them.",
+          "audio": "audio/09.05/05-answer.mp3"
+        }
+      ]
     }
   ],
   "expressions": []
