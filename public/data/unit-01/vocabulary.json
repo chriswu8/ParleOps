@@ -2304,6 +2304,160 @@
           ]
         }
       ]
+    },
+    {
+      "title": "More greetings",
+      "extra": true,
+      "words": [
+        {
+          "forms": [
+            {
+              "fr": "mademoiselle",
+              "ipa": "madmwazɛl",
+              "say": "mahd-mwah-ZEL"
+            }
+          ],
+          "en": "miss",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Bonjour, mademoiselle.",
+              "en": "Hello, miss."
+            },
+            {
+              "fr": "Merci, mademoiselle.",
+              "en": "Thank you, miss."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "bonne nuit",
+              "ipa": "bɔn nɥi",
+              "say": "bun NWEE"
+            }
+          ],
+          "en": "good night",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Bonne nuit, David !",
+              "en": "Good night, David!"
+            },
+            {
+              "fr": "Bonne nuit et à demain.",
+              "en": "Good night and see you tomorrow."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "de rien",
+              "ipa": "də ʁjɛ̃",
+              "say": "duh RYEH(N)"
+            }
+          ],
+          "en": "you’re welcome",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Merci ! De rien.",
+              "en": "Thank you! You’re welcome."
+            },
+            {
+              "fr": "De rien, madame.",
+              "en": "You’re welcome, ma’am."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "ça va mal",
+              "ipa": "sa va mal",
+              "say": "sah vah MAHL"
+            }
+          ],
+          "en": "things are going badly",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Ça va mal aujourd’hui.",
+              "en": "Things are going badly today."
+            },
+            {
+              "fr": "Ça va mal ? Pourquoi ?",
+              "en": "Things are bad? Why?"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "pas mal",
+              "ipa": "pa mal",
+              "say": "pah MAHL"
+            }
+          ],
+          "en": "not bad",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Pas mal, et toi ?",
+              "en": "Not bad, and you?"
+            },
+            {
+              "fr": "Ça va ? Pas mal, merci.",
+              "en": "How are you? Not bad, thanks."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "comme ci comme ça",
+              "ipa": "kɔm si kɔm sa",
+              "say": "kum see kum SAH"
+            }
+          ],
+          "en": "so-so",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Ça va comme ci comme ça.",
+              "en": "I’m so-so."
+            },
+            {
+              "fr": "Comme ci comme ça, et vous ?",
+              "en": "So-so, and you?"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "Comment vous appelez-vous ?",
+              "ipa": "kɔmɑ̃ vuz‿aple vu",
+              "say": "koh-mah(n) voo-zah-play VOO",
+              "audio": "audio/05.07/01.mp3"
+            }
+          ],
+          "en": "What is your name? (formal)",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Bonjour, comment vous appelez-vous ?",
+              "en": "Hello, what is your name?"
+            },
+            {
+              "fr": "Et vous, comment vous appelez-vous ?",
+              "en": "And you, what is your name?"
+            }
+          ]
+        }
+      ]
     }
   ]
 }
