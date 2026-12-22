@@ -14323,5 +14323,103 @@
       "meaning": "🏞️➡️🌊"
     },
     "meaning": "A big river that runs into the sea, such as *la Seine*. *Une rivière* runs into another river."
+  },
+  "l-enfant": {
+    "headword": "l’enfant",
+    "picture": {
+      "meaning": "🧒"
+    },
+    "meaning": "A child. It can be *un* or *une enfant*."
+  },
+  "le-fils": {
+    "headword": "le fils",
+    "picture": {
+      "meaning": "👦"
+    },
+    "meaning": "A son.",
+    "mistake": "Say FEESS: the *l* is silent and you hear the s. It is spelled the same for one son or several."
+  },
+  "la-femme": {
+    "headword": "la femme",
+    "picture": {
+      "meaning": "👩"
+    },
+    "meaning": "A woman, or a wife: *ma femme* is “my wife”.",
+    "mistake": "Say FAHM, as if it had an a."
+  },
+  "le-cadre": {
+    "headword": "le cadre",
+    "picture": {
+      "meaning": "🖼️👔"
+    },
+    "meaning": "As a job, a manager or professional in a company. It is also a picture frame."
+  },
+  "mettre": {
+    "headword": "mettre",
+    "picture": {
+      "meaning": "📥"
+    },
+    "meaning": "To put, and to put on clothes: *je mets mon manteau*. It also means to set the table or take time for something."
+  },
+  "la-veste": {
+    "headword": "la veste",
+    "picture": {
+      "meaning": "🧥"
+    },
+    "meaning": "A jacket.",
+    "mistake": "It is not a vest. That is *un gilet*.",
+    "articles": [
+      "false-friends"
+    ]
+  },
+  "la-robe": {
+    "headword": "la robe",
+    "picture": {
+      "meaning": "👗"
+    },
+    "meaning": "A dress. A bathrobe is *une robe de chambre* or *un peignoir*.",
+    "articles": [
+      "false-friends"
+    ]
+  },
+  "le-slip": {
+    "headword": "le slip",
+    "picture": {
+      "meaning": "🩲"
+    },
+    "meaning": "Underpants, for men or women.",
+    "mistake": "A slip under a dress is *une combinaison*, or *un jupon*.",
+    "articles": [
+      "false-friends"
+    ]
+  },
+  "le-pull": {
+    "headword": "le pull",
+    "picture": {
+      "meaning": "🧶"
+    },
+    "meaning": "A sweater. It comes from the English “pullover”."
+  },
+  "le-portable": {
+    "headword": "le portable",
+    "literal": "something you carry",
+    "picture": {
+      "meaning": "📱💻"
+    },
+    "meaning": "A cell phone, or a laptop."
+  },
+  "la-montre": {
+    "headword": "la montre",
+    "picture": {
+      "meaning": "⌚"
+    },
+    "meaning": "A watch. It also looks like *montrer*, to show: a watch shows the time."
+  },
+  "essayer": {
+    "headword": "essayer",
+    "picture": {
+      "meaning": "👕"
+    },
+    "meaning": "To try, or to try on clothes."
   }
 }
