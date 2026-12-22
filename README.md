@@ -1,7 +1,7 @@
 # ParleOps
 
 A small French pronunciation course. Every French line, word and example has a
-Read Aloud button, with a slower speed for shadowing.
+Read Aloud button, with two slower speeds for shadowing.
 
 The app is plain HTML, CSS and JavaScript in `public/`. There is no build step,
 no database and no package to install, so any static file server can host it.
@@ -42,6 +42,7 @@ An example can also set `"voice": "male"` when the sentence is said by a man.
 | --- | --- |
 | `public/data/units.json` | The list of units |
 | `public/data/unit-01/` | One JSON file for each section of the unit |
+| `public/data/expressions.json` | Fixed expressions that open a tip when clicked |
 | `public/js/player.js` | Plays a recording, or falls back to text to speech |
 | `public/js/voices.js` | Picks a French voice by gender and accent |
 | `public/js/views/` | One file for each page |
@@ -60,3 +61,15 @@ An example can also set `"voice": "male"` when the sentence is said by a man.
 3. Run `sync-audio.mjs` again to copy the new recordings.
 4. Set `"ready": true` for the unit in `units.json`.
 5. Run `npm test`.
+
+## Add a fixed expression
+
+Add an entry to `public/data/expressions.json`. The app then underlines it in every
+dialogue, example and speaking drill.
+
+- `match` lists the patterns to look for. `{avoir}` stands for any form of that
+  verb, as listed under `verbs`, and `{refl}` stands for me, te, se and so on.
+- `lesson` is optional. `unit-02/vocabulary/avoir-faim` links to that word, and the
+  last part is the word or title in lowercase with hyphens. `npm test` checks that
+  the link works.
+- If two expressions start at the same word, the one listed first wins.
