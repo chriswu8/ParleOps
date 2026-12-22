@@ -314,6 +314,153 @@
           ]
         }
       ]
+    },
+    {
+      "title": "At the restaurant",
+      "words": [
+        {
+          "forms": [
+            {
+              "fr": "la carte",
+              "ipa": "la kaʁt",
+              "say": "lah KART",
+              "gender": "f."
+            }
+          ],
+          "en": "the menu",
+          "inDialogue": true,
+          "examples": [
+            {
+              "fr": "la carte du restaurant",
+              "en": "the restaurant’s menu",
+              "audio": "audio/06.06/02.mp3"
+            },
+            {
+              "fr": "La carte, s’il vous plaît.",
+              "en": "The menu, please."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "l’addition",
+              "ipa": "ladisjɔ̃",
+              "say": "lah-dee-SYOH(N)",
+              "gender": "f."
+            }
+          ],
+          "en": "the check, the bill",
+          "inDialogue": true,
+          "examples": [
+            {
+              "fr": "L’addition, s’il vous plaît.",
+              "en": "The check, please."
+            },
+            {
+              "fr": "Nous allons payer l’addition que le serveur prépare.",
+              "en": "We’re going to pay the check the server is preparing.",
+              "audio": "audio/08.09/12.mp3"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le verre",
+              "ipa": "lə vɛʁ",
+              "say": "luh VEHR",
+              "gender": "m."
+            }
+          ],
+          "en": "the glass",
+          "inDialogue": true,
+          "examples": [
+            {
+              "fr": "Nous prenons un verre au café ?",
+              "en": "Shall we have a drink at the café?",
+              "audio": "audio/09.02/01.mp3"
+            },
+            {
+              "fr": "un verre d’eau",
+              "en": "a glass of water"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la tasse",
+              "ipa": "la tɑs",
+              "say": "lah TAHSS",
+              "gender": "f."
+            }
+          ],
+          "en": "the cup",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Puis-je avoir deux tasses de café ?",
+              "en": "May I have two cups of coffee?",
+              "audio": "audio/07.06/11.mp3"
+            },
+            {
+              "fr": "une tasse de thé",
+              "en": "a cup of tea"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "s’il vous plaît",
+              "ipa": "sil vu plɛ",
+              "say": "seel voo PLEH"
+            }
+          ],
+          "en": "please (polite)",
+          "inDialogue": true,
+          "examples": [
+            {
+              "fr": "Un café, s’il vous plaît.",
+              "en": "A coffee, please."
+            },
+            {
+              "fr": "Une table pour deux, s’il vous plaît.",
+              "en": "A table for two, please."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "délicieux",
+              "ipa": "delisjø",
+              "say": "day-lee-SYUH",
+              "gender": "m."
+            },
+            {
+              "fr": "délicieuse",
+              "ipa": "delisjøz",
+              "say": "day-lee-SYUHZ",
+              "gender": "f."
+            }
+          ],
+          "en": "delicious",
+          "inDialogue": true,
+          "examples": [
+            {
+              "fr": "ce repas délicieux",
+              "en": "this delicious meal",
+              "audio": "audio/10.04/04.mp3"
+            },
+            {
+              "fr": "La tarte est délicieuse.",
+              "en": "The pie is delicious."
+            }
+          ]
+        }
+      ]
     }
   ]
 }
