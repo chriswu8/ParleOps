@@ -226,6 +226,24 @@
           "en": "Do you see the park?"
         }
       ]
+    },
+    {
+      "title": "Ou and où",
+      "body": [
+        "Où with an accent means “where”. Ou without one means “or”. They sound exactly the same, so the sentence tells you which one it is.",
+        "Both use the “oo” sound with tightly rounded lips."
+      ],
+      "examples": [
+        {
+          "fr": "Où est la librairie ?",
+          "en": "Where is the bookstore?",
+          "audio": "audio/03.12/08.mp3"
+        },
+        {
+          "fr": "C’est à gauche ou à droite ?",
+          "en": "Is it on the left or on the right?"
+        }
+      ]
     }
   ]
 }
