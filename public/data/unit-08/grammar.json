@@ -189,6 +189,9 @@
           "en": "No, I’m not calling them.",
           "audio": "audio/09.05/05-answer.mp3"
         }
+      ],
+      "articles": [
+        "small-words-before-the-verb"
       ]
     },
     {
@@ -296,6 +299,9 @@
           "fr": "La vendeuse nous parle.",
           "en": "The saleswoman is talking to us."
         }
+      ],
+      "articles": [
+        "small-words-before-the-verb"
       ]
     },
     {
