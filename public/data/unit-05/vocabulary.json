@@ -461,6 +461,167 @@
           ]
         }
       ]
+    },
+    {
+      "title": "Verbs and quantities",
+      "words": [
+        {
+          "forms": [
+            {
+              "fr": "manger",
+              "ipa": "mɑ̃ʒe",
+              "say": "mah(n)-ZHAY",
+              "audio": "audio/12.14/07-question.mp3"
+            }
+          ],
+          "en": "to eat",
+          "inDialogue": true,
+          "examples": [
+            {
+              "fr": "Ils mangent bien.",
+              "en": "They eat well.",
+              "audio": "audio/05.04/02.mp3"
+            },
+            {
+              "fr": "Nous mangeons à midi.",
+              "en": "We eat at noon."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "boire",
+              "ipa": "bwaʁ",
+              "say": "BWAR"
+            }
+          ],
+          "en": "to drink",
+          "inDialogue": true,
+          "examples": [
+            {
+              "fr": "Nous ne buvons pas d’alcool au déjeuner.",
+              "en": "We don’t drink alcohol at lunch.",
+              "audio": "audio/09.01/02.mp3"
+            },
+            {
+              "fr": "Je bois du café.",
+              "en": "I drink coffee."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "prendre",
+              "ipa": "pʁɑ̃dʁ",
+              "say": "PRAH(N)DR"
+            }
+          ],
+          "en": "to take, to have (food)",
+          "inDialogue": true,
+          "examples": [
+            {
+              "fr": "Que prends-tu au goûter de quatre heures ?",
+              "en": "What do you have for your four o’clock snack?",
+              "audio": "audio/09.01/03.mp3"
+            },
+            {
+              "fr": "Eugène ne prend pas de sel.",
+              "en": "Eugène doesn’t take salt.",
+              "audio": "audio/09.04/13.mp3"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "je voudrais",
+              "ipa": "ʒə vudʁɛ",
+              "say": "zhuh voo-DREH"
+            }
+          ],
+          "en": "I would like",
+          "inDialogue": true,
+          "examples": [
+            {
+              "fr": "Je voudrais un café.",
+              "en": "I’d like a coffee."
+            },
+            {
+              "fr": "Je voudrais la carte, s’il vous plaît.",
+              "en": "I’d like the menu, please."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "un peu de",
+              "ipa": "ɛ̃ pø də",
+              "say": "eh(n) PUH duh"
+            }
+          ],
+          "en": "a little",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "un peu de moutarde",
+              "en": "a little mustard",
+              "audio": "audio/09.04/06.mp3"
+            },
+            {
+              "fr": "Je prends un peu de lait.",
+              "en": "I’ll take a little milk."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "assez de",
+              "ipa": "ase də",
+              "say": "ah-SAY duh"
+            }
+          ],
+          "en": "enough",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Nous avons assez de légumes ?",
+              "en": "Do we have enough vegetables?",
+              "audio": "audio/09.10/06-question.mp3"
+            },
+            {
+              "fr": "Il y a assez de pain.",
+              "en": "There’s enough bread."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "trop de",
+              "ipa": "tʁo də",
+              "say": "TROH duh"
+            }
+          ],
+          "en": "too much, too many",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Papa mange trop de pain.",
+              "en": "Dad eats too much bread.",
+              "audio": "audio/09.11/09-question.mp3"
+            },
+            {
+              "fr": "trop de café",
+              "en": "too much coffee",
+              "audio": "audio/09.04/02.mp3"
+            }
+          ]
+        }
+      ]
     }
   ]
 }
