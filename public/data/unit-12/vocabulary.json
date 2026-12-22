@@ -1422,6 +1422,230 @@
           ]
         }
       ]
+    },
+    {
+      "title": "Costs and loans",
+      "extra": true,
+      "words": [
+        {
+          "forms": [
+            {
+              "fr": "le montant",
+              "ipa": "lə mɔ̃tɑ̃",
+              "say": "luh moh(n)-TAH(N)",
+              "gender": "m."
+            }
+          ],
+          "en": "the amount, the total",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Quel est le montant ?",
+              "en": "What is the amount?"
+            },
+            {
+              "fr": "Le montant est exact.",
+              "en": "The amount is correct."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le paiement",
+              "ipa": "lə pɛmɑ̃",
+              "say": "luh peh-MAH(N)",
+              "gender": "m."
+            }
+          ],
+          "en": "the payment",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Le paiement sera facile.",
+              "en": "The payment will be easy."
+            },
+            {
+              "fr": "un paiement par mois",
+              "en": "one payment a month"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "payer les factures",
+              "ipa": "pɛje le faktyʁ",
+              "say": "peh-yay lay fahk-TEWR"
+            }
+          ],
+          "en": "to pay the bills",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Je paierai les factures vendredi.",
+              "en": "I’ll pay the bills on Friday."
+            },
+            {
+              "fr": "Qui paie les factures ?",
+              "en": "Who pays the bills?"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la facture",
+              "ipa": "la faktyʁ",
+              "say": "lah fahk-TEWR",
+              "gender": "f."
+            }
+          ],
+          "en": "the bill, the invoice",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "une facture d’électricité",
+              "en": "an electricity bill"
+            },
+            {
+              "fr": "J’ai reçu la facture.",
+              "en": "I received the bill."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "les frais",
+              "ipa": "le fʁɛ",
+              "say": "lay FREH",
+              "gender": "m."
+            }
+          ],
+          "en": "the costs, the fees",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Il y aura des frais.",
+              "en": "There will be fees."
+            },
+            {
+              "fr": "Les frais sont élevés.",
+              "en": "The costs are high."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "l’acompte",
+              "ipa": "lakɔ̃t",
+              "say": "lah-KOH(N)T",
+              "gender": "m."
+            }
+          ],
+          "en": "the down payment",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Il faut verser un acompte.",
+              "en": "You have to make a down payment."
+            },
+            {
+              "fr": "un acompte de dix pour cent",
+              "en": "a ten percent down payment"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "emprunter",
+              "ipa": "ɑ̃pʁɛ̃te",
+              "say": "ah(n)-preh(n)-TAY"
+            }
+          ],
+          "en": "to borrow",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Je pourrais emprunter ton vélo ?",
+              "en": "Could I borrow your bike?"
+            },
+            {
+              "fr": "Ils emprunteront à la banque.",
+              "en": "They’ll borrow from the bank."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "l’hypothèque",
+              "ipa": "lipɔtɛk",
+              "say": "lee-poh-TEK",
+              "gender": "f."
+            }
+          ],
+          "en": "the mortgage",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Ils ont une hypothèque.",
+              "en": "They have a mortgage."
+            },
+            {
+              "fr": "L’hypothèque est de vingt ans.",
+              "en": "The mortgage is for twenty years."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le taux d’intérêt",
+              "ipa": "lə to dɛ̃teʁɛ",
+              "say": "luh toh deh(n)-tay-REH",
+              "gender": "m."
+            }
+          ],
+          "en": "the interest rate",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Le taux d’intérêt baissera.",
+              "en": "The interest rate will go down."
+            },
+            {
+              "fr": "un taux d’intérêt de trois pour cent",
+              "en": "a three percent interest rate"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "les impôts",
+              "ipa": "lez‿ɛ̃po",
+              "say": "lay-zeh(n)-POH",
+              "gender": "m."
+            }
+          ],
+          "en": "the taxes",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Je paierai mes impôts en avril.",
+              "en": "I’ll pay my taxes in April."
+            },
+            {
+              "fr": "Les impôts augmentent.",
+              "en": "Taxes are going up."
+            }
+          ]
+        }
+      ]
     }
   ]
 }
