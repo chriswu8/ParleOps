@@ -68,6 +68,55 @@
           "answer": "recevoir"
         }
       ]
+    },
+    {
+      "type": "fill",
+      "title": "Fill in the blank",
+      "instructions": "Type the missing word. Missing accents are accepted, and the correct spelling is shown.",
+      "items": [
+        {
+          "fr": "le projet auquel je pense",
+          "en": "the project I’m thinking of",
+          "prompt": "le projet ___ je pense",
+          "answer": "auquel",
+          "hint": "the project I’m thinking of (à + lequel)"
+        },
+        {
+          "fr": "le parc près duquel j’habite",
+          "en": "the park I live near",
+          "prompt": "le parc près ___ j’habite",
+          "answer": "duquel",
+          "hint": "the park I live near (de + lequel)"
+        },
+        {
+          "fr": "Je ne bois pas de café.",
+          "en": "I don’t drink coffee.",
+          "prompt": "Je ne bois pas ___ café.",
+          "answer": "de",
+          "hint": "I don’t drink coffee."
+        },
+        {
+          "fr": "Je n’ai ni frère ni sœur.",
+          "en": "I have neither a brother nor a sister.",
+          "prompt": "Je n’ai ___ frère ni sœur.",
+          "answer": "ni",
+          "hint": "I have neither a brother nor a sister."
+        },
+        {
+          "fr": "Elle est toute seule.",
+          "en": "She’s all alone.",
+          "prompt": "Elle est ___ seule.",
+          "answer": "toute",
+          "hint": "She’s all alone. (tout)"
+        },
+        {
+          "fr": "Quant à moi, je reste.",
+          "en": "As for me, I’m staying.",
+          "prompt": "___ à moi, je reste.",
+          "answer": "Quant",
+          "hint": "As for me, I’m staying."
+        }
+      ]
     }
   ]
 }
