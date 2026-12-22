@@ -162,6 +162,61 @@
           "audio": "audio/02.11/02.mp3"
         }
       ]
+    },
+    {
+      "type": "repeat",
+      "title": "Repeat after me",
+      "instructions": "You hear each sentence twice, with a pause in between for you to speak. Try 0.75x first.",
+      "items": [
+        {
+          "fr": "As-tu un chat ?",
+          "en": "Do you have a cat?",
+          "tip": "Say sh, not ch: ah-tew eh(n) SHAH.",
+          "audio": "audio/03.09/01.mp3"
+        },
+        {
+          "fr": "J’ai un vélo rouge.",
+          "en": "I have a red bicycle.",
+          "tip": "End rouge with the soft sound in “measure”.",
+          "audio": "audio/02.09/01.mp3"
+        },
+        {
+          "fr": "Je suis dans le jardin.",
+          "en": "I am in the garden.",
+          "tip": "Dans and jardin both end in a nasal vowel. The n is not sounded.",
+          "audio": "audio/02.03/01.mp3"
+        },
+        {
+          "fr": "Elles n’ont pas de jardin.",
+          "en": "They don’t have a garden.",
+          "tip": "The s of pas is silent.",
+          "audio": "audio/02.09/04.mp3"
+        },
+        {
+          "fr": "Les enfants ont soif.",
+          "en": "The children are thirsty.",
+          "tip": "Link les and enfants: lay-zah(n)-FAH(N).",
+          "audio": "audio/02.11/07.mp3"
+        },
+        {
+          "fr": "J’ai froid et j’ai sommeil.",
+          "en": "I’m cold and I’m sleepy.",
+          "tip": "Froid is frwah. Sommeil ends like “may” with a y: soh-MAY.",
+          "audio": "audio/02.11/01.mp3"
+        },
+        {
+          "fr": "Il y a une voiture devant la maison.",
+          "en": "There’s a car in front of the house.",
+          "tip": "Voiture has the French u in its last syllable.",
+          "audio": "audio/02.10/03-question.mp3"
+        },
+        {
+          "fr": "Le vieil hôtel est excellent.",
+          "en": "The old hotel is excellent.",
+          "tip": "Vieil runs into hôtel: vyeh-yoh-TEL.",
+          "audio": "audio/02.02/05.mp3"
+        }
+      ]
     }
   ]
 }
