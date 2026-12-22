@@ -232,6 +232,34 @@
           "en": "Usually, I ate at noon."
         }
       ]
+    },
+    {
+      "title": "Tout, tous and toute",
+      "body": [
+        "Tout and tous both sound like TOO before a noun: tout le monde, tous les jours. Toute has a clear t: TOOT.",
+        "When tous stands alone and means “all of them”, the s is sounded: Ils sont tous là, TOOSS."
+      ],
+      "examples": [
+        {
+          "fr": "J’ai vu tout le musée.",
+          "en": "I saw the whole museum.",
+          "audio": "audio/15.10/01.mp3"
+        },
+        {
+          "fr": "J’ai parcouru toute la vieille ville.",
+          "en": "I explored the whole old town.",
+          "audio": "audio/15.10/04.mp3"
+        },
+        {
+          "fr": "Papa se rase tous les jours.",
+          "en": "Dad shaves every day.",
+          "audio": "audio/12.01/06.mp3"
+        },
+        {
+          "fr": "Ils sont tous là.",
+          "en": "They’re all here."
+        }
+      ]
     }
   ]
 }
