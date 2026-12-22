@@ -105,6 +105,69 @@
           "audio": "audio/09.04/13.mp3"
         }
       ]
+    },
+    {
+      "title": "4. Prendre and boire",
+      "body": [
+        "Both verbs are irregular. Prendre means “to take”, and it is also the normal verb for ordering food and drink.",
+        "In prends and prend, only the nasal vowel is heard at the end. In prenons and prennent you hear a clear n."
+      ],
+      "table": {
+        "headers": [
+          "Person",
+          "prendre",
+          "boire"
+        ],
+        "rows": [
+          [
+            "je",
+            "prends",
+            "bois"
+          ],
+          [
+            "tu",
+            "prends",
+            "bois"
+          ],
+          [
+            "il, elle, on",
+            "prend",
+            "boit"
+          ],
+          [
+            "nous",
+            "prenons",
+            "buvons"
+          ],
+          [
+            "vous",
+            "prenez",
+            "buvez"
+          ],
+          [
+            "ils, elles",
+            "prennent",
+            "boivent"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "fr": "Je bois une grande tasse de thé.",
+          "en": "I’m drinking a big cup of tea.",
+          "audio": "audio/09.01/01.mp3"
+        },
+        {
+          "fr": "Alex prend le bus aujourd’hui.",
+          "en": "Alex is taking the bus today.",
+          "audio": "audio/09.02/03.mp3"
+        },
+        {
+          "fr": "Ils boivent beaucoup d’eau en été.",
+          "en": "They drink a lot of water in the summer.",
+          "audio": "audio/09.01/06.mp3"
+        }
+      ]
     }
   ],
   "expressions": []
