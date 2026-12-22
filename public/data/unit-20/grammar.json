@@ -175,6 +175,31 @@
           "en": "Although she was sad, she smiled. (book French)"
         }
       ]
+    },
+    {
+      "title": "5. Tenant une étoile: the -ant form",
+      "body": [
+        "Take the nous form, drop -ons and add -ant: tenons, tenant. Alone, it describes someone or gives a reason, mostly in writing.",
+        "With en before it, it says how or while: en marchant. Three are irregular: étant, ayant, sachant."
+      ],
+      "examples": [
+        {
+          "fr": "Étant malade, il est resté au lit.",
+          "en": "Being sick, he stayed in bed."
+        },
+        {
+          "fr": "Elle entra, portant un panier.",
+          "en": "She came in carrying a basket."
+        },
+        {
+          "fr": "Il chante en travaillant.",
+          "en": "He sings while working."
+        },
+        {
+          "fr": "Ne sachant que faire, j’ai attendu.",
+          "en": "Not knowing what to do, I waited."
+        }
+      ]
     }
   ],
   "expressions": []
