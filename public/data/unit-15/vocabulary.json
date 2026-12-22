@@ -241,6 +241,244 @@
           ]
         }
       ]
+    },
+    {
+      "title": "Ways to say yes and no",
+      "extra": true,
+      "words": [
+        {
+          "forms": [
+            {
+              "fr": "bien sûr",
+              "ipa": "bjɛ̃ syʁ",
+              "say": "byeh(n) SEWR"
+            }
+          ],
+          "en": "of course",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Bien sûr que oui !",
+              "en": "Of course!"
+            },
+            {
+              "fr": "Tu viens ? Bien sûr !",
+              "en": "Are you coming? Of course!"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "tout à fait",
+              "ipa": "tut‿a fɛ",
+              "say": "too-tah FEH"
+            }
+          ],
+          "en": "absolutely, exactly",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Vous avez tout à fait raison.",
+              "en": "You’re absolutely right."
+            },
+            {
+              "fr": "Tout à fait !",
+              "en": "Absolutely!"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "ça marche",
+              "ipa": "sa maʁʃ",
+              "say": "sah MARSH"
+            }
+          ],
+          "en": "okay, that works",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "À huit heures ? Ça marche.",
+              "en": "At eight? That works."
+            },
+            {
+              "fr": "Ça marche pour moi.",
+              "en": "That works for me."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "pourquoi pas",
+              "ipa": "puʁkwa pa",
+              "say": "poor-kwah PAH"
+            }
+          ],
+          "en": "why not",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Un café ? Pourquoi pas !",
+              "en": "Coffee? Why not!"
+            },
+            {
+              "fr": "Pourquoi pas demain ?",
+              "en": "Why not tomorrow?"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "sans problème",
+              "ipa": "sɑ̃ pʁɔblɛm",
+              "say": "sah(n) proh-BLEM"
+            }
+          ],
+          "en": "no problem",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Je peux t’aider, sans problème.",
+              "en": "I can help you, no problem."
+            },
+            {
+              "fr": "Sans problème !",
+              "en": "No problem!"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "pas du tout",
+              "ipa": "pa dy tu",
+              "say": "pah dew TOO"
+            }
+          ],
+          "en": "not at all",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Je ne suis pas du tout fatigué.",
+              "en": "I’m not at all tired. (a man speaking)",
+              "voice": "male"
+            },
+            {
+              "fr": "Ça te dérange ? Pas du tout.",
+              "en": "Does it bother you? Not at all."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "pas question",
+              "ipa": "pa kɛstjɔ̃",
+              "say": "pah kess-TYOH(N)"
+            }
+          ],
+          "en": "no way",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Pas question de partir !",
+              "en": "No way we’re leaving!"
+            },
+            {
+              "fr": "Il conduit ? Pas question !",
+              "en": "Him, drive? No way!"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "jamais de la vie",
+              "ipa": "ʒamɛ də la vi",
+              "say": "zhah-meh duh lah VEE"
+            }
+          ],
+          "en": "never in my life",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Moi, sauter ? Jamais de la vie !",
+              "en": "Me, jump? Not on your life!"
+            },
+            {
+              "fr": "Jamais de la vie je ne ferais ça.",
+              "en": "I’d never do that in my life."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "ça dépend",
+              "ipa": "sa depɑ̃",
+              "say": "sah day-PAH(N)"
+            }
+          ],
+          "en": "it depends",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Ça dépend du temps.",
+              "en": "It depends on the weather."
+            },
+            {
+              "fr": "Tu aimes le poisson ? Ça dépend.",
+              "en": "Do you like fish? It depends."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "ça m’est égal",
+              "ipa": "sa mɛt‿eɡal",
+              "say": "sah meh-tay-GAHL"
+            }
+          ],
+          "en": "I don’t mind, I don’t care",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Rouge ou bleu, ça m’est égal.",
+              "en": "Red or blue, I don’t mind."
+            },
+            {
+              "fr": "Ça m’est complètement égal.",
+              "en": "I don’t care at all."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "aucune idée",
+              "ipa": "okyn ide",
+              "say": "oh-kewn ee-DAY"
+            }
+          ],
+          "en": "no idea",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Où est-il ? Aucune idée.",
+              "en": "Where is he? No idea."
+            },
+            {
+              "fr": "Je n’en ai aucune idée.",
+              "en": "I have no idea."
+            }
+          ]
+        }
+      ]
     }
   ]
 }
