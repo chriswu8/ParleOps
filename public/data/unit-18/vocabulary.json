@@ -569,6 +569,188 @@
           ]
         }
       ]
+    },
+    {
+      "title": "Hiking and camping",
+      "extra": true,
+      "words": [
+        {
+          "forms": [
+            {
+              "fr": "la tente",
+              "ipa": "la tɑ̃t",
+              "say": "lah TAH(N)T",
+              "gender": "f."
+            }
+          ],
+          "en": "the tent",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "On monte la tente.",
+              "en": "We’re putting up the tent."
+            },
+            {
+              "fr": "Il pleut dans la tente !",
+              "en": "It’s raining in the tent!"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le sac de couchage",
+              "ipa": "lə sak də kuʃaʒ",
+              "say": "luh sahk duh koo-SHAHZH",
+              "gender": "m."
+            }
+          ],
+          "en": "the sleeping bag",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "un sac de couchage chaud",
+              "en": "a warm sleeping bag"
+            },
+            {
+              "fr": "J’ai oublié mon sac de couchage.",
+              "en": "I forgot my sleeping bag."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le feu de camp",
+              "ipa": "lə fø də kɑ̃",
+              "say": "luh fuh duh KAH(N)",
+              "gender": "m."
+            }
+          ],
+          "en": "the campfire",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "On chante autour du feu de camp.",
+              "en": "We sing around the campfire."
+            },
+            {
+              "fr": "faire un feu de camp",
+              "en": "to make a campfire"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le sentier",
+              "ipa": "lə sɑ̃tje",
+              "say": "luh sah(n)-TYAY",
+              "gender": "m."
+            }
+          ],
+          "en": "the trail",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Restez sur le sentier.",
+              "en": "Stay on the trail."
+            },
+            {
+              "fr": "Le sentier monte beaucoup.",
+              "en": "The trail climbs a lot."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le sac à dos",
+              "ipa": "lə sak a do",
+              "say": "luh sahk ah DOH",
+              "gender": "m."
+            }
+          ],
+          "en": "the backpack",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "un sac à dos léger",
+              "en": "a light backpack"
+            },
+            {
+              "fr": "Mets l’eau dans ton sac à dos.",
+              "en": "Put the water in your backpack."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la boussole",
+              "ipa": "la busɔl",
+              "say": "lah boo-SUL",
+              "gender": "f."
+            }
+          ],
+          "en": "the compass",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Tu as une boussole ?",
+              "en": "Do you have a compass?"
+            },
+            {
+              "fr": "La boussole indique le nord.",
+              "en": "The compass points north."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la gourde",
+              "ipa": "la ɡuʁd",
+              "say": "lah GOORD",
+              "gender": "f."
+            }
+          ],
+          "en": "the water bottle",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Remplis ta gourde.",
+              "en": "Fill your water bottle."
+            },
+            {
+              "fr": "Ma gourde est vide.",
+              "en": "My water bottle is empty."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le moustique",
+              "ipa": "lə mustik",
+              "say": "luh mooss-TEEK",
+              "gender": "m."
+            }
+          ],
+          "en": "the mosquito",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Les moustiques me piquent.",
+              "en": "The mosquitoes are biting me."
+            },
+            {
+              "fr": "un spray contre les moustiques",
+              "en": "a mosquito spray"
+            }
+          ]
+        }
+      ]
     }
   ]
 }
