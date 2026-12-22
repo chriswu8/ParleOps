@@ -69,6 +69,55 @@
           "answer": "travaillant"
         }
       ]
+    },
+    {
+      "type": "fill",
+      "title": "Fill in the blank",
+      "instructions": "Type the missing word. Missing accents are accepted, and the correct spelling is shown.",
+      "items": [
+        {
+          "fr": "Il était une fois une princesse.",
+          "en": "Once upon a time there was a princess.",
+          "prompt": "Il ___ une fois une princesse.",
+          "answer": "était",
+          "hint": "Once upon a time there was a princess. (être)"
+        },
+        {
+          "fr": "« Entrez », dit-il.",
+          "en": "“Come in,” he said.",
+          "prompt": "« Entrez », ___-il.",
+          "answer": "dit",
+          "hint": "“Come in,” he said. (dire)"
+        },
+        {
+          "fr": "Il chante en travaillant.",
+          "en": "He sings while working.",
+          "prompt": "Il chante en ___.",
+          "answer": "travaillant",
+          "hint": "He sings while working. (travailler)"
+        },
+        {
+          "fr": "Peut-être qu’il viendra.",
+          "en": "Maybe he’ll come.",
+          "prompt": "Peut-être ___ viendra.",
+          "answer": "qu’il",
+          "hint": "Maybe he’ll come."
+        },
+        {
+          "fr": "Étant malade, il est resté au lit.",
+          "en": "Being sick, he stayed in bed.",
+          "prompt": "___ malade, il est resté au lit.",
+          "answer": "Étant",
+          "hint": "Being sick, he stayed in bed. (être)"
+        },
+        {
+          "fr": "Quelle belle histoire !",
+          "en": "What a beautiful story!",
+          "prompt": "___ belle histoire !",
+          "answer": "Quelle",
+          "hint": "What a beautiful story!"
+        }
+      ]
     }
   ]
 }
