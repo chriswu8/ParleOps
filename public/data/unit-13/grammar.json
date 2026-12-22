@@ -246,6 +246,58 @@
           "en": "That’s what we need."
         }
       ]
+    },
+    {
+      "title": "8. Craindre, and verbs in -indre",
+      "body": [
+        "Craindre (to fear), peindre (to paint), éteindre (to turn off) and se plaindre (to complain) share a pattern. You hear the gn sound in the plural."
+      ],
+      "table": {
+        "headers": [
+          "Person",
+          "craindre"
+        ],
+        "rows": [
+          [
+            "je",
+            "crains"
+          ],
+          [
+            "tu",
+            "crains"
+          ],
+          [
+            "il, elle, on",
+            "craint"
+          ],
+          [
+            "nous",
+            "craignons"
+          ],
+          [
+            "vous",
+            "craignez"
+          ],
+          [
+            "ils, elles",
+            "craignent"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "fr": "Je crains qu’il pleuve.",
+          "en": "I’m afraid it will rain."
+        },
+        {
+          "fr": "Nous peignons le salon.",
+          "en": "We’re painting the living room."
+        },
+        {
+          "fr": "Éteins la lumière !",
+          "en": "Turn off the light!"
+        }
+      ]
     }
   ],
   "expressions": []
