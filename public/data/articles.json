@@ -1019,6 +1019,78 @@
       ],
       "mistake": "Dropping the letter of *tu* or *elle* in writing. *T’as* and similar forms are only for casual texts. *Si* loses its letter only before *il* and *ils*: *s’il*.",
       "lesson": "unit-03/grammar/verbs-that-hide-a-small-word"
+    },
+    {
+      "slug": "some-du-de-la-des",
+      "title": "Du, de la, des: the “some” you cannot skip",
+      "summary": "Why French says “I drink some coffee” every time.",
+      "group": "How French sentences work",
+      "body": [
+        {
+          "text": "In English you can say “I drink coffee”. French needs a small word before coffee. If you mean an amount of it, that word is *du*, *de la*, *de l’* or *des*."
+        },
+        {
+          "table": {
+            "headers": [
+              "Kind of noun",
+              "Small word",
+              "Example"
+            ],
+            "rows": [
+              [
+                "masculine",
+                "du",
+                "du pain"
+              ],
+              [
+                "feminine",
+                "de la",
+                "de la soupe"
+              ],
+              [
+                "starts with a vowel",
+                "de l’",
+                "de l’eau"
+              ],
+              [
+                "several things",
+                "des",
+                "des pommes"
+              ]
+            ]
+          }
+        },
+        {
+          "examples": [
+            {
+              "fr": "Je bois du café.",
+              "en": "I’m drinking coffee.",
+              "literal": "I drink some coffee."
+            },
+            {
+              "fr": "J’aime le café.",
+              "en": "I like coffee.",
+              "literal": "I like the coffee."
+            }
+          ]
+        },
+        {
+          "heading": "Some of it, or all of it?"
+        },
+        {
+          "text": "Verbs like *manger*, *boire* and *acheter* take an amount: *du*. Verbs like *aimer*, *adorer* and *détester* are about the whole thing: *le*."
+        },
+        {
+          "picture": {
+            "literal": "☕",
+            "literalText": "du café: a cup",
+            "meaning": "☕☕☕🌍",
+            "meaningText": "le café: coffee in general"
+          }
+        }
+      ],
+      "mistake": "*Je mange pain*. The small word is missing. Say *je mange du pain*.",
+      "lesson": "unit-05/grammar/some-du-de-la-de-l-des"
     }
   ]
 }
