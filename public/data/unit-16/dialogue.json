@@ -1,0 +1,189 @@
+{
+  "setting": "A storm has cut the power on David’s street. Inès knocks with a radio. She and David now say tu.",
+  "speakers": {
+    "Inès": "female",
+    "David": "male",
+    "La radio": "female"
+  },
+  "lines": [
+    {
+      "speaker": "Inès",
+      "fr": "Tu as entendu les nouvelles ?",
+      "en": "Have you heard the news?",
+      "guide": [
+        {
+          "word": "entendu",
+          "ipa": "ɑ̃tɑ̃dy",
+          "say": "ah(n)-tah(n)-DEW"
+        },
+        {
+          "word": "nouvelles",
+          "ipa": "nuvɛl",
+          "say": "noo-VEL"
+        }
+      ]
+    },
+    {
+      "speaker": "David",
+      "fr": "Non, il n’y a plus de courant. Qu’est-ce qui se passe ?",
+      "en": "No, there’s no power. What’s going on?",
+      "guide": [
+        {
+          "word": "courant",
+          "ipa": "kuʁɑ̃",
+          "say": "koo-RAH(N)"
+        },
+        {
+          "word": "se passe",
+          "ipa": "sə pas",
+          "say": "suh PAHSS"
+        }
+      ]
+    },
+    {
+      "speaker": "Inès",
+      "fr": "Écoute, on en parle à la radio.",
+      "en": "Listen, they’re talking about it on the radio.",
+      "guide": [
+        {
+          "word": "on en parle",
+          "ipa": "ɔ̃n‿ɑ̃ paʁl",
+          "say": "oh(n)-nah(n) PARL"
+        }
+      ]
+    },
+    {
+      "speaker": "La radio",
+      "fr": "Plusieurs arbres ont été arrachés par le vent cette nuit.",
+      "en": "Several trees were torn up by the wind last night.",
+      "guide": [
+        {
+          "word": "ont été arrachés",
+          "ipa": "ɔ̃t‿ete aʁaʃe",
+          "say": "oh(n)-tay-tay ah-rah-SHAY"
+        },
+        {
+          "word": "le vent",
+          "ipa": "lə vɑ̃",
+          "say": "luh VAH(N)"
+        }
+      ]
+    },
+    {
+      "speaker": "La radio",
+      "fr": "À cause de la tempête, trois écoles sont fermées.",
+      "en": "Because of the storm, three schools are closed.",
+      "guide": [
+        {
+          "word": "À cause de",
+          "ipa": "a koz də",
+          "say": "ah KOHZ duh"
+        },
+        {
+          "word": "tempête",
+          "ipa": "tɑ̃pɛt",
+          "say": "tah(n)-PET"
+        },
+        {
+          "word": "fermées",
+          "ipa": "fɛʁme",
+          "say": "fehr-MAY"
+        }
+      ]
+    },
+    {
+      "speaker": "David",
+      "fr": "La mienne est fermée, alors je reste ici !",
+      "en": "Mine is closed, so I’m staying here!",
+      "guide": [
+        {
+          "word": "La mienne",
+          "ipa": "la mjɛn",
+          "say": "lah MYEN"
+        }
+      ]
+    },
+    {
+      "speaker": "La radio",
+      "fr": "Le courant sera rétabli d’ici demain matin.",
+      "en": "Power will be restored by tomorrow morning.",
+      "guide": [
+        {
+          "word": "sera rétabli",
+          "ipa": "səʁa ʁetabli",
+          "say": "suh-rah ray-tah-BLEE"
+        },
+        {
+          "word": "d’ici",
+          "ipa": "disi",
+          "say": "dee-SEE"
+        }
+      ]
+    },
+    {
+      "speaker": "Inès",
+      "fr": "D’ici demain ? Mon frigo est plein !",
+      "en": "By tomorrow? My fridge is full!",
+      "guide": [
+        {
+          "word": "frigo",
+          "ipa": "fʁiɡo",
+          "say": "free-GOH"
+        },
+        {
+          "word": "plein",
+          "ipa": "plɛ̃",
+          "say": "PLEH(N)"
+        }
+      ]
+    },
+    {
+      "speaker": "David",
+      "fr": "Le mien aussi. Il s’agit de tout manger ce soir, alors.",
+      "en": "Mine too. So we have to eat it all tonight.",
+      "guide": [
+        {
+          "word": "Il s’agit de",
+          "ipa": "il saʒi də",
+          "say": "eel sah-ZHEE duh"
+        }
+      ]
+    },
+    {
+      "speaker": "Inès",
+      "fr": "Quel coup de chance ! J’ai du fromage et un gâteau.",
+      "en": "What a stroke of luck! I have cheese and a cake.",
+      "guide": [
+        {
+          "word": "coup de chance",
+          "ipa": "ku də ʃɑ̃s",
+          "say": "koo duh SHAH(N)SS"
+        }
+      ]
+    },
+    {
+      "speaker": "David",
+      "fr": "Grâce à la tempête, on va bien manger.",
+      "en": "Thanks to the storm, we’re going to eat well.",
+      "guide": [
+        {
+          "word": "Grâce à",
+          "ipa": "ɡʁas a",
+          "say": "GRAHSS ah"
+        }
+      ]
+    },
+    {
+      "speaker": "Inès",
+      "fr": "À quelque chose malheur est bon !",
+      "en": "Every cloud has a silver lining!",
+      "guide": [
+        {
+          "word": "malheur",
+          "ipa": "malœʁ",
+          "say": "mah-LUHR"
+        }
+      ]
+    }
+  ]
+}
