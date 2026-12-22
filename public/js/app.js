@@ -23,9 +23,9 @@ const back = document.querySelector('#back');
 const expressionsReady = prepareExpressions();
 let navigation = 0;
 
-// Routes look like #/unit-01/dialogue.
+// Routes look like #/unit-01/dialogue, or #/unit-02/vocabulary/avoir-faim for one word.
 async function buildPage(hash) {
-  const [unitId, sectionId = 'dialogue'] = hash.replace(/^#\/?/, '').split('/');
+  const [unitId, sectionId = 'dialogue', item] = hash.replace(/^#\/?/, '').split('/');
   const { units } = await loadUnits();
   if (!unitId) return { title: 'ParleOps', content: renderHome(units) };
 
@@ -35,9 +35,11 @@ async function buildPage(hash) {
     return { title: 'Not found', content: [h('p', {}, 'That page does not exist yet.')] };
   }
   const [data] = await Promise.all([loadSection(unitId, sectionId), expressionsReady]);
+  const targetId = item && `item-${item}`;
   return {
     title: `${section.title}, Unit ${unit.number} | ParleOps`,
-    content: [renderUnitHeader(unit, SECTIONS, sectionId), ...section.render(data)],
+    content: [renderUnitHeader(unit, SECTIONS, sectionId), ...section.render(data, targetId)],
+    targetId,
   };
 }
 
@@ -56,7 +58,10 @@ async function navigate() {
   document.title = page.title;
   back.hidden = /^#?\/?$/.test(location.hash);
   view.replaceChildren(...page.content);
-  window.scrollTo(0, 0);
+  const target = page.targetId && document.getElementById(page.targetId);
+  target?.classList.add('is-target');
+  if (target) target.scrollIntoView();
+  else window.scrollTo(0, 0);
 }
 
 renderAudioControls(document.querySelector('#audio-controls'));

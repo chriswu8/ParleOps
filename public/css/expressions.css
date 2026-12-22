@@ -36,3 +36,10 @@
   display: inline-block;
   margin-top: 0.75rem;
 }
+
+/* The word or note that a link points to. The margin clears the sticky header. */
+.is-target {
+  scroll-margin-top: 7rem;
+  background: var(--tint);
+  box-shadow: 0 0 0 0.6rem var(--tint);
+}

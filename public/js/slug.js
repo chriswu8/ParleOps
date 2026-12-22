@@ -1,4 +1,5 @@
-// Turns a title or word into the id used in links: "1. Être à l’heure" gives "etre-a-l-heure".
+// Links to one word or note look like #/unit-02/vocabulary/avoir-faim.
+// slug("1. Être à l’heure") gives "etre-a-l-heure".
 export function slug(text) {
   return text
     .replace(/^\d+\. /, '')
@@ -9,3 +10,6 @@ export function slug(text) {
     .replace(/[^a-z0-9]+/g, '-')
     .replace(/^-|-$/g, '');
 }
+
+// The element id of a word or note on its page.
+export const itemId = (text) => `item-${slug(text)}`;

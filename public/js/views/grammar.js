@@ -1,5 +1,6 @@
 import { h } from '../dom.js';
 import { exampleLine } from '../example-line.js';
+import { itemId } from '../slug.js';
 
 function renderTable({ headers, rows }) {
   return h(
@@ -21,7 +22,7 @@ function renderTable({ headers, rows }) {
 function renderPoint(point) {
   return h(
     'section',
-    { class: 'point' },
+    { class: 'point', id: itemId(point.title) },
     h('h3', {}, point.title),
     point.body.map((text) => h('p', {}, text)),
     point.table ? renderTable(point.table) : null,
