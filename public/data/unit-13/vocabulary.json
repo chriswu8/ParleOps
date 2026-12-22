@@ -2788,6 +2788,437 @@
           ]
         }
       ]
+    },
+    {
+      "title": "More phrases with the subjunctive",
+      "extra": true,
+      "words": [
+        {
+          "forms": [
+            {
+              "fr": "vouloir que",
+              "ipa": "vulwaʁ kə",
+              "say": "vool-WAR kuh"
+            }
+          ],
+          "en": "to want (someone) to",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Je veux que tu viennes.",
+              "en": "I want you to come."
+            },
+            {
+              "fr": "Elle veut que je reste.",
+              "en": "She wants me to stay."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "aimer mieux que",
+              "ipa": "ɛme mjø kə",
+              "say": "eh-may MYUH kuh"
+            }
+          ],
+          "en": "to prefer that",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "J’aime mieux que tu conduises.",
+              "en": "I’d rather you drive."
+            },
+            {
+              "fr": "Il aime mieux qu’on parte tôt.",
+              "en": "He’d rather we leave early."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "préférer que",
+              "ipa": "pʁefeʁe kə",
+              "say": "pray-fay-RAY kuh"
+            }
+          ],
+          "en": "to prefer that",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Je préfère que vous attendiez.",
+              "en": "I’d prefer you to wait."
+            },
+            {
+              "fr": "Elle préfère qu’on sorte.",
+              "en": "She prefers that we go out."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "demander que",
+              "ipa": "dəmɑ̃de kə",
+              "say": "duh-mah(n)-DAY kuh"
+            }
+          ],
+          "en": "to ask that",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Je demande que tu sois là.",
+              "en": "I ask that you be there."
+            },
+            {
+              "fr": "Il demande qu’on finisse vite.",
+              "en": "He’s asking us to finish quickly."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "exiger que",
+              "ipa": "ɛɡziʒe kə",
+              "say": "eg-zee-ZHAY kuh"
+            }
+          ],
+          "en": "to demand that",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "J’exige que tu viennes.",
+              "en": "I demand that you come."
+            },
+            {
+              "fr": "Elle exige que nous soyons à l’heure.",
+              "en": "She demands that we be on time."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "il est important que",
+              "ipa": "il ɛt ɛ̃pɔʁtɑ̃ kə",
+              "say": "eel et eh(n)-por-TAH(N) kuh"
+            }
+          ],
+          "en": "it is important that",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Il est important que tu dormes.",
+              "en": "It’s important that you sleep."
+            },
+            {
+              "fr": "Il est important qu’on soit là.",
+              "en": "It’s important that we be there."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "il est essentiel que",
+              "ipa": "il ɛt esɑ̃sjɛl kə",
+              "say": "eel et ay-sah(n)-SYEL kuh"
+            }
+          ],
+          "en": "it is essential that",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Il est essentiel que tu comprennes.",
+              "en": "It’s essential that you understand."
+            },
+            {
+              "fr": "Il est essentiel qu’on finisse.",
+              "en": "It’s essential that we finish."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "il est nécessaire que",
+              "ipa": "il ɛ nesɛsɛʁ kə",
+              "say": "eel eh nay-seh-SEHR kuh"
+            }
+          ],
+          "en": "it is necessary that",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Il est nécessaire que tu saches.",
+              "en": "It’s necessary that you know."
+            },
+            {
+              "fr": "Il est nécessaire qu’il parte.",
+              "en": "It’s necessary for him to leave."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "il est utile que",
+              "ipa": "il ɛt ytil kə",
+              "say": "eel et ew-TEEL kuh"
+            }
+          ],
+          "en": "it is useful that",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Il est utile que tu parles anglais.",
+              "en": "It’s useful that you speak English."
+            },
+            {
+              "fr": "Il est utile qu’on ait une échelle.",
+              "en": "It’s useful that we have a ladder."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "il est bon que",
+              "ipa": "il ɛ bɔ̃ kə",
+              "say": "eel eh BOH(N) kuh"
+            }
+          ],
+          "en": "it is good that",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Il est bon que tu sois venu.",
+              "en": "It’s good that you came."
+            },
+            {
+              "fr": "Il est bon qu’on se repose.",
+              "en": "It’s good for us to rest."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "il est bizarre que",
+              "ipa": "il ɛ bizaʁ kə",
+              "say": "eel eh bee-ZAR kuh"
+            }
+          ],
+          "en": "it is strange that",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Il est bizarre qu’il ne soit pas là.",
+              "en": "It’s strange that he isn’t here."
+            },
+            {
+              "fr": "Il est bizarre que tu aies froid.",
+              "en": "It’s strange that you’re cold."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "il est douteux que",
+              "ipa": "il ɛ dutø kə",
+              "say": "eel eh doo-TUH kuh"
+            }
+          ],
+          "en": "it is doubtful that",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Il est douteux qu’elle vienne.",
+              "en": "It’s doubtful that she’ll come."
+            },
+            {
+              "fr": "Il est douteux qu’il fasse beau.",
+              "en": "It’s doubtful the weather will be nice."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "il se peut que",
+              "ipa": "il sə pø kə",
+              "say": "eel suh PUH kuh"
+            }
+          ],
+          "en": "it may be that",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Il se peut qu’il pleuve.",
+              "en": "It may rain."
+            },
+            {
+              "fr": "Il se peut que je sois en retard.",
+              "en": "I may be late."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "il est peu probable que",
+              "ipa": "il ɛ pø pʁɔbabl kə",
+              "say": "eel eh puh proh-BAHBL kuh"
+            }
+          ],
+          "en": "it is unlikely that",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Il est peu probable qu’il réussisse.",
+              "en": "It’s unlikely that he’ll succeed."
+            },
+            {
+              "fr": "Il est peu probable que nous partions.",
+              "en": "It’s unlikely that we’ll leave."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "regretter que",
+              "ipa": "ʁəɡʁɛte kə",
+              "say": "ruh-greh-TAY kuh"
+            }
+          ],
+          "en": "to be sorry that",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Je regrette que tu partes.",
+              "en": "I’m sorry you’re leaving."
+            },
+            {
+              "fr": "Elle regrette qu’il soit loin.",
+              "en": "She’s sorry he’s far away."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "furieux que",
+              "ipa": "fyʁjø kə",
+              "say": "few-RYUH kuh"
+            },
+            {
+              "fr": "furieuse que",
+              "ipa": "fyʁjøz kə",
+              "say": "few-RYUHZ kuh"
+            }
+          ],
+          "en": "furious that",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Il est furieux que tu mentes.",
+              "en": "He’s furious that you’re lying."
+            },
+            {
+              "fr": "Elle est furieuse qu’on soit en retard.",
+              "en": "She’s furious that we’re late."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "à condition que",
+              "ipa": "a kɔ̃disjɔ̃ kə",
+              "say": "ah koh(n)-dee-SYOH(N) kuh"
+            }
+          ],
+          "en": "on condition that",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Je viens à condition que tu cuisines.",
+              "en": "I’ll come if you cook."
+            },
+            {
+              "fr": "Sors, à condition que tu rentres tôt.",
+              "en": "Go out, as long as you come home early."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "à moins que",
+              "ipa": "a mwɛ̃ kə",
+              "say": "ah MWEH(N) kuh"
+            }
+          ],
+          "en": "unless",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "On sort, à moins qu’il pleuve.",
+              "en": "We’re going out, unless it rains."
+            },
+            {
+              "fr": "Je pars, à moins que tu restes.",
+              "en": "I’m leaving, unless you stay."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "jusqu’à ce que",
+              "ipa": "ʒyska sə kə",
+              "say": "zhewss-KAH suh kuh"
+            }
+          ],
+          "en": "until",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Reste ici jusqu’à ce que je revienne.",
+              "en": "Stay here until I come back."
+            },
+            {
+              "fr": "On attend jusqu’à ce qu’il arrive.",
+              "en": "We’re waiting until he arrives."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "sans que",
+              "ipa": "sɑ̃ kə",
+              "say": "SAH(N) kuh"
+            }
+          ],
+          "en": "without",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Il sort sans que je le voie.",
+              "en": "He goes out without my seeing him."
+            },
+            {
+              "fr": "Elle part sans qu’on le sache.",
+              "en": "She leaves without us knowing."
+            }
+          ]
+        }
+      ]
     }
   ]
 }
