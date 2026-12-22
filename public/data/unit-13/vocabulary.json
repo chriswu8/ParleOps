@@ -1,0 +1,129 @@
+{
+  "categories": [
+    {
+      "title": "Making friends",
+      "words": [
+        {
+          "forms": [
+            {
+              "fr": "le voisin",
+              "ipa": "lə vwazɛ̃",
+              "say": "luh vwah-ZEH(N)",
+              "gender": "m."
+            },
+            {
+              "fr": "la voisine",
+              "ipa": "la vwazin",
+              "say": "lah vwah-ZEEN",
+              "gender": "f."
+            }
+          ],
+          "en": "the neighbor",
+          "inDialogue": true,
+          "examples": [
+            {
+              "fr": "Mon voisin est sympathique.",
+              "en": "My neighbor is nice."
+            },
+            {
+              "fr": "La voisine joue du piano.",
+              "en": "The neighbor plays the piano."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "l’amitié",
+              "ipa": "lamitje",
+              "say": "lah-mee-TYAY",
+              "gender": "f."
+            }
+          ],
+          "en": "friendship",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Une amitié de vingt ans.",
+              "en": "A twenty-year friendship."
+            },
+            {
+              "fr": "L’amitié est importante.",
+              "en": "Friendship is important."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "se faire des amis",
+              "ipa": "sə fɛʁ dez‿ami",
+              "say": "suh fehr day-zah-MEE"
+            }
+          ],
+          "en": "to make friends",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "David se fait des amis facilement.",
+              "en": "David makes friends easily."
+            },
+            {
+              "fr": "Comment se faire des amis ici ?",
+              "en": "How do you make friends here?"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "déranger",
+              "ipa": "deʁɑ̃ʒe",
+              "say": "day-rah(n)-ZHAY"
+            }
+          ],
+          "en": "to disturb, to bother",
+          "inDialogue": true,
+          "examples": [
+            {
+              "fr": "Je te dérange ?",
+              "en": "Am I bothering you?"
+            },
+            {
+              "fr": "Le bruit dérange la voisine.",
+              "en": "The noise bothers the neighbor."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le copain",
+              "ipa": "lə kɔpɛ̃",
+              "say": "luh koh-PEH(N)",
+              "gender": "m."
+            },
+            {
+              "fr": "la copine",
+              "ipa": "la kɔpin",
+              "say": "lah koh-PEEN",
+              "gender": "f."
+            }
+          ],
+          "en": "the friend, the boyfriend or girlfriend",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "C’est un copain de Marc.",
+              "en": "He’s a friend of Marc’s."
+            },
+            {
+              "fr": "Ma copine s’appelle Léa.",
+              "en": "My girlfriend’s name is Léa."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
