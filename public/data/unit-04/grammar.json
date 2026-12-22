@@ -192,5 +192,23 @@
       ]
     }
   ],
-  "expressions": []
+  "expressions": [
+    {
+      "title": "Droit and droite",
+      "body": [
+        "One letter changes the direction. Tout droit (straight ahead) ends in a vowel sound: DRWAH. À droite (to the right) ends in a clear t: DRWAHT.",
+        "If you are not sure what you heard, repeat it back: À droite ?"
+      ],
+      "examples": [
+        {
+          "fr": "Allez tout droit.",
+          "en": "Go straight ahead."
+        },
+        {
+          "fr": "Tournez à droite.",
+          "en": "Turn right."
+        }
+      ]
+    }
+  ]
 }
