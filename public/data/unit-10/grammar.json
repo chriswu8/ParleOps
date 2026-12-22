@@ -248,6 +248,28 @@
           "en": "I took the suitcases up."
         }
       ]
+    },
+    {
+      "title": "10. The past of “myself” verbs",
+      "body": [
+        "Verbs with se always use être: je me suis levé, elle s’est levée. The past form normally matches the person.",
+        "It does not change when a direct object follows: elle s’est lavé les mains. For a “no”, wrap ne... pas around the pronoun and être."
+      ],
+      "examples": [
+        {
+          "fr": "On s’est bien amusés.",
+          "en": "We had a good time."
+        },
+        {
+          "fr": "Elle s’est couchée tard.",
+          "en": "She went to bed late."
+        },
+        {
+          "fr": "Je ne me suis pas reposée.",
+          "en": "I didn’t rest. (a woman speaking)",
+          "voice": "female"
+        }
+      ]
     }
   ],
   "expressions": [
