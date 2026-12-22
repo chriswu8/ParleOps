@@ -233,6 +233,150 @@
           ]
         }
       ]
+    },
+    {
+      "title": "In the store",
+      "words": [
+        {
+          "forms": [
+            {
+              "fr": "le magasin",
+              "ipa": "lə maɡazɛ̃",
+              "say": "luh mah-gah-ZEH(N)",
+              "gender": "m."
+            }
+          ],
+          "en": "the store",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Le magasin est fermé.",
+              "en": "The store is closed."
+            },
+            {
+              "fr": "au magasin de fruits et légumes",
+              "en": "at the produce store",
+              "audio": "audio/04.11/01-answer.mp3"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la taille",
+              "ipa": "la taj",
+              "say": "lah TAH-ee",
+              "gender": "f."
+            }
+          ],
+          "en": "the size",
+          "inDialogue": true,
+          "examples": [
+            {
+              "fr": "Quelle est votre taille ?",
+              "en": "What is your size?"
+            },
+            {
+              "fr": "C’est ma taille.",
+              "en": "It’s my size."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "en solde",
+              "ipa": "ɑ̃ sɔld",
+              "say": "ah(n) SULD"
+            }
+          ],
+          "en": "on sale",
+          "inDialogue": true,
+          "examples": [
+            {
+              "fr": "Cette robe est en solde.",
+              "en": "This dress is on sale."
+            },
+            {
+              "fr": "Les chaussures sont en solde.",
+              "en": "The shoes are on sale."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "cher",
+              "ipa": "ʃɛʁ",
+              "say": "SHEHR",
+              "gender": "m."
+            },
+            {
+              "fr": "chère",
+              "ipa": "ʃɛʁ",
+              "say": "SHEHR",
+              "gender": "f."
+            }
+          ],
+          "en": "expensive, dear",
+          "inDialogue": true,
+          "examples": [
+            {
+              "fr": "des voitures chères",
+              "en": "expensive cars",
+              "audio": "audio/01.07/09.mp3"
+            },
+            {
+              "fr": "C’est trop cher !",
+              "en": "It’s too expensive!"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "combien",
+              "ipa": "kɔ̃bjɛ̃",
+              "say": "koh(n)-BYEH(N)"
+            }
+          ],
+          "en": "how much, how many",
+          "inDialogue": true,
+          "examples": [
+            {
+              "fr": "Combien de petits pains veulent-elles ?",
+              "en": "How many rolls do they want?",
+              "audio": "audio/09.04/12.mp3"
+            },
+            {
+              "fr": "C’est combien ?",
+              "en": "How much is it?"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "cent",
+              "ipa": "sɑ̃",
+              "say": "SAH(N)"
+            }
+          ],
+          "en": "a hundred",
+          "inDialogue": true,
+          "examples": [
+            {
+              "fr": "une paire de chaussures : cent dix euros",
+              "en": "a pair of shoes: a hundred and ten euros",
+              "audio": "audio/04.03/04.mp3"
+            },
+            {
+              "fr": "Ça coûte cent dollars.",
+              "en": "It costs a hundred dollars."
+            }
+          ]
+        }
+      ]
     }
   ]
 }
