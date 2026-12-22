@@ -54,7 +54,7 @@
       "number": 8,
       "title": "Au marché",
       "summary": "Shop, compare and choose.",
-      "ready": false
+      "ready": true
     },
     {
       "id": "unit-09",
