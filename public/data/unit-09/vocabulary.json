@@ -3512,6 +3512,285 @@
           ]
         }
       ]
+    },
+    {
+      "title": "Verbs followed by à or de",
+      "extra": true,
+      "words": [
+        {
+          "forms": [
+            {
+              "fr": "aider à",
+              "ipa": "ɛde a",
+              "say": "eh-DAY ah"
+            }
+          ],
+          "en": "to help to",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Il m’aide à porter la valise.",
+              "en": "He’s helping me carry the suitcase."
+            },
+            {
+              "fr": "Aide-moi à chercher.",
+              "en": "Help me look."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "hésiter à",
+              "ipa": "ezite a",
+              "say": "ay-zee-TAY ah"
+            }
+          ],
+          "en": "to hesitate to",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "J’hésite à partir.",
+              "en": "I’m hesitating to leave."
+            },
+            {
+              "fr": "N’hésitez pas à demander.",
+              "en": "Don’t hesitate to ask."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "inviter à",
+              "ipa": "ɛ̃vite a",
+              "say": "eh(n)-vee-TAY ah"
+            }
+          ],
+          "en": "to invite to",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Je t’invite à dîner.",
+              "en": "I’m inviting you to dinner."
+            },
+            {
+              "fr": "Elle nous invite à rester.",
+              "en": "She’s inviting us to stay."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "enseigner à",
+              "ipa": "ɑ̃sɛɲe a",
+              "say": "ah(n)-seh-NYAY ah"
+            }
+          ],
+          "en": "to teach",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "David enseigne l’anglais à ses élèves.",
+              "en": "David teaches his students English."
+            },
+            {
+              "fr": "Il enseigne à Montréal.",
+              "en": "He teaches in Montréal."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "arriver à",
+              "ipa": "aʁive a",
+              "say": "ah-ree-VAY ah"
+            }
+          ],
+          "en": "to manage to",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Je n’arrive pas à dormir.",
+              "en": "I can’t get to sleep."
+            },
+            {
+              "fr": "Tu arrives à lire le plan ?",
+              "en": "Can you manage to read the map?"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "accepter de",
+              "ipa": "aksɛpte də",
+              "say": "ahk-sep-TAY duh"
+            }
+          ],
+          "en": "to agree to",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Il accepte de venir.",
+              "en": "He agrees to come."
+            },
+            {
+              "fr": "J’accepte de payer.",
+              "en": "I agree to pay."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "conseiller de",
+              "ipa": "kɔ̃sɛje də",
+              "say": "koh(n)-seh-YAY duh"
+            }
+          ],
+          "en": "to advise to",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Je te conseille de réserver.",
+              "en": "I advise you to book."
+            },
+            {
+              "fr": "Que me conseillez-vous ?",
+              "en": "What do you advise?"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "décider de",
+              "ipa": "deside də",
+              "say": "day-see-DAY duh"
+            }
+          ],
+          "en": "to decide to",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Nous décidons de rester.",
+              "en": "We’re deciding to stay."
+            },
+            {
+              "fr": "Elle décide de partir.",
+              "en": "She decides to leave."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "empêcher de",
+              "ipa": "ɑ̃pɛʃe də",
+              "say": "ah(n)-peh-SHAY duh"
+            }
+          ],
+          "en": "to prevent from",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Le bruit m’empêche de dormir.",
+              "en": "The noise keeps me from sleeping."
+            },
+            {
+              "fr": "Rien ne t’empêche de venir.",
+              "en": "Nothing is stopping you from coming."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "éviter de",
+              "ipa": "evite də",
+              "say": "ay-vee-TAY duh"
+            }
+          ],
+          "en": "to avoid",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "J’évite de voyager en août.",
+              "en": "I avoid traveling in August."
+            },
+            {
+              "fr": "Évitez de conduire la nuit.",
+              "en": "Avoid driving at night."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "oublier de",
+              "ipa": "ublije də",
+              "say": "oo-blee-YAY duh"
+            }
+          ],
+          "en": "to forget to",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "N’oublie pas de téléphoner.",
+              "en": "Don’t forget to call."
+            },
+            {
+              "fr": "J’oublie toujours de réserver.",
+              "en": "I always forget to book."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "refuser de",
+              "ipa": "ʁəfyze də",
+              "say": "ruh-few-ZAY duh"
+            }
+          ],
+          "en": "to refuse to",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Il refuse de prendre l’avion.",
+              "en": "He refuses to take the plane."
+            },
+            {
+              "fr": "Je refuse de payer.",
+              "en": "I refuse to pay."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "regretter de",
+              "ipa": "ʁəɡʁɛte də",
+              "say": "ruh-greh-TAY duh"
+            }
+          ],
+          "en": "to regret",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Je regrette de partir.",
+              "en": "I’m sorry to be leaving."
+            },
+            {
+              "fr": "Il regrette d’être en retard.",
+              "en": "He’s sorry to be late."
+            }
+          ]
+        }
+      ]
     }
   ]
 }
