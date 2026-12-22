@@ -178,6 +178,61 @@
           "en": "Someone called me."
         }
       ]
+    },
+    {
+      "title": "8. How sure are you?",
+      "body": [
+        "These phrases go from certain to very unlikely. The doubtful half takes the subjunctive.",
+        "Sans doute looks like “without a doubt” but means “probably”. For “no doubt at all”, say sans aucun doute."
+      ],
+      "table": {
+        "headers": [
+          "How sure",
+          "Phrase",
+          "Verb form"
+        ],
+        "rows": [
+          [
+            "Certain",
+            "il est évident que, je suis sûr que",
+            "normal"
+          ],
+          [
+            "Probable",
+            "il est probable que, sans doute",
+            "normal"
+          ],
+          [
+            "Possible",
+            "il est possible que, il se peut que",
+            "subjunctive"
+          ],
+          [
+            "Unlikely",
+            "il est peu probable que, ça m’étonnerait que",
+            "subjunctive"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "fr": "Il viendra sans doute.",
+          "en": "He’ll probably come."
+        },
+        {
+          "fr": "Je suis sûre qu’il viendra.",
+          "en": "I’m sure he’ll come. (a woman speaking)",
+          "voice": "female"
+        },
+        {
+          "fr": "Il se peut qu’il vienne.",
+          "en": "He may come."
+        },
+        {
+          "fr": "Ça m’étonnerait qu’il vienne.",
+          "en": "I’d be surprised if he came."
+        }
+      ]
     }
   ],
   "expressions": []
