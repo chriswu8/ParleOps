@@ -1,0 +1,198 @@
+{
+  "setting": "Marc is thinking of deleting his social media accounts. Inès, David and Rachelle all have an opinion.",
+  "speakers": {
+    "Marc": "male",
+    "Inès": "female",
+    "David": "male",
+    "Rachelle": "female"
+  },
+  "lines": [
+    {
+      "speaker": "Marc",
+      "fr": "J’en ai marre. Je vais supprimer tous mes comptes.",
+      "en": "I’m fed up. I’m going to delete all my accounts.",
+      "guide": [
+        {
+          "word": "J’en ai marre",
+          "ipa": "ʒɑ̃n‿e maʁ",
+          "say": "zhah(n)-nay MAR"
+        },
+        {
+          "word": "supprimer",
+          "ipa": "sypʁime",
+          "say": "sew-pree-MAY"
+        },
+        {
+          "word": "comptes",
+          "ipa": "kɔ̃t",
+          "say": "KOH(N)T"
+        }
+      ]
+    },
+    {
+      "speaker": "Inès",
+      "fr": "À mon avis, c’est une bonne idée.",
+      "en": "In my opinion, it’s a good idea.",
+      "guide": [
+        {
+          "word": "À mon avis",
+          "ipa": "a mɔ̃n‿avi",
+          "say": "ah moh(n)-nah-VEE"
+        }
+      ]
+    },
+    {
+      "speaker": "David",
+      "fr": "Je ne suis pas d’accord. D’un côté, on perd du temps, mais de l’autre, on garde contact.",
+      "en": "I don’t agree. On one hand we waste time, but on the other we stay in touch.",
+      "guide": [
+        {
+          "word": "pas d’accord",
+          "ipa": "pa dakɔʁ",
+          "say": "pah dah-KOR"
+        },
+        {
+          "word": "D’un côté",
+          "ipa": "dɛ̃ kote",
+          "say": "deh(n) koh-TAY"
+        },
+        {
+          "word": "garde contact",
+          "ipa": "ɡaʁd kɔ̃takt",
+          "say": "gard koh(n)-TAHKT"
+        }
+      ]
+    },
+    {
+      "speaker": "Marc",
+      "fr": "Tout d’abord, je n’ai même pas parlé à mes voisins cette année !",
+      "en": "First of all, I haven’t even spoken to my neighbors this year!",
+      "guide": [
+        {
+          "word": "Tout d’abord",
+          "ipa": "tu dabɔʁ",
+          "say": "too dah-BOR"
+        },
+        {
+          "word": "même pas",
+          "ipa": "mɛm pa",
+          "say": "mem PAH"
+        }
+      ]
+    },
+    {
+      "speaker": "Rachelle",
+      "fr": "Pourtant, c’est grâce à un message que nous sommes tous amis.",
+      "en": "And yet it’s thanks to a message that we’re all friends.",
+      "guide": [
+        {
+          "word": "Pourtant",
+          "ipa": "puʁtɑ̃",
+          "say": "poor-TAH(N)"
+        },
+        {
+          "word": "c’est grâce à",
+          "ipa": "sɛ ɡʁas a",
+          "say": "seh GRAHSS ah"
+        }
+      ]
+    },
+    {
+      "speaker": "Inès",
+      "fr": "C’est vrai. Cependant, on peut aussi s’écrire des lettres.",
+      "en": "That’s true. However, we can also write each other letters.",
+      "guide": [
+        {
+          "word": "Cependant",
+          "ipa": "səpɑ̃dɑ̃",
+          "say": "suh-pah(n)-DAH(N)"
+        }
+      ]
+    },
+    {
+      "speaker": "David",
+      "fr": "Des lettres ? Tu plaisantes !",
+      "en": "Letters? You’re joking!",
+      "guide": [
+        {
+          "word": "Tu plaisantes",
+          "ipa": "ty plɛzɑ̃t",
+          "say": "tew pleh-ZAH(N)T"
+        }
+      ]
+    },
+    {
+      "speaker": "Inès",
+      "fr": "Pas du tout. J’ai beau essayer, je n’aime pas les écrans.",
+      "en": "Not at all. However hard I try, I don’t like screens.",
+      "guide": [
+        {
+          "word": "J’ai beau essayer",
+          "ipa": "ʒe bo esɛje",
+          "say": "zhay boh ay-seh-YAY"
+        },
+        {
+          "word": "les écrans",
+          "ipa": "lez‿ekʁɑ̃",
+          "say": "lay-zay-KRAH(N)"
+        }
+      ]
+    },
+    {
+      "speaker": "Rachelle",
+      "fr": "Bref, que chacun fasse comme il veut.",
+      "en": "In short, let everyone do as they like.",
+      "guide": [
+        {
+          "word": "Bref",
+          "ipa": "bʁɛf",
+          "say": "BREF"
+        },
+        {
+          "word": "que chacun fasse",
+          "ipa": "kə ʃakɛ̃ fas",
+          "say": "kuh shah-keh(n) FAHSS"
+        }
+      ]
+    },
+    {
+      "speaker": "Marc",
+      "fr": "En fait, je crains que vous ne m’oubliiez.",
+      "en": "Actually, I’m afraid you’ll forget me.",
+      "guide": [
+        {
+          "word": "En fait",
+          "ipa": "ɑ̃ fɛ",
+          "say": "ah(n) FEH"
+        },
+        {
+          "word": "je crains",
+          "ipa": "ʒə kʁɛ̃",
+          "say": "zhuh KREH(N)"
+        },
+        {
+          "word": "m’oubliiez",
+          "ipa": "mublije",
+          "say": "moo-blee-YAY"
+        }
+      ]
+    },
+    {
+      "speaker": "Rachelle",
+      "fr": "Toi ? Impossible ! Tu nous appelles dix fois par jour.",
+      "en": "You? Impossible! You call us ten times a day.",
+      "guide": [
+        {
+          "word": "Impossible",
+          "ipa": "ɛ̃pɔsibl",
+          "say": "eh(n)-poh-SEEBL"
+        },
+        {
+          "word": "dix fois par jour",
+          "ipa": "di fwa paʁ ʒuʁ",
+          "say": "dee fwah par ZHOOR"
+        }
+      ]
+    }
+  ]
+}
