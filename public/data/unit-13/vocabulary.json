@@ -124,6 +124,153 @@
           ]
         }
       ]
+    },
+    {
+      "title": "Feelings and opinions",
+      "words": [
+        {
+          "forms": [
+            {
+              "fr": "ravi",
+              "ipa": "ʁavi",
+              "say": "rah-VEE"
+            },
+            {
+              "fr": "ravie",
+              "ipa": "ʁavi",
+              "say": "rah-VEE"
+            }
+          ],
+          "en": "delighted",
+          "inDialogue": true,
+          "examples": [
+            {
+              "fr": "Je suis ravie de vous voir.",
+              "en": "I’m delighted to see you. (a woman speaking)",
+              "voice": "female"
+            },
+            {
+              "fr": "Il est ravi de son appartement.",
+              "en": "He’s delighted with his apartment."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "surpris",
+              "ipa": "syʁpʁi",
+              "say": "sewr-PREE"
+            },
+            {
+              "fr": "surprise",
+              "ipa": "syʁpʁiz",
+              "say": "sewr-PREEZ"
+            }
+          ],
+          "en": "surprised",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Elle est surprise.",
+              "en": "She’s surprised."
+            },
+            {
+              "fr": "Marc est surpris qu’il soit si tard.",
+              "en": "Marc is surprised that it’s so late."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "fâché",
+              "ipa": "faʃe",
+              "say": "fah-SHAY"
+            },
+            {
+              "fr": "fâchée",
+              "ipa": "faʃe",
+              "say": "fah-SHAY"
+            }
+          ],
+          "en": "angry",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Il est fâché contre moi.",
+              "en": "He’s angry with me."
+            },
+            {
+              "fr": "Elle est fâchée que tu partes.",
+              "en": "She’s angry that you’re leaving."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "craindre",
+              "ipa": "kʁɛ̃dʁ",
+              "say": "KREH(N)DR"
+            }
+          ],
+          "en": "to fear",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Je crains le froid.",
+              "en": "I fear the cold."
+            },
+            {
+              "fr": "Il craint que le train soit en retard.",
+              "en": "He’s afraid the train will be late."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "douter",
+              "ipa": "dute",
+              "say": "doo-TAY"
+            }
+          ],
+          "en": "to doubt",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Je doute qu’il vienne.",
+              "en": "I doubt he’ll come."
+            },
+            {
+              "fr": "Tu doutes de moi ?",
+              "en": "Do you doubt me?"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "souhaiter",
+              "ipa": "swɛte",
+              "say": "sweh-TAY"
+            }
+          ],
+          "en": "to wish",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Je vous souhaite un bon voyage.",
+              "en": "I wish you a good trip."
+            },
+            {
+              "fr": "Elle souhaite que tu réussisses.",
+              "en": "She hopes you succeed."
+            }
+          ]
+        }
+      ]
     }
   ]
 }
