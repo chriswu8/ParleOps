@@ -2468,6 +2468,140 @@
           ]
         }
       ]
+    },
+    {
+      "title": "Meeting people",
+      "extra": true,
+      "words": [
+        {
+          "forms": [
+            {
+              "fr": "je vous présente",
+              "ipa": "ʒə vu pʁezɑ̃t",
+              "say": "zhuh voo pray-ZAH(N)T"
+            }
+          ],
+          "en": "I’d like you to meet",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Je vous présente mon ami David.",
+              "en": "I’d like you to meet my friend David."
+            },
+            {
+              "fr": "Je te présente ma sœur.",
+              "en": "Meet my sister."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "moi de même",
+              "ipa": "mwa də mɛm",
+              "say": "mwah duh MEM"
+            }
+          ],
+          "en": "likewise",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Enchantée ! Moi de même.",
+              "en": "Pleased to meet you! Likewise."
+            },
+            {
+              "fr": "Moi de même, madame.",
+              "en": "Likewise, ma’am."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "Que faites-vous dans la vie ?",
+              "ipa": "kə fɛtvu dɑ̃ la vi",
+              "say": "kuh fet-voo dah(n) lah VEE"
+            }
+          ],
+          "en": "What do you do for a living?",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Et vous, que faites-vous dans la vie ?",
+              "en": "And you, what do you do for a living?"
+            },
+            {
+              "fr": "Que fais-tu dans la vie ?",
+              "en": "What do you do for a living?"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "s’intéresser à",
+              "ipa": "sɛ̃teʁɛse a",
+              "say": "seh(n)-tay-reh-SAY ah"
+            }
+          ],
+          "en": "to be interested in",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "À quoi vous intéressez-vous ?",
+              "en": "What are you interested in?"
+            },
+            {
+              "fr": "Je m’intéresse à l’art.",
+              "en": "I’m interested in art."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le numéro de téléphone",
+              "ipa": "lə nymeʁo də telefɔn",
+              "say": "luh new-may-roh duh tay-lay-FUN",
+              "gender": "m."
+            }
+          ],
+          "en": "the phone number",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Quel est votre numéro de téléphone ?",
+              "en": "What’s your phone number?"
+            },
+            {
+              "fr": "Voici mon numéro de téléphone.",
+              "en": "Here’s my phone number."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "l’adresse",
+              "ipa": "ladʁɛs",
+              "say": "lah-DRESS",
+              "gender": "f."
+            }
+          ],
+          "en": "the address",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Quelle est ton adresse ?",
+              "en": "What’s your address?"
+            },
+            {
+              "fr": "Donne-moi ton adresse e-mail.",
+              "en": "Give me your e-mail address."
+            }
+          ]
+        }
+      ]
     }
   ]
 }
