@@ -1,0 +1,74 @@
+{
+  "exercises": [
+    {
+      "type": "listen",
+      "title": "Listen and identify",
+      "instructions": "Play each sentence, then choose what you heard or what it means.",
+      "items": [
+        {
+          "fr": "La porte a été fermée.",
+          "en": "The door was closed.",
+          "choices": [
+            "a été",
+            "était",
+            "sera"
+          ],
+          "answer": "a été"
+        },
+        {
+          "fr": "Les arbres ont été arrachés par le vent.",
+          "en": "The trees were torn up by the wind.",
+          "choices": [
+            "The wind tore up the trees.",
+            "Someone cut the trees.",
+            "The trees stopped the wind."
+          ],
+          "choiceLang": "en",
+          "answer": "The wind tore up the trees."
+        },
+        {
+          "fr": "J’ai réussi grâce à toi.",
+          "en": "I succeeded thanks to you.",
+          "choices": [
+            "à cause de",
+            "grâce à",
+            "faute de"
+          ],
+          "answer": "grâce à"
+        },
+        {
+          "fr": "Je finis d’ici vendredi.",
+          "en": "I’ll finish by Friday.",
+          "choices": [
+            "I finished on Friday.",
+            "I start on Friday.",
+            "I’ll finish by Friday."
+          ],
+          "choiceLang": "en",
+          "answer": "I’ll finish by Friday."
+        },
+        {
+          "fr": "Il reste deux places.",
+          "en": "There are two seats left.",
+          "choices": [
+            "deux",
+            "douze",
+            "dix"
+          ],
+          "answer": "deux"
+        },
+        {
+          "fr": "On m’a volé mon vélo.",
+          "en": "My bike was stolen.",
+          "choices": [
+            "I sold my bike.",
+            "My bike was stolen.",
+            "I ride my bike."
+          ],
+          "choiceLang": "en",
+          "answer": "My bike was stolen."
+        }
+      ]
+    }
+  ]
+}
