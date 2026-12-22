@@ -134,6 +134,159 @@
           ]
         }
       ]
+    },
+    {
+      "title": "Careful linking words",
+      "words": [
+        {
+          "forms": [
+            {
+              "fr": "quant à",
+              "ipa": "kɑ̃t‿a",
+              "say": "kah(n)-TAH"
+            }
+          ],
+          "en": "as for",
+          "inDialogue": true,
+          "examples": [
+            {
+              "fr": "Quant à moi, je reste.",
+              "en": "As for me, I’m staying."
+            },
+            {
+              "fr": "Quant au prix, on verra.",
+              "en": "As for the price, we’ll see."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "en tant que",
+              "ipa": "ɑ̃ tɑ̃ kə",
+              "say": "ah(n) TAH(N) kuh"
+            }
+          ],
+          "en": "as, in the role of",
+          "inDialogue": true,
+          "examples": [
+            {
+              "fr": "Je te parle en tant qu’ami.",
+              "en": "I’m talking to you as a friend. (a man speaking)",
+              "voice": "male"
+            },
+            {
+              "fr": "Il travaille en tant que guide.",
+              "en": "He works as a guide."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "au cours de",
+              "ipa": "o kuʁ də",
+              "say": "oh KOOR duh"
+            }
+          ],
+          "en": "during",
+          "inDialogue": true,
+          "examples": [
+            {
+              "fr": "au cours de la semaine",
+              "en": "during the week"
+            },
+            {
+              "fr": "Il a neigé au cours de la nuit.",
+              "en": "It snowed during the night."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "parmi",
+              "ipa": "paʁmi",
+              "say": "par-MEE"
+            }
+          ],
+          "en": "among",
+          "inDialogue": true,
+          "examples": [
+            {
+              "fr": "parmi mes amis",
+              "en": "among my friends"
+            },
+            {
+              "fr": "Choisis parmi ces livres.",
+              "en": "Choose from these books."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "selon laquelle",
+              "ipa": "səlɔ̃ lakɛl",
+              "say": "suh-loh(n) lah-KEL"
+            }
+          ],
+          "en": "according to which",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "une idée selon laquelle tout change",
+              "en": "an idea according to which everything changes"
+            },
+            {
+              "fr": "la loi selon laquelle c’est interdit",
+              "en": "the law under which it’s forbidden"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "à travers",
+              "ipa": "a tʁavɛʁ",
+              "say": "ah trah-VEHR"
+            }
+          ],
+          "en": "through, across",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "On marche à travers les champs.",
+              "en": "We’re walking across the fields."
+            },
+            {
+              "fr": "voir à travers le brouillard",
+              "en": "to see through the fog"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "cela",
+              "ipa": "səla",
+              "say": "suh-LAH"
+            }
+          ],
+          "en": "that (careful form of ça)",
+          "inDialogue": true,
+          "examples": [
+            {
+              "fr": "Cela me plaît.",
+              "en": "I like that."
+            },
+            {
+              "fr": "Cela dit, il a raison.",
+              "en": "That said, he’s right."
+            }
+          ]
+        }
+      ]
     }
   ]
 }
