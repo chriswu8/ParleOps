@@ -1139,6 +1139,210 @@
           ]
         }
       ]
+    },
+    {
+      "title": "Birds",
+      "extra": true,
+      "words": [
+        {
+          "forms": [
+            {
+              "fr": "le moineau",
+              "ipa": "lə mwano",
+              "say": "luh mwah-NOH",
+              "gender": "m."
+            }
+          ],
+          "en": "the sparrow",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Le moineau mangeait du pain.",
+              "en": "The sparrow was eating bread."
+            },
+            {
+              "fr": "un petit moineau",
+              "en": "a little sparrow"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le pigeon",
+              "ipa": "lə piʒɔ̃",
+              "say": "luh pee-ZHOH(N)",
+              "gender": "m."
+            }
+          ],
+          "en": "the pigeon",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Il y a des pigeons sur la place.",
+              "en": "There are pigeons on the square."
+            },
+            {
+              "fr": "Il donnait du pain aux pigeons.",
+              "en": "He gave bread to the pigeons."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le corbeau",
+              "ipa": "lə kɔʁbo",
+              "say": "luh kor-BOH",
+              "gender": "m."
+            }
+          ],
+          "en": "the crow",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "un corbeau noir",
+              "en": "a black crow"
+            },
+            {
+              "fr": "Le corbeau criait.",
+              "en": "The crow was cawing."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le hibou",
+              "ipa": "lə ibu",
+              "say": "luh ee-BOO",
+              "gender": "m."
+            }
+          ],
+          "en": "the owl",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Le hibou chasse la nuit.",
+              "en": "The owl hunts at night."
+            },
+            {
+              "fr": "On écoutait le hibou.",
+              "en": "We listened to the owl."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le faucon",
+              "ipa": "lə fokɔ̃",
+              "say": "luh foh-KOH(N)",
+              "gender": "m."
+            }
+          ],
+          "en": "the falcon",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Le faucon vole haut.",
+              "en": "The falcon flies high."
+            },
+            {
+              "fr": "un faucon rapide",
+              "en": "a fast falcon"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le colibri",
+              "ipa": "lə kɔlibʁi",
+              "say": "luh koh-lee-BREE",
+              "gender": "m."
+            }
+          ],
+          "en": "the hummingbird",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Le colibri est minuscule.",
+              "en": "The hummingbird is tiny."
+            },
+            {
+              "fr": "un colibri vert",
+              "en": "a green hummingbird"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "l’aigrette",
+              "ipa": "lɛɡʁɛt",
+              "say": "leh-GRET",
+              "gender": "f."
+            }
+          ],
+          "en": "the egret",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "une aigrette blanche",
+              "en": "a white egret"
+            },
+            {
+              "fr": "L’aigrette vit près de l’eau.",
+              "en": "The egret lives near the water."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le perroquet",
+              "ipa": "lə pɛʁɔkɛ",
+              "say": "luh peh-roh-KEH",
+              "gender": "m."
+            }
+          ],
+          "en": "the parrot",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Mon perroquet disait bonjour.",
+              "en": "My parrot used to say hello."
+            },
+            {
+              "fr": "un perroquet rouge",
+              "en": "a red parrot"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le pingouin",
+              "ipa": "lə pɛ̃ɡwɛ̃",
+              "say": "luh peh(n)-GWEH(N)",
+              "gender": "m."
+            }
+          ],
+          "en": "the penguin",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Le pingouin nage bien.",
+              "en": "The penguin swims well."
+            },
+            {
+              "fr": "un pingouin sur la glace",
+              "en": "a penguin on the ice"
+            }
+          ]
+        }
+      ]
     }
   ]
 }
