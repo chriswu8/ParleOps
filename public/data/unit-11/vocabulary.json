@@ -1613,6 +1613,298 @@
           ]
         }
       ]
+    },
+    {
+      "title": "Trees and wood",
+      "extra": true,
+      "words": [
+        {
+          "forms": [
+            {
+              "fr": "le chêne",
+              "ipa": "lə ʃɛn",
+              "say": "luh SHEN",
+              "gender": "m."
+            }
+          ],
+          "en": "the oak",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Un vieux chêne était dans le jardin.",
+              "en": "An old oak was in the garden."
+            },
+            {
+              "fr": "une table en chêne",
+              "en": "an oak table"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le pin",
+              "ipa": "lə pɛ̃",
+              "say": "luh PEH(N)",
+              "gender": "m."
+            }
+          ],
+          "en": "the pine tree",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Ça sentait le pin.",
+              "en": "It smelled of pine."
+            },
+            {
+              "fr": "une forêt de pins",
+              "en": "a pine forest"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "l’orme",
+              "ipa": "lɔʁm",
+              "say": "LORM",
+              "gender": "m."
+            }
+          ],
+          "en": "the elm",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Il y avait un orme devant l’école.",
+              "en": "There was an elm in front of the school."
+            },
+            {
+              "fr": "un orme très ancien",
+              "en": "a very old elm"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le pommier",
+              "ipa": "lə pɔmje",
+              "say": "luh poh-MYAY",
+              "gender": "m."
+            }
+          ],
+          "en": "the apple tree",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "On jouait sous le pommier.",
+              "en": "We used to play under the apple tree."
+            },
+            {
+              "fr": "un pommier en fleurs",
+              "en": "an apple tree in bloom"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le citronnier",
+              "ipa": "lə sitʁɔnje",
+              "say": "luh see-troh-NYAY",
+              "gender": "m."
+            }
+          ],
+          "en": "the lemon tree",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "un petit citronnier",
+              "en": "a small lemon tree"
+            },
+            {
+              "fr": "Le citronnier sentait bon.",
+              "en": "The lemon tree smelled good."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "l’olivier",
+              "ipa": "lɔlivje",
+              "say": "loh-lee-VYAY",
+              "gender": "m."
+            }
+          ],
+          "en": "the olive tree",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "un olivier de mille ans",
+              "en": "a thousand-year-old olive tree"
+            },
+            {
+              "fr": "L’olivier aime le soleil.",
+              "en": "The olive tree likes the sun."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "l’arbuste",
+              "ipa": "laʁbyst",
+              "say": "lar-BEWST",
+              "gender": "m."
+            }
+          ],
+          "en": "the shrub",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "un arbuste vert",
+              "en": "a green shrub"
+            },
+            {
+              "fr": "Le chat dormait sous l’arbuste.",
+              "en": "The cat was sleeping under the shrub."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la branche",
+              "ipa": "la bʁɑ̃ʃ",
+              "say": "lah BRAH(N)SH",
+              "gender": "f."
+            }
+          ],
+          "en": "the branch",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "L’oiseau était sur la branche.",
+              "en": "The bird was on the branch."
+            },
+            {
+              "fr": "une grosse branche",
+              "en": "a big branch"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le rameau",
+              "ipa": "lə ʁamo",
+              "say": "luh rah-MOH",
+              "gender": "m."
+            }
+          ],
+          "en": "the twig, the small branch",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "un rameau d’olivier",
+              "en": "an olive branch"
+            },
+            {
+              "fr": "Un rameau est tombé.",
+              "en": "A twig fell."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le tronc",
+              "ipa": "lə tʁɔ̃",
+              "say": "luh TROH(N)",
+              "gender": "m."
+            }
+          ],
+          "en": "the trunk",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Le tronc était énorme.",
+              "en": "The trunk was enormous."
+            },
+            {
+              "fr": "assis sur un tronc",
+              "en": "sitting on a trunk"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "l’écorce",
+              "ipa": "lekɔʁs",
+              "say": "lay-KORS",
+              "gender": "f."
+            }
+          ],
+          "en": "the bark",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "L’écorce est dure.",
+              "en": "The bark is hard."
+            },
+            {
+              "fr": "l’écorce du chêne",
+              "en": "the bark of the oak"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la racine",
+              "ipa": "la ʁasin",
+              "say": "lah rah-SEEN",
+              "gender": "f."
+            }
+          ],
+          "en": "the root",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Les racines sont profondes.",
+              "en": "The roots are deep."
+            },
+            {
+              "fr": "une longue racine",
+              "en": "a long root"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la souche",
+              "ipa": "la suʃ",
+              "say": "lah SOOSH",
+              "gender": "f."
+            }
+          ],
+          "en": "the stump",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Je m’asseyais sur une souche.",
+              "en": "I used to sit on a stump."
+            },
+            {
+              "fr": "une vieille souche",
+              "en": "an old stump"
+            }
+          ]
+        }
+      ]
     }
   ]
 }
