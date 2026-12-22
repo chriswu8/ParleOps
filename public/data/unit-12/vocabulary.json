@@ -1,0 +1,164 @@
+{
+  "categories": [
+    {
+      "title": "Talking about the future",
+      "words": [
+        {
+          "forms": [
+            {
+              "fr": "l’avenir",
+              "ipa": "lavniʁ",
+              "say": "lahv-NEER",
+              "gender": "m."
+            }
+          ],
+          "en": "the future",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Qu’est-ce qu’elle veut faire à l’avenir ?",
+              "en": "What does she want to do in the future?",
+              "audio": "audio/07.10/03-question.mp3"
+            },
+            {
+              "fr": "Je pense à l’avenir.",
+              "en": "I’m thinking about the future."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "l’année prochaine",
+              "ipa": "lane pʁɔʃɛn",
+              "say": "lah-nay proh-SHEN",
+              "gender": "f."
+            }
+          ],
+          "en": "next year",
+          "inDialogue": true,
+          "examples": [
+            {
+              "fr": "Où serez-vous l’année prochaine ?",
+              "en": "Where will you be next year?",
+              "audio": "audio/15.03/03-question.mp3"
+            },
+            {
+              "fr": "Je resterai ici l’année prochaine.",
+              "en": "I’ll stay here next year."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "bientôt",
+              "ipa": "bjɛ̃to",
+              "say": "byeh(n)-TOH"
+            }
+          ],
+          "en": "soon",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Philippe va bientôt au travail.",
+              "en": "Philippe is going to work soon.",
+              "audio": "audio/06.01/02.mp3"
+            },
+            {
+              "fr": "Tu verras bientôt.",
+              "en": "You’ll see soon."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "un jour",
+              "ipa": "ɛ̃ ʒuʁ",
+              "say": "eh(n) ZHOOR"
+            }
+          ],
+          "en": "one day",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Un jour, j’irai au Japon.",
+              "en": "One day, I’ll go to Japan."
+            },
+            {
+              "fr": "Un jour, tu comprendras.",
+              "en": "One day, you’ll understand."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "encore",
+              "ipa": "ɑ̃kɔʁ",
+              "say": "ah(n)-KOR"
+            }
+          ],
+          "en": "still, again, yet",
+          "inDialogue": true,
+          "examples": [
+            {
+              "fr": "Je ne sais pas encore.",
+              "en": "I don’t know yet."
+            },
+            {
+              "fr": "Encore un café ?",
+              "en": "Another coffee?"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le rêve",
+              "ipa": "lə ʁɛv",
+              "say": "luh REV",
+              "gender": "m."
+            }
+          ],
+          "en": "the dream",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "C’est mon rêve.",
+              "en": "It’s my dream."
+            },
+            {
+              "fr": "Michaël faisait de beaux rêves.",
+              "en": "Michaël was having sweet dreams.",
+              "audio": "audio/14.02/03.mp3"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le projet",
+              "ipa": "lə pʁɔʒɛ",
+              "say": "luh proh-ZHEH",
+              "gender": "m."
+            }
+          ],
+          "en": "the plan, the project",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Tu as des projets pour l’été ?",
+              "en": "Do you have plans for the summer?"
+            },
+            {
+              "fr": "C’est un bon projet.",
+              "en": "It’s a good plan."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
