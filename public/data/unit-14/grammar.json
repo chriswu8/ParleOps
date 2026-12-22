@@ -464,6 +464,22 @@
           "en": "I’m going to the garage and I’m taking a drive."
         }
       ]
+    },
+    {
+      "title": "Du fil à retordre",
+      "body": [
+        "Literally “thread to twist again”. It means that something or someone gives you a hard time."
+      ],
+      "examples": [
+        {
+          "fr": "Ce problème me donne du fil à retordre.",
+          "en": "This problem is giving me a hard time."
+        },
+        {
+          "fr": "Son fils lui donne du fil à retordre.",
+          "en": "Her son gives her a hard time."
+        }
+      ]
     }
   ]
 }
