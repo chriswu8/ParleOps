@@ -1,3 +1,50 @@
 {
-  "articles": []
+  "articles": [
+    {
+      "slug": "literal-and-natural",
+      "title": "Two meanings: the words and the message",
+      "summary": "Why a word-for-word translation can sound silly, and how to use both meanings.",
+      "group": "Meaning behind the words",
+      "body": [
+        {
+          "text": "Every French phrase has two sides. One is what the words say. The other is what the speaker means. In this app the first is called “Word for word” and the second is the “Real meaning”."
+        },
+        {
+          "text": "Sometimes the two are the same. Often they are not, and then only the real meaning is a good translation."
+        },
+        {
+          "picture": {
+            "literal": "👼☁️",
+            "literalText": "at the angels",
+            "meaning": "🎉😄",
+            "meaningText": "very happy"
+          }
+        },
+        {
+          "examples": [
+            {
+              "fr": "Elle est aux anges !",
+              "en": "She’s over the moon!",
+              "literal": "She is at the angels!"
+            }
+          ]
+        },
+        {
+          "text": "Nobody in the sentence is near an angel. The picture is a person so happy that they feel they are in heaven. English has the same idea, with a moon in place of angels."
+        },
+        {
+          "heading": "How to use both sides"
+        },
+        {
+          "list": [
+            "Read the real meaning first. That is what you say in English.",
+            "Then read the words one by one. They give you a picture, and the picture helps you remember.",
+            "When you speak French, start from the real meaning. Ask “What do I want to say?”, not “What is the French word for moon?”"
+          ]
+        }
+      ],
+      "mistake": "Translating an English idiom word by word. *Je suis sur la lune* does not mean you are happy. It only says that you are on the moon.",
+      "lesson": "unit-22/vocabulary/etre-aux-anges"
+    }
+  ]
 }
