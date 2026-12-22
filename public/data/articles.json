@@ -1563,6 +1563,65 @@
       ],
       "mistake": "Forgetting the match in words you can hear: *une voiture vert* should be *une voiture verte*, with a t sound at the end.",
       "lesson": "unit-21/grammar/before-or-after-the-meaning-changes"
+    },
+    {
+      "slug": "one-present",
+      "title": "Je mange: “I eat” and “I am eating”",
+      "summary": "French has one present where English has two.",
+      "group": "How French sentences work",
+      "body": [
+        {
+          "text": "English chooses between “I eat” and “I am eating”. French does not. *Je mange* covers both."
+        },
+        {
+          "examples": [
+            {
+              "fr": "Je mange à midi.",
+              "en": "I eat at noon."
+            },
+            {
+              "fr": "Je mange, je te rappelle.",
+              "en": "I’m eating, I’ll call you back.",
+              "literal": "I eat, I call you back."
+            }
+          ]
+        },
+        {
+          "text": "Words like *maintenant* (now) or *tous les jours* (every day) make the time clear."
+        },
+        {
+          "heading": "To stress “right now”"
+        },
+        {
+          "text": "Use *être en train de*. It has nothing to do with trains."
+        },
+        {
+          "examples": [
+            {
+              "fr": "Il est en train de dormir.",
+              "en": "He’s sleeping right now.",
+              "literal": "He is in the process of sleeping."
+            }
+          ]
+        },
+        {
+          "heading": "Things that still go on"
+        },
+        {
+          "text": "For something that started in the past and still goes on, French keeps the present, with *depuis*."
+        },
+        {
+          "examples": [
+            {
+              "fr": "J’habite ici depuis deux ans.",
+              "en": "I’ve lived here for two years.",
+              "literal": "I live here since two years."
+            }
+          ]
+        }
+      ],
+      "mistake": "*Je suis manger* for “I am eating”. Never put *suis* before a plain verb. Say *je mange*.",
+      "lesson": "unit-03/grammar/one-present-tense"
     }
   ]
 }
