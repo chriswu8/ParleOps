@@ -117,6 +117,49 @@
           "en": "That’s not a cat."
         }
       ]
+    },
+    {
+      "title": "4. Describing words match the noun",
+      "body": [
+        "A describing word changes with its noun. Add -e for a feminine noun and -s for a plural one. If the word already ends in -e, like rouge, the feminine stays the same.",
+        "Most describing words, and all colors, come after the noun."
+      ],
+      "table": {
+        "headers": [
+          "",
+          "One",
+          "Several"
+        ],
+        "rows": [
+          [
+            "Masculine",
+            "un vélo bleu",
+            "des vélos bleus"
+          ],
+          [
+            "Feminine",
+            "une lampe bleue",
+            "des lampes bleues"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "fr": "une lampe bleue",
+          "en": "a blue lamp",
+          "audio": "audio/01.06/01-question.mp3"
+        },
+        {
+          "fr": "des lampes bleues",
+          "en": "blue lamps",
+          "audio": "audio/01.06/01-answer.mp3"
+        },
+        {
+          "fr": "les chats gris",
+          "en": "the gray cats",
+          "audio": "audio/01.06/03-answer.mp3"
+        }
+      ]
     }
   ],
   "expressions": []
