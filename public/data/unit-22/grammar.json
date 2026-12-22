@@ -415,6 +415,26 @@
           "en": "I would like to know more."
         }
       ]
+    },
+    {
+      "title": "Ending a letter or email",
+      "body": [
+        "French letters end with set sentences. Cordialement works for almost any work email. Je t’embrasse and Bisous are for friends and family."
+      ],
+      "examples": [
+        {
+          "fr": "Cordialement, Rachelle Tremblay",
+          "en": "Kind regards, Rachelle Tremblay"
+        },
+        {
+          "fr": "Dans l’attente de votre réponse",
+          "en": "Looking forward to your reply"
+        },
+        {
+          "fr": "Je t’embrasse, à bientôt !",
+          "en": "Love, see you soon!"
+        }
+      ]
     }
   ]
 }
