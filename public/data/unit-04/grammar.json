@@ -62,6 +62,62 @@
           "audio": "audio/06.01/06.mp3"
         }
       ]
+    },
+    {
+      "title": "2. Going to a place: à, au, aux",
+      "body": [
+        "À means “to” or “at”. It joins with le to make au, and with les to make aux. It does not change before la or l’.",
+        "De (from, of) does the same thing: de + le becomes du, and de + les becomes des."
+      ],
+      "table": {
+        "headers": [
+          "",
+          "with à",
+          "with de"
+        ],
+        "rows": [
+          [
+            "le parc",
+            "au parc",
+            "du parc"
+          ],
+          [
+            "la gare",
+            "à la gare",
+            "de la gare"
+          ],
+          [
+            "l’hôtel",
+            "à l’hôtel",
+            "de l’hôtel"
+          ],
+          [
+            "les magasins",
+            "aux magasins",
+            "des magasins"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "fr": "Je vais au parc.",
+          "en": "I’m going to the park."
+        },
+        {
+          "fr": "à la pharmacie",
+          "en": "at the pharmacy",
+          "audio": "audio/04.11/07-answer.mp3"
+        },
+        {
+          "fr": "à l’agence de voyages",
+          "en": "at the travel agency",
+          "audio": "audio/04.11/06-answer.mp3"
+        },
+        {
+          "fr": "J’habite à côté du parc.",
+          "en": "I live next to the park."
+        }
+      ]
     }
   ],
   "expressions": []
