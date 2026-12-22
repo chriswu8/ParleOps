@@ -137,6 +137,27 @@
           "en": "What I like is silence."
         }
       ]
+    },
+    {
+      "title": "6. A ne that does not mean “not”",
+      "body": [
+        "In careful French, a small ne appears after avant que, à moins que, de peur que and avoir peur que. It has no meaning and you can leave it out.",
+        "With pas, the meaning does change: j’ai peur qu’il ne vienne pas."
+      ],
+      "examples": [
+        {
+          "fr": "Pars avant qu’il ne pleuve.",
+          "en": "Leave before it rains."
+        },
+        {
+          "fr": "J’ai peur qu’il ne tombe.",
+          "en": "I’m afraid he’ll fall."
+        },
+        {
+          "fr": "Il est plus grand que je ne pensais.",
+          "en": "He’s taller than I thought."
+        }
+      ]
     }
   ],
   "expressions": []
