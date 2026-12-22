@@ -1693,6 +1693,453 @@
           ]
         }
       ]
+    },
+    {
+      "title": "Movies, theater and television",
+      "extra": true,
+      "words": [
+        {
+          "forms": [
+            {
+              "fr": "le cinéma",
+              "ipa": "lə sinema",
+              "say": "luh see-nay-MAH",
+              "gender": "m."
+            }
+          ],
+          "en": "the movies, the movie theater",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "On est allés au cinéma.",
+              "en": "We went to the movies."
+            },
+            {
+              "fr": "J’adore le cinéma français.",
+              "en": "I love French movies."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la séance",
+              "ipa": "la seɑ̃s",
+              "say": "lah say-AH(N)SS",
+              "gender": "f."
+            }
+          ],
+          "en": "the showing",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "On a manqué la première séance.",
+              "en": "We missed the first showing."
+            },
+            {
+              "fr": "La séance commence à neuf heures.",
+              "en": "The showing starts at nine."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le film d’amour",
+              "ipa": "lə film damuʁ",
+              "say": "luh feelm dah-MOOR",
+              "gender": "m."
+            }
+          ],
+          "en": "the love story",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "C’est un beau film d’amour.",
+              "en": "It’s a beautiful love story."
+            },
+            {
+              "fr": "Elle a vu un film d’amour.",
+              "en": "She saw a love story."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le film d’aventures",
+              "ipa": "lə film davɑ̃tyʁ",
+              "say": "luh feelm dah-vah(n)-TEWR",
+              "gender": "m."
+            }
+          ],
+          "en": "the adventure movie",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "On a regardé un film d’aventures.",
+              "en": "We watched an adventure movie."
+            },
+            {
+              "fr": "J’aime les films d’aventures.",
+              "en": "I like adventure movies."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le film d’horreur",
+              "ipa": "lə film dɔʁœʁ",
+              "say": "luh feelm doh-RUHR",
+              "gender": "m."
+            }
+          ],
+          "en": "the horror movie",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Je n’ai pas aimé ce film d’horreur.",
+              "en": "I didn’t like that horror movie."
+            },
+            {
+              "fr": "Les films d’horreur me font peur.",
+              "en": "Horror movies scare me."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le dessin animé",
+              "ipa": "lə dɛsɛ̃ anime",
+              "say": "luh deh-seh(n) ah-nee-MAY",
+              "gender": "m."
+            }
+          ],
+          "en": "the cartoon",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Les enfants ont vu un dessin animé.",
+              "en": "The children saw a cartoon."
+            },
+            {
+              "fr": "un vieux dessin animé",
+              "en": "an old cartoon"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le documentaire",
+              "ipa": "lə dɔkymɑ̃tɛʁ",
+              "say": "luh doh-kew-mah(n)-TEHR",
+              "gender": "m."
+            }
+          ],
+          "en": "the documentary",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "J’ai vu un documentaire sur les ours.",
+              "en": "I saw a documentary about bears."
+            },
+            {
+              "fr": "Ce documentaire est passionnant.",
+              "en": "This documentary is fascinating."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la pièce de théâtre",
+              "ipa": "la pjɛs də teatʁ",
+              "say": "lah pyess duh tay-AHTR",
+              "gender": "f."
+            }
+          ],
+          "en": "the play",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "On a vu une pièce de théâtre.",
+              "en": "We saw a play."
+            },
+            {
+              "fr": "Il a écrit une pièce de théâtre.",
+              "en": "He wrote a play."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la salle de théâtre",
+              "ipa": "la sal də teatʁ",
+              "say": "lah sahl duh tay-AHTR",
+              "gender": "f."
+            }
+          ],
+          "en": "the theater (hall)",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "La salle de théâtre était pleine.",
+              "en": "The theater was full."
+            },
+            {
+              "fr": "une petite salle de théâtre",
+              "en": "a small theater"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "les spectateurs",
+              "ipa": "le spɛktatœʁ",
+              "say": "lay spek-tah-TUHR",
+              "gender": "m."
+            }
+          ],
+          "en": "the audience",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Les spectateurs ont ri.",
+              "en": "The audience laughed."
+            },
+            {
+              "fr": "cent spectateurs",
+              "en": "a hundred people in the audience"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le spectacle",
+              "ipa": "lə spɛktakl",
+              "say": "luh spek-TAHKL",
+              "gender": "m."
+            }
+          ],
+          "en": "the show",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Le spectacle a commencé à huit heures.",
+              "en": "The show started at eight."
+            },
+            {
+              "fr": "Quel beau spectacle !",
+              "en": "What a beautiful show!"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la comédie",
+              "ipa": "la kɔmedi",
+              "say": "lah koh-may-DEE",
+              "gender": "f.",
+              "audio": "audio/01.01/09.mp3"
+            }
+          ],
+          "en": "the comedy",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "J’ai vu une comédie musicale.",
+              "en": "I saw a musical."
+            },
+            {
+              "fr": "Cette comédie est très drôle.",
+              "en": "This comedy is very funny."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le drame",
+              "ipa": "lə dʁam",
+              "say": "luh DRAHM",
+              "gender": "m."
+            }
+          ],
+          "en": "the drama",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "C’est un drame en trois actes.",
+              "en": "It’s a drama in three acts."
+            },
+            {
+              "fr": "J’ai préféré le drame.",
+              "en": "I preferred the drama."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la tragédie",
+              "ipa": "la tʁaʒedi",
+              "say": "lah trah-zhay-DEE",
+              "gender": "f."
+            }
+          ],
+          "en": "the tragedy",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "une tragédie de Racine",
+              "en": "a tragedy by Racine"
+            },
+            {
+              "fr": "La tragédie finit mal.",
+              "en": "The tragedy ends badly."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le cirque",
+              "ipa": "lə siʁk",
+              "say": "luh SEERK",
+              "gender": "m."
+            }
+          ],
+          "en": "the circus",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Nous sommes allés au cirque.",
+              "en": "We went to the circus."
+            },
+            {
+              "fr": "Le cirque arrive en ville.",
+              "en": "The circus is coming to town."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la télévision",
+              "ipa": "la televizjɔ̃",
+              "say": "lah tay-lay-vee-ZYOH(N)",
+              "gender": "f."
+            }
+          ],
+          "en": "television",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "J’ai regardé la télévision.",
+              "en": "I watched television."
+            },
+            {
+              "fr": "La télévision est cassée.",
+              "en": "The television is broken."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la chaîne",
+              "ipa": "la ʃɛn",
+              "say": "lah SHEN",
+              "gender": "f."
+            }
+          ],
+          "en": "the channel",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "J’ai changé de chaîne.",
+              "en": "I changed the channel."
+            },
+            {
+              "fr": "C’est sur quelle chaîne ?",
+              "en": "What channel is it on?"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "l’émission",
+              "ipa": "lemisjɔ̃",
+              "say": "lay-mee-SYOH(N)",
+              "gender": "f."
+            }
+          ],
+          "en": "the program",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Tu as vu l’émission ?",
+              "en": "Did you see the program?"
+            },
+            {
+              "fr": "une émission de cuisine",
+              "en": "a cooking show"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la radio",
+              "ipa": "la ʁadjo",
+              "say": "lah rah-DYOH",
+              "gender": "f."
+            }
+          ],
+          "en": "the radio",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "J’ai écouté la radio.",
+              "en": "I listened to the radio."
+            },
+            {
+              "fr": "une radio québécoise",
+              "en": "a radio station from Québec"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le podcast",
+              "ipa": "lə pɔdkast",
+              "say": "luh pud-KAHST",
+              "gender": "m."
+            }
+          ],
+          "en": "the podcast",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "J’ai écouté un podcast en français.",
+              "en": "I listened to a podcast in French."
+            },
+            {
+              "fr": "Ce podcast est court.",
+              "en": "This podcast is short."
+            }
+          ]
+        }
+      ]
     }
   ]
 }
