@@ -68,7 +68,7 @@
       "number": 10,
       "title": "Hier",
       "summary": "Say what you did yesterday.",
-      "ready": false
+      "ready": true
     },
     {
       "id": "unit-11",
