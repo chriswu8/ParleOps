@@ -96,7 +96,7 @@
       "number": 14,
       "title": "Ça s’écrit comment ?",
       "summary": "Say the alphabet, read French spelling and spell your name out loud.",
-      "ready": false
+      "ready": true
     },
     {
       "id": "unit-15",
