@@ -14776,5 +14776,106 @@
     "articles": [
       "false-friends"
     ]
+  },
+  "la-figure": {
+    "headword": "la figure",
+    "picture": {
+      "meaning": "🙂"
+    },
+    "meaning": "The face, in everyday speech. *Le visage* is a bit more careful.",
+    "mistake": "It is not a number. That is *un chiffre*.",
+    "articles": [
+      "false-friends"
+    ]
+  },
+  "le-cou": {
+    "headword": "le cou",
+    "picture": {
+      "meaning": "🧣"
+    },
+    "meaning": "The neck.",
+    "mistake": "It sounds the same as *un coup* (a hit) and *le coût* (the cost)."
+  },
+  "la-voile": {
+    "headword": "la voile",
+    "picture": {
+      "meaning": "⛵👰"
+    },
+    "meaning": "*La voile* is a sail, or sailing. *Le voile* is a veil."
+  },
+  "la-course": {
+    "headword": "la course",
+    "picture": {
+      "meaning": "🏁🛒"
+    },
+    "meaning": "A race or running. In the plural, *faire les courses* is to do the shopping.",
+    "mistake": "A class is *un cours*."
+  },
+  "le-cours": {
+    "headword": "le cours",
+    "picture": {
+      "meaning": "🧑‍🏫"
+    },
+    "meaning": "A class or a course.",
+    "mistake": "Do not mix it up with *la cour* (the yard) or *une course* (a race)."
+  },
+  "le-footing": {
+    "headword": "le footing",
+    "picture": {
+      "meaning": "🏃"
+    },
+    "meaning": "Jogging. It looks English, but English does not use it this way.",
+    "articles": [
+      "false-friends"
+    ]
+  },
+  "le-spectacle": {
+    "headword": "le spectacle",
+    "picture": {
+      "meaning": "🎭"
+    },
+    "meaning": "A show on stage.",
+    "mistake": "Glasses for your eyes are *des lunettes*.",
+    "articles": [
+      "false-friends"
+    ]
+  },
+  "la-chaine": {
+    "headword": "la chaîne",
+    "picture": {
+      "meaning": "⛓️📺"
+    },
+    "meaning": "A chain, or a TV channel.",
+    "articles": [
+      "false-friends"
+    ]
+  },
+  "l-emission": {
+    "headword": "l’émission",
+    "picture": {
+      "meaning": "📺"
+    },
+    "meaning": "A TV or radio program."
+  },
+  "la-souris": {
+    "headword": "la souris",
+    "picture": {
+      "meaning": "🐭🖱️"
+    },
+    "meaning": "A mouse, the animal or the one for a computer."
+  },
+  "la-note": {
+    "headword": "la note",
+    "picture": {
+      "meaning": "📝"
+    },
+    "meaning": "A grade at school, a short note, or a hotel bill."
+  },
+  "le-vol": {
+    "headword": "le vol",
+    "picture": {
+      "meaning": "✈️🦹"
+    },
+    "meaning": "A flight, or a theft. *Voler* means both to fly and to steal."
   }
 }
