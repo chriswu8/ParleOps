@@ -167,6 +167,60 @@
           "audio": "audio/06.03/03.mp3"
         }
       ]
+    },
+    {
+      "type": "repeat",
+      "title": "Repeat after me",
+      "instructions": "You hear each sentence twice, with a pause in between for you to speak. Try 0.75x first.",
+      "items": [
+        {
+          "fr": "le dernier train",
+          "en": "the last train",
+          "tip": "Dernier ends in ay. The r is silent.",
+          "audio": "audio/01.06/09-question.mp3"
+        },
+        {
+          "fr": "Éliane part pour New York.",
+          "en": "Éliane is leaving for New York.",
+          "tip": "The t of part is silent.",
+          "audio": "audio/07.01/04.mp3"
+        },
+        {
+          "fr": "Ils arrivent du Canada.",
+          "en": "They’re arriving from Canada.",
+          "tip": "Link ils and arrivent with a z: eel-zah-REEV.",
+          "audio": "audio/06.12/09.mp3"
+        },
+        {
+          "fr": "J’espère voyager en été.",
+          "en": "I hope to travel in the summer.",
+          "tip": "Link en and été: ah(n)-nay-TAY.",
+          "audio": "audio/05.06/03.mp3"
+        },
+        {
+          "fr": "Dois-tu partir ?",
+          "en": "Do you have to leave?",
+          "tip": "Dois is DWAH. Your voice rises on partir.",
+          "audio": "audio/07.09/04.mp3"
+        },
+        {
+          "fr": "J’y vais bientôt.",
+          "en": "I’m going there soon.",
+          "tip": "J’y is one quick beat: zhee.",
+          "audio": "audio/09.11/03-answer.mp3"
+        },
+        {
+          "fr": "La montagne est belle en hiver.",
+          "en": "The mountain is beautiful in winter.",
+          "tip": "Use the “ny” sound in montagne."
+        },
+        {
+          "fr": "Au Québec, tout le monde parle français.",
+          "en": "In Québec, everyone speaks French.",
+          "tip": "Join tout le monde into one group: tool-MOH(N)D.",
+          "audio": "audio/06.12/06.mp3"
+        }
+      ]
     }
   ]
 }
