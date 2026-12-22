@@ -59,6 +59,43 @@
           "en": "She must have forgotten!"
         }
       ]
+    },
+    {
+      "title": "2. Glad that you came: the past subjunctive",
+      "body": [
+        "After phrases that take the subjunctive, use this form when the second action is already over. Put avoir or être in the subjunctive and add the past participle."
+      ],
+      "table": {
+        "headers": [
+          "Now or later",
+          "Already over"
+        ],
+        "rows": [
+          [
+            "Je suis ravi qu’il vienne.",
+            "Je suis ravi qu’il soit venu."
+          ],
+          [
+            "J’ai peur qu’il oublie.",
+            "J’ai peur qu’il ait oublié."
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "fr": "Je suis contente que tu sois venu.",
+          "en": "I’m glad you came. (a woman speaking)",
+          "voice": "female"
+        },
+        {
+          "fr": "C’est dommage qu’il ait plu.",
+          "en": "It’s too bad it rained."
+        },
+        {
+          "fr": "Je doute qu’elle ait compris.",
+          "en": "I doubt she understood."
+        }
+      ]
     }
   ],
   "expressions": []
