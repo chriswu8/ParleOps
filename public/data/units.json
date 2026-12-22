@@ -90,6 +90,69 @@
       "title": "Entre amis",
       "summary": "Meet new people, invite them over, and say what you want, hope and doubt.",
       "ready": true
+    },
+    {
+      "id": "unit-14",
+      "number": 14,
+      "title": "Ça s’écrit comment ?",
+      "summary": "Say the alphabet, read French spelling and spell your name out loud.",
+      "ready": false
+    },
+    {
+      "id": "unit-15",
+      "number": 15,
+      "title": "On m’a dit que...",
+      "summary": "Pass on what people said, and say yes, no, sorry and thanks in many ways.",
+      "ready": false
+    },
+    {
+      "id": "unit-16",
+      "number": 16,
+      "title": "Aux nouvelles",
+      "summary": "Follow the news, and explain causes and results.",
+      "ready": false
+    },
+    {
+      "id": "unit-17",
+      "number": 17,
+      "title": "Quand tout sera prêt",
+      "summary": "Get ready for the holidays, and talk about regrets and things that will be done.",
+      "ready": false
+    },
+    {
+      "id": "unit-18",
+      "number": 18,
+      "title": "Je me fais couper les cheveux",
+      "summary": "Have things done for you, and talk about health and hobbies.",
+      "ready": false
+    },
+    {
+      "id": "unit-19",
+      "number": 19,
+      "title": "À mon avis",
+      "summary": "Give your opinion, compare ideas and disagree politely.",
+      "ready": false
+    },
+    {
+      "id": "unit-20",
+      "number": 20,
+      "title": "Il était une fois",
+      "summary": "Follow a story in book French, and tell your own.",
+      "ready": false
+    },
+    {
+      "id": "unit-21",
+      "number": 21,
+      "title": "Le mot juste",
+      "summary": "Build new words, avoid false friends and choose between look-alikes.",
+      "ready": false
+    },
+    {
+      "id": "unit-22",
+      "number": 22,
+      "title": "Le poste auquel je pense",
+      "summary": "Talk about jobs and papers, and link ideas like a careful speaker.",
+      "ready": false
     }
   ]
 }

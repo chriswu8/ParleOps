@@ -17,6 +17,15 @@ Work from the top. Each item should land as several small commits.
 - [x] Unit 11: Souvenirs
 - [x] Unit 12: Demain
 - [x] Unit 13: Entre amis
+- [ ] Unit 14: Ça s’écrit comment ?
+- [ ] Unit 15: On m’a dit que...
+- [ ] Unit 16: Aux nouvelles
+- [ ] Unit 17: Quand tout sera prêt
+- [ ] Unit 18: Je me fais couper les cheveux
+- [ ] Unit 19: À mon avis
+- [ ] Unit 20: Il était une fois
+- [ ] Unit 21: Le mot juste
+- [ ] Unit 22: Le poste auquel je pense
 
 ## App
 

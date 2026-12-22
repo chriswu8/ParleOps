@@ -22,3 +22,22 @@ The chapter numbers refer to *Easy French Step-by-Step*.
 | 11 | Memories | imperfect | Ch. 12, 14 |
 | 12 | Tomorrow | future and conditional | Ch. 15 |
 | 13 | Friends and a new home | subjunctive, relative pronouns | Ch. 8, 11, 16 |
+
+## Units beyond the textbook
+
+Units 14 to 22 cover A1 to B2 topics that the textbook leaves out or only
+touches. The topic list was checked against the public outline of
+[Learn French With Clémence](https://www.learnfrenchwithclemence.com/course-curriculum).
+All dialogues, explanations and examples are written for this course.
+
+| Unit | Theme | Main grammar | Level |
+| --- | --- | --- | --- |
+| 14 | Spelling and sounds | alphabet, accents, homophones, punctuation | A1 |
+| 15 | Passing on news | reported speech, indefinite pronouns, moi-même | B1 |
+| 16 | The news | passive, nouns from verbs, cause and effect | B1 |
+| 17 | Holidays | future perfect, past subjunctive, time clauses | B2 |
+| 18 | Having things done | faire, se faire and laisser + verb, y and en | B2 |
+| 19 | Opinions | connectors, contrast, purpose, emphasis | B2 |
+| 20 | Stories | passé simple, present participle, inversion | B2 |
+| 21 | Choosing words | prefixes, suffixes, false friends, word pairs | B1, B2 |
+| 22 | Work and papers | auquel, duquel, review of articles, pronouns and negatives | B2 |
