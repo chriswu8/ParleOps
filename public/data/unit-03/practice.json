@@ -162,6 +162,61 @@
           "hint": "She plays tennis."
         }
       ]
+    },
+    {
+      "type": "repeat",
+      "title": "Repeat after me",
+      "instructions": "You hear each sentence twice, with a pause in between for you to speak. Try 0.75x first.",
+      "items": [
+        {
+          "fr": "J’aime danser.",
+          "en": "I like to dance.",
+          "tip": "Two beats of energy: zhem dah(n)-SAY.",
+          "audio": "audio/07.09/01.mp3"
+        },
+        {
+          "fr": "J’écoute la radio le matin.",
+          "en": "I listen to the radio in the morning.",
+          "tip": "End matin on a nasal vowel. Do not close on the n.",
+          "audio": "audio/03.05/01.mp3"
+        },
+        {
+          "fr": "Nous étudions après les cours.",
+          "en": "We study after class.",
+          "tip": "Link nous to the verb with a z: noo-zay-tew-DYOH(N).",
+          "audio": "audio/03.05/02.mp3"
+        },
+        {
+          "fr": "Travaillez-vous en ville ?",
+          "en": "Do you work in town?",
+          "tip": "Travaillez has a y sound. Ville has a real l.",
+          "audio": "audio/03.10/03.mp3"
+        },
+        {
+          "fr": "Aimez-vous la musique ?",
+          "en": "Do you like music?",
+          "tip": "Let your voice rise on musique.",
+          "audio": "audio/03.10/04.mp3"
+        },
+        {
+          "fr": "Quand étudies-tu ?",
+          "en": "When do you study?",
+          "tip": "Both étudies and tu have the French u.",
+          "audio": "audio/03.12/10.mp3"
+        },
+        {
+          "fr": "Est-ce que tu travailles dans une librairie ?",
+          "en": "Do you work in a bookstore?",
+          "tip": "Keep est-ce que quick: ESS-kuh.",
+          "audio": "audio/03.08/06-answer.mp3"
+        },
+        {
+          "fr": "Elles sont souvent au café.",
+          "en": "They are often at the café.",
+          "tip": "Souvent ends in a nasal vowel, and the t is silent here.",
+          "audio": "audio/02.07/06.mp3"
+        }
+      ]
     }
   ]
 }
