@@ -122,6 +122,65 @@
           "en": "Merry Christmas, Loïc!"
         }
       ]
+    },
+    {
+      "title": "3. Two or three letters, one vowel",
+      "body": [
+        "These groups always make a single sound. Do not say the letters one by one.",
+        "The word for bird, oiseau, has six letters and only four sounds: wah-ZOH."
+      ],
+      "table": {
+        "headers": [
+          "Letters",
+          "Sound",
+          "Example"
+        ],
+        "rows": [
+          [
+            "ai, ei",
+            "eh",
+            "le lait, la neige"
+          ],
+          [
+            "au, eau",
+            "oh",
+            "jaune, l’eau"
+          ],
+          [
+            "ou",
+            "oo",
+            "la soupe"
+          ],
+          [
+            "oi",
+            "wah",
+            "le roi"
+          ],
+          [
+            "eu, œu",
+            "uh",
+            "deux, la sœur"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "fr": "J’ai mis de l’eau dans le seau.",
+          "en": "I put water in the bucket."
+        },
+        {
+          "fr": "Voilà trois oiseaux.",
+          "en": "There are three birds."
+        },
+        {
+          "fr": "Ma sœur a deux neveux.",
+          "en": "My sister has two nephews."
+        },
+        {
+          "fr": "Le roi boit du lait.",
+          "en": "The king drinks milk."
+        }
+      ]
     }
   ],
   "expressions": []
