@@ -199,6 +199,28 @@
           "audio": "audio/02.07/06.mp3"
         }
       ]
+    },
+    {
+      "title": "Verbs that start with a vowel",
+      "body": [
+        "Je becomes j’ before a vowel or a silent h: j’aime, j’habite. The s of nous, vous, ils and elles turns into a z sound that links to the verb.",
+        "That z helps you hear a plural. Il aime is ee-LEM. Ils aiment is eel-ZEM."
+      ],
+      "examples": [
+        {
+          "fr": "nous habitons",
+          "en": "we live",
+          "audio": "audio/03.02/06.mp3"
+        },
+        {
+          "fr": "Il aime la musique.",
+          "en": "He likes music."
+        },
+        {
+          "fr": "Ils aiment la musique.",
+          "en": "They like music."
+        }
+      ]
     }
   ]
 }
