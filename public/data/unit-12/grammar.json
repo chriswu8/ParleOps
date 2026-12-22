@@ -1,0 +1,68 @@
+{
+  "grammar": [
+    {
+      "title": "1. The future: I will",
+      "body": [
+        "Add the endings in the table to the full verb: parler, je parlerai. For -re verbs, drop the final -e first: prendre, je prendrai.",
+        "The endings look like the present of avoir: ai, as, a, ont."
+      ],
+      "table": {
+        "headers": [
+          "Person",
+          "parler",
+          "prendre"
+        ],
+        "rows": [
+          [
+            "je",
+            "parlerai",
+            "prendrai"
+          ],
+          [
+            "tu",
+            "parleras",
+            "prendras"
+          ],
+          [
+            "il, elle, on",
+            "parlera",
+            "prendra"
+          ],
+          [
+            "nous",
+            "parlerons",
+            "prendrons"
+          ],
+          [
+            "vous",
+            "parlerez",
+            "prendrez"
+          ],
+          [
+            "ils, elles",
+            "parleront",
+            "prendront"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "fr": "Olivier achètera ses billets.",
+          "en": "Olivier will buy his tickets.",
+          "audio": "audio/15.01/02.mp3"
+        },
+        {
+          "fr": "nous prendrons le train",
+          "en": "we will take the train",
+          "audio": "audio/15.01/03.mp3"
+        },
+        {
+          "fr": "Renée partira.",
+          "en": "Renée will leave.",
+          "audio": "audio/15.01/01.mp3"
+        }
+      ]
+    }
+  ],
+  "expressions": []
+}
