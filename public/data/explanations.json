@@ -13184,5 +13184,252 @@
     "articles": [
       "words-built-from-words"
     ]
+  },
+  "les-nouvelles": {
+    "headword": "les nouvelles",
+    "picture": {
+      "meaning": "📰"
+    },
+    "meaning": "The news. One piece of news is *une nouvelle*.",
+    "mistake": "In a bookshop, *une nouvelle* is a short story. A novel is *un roman*."
+  },
+  "le-feu-d-artifice": {
+    "headword": "le feu d’artifice",
+    "literal": "fire of artifice",
+    "words": [
+      {
+        "word": "feu",
+        "en": "fire"
+      },
+      {
+        "word": "d’",
+        "en": "of"
+      },
+      {
+        "word": "artifice",
+        "en": "clever trick"
+      }
+    ],
+    "picture": {
+      "meaning": "🎆"
+    },
+    "meaning": "Fireworks. In French one show is singular: *un feu d’artifice*.",
+    "articles": [
+      "words-built-from-words"
+    ]
+  },
+  "la-buche-de-noel": {
+    "headword": "la bûche de Noël",
+    "literal": "log of Christmas",
+    "words": [
+      {
+        "word": "bûche",
+        "en": "log"
+      },
+      {
+        "word": "de",
+        "en": "of"
+      },
+      {
+        "word": "Noël",
+        "en": "Christmas"
+      }
+    ],
+    "picture": {
+      "meaning": "🪵🍰"
+    },
+    "meaning": "A cake in the shape of a log, eaten at Christmas.",
+    "articles": [
+      "words-built-from-words"
+    ]
+  },
+  "le-nouvel-an": {
+    "headword": "le Nouvel An",
+    "literal": "New Year",
+    "words": [
+      {
+        "word": "Nouvel",
+        "en": "new"
+      },
+      {
+        "word": "An",
+        "en": "year"
+      }
+    ],
+    "picture": {
+      "meaning": "🎆"
+    },
+    "meaning": "New Year’s. The first day of the year is *le jour de l’An*.",
+    "articles": [
+      "words-built-from-words"
+    ]
+  },
+  "etre-enceinte": {
+    "headword": "être enceinte",
+    "words": [
+      {
+        "word": "être",
+        "en": "to be"
+      },
+      {
+        "word": "enceinte",
+        "en": "pregnant"
+      }
+    ],
+    "picture": {
+      "meaning": "🤰"
+    },
+    "meaning": "To be pregnant.",
+    "mistake": "It looks like *être en sainte* or “encircled”, but learn it as it is. Never use *plein* for a woman: it is only for animals."
+  },
+  "se-faire-couper-les-cheveux": {
+    "headword": "se faire couper les cheveux",
+    "literal": "to make oneself cut the hairs",
+    "words": [
+      {
+        "word": "se",
+        "en": "oneself"
+      },
+      {
+        "word": "faire",
+        "en": "to make, to do"
+      },
+      {
+        "word": "couper",
+        "en": "to cut"
+      },
+      {
+        "word": "les",
+        "en": "the"
+      },
+      {
+        "word": "cheveux",
+        "en": "hairs"
+      }
+    ],
+    "picture": {
+      "meaning": "💇"
+    },
+    "meaning": "To get a haircut. Someone else does the cutting, and *faire* shows that.",
+    "mistake": "*Je me coupe les cheveux* means you cut your own hair.",
+    "articles": [
+      "verbs-with-se",
+      "faire-makes-and-does"
+    ]
+  },
+  "faire-reparer": {
+    "headword": "faire réparer",
+    "literal": "to make repair",
+    "words": [
+      {
+        "word": "faire",
+        "en": "to make, to do"
+      },
+      {
+        "word": "réparer",
+        "en": "to repair"
+      }
+    ],
+    "picture": {
+      "meaning": "🔧"
+    },
+    "meaning": "To have something repaired by someone else.",
+    "mistake": "*Je répare le vélo* means you do it yourself. *Je fais réparer le vélo* means a shop does it.",
+    "articles": [
+      "faire-makes-and-does"
+    ]
+  },
+  "laisser-faire": {
+    "headword": "laisser faire",
+    "literal": "to let do",
+    "words": [
+      {
+        "word": "laisser",
+        "en": "to let"
+      },
+      {
+        "word": "faire",
+        "en": "to make, to do"
+      }
+    ],
+    "picture": {
+      "meaning": "🤲"
+    },
+    "meaning": "To let someone do what they want, or not to step in.",
+    "articles": [
+      "faire-makes-and-does",
+      "words-built-from-words"
+    ]
+  },
+  "les-urgences": {
+    "headword": "les urgences",
+    "picture": {
+      "meaning": "🚑"
+    },
+    "meaning": "The emergency room of a hospital."
+  },
+  "le-sac-a-dos": {
+    "headword": "le sac à dos",
+    "literal": "bag for back",
+    "words": [
+      {
+        "word": "sac",
+        "en": "bag"
+      },
+      {
+        "word": "à",
+        "en": "for"
+      },
+      {
+        "word": "dos",
+        "en": "back"
+      }
+    ],
+    "picture": {
+      "meaning": "🎒"
+    },
+    "meaning": "A backpack.",
+    "articles": [
+      "words-built-from-words"
+    ]
+  },
+  "la-mauvaise-herbe": {
+    "headword": "la mauvaise herbe",
+    "literal": "bad grass",
+    "words": [
+      {
+        "word": "mauvaise",
+        "en": "bad"
+      },
+      {
+        "word": "herbe",
+        "en": "grass"
+      }
+    ],
+    "picture": {
+      "meaning": "🌿"
+    },
+    "meaning": "A weed.",
+    "articles": [
+      "words-built-from-words"
+    ]
+  },
+  "meme-si": {
+    "headword": "même si",
+    "literal": "same if",
+    "words": [
+      {
+        "word": "même",
+        "en": "same, even"
+      },
+      {
+        "word": "si",
+        "en": "if"
+      }
+    ],
+    "picture": {
+      "meaning": "↔️"
+    },
+    "meaning": "Even if, even though."
   }
 }
