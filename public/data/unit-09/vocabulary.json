@@ -1273,6 +1273,211 @@
           ]
         }
       ]
+    },
+    {
+      "title": "Asia and the Americas",
+      "extra": true,
+      "words": [
+        {
+          "forms": [
+            {
+              "fr": "la Chine",
+              "ipa": "la ʃin",
+              "say": "lah SHEEN",
+              "gender": "f."
+            }
+          ],
+          "en": "China",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Je voyage en Chine.",
+              "en": "I’m traveling in China."
+            },
+            {
+              "fr": "La Chine est immense.",
+              "en": "China is huge."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le Japon",
+              "ipa": "lə ʒapɔ̃",
+              "say": "luh zhah-POH(N)",
+              "gender": "m."
+            }
+          ],
+          "en": "Japan",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Elle étudie au Japon.",
+              "en": "She’s studying in Japan."
+            },
+            {
+              "fr": "Je rêve d’aller au Japon.",
+              "en": "I dream of going to Japan."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le Viêt-Nam",
+              "ipa": "lə vjɛtnam",
+              "say": "luh vyet-NAHM",
+              "gender": "m."
+            }
+          ],
+          "en": "Vietnam",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "On mange bien au Viêt-Nam.",
+              "en": "You eat well in Vietnam."
+            },
+            {
+              "fr": "Sa famille vient du Viêt-Nam.",
+              "en": "Her family comes from Vietnam."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la Thaïlande",
+              "ipa": "la tajlɑ̃d",
+              "say": "lah tah-ee-LAH(N)D",
+              "gender": "f."
+            }
+          ],
+          "en": "Thailand",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Ils partent en Thaïlande.",
+              "en": "They’re leaving for Thailand."
+            },
+            {
+              "fr": "La Thaïlande est loin.",
+              "en": "Thailand is far away."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "l’Indonésie",
+              "ipa": "lɛ̃dɔnezi",
+              "say": "leh(n)-doh-nay-ZEE",
+              "gender": "f."
+            }
+          ],
+          "en": "Indonesia",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "L’Indonésie a beaucoup d’îles.",
+              "en": "Indonesia has a lot of islands."
+            },
+            {
+              "fr": "Bali est en Indonésie.",
+              "en": "Bali is in Indonesia."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le Pakistan",
+              "ipa": "lə pakistɑ̃",
+              "say": "luh pah-keess-TAH(N)",
+              "gender": "m."
+            }
+          ],
+          "en": "Pakistan",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Il vient du Pakistan.",
+              "en": "He comes from Pakistan."
+            },
+            {
+              "fr": "Lahore est au Pakistan.",
+              "en": "Lahore is in Pakistan."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "l’Afghanistan",
+              "ipa": "lafɡanistɑ̃",
+              "say": "lahf-gah-neess-TAH(N)",
+              "gender": "m."
+            }
+          ],
+          "en": "Afghanistan",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Kaboul est en Afghanistan.",
+              "en": "Kabul is in Afghanistan.",
+              "audio": "audio/06.12/08.mp3"
+            },
+            {
+              "fr": "Elle vient d’Afghanistan.",
+              "en": "She comes from Afghanistan."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le Mexique",
+              "ipa": "lə mɛksik",
+              "say": "luh mek-SEEK",
+              "gender": "m."
+            }
+          ],
+          "en": "Mexico",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Nous allons au Mexique en hiver.",
+              "en": "We go to Mexico in winter."
+            },
+            {
+              "fr": "Il revient du Mexique.",
+              "en": "He’s coming back from Mexico."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "Haïti",
+              "ipa": "aiti",
+              "say": "ah-ee-TEE",
+              "gender": "f."
+            }
+          ],
+          "en": "Haiti",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Mon voisin vient d’Haïti.",
+              "en": "My neighbor comes from Haiti."
+            },
+            {
+              "fr": "On parle créole en Haïti.",
+              "en": "People speak Creole in Haiti."
+            }
+          ]
+        }
+      ]
     }
   ]
 }
