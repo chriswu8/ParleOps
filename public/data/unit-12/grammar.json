@@ -279,6 +279,27 @@
           "en": "You should have told me."
         }
       ]
+    },
+    {
+      "title": "9. Two pronouns together",
+      "body": [
+        "Me, te, nous and vous go before le, la and les: il me le donne. Le, la and les go before lui and leur: je le lui donne. Y and en always come last.",
+        "In a positive command they follow the verb: Donne-le-moi !"
+      ],
+      "examples": [
+        {
+          "fr": "Je te le promets.",
+          "en": "I promise you."
+        },
+        {
+          "fr": "Tu me la prêteras ?",
+          "en": "Will you lend it to me?"
+        },
+        {
+          "fr": "Il leur en parlera.",
+          "en": "He’ll talk to them about it."
+        }
+      ]
     }
   ],
   "expressions": [
