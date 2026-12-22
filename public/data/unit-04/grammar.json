@@ -163,6 +163,33 @@
           "audio": "audio/11.10/08-answer.mp3"
         }
       ]
+    },
+    {
+      "title": "5. Asking with question words",
+      "body": [
+        "There are three ways to ask the same thing. Everyday speech often puts the question word last: Tu vas où ? The form with est-ce que works everywhere: Où est-ce que tu vas ? Swapping the verb and pronoun is more careful: Où vas-tu ?",
+        "Answer pourquoi with parce que (because)."
+      ],
+      "examples": [
+        {
+          "fr": "Tu vas où ?",
+          "en": "Where are you going?"
+        },
+        {
+          "fr": "Où est-ce que tu vas ?",
+          "en": "Where are you going?"
+        },
+        {
+          "fr": "Où est la librairie ?",
+          "en": "Where is the bookstore?",
+          "audio": "audio/03.12/08.mp3"
+        },
+        {
+          "fr": "Quel restaurant aimes-tu ?",
+          "en": "Which restaurant do you like?",
+          "audio": "audio/03.12/01.mp3"
+        }
+      ]
     }
   ],
   "expressions": []
