@@ -2663,6 +2663,92 @@
       ],
       "mistake": "Learning a casual word first and using it with everyone. Understand it, but answer with the everyday word.",
       "lesson": "unit-15/grammar/casual-or-polite"
+    },
+    {
+      "slug": "france-and-quebec",
+      "title": "France and Québec: same language, different words",
+      "summary": "Meals, mornings and a few surprises.",
+      "group": "Talking to people",
+      "body": [
+        {
+          "text": "French speakers in France and Québec understand each other. Some daily words differ, as with British and American English."
+        },
+        {
+          "table": {
+            "headers": [
+              "English",
+              "France",
+              "Québec"
+            ],
+            "rows": [
+              [
+                "breakfast",
+                "le petit déjeuner",
+                "le déjeuner"
+              ],
+              [
+                "lunch",
+                "le déjeuner",
+                "le dîner"
+              ],
+              [
+                "dinner",
+                "le dîner",
+                "le souper"
+              ],
+              [
+                "a car",
+                "une voiture",
+                "une voiture, un char (casual)"
+              ],
+              [
+                "the weekend",
+                "le week-end",
+                "la fin de semaine"
+              ],
+              [
+                "an email",
+                "un mail",
+                "un courriel"
+              ],
+              [
+                "to shop",
+                "faire du shopping",
+                "magasiner"
+              ],
+              [
+                "you’re welcome",
+                "de rien",
+                "bienvenue"
+              ],
+              [
+                "a boyfriend",
+                "un copain",
+                "un chum (casual)"
+              ]
+            ]
+          }
+        },
+        {
+          "examples": [
+            {
+              "fr": "Tu viens souper ?",
+              "en": "Are you coming for dinner?"
+            }
+          ]
+        },
+        {
+          "text": "In France, souper is an old word for a late meal. In Québec, Belgium and Switzerland, it is the normal evening meal."
+        },
+        {
+          "heading": "Numbers"
+        },
+        {
+          "text": "In Belgium and Switzerland, 70 is *septante* and 90 is *nonante*. France and Québec say *soixante-dix* and *quatre-vingt-dix*."
+        }
+      ],
+      "mistake": "Thinking that one is right and the other is wrong. Use the words of the people around you.",
+      "lesson": "unit-05/vocabulary/le-petit-dejeuner"
     }
   ]
 }
