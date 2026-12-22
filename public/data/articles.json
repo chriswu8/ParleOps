@@ -1829,6 +1829,76 @@
       ],
       "mistake": "*Je veux que je parte*. Same person, so say *je veux partir*.",
       "lesson": "unit-13/grammar/a-new-verb-form-the-subjunctive"
+    },
+    {
+      "slug": "asking-questions",
+      "title": "Three ways to ask one question",
+      "summary": "Your voice, est-ce que, or the verb first.",
+      "group": "How French sentences work",
+      "body": [
+        {
+          "text": "The same question has three forms. They mean the same thing. What changes is how careful you sound."
+        },
+        {
+          "table": {
+            "headers": [
+              "Form",
+              "Example",
+              "How it sounds"
+            ],
+            "rows": [
+              [
+                "your voice goes up",
+                "Tu as faim ?",
+                "casual, the most common in speech"
+              ],
+              [
+                "est-ce que in front",
+                "Est-ce que tu as faim ?",
+                "neutral, safe everywhere"
+              ],
+              [
+                "verb first",
+                "As-tu faim ?",
+                "careful, common in writing"
+              ]
+            ]
+          }
+        },
+        {
+          "text": "*Est-ce que* says “is it that”, but it only marks a question. Treat it as one word: ess-kuh."
+        },
+        {
+          "heading": "With a question word"
+        },
+        {
+          "examples": [
+            {
+              "fr": "Tu habites où ?",
+              "en": "Where do you live?",
+              "literal": "You live where?"
+            },
+            {
+              "fr": "Où est-ce que tu habites ?",
+              "en": "Where do you live?",
+              "literal": "Where is it that you live?"
+            },
+            {
+              "fr": "Où habites-tu ?",
+              "en": "Where do you live?",
+              "literal": "Where live you?"
+            }
+          ]
+        },
+        {
+          "heading": "The extra t"
+        },
+        {
+          "text": "When the verb ends in a vowel, a t *slips* in before *il* and *elle*: *parle-t-il ?* It has no meaning. It only makes the words easier to say."
+        }
+      ],
+      "mistake": "Looking for “do”. French has no word for it. Do you like coffee? is just *tu aimes le café ?*",
+      "lesson": "unit-03/grammar/questions-with-est-ce-que"
     }
   ]
 }
