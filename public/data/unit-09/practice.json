@@ -1,0 +1,102 @@
+{
+  "exercises": [
+    {
+      "type": "listen",
+      "title": "Listen and identify",
+      "instructions": "Play each sentence, then choose what you heard or what it means.",
+      "items": [
+        {
+          "fr": "Ils arrivent du Canada.",
+          "en": "They’re arriving from Canada.",
+          "answer": "du Canada",
+          "choices": [
+            "au Canada",
+            "du Canada",
+            "le Canada"
+          ],
+          "audio": "audio/06.12/09.mp3"
+        },
+        {
+          "fr": "Cet avion arrive des États-Unis.",
+          "en": "This plane is arriving from the United States.",
+          "answer": "des États-Unis",
+          "choices": [
+            "aux États-Unis",
+            "des États-Unis",
+            "de France"
+          ],
+          "audio": "audio/06.12/13.mp3"
+        },
+        {
+          "fr": "Éliane part pour New York.",
+          "en": "Éliane is leaving for New York.",
+          "answer": "part",
+          "choices": [
+            "part",
+            "parle",
+            "porte"
+          ],
+          "audio": "audio/07.01/04.mp3"
+        },
+        {
+          "fr": "Nous sortons vendredi.",
+          "en": "We’re going out on Friday.",
+          "answer": "sortons",
+          "choices": [
+            "partons",
+            "sortons",
+            "sommes"
+          ],
+          "audio": "audio/07.01/06.mp3"
+        },
+        {
+          "fr": "J’y vais.",
+          "en": "I’m going there.",
+          "answer": "J’y vais.",
+          "choices": [
+            "Je vais.",
+            "J’y vais.",
+            "J’y suis."
+          ],
+          "audio": "audio/09.09/01-answer.mp3"
+        },
+        {
+          "fr": "Vous ne partez pas bientôt ?",
+          "en": "Aren’t you leaving soon?",
+          "answer": "Aren’t you leaving soon?",
+          "choices": [
+            "Aren’t you leaving soon?",
+            "Aren’t you talking?",
+            "Are you leaving late?"
+          ],
+          "choiceLang": "en",
+          "audio": "audio/07.01/03.mp3"
+        },
+        {
+          "fr": "Tu ne dois pas mentir.",
+          "en": "You must not lie.",
+          "answer": "You must not lie.",
+          "choices": [
+            "You don’t know.",
+            "You must leave.",
+            "You must not lie."
+          ],
+          "choiceLang": "en",
+          "audio": "audio/07.06/04.mp3"
+        },
+        {
+          "fr": "J’espère voyager en été.",
+          "en": "I hope to travel in the summer.",
+          "answer": "I hope to travel in the summer.",
+          "choices": [
+            "I travel in winter.",
+            "I hope to travel in the summer.",
+            "I hate traveling in the summer."
+          ],
+          "choiceLang": "en",
+          "audio": "audio/05.06/03.mp3"
+        }
+      ]
+    }
+  ]
+}
