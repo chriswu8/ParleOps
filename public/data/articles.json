@@ -1622,6 +1622,82 @@
       ],
       "mistake": "*Je suis manger* for “I am eating”. Never put *suis* before a plain verb. Say *je mange*.",
       "lesson": "unit-03/grammar/one-present-tense"
+    },
+    {
+      "slug": "past-with-etre-or-avoir",
+      "title": "J’ai mangé, je suis allé: two ways to build the past",
+      "summary": "How to choose between avoir and être.",
+      "group": "How French sentences work",
+      "body": [
+        {
+          "text": "The everyday past has two parts: a helper verb and a past form. The helper is *avoir* for most verbs."
+        },
+        {
+          "examples": [
+            {
+              "fr": "J’ai mangé.",
+              "en": "I ate.",
+              "literal": "I have eaten."
+            },
+            {
+              "fr": "Elle a fini.",
+              "en": "She finished.",
+              "literal": "She has finished."
+            }
+          ]
+        },
+        {
+          "heading": "Être for a small group"
+        },
+        {
+          "text": "A short list of verbs uses *être*. Most are about coming, going or changing state."
+        },
+        {
+          "table": {
+            "headers": [
+              "Pair",
+              "Past"
+            ],
+            "rows": [
+              [
+                "aller, venir",
+                "je suis allé, je suis venu"
+              ],
+              [
+                "arriver, partir",
+                "je suis arrivé, je suis parti"
+              ],
+              [
+                "entrer, sortir",
+                "je suis entré, je suis sorti"
+              ],
+              [
+                "monter, descendre",
+                "je suis monté, je suis descendu"
+              ],
+              [
+                "naître, mourir",
+                "il est né, il est mort"
+              ],
+              [
+                "rester, tomber, devenir",
+                "je suis resté, tombé, devenu"
+              ]
+            ]
+          }
+        },
+        {
+          "text": "All verbs with *se* use *être* too: *je me suis levé*."
+        },
+        {
+          "heading": "Matching"
+        },
+        {
+          "text": "With *être*, the past form matches the person: *il est parti*, *elle est partie*, *ils sont partis*."
+        }
+      ],
+      "mistake": "*J’ai allé*. Say *je suis allé*. But with a thing after it, *monter* and *sortir* take *avoir*: *j’ai sorti le chien*.",
+      "lesson": "unit-10/grammar/the-past-with-etre"
     }
   ]
 }
