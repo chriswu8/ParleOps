@@ -11942,5 +11942,245 @@
     "articles": [
       "words-built-from-words"
     ]
+  },
+  "la-brosse-a-dents": {
+    "headword": "la brosse à dents",
+    "literal": "brush for teeth",
+    "words": [
+      {
+        "word": "brosse",
+        "en": "brush"
+      },
+      {
+        "word": "à",
+        "en": "for"
+      },
+      {
+        "word": "dents",
+        "en": "teeth"
+      }
+    ],
+    "picture": {
+      "meaning": "🪥"
+    },
+    "meaning": "A toothbrush. *À* says what a thing is for.",
+    "mistake": "*De* says what is in or on something: *un verre d’eau* has water in it, and *un verre à eau* is for water.",
+    "articles": [
+      "words-built-from-words"
+    ]
+  },
+  "le-seche-cheveux": {
+    "headword": "le sèche-cheveux",
+    "literal": "dries-hairs",
+    "words": [
+      {
+        "word": "sèche",
+        "en": "dries"
+      },
+      {
+        "word": "cheveux",
+        "en": "hairs"
+      }
+    ],
+    "picture": {
+      "meaning": "💨💇"
+    },
+    "meaning": "A hair dryer. Many French tools are a verb + a noun: it dries hair.",
+    "articles": [
+      "words-built-from-words"
+    ]
+  },
+  "le-rouge-a-levres": {
+    "headword": "le rouge à lèvres",
+    "literal": "red for lips",
+    "words": [
+      {
+        "word": "rouge",
+        "en": "red"
+      },
+      {
+        "word": "à",
+        "en": "for"
+      },
+      {
+        "word": "lèvres",
+        "en": "lips"
+      }
+    ],
+    "picture": {
+      "meaning": "💄"
+    },
+    "meaning": "Lipstick, in any color.",
+    "articles": [
+      "words-built-from-words"
+    ]
+  },
+  "l-avocat": {
+    "headword": "l’avocat",
+    "picture": {
+      "meaning": "⚖️🥑"
+    },
+    "meaning": "A lawyer. The same word also means an avocado."
+  },
+  "la-creme-solaire": {
+    "headword": "la crème solaire",
+    "literal": "sun cream",
+    "words": [
+      {
+        "word": "crème",
+        "en": "cream"
+      },
+      {
+        "word": "solaire",
+        "en": "for the sun"
+      }
+    ],
+    "picture": {
+      "meaning": "☀️🧴"
+    },
+    "meaning": "Sunscreen.",
+    "articles": [
+      "words-built-from-words"
+    ]
+  },
+  "les-vacances": {
+    "headword": "les vacances",
+    "picture": {
+      "meaning": "🏖️"
+    },
+    "meaning": "Vacation, time off.",
+    "mistake": "It is always plural: *les vacances sont finies*."
+  },
+  "l-arret-d-autobus": {
+    "headword": "l’arrêt d’autobus",
+    "literal": "stop of bus",
+    "words": [
+      {
+        "word": "arrêt",
+        "en": "stop"
+      },
+      {
+        "word": "d’",
+        "en": "of"
+      },
+      {
+        "word": "autobus",
+        "en": "bus"
+      }
+    ],
+    "picture": {
+      "meaning": "🚏"
+    },
+    "meaning": "A bus stop.",
+    "articles": [
+      "words-built-from-words"
+    ]
+  },
+  "un-aller-retour": {
+    "headword": "un aller-retour",
+    "literal": "to go-return",
+    "words": [
+      {
+        "word": "aller",
+        "en": "to go"
+      },
+      {
+        "word": "retour",
+        "en": "return"
+      }
+    ],
+    "picture": {
+      "meaning": "🔁"
+    },
+    "meaning": "A round-trip ticket or a round trip. A one-way ticket is *un aller simple*.",
+    "articles": [
+      "words-built-from-words"
+    ]
+  },
+  "le-syndicat-d-initiative": {
+    "headword": "le syndicat d’initiative",
+    "literal": "association of initiative",
+    "words": [
+      {
+        "word": "syndicat",
+        "en": "association"
+      },
+      {
+        "word": "d’",
+        "en": "of"
+      },
+      {
+        "word": "initiative",
+        "en": "initiative"
+      }
+    ],
+    "picture": {
+      "meaning": "ℹ️🗺️"
+    },
+    "meaning": "A tourist office. It is an older name. The usual one now is *l’office de tourisme*.",
+    "mistake": "*Un syndicat* alone is a labor union.",
+    "articles": [
+      "words-built-from-words"
+    ]
+  },
+  "composter-le-billet": {
+    "headword": "composter le billet",
+    "words": [
+      {
+        "word": "composter",
+        "en": "to stamp"
+      },
+      {
+        "word": "le",
+        "en": "the"
+      },
+      {
+        "word": "billet",
+        "en": "ticket"
+      }
+    ],
+    "picture": {
+      "meaning": "🎫🕳️"
+    },
+    "meaning": "To put a paper ticket in a machine that marks it, before you get on."
+  },
+  "donner-sur": {
+    "headword": "donner sur",
+    "literal": "to give on",
+    "words": [
+      {
+        "word": "donner",
+        "en": "to give"
+      },
+      {
+        "word": "sur",
+        "en": "on"
+      }
+    ],
+    "picture": {
+      "meaning": "🪟🌊"
+    },
+    "meaning": "To look out on, for a window or a room: *la chambre donne sur la mer*."
+  },
+  "le-grand-lit": {
+    "headword": "le grand lit",
+    "literal": "big bed",
+    "words": [
+      {
+        "word": "grand",
+        "en": "big"
+      },
+      {
+        "word": "lit",
+        "en": "bed"
+      }
+    ],
+    "picture": {
+      "meaning": "🛏️"
+    },
+    "meaning": "A double bed.",
+    "articles": [
+      "words-built-from-words"
+    ]
   }
 }
