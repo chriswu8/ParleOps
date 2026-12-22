@@ -14225,5 +14225,103 @@
       "meaning": "🥖"
     },
     "meaning": "Bread. It has nothing to do with English “pain”, which is *une douleur*."
+  },
+  "le-poisson": {
+    "headword": "le poisson",
+    "picture": {
+      "meaning": "🐟"
+    },
+    "meaning": "Fish.",
+    "mistake": "With one s it becomes *poison*, and you hear a z: pwah-ZO(N). *Poisson* has an s sound: pwah-SO(N)."
+  },
+  "le-raisin": {
+    "headword": "le raisin",
+    "picture": {
+      "meaning": "🍇"
+    },
+    "meaning": "Grapes.",
+    "mistake": "Raisins, the dried kind, are *des raisins secs*.",
+    "articles": [
+      "false-friends"
+    ]
+  },
+  "la-prune": {
+    "headword": "la prune",
+    "picture": {
+      "meaning": "🟣"
+    },
+    "meaning": "A plum. A prune, the dried kind, is *un pruneau*.",
+    "articles": [
+      "false-friends"
+    ]
+  },
+  "avancer": {
+    "headword": "avancer",
+    "picture": {
+      "meaning": "⏩"
+    },
+    "meaning": "To move forward. For a clock, it means to be fast."
+  },
+  "le-gouter": {
+    "headword": "le goûter",
+    "picture": {
+      "meaning": "🍪🕓"
+    },
+    "meaning": "To taste. As a noun, *le goûter* is the afternoon snack children have after school."
+  },
+  "l-addition": {
+    "headword": "l’addition",
+    "picture": {
+      "meaning": "🧾"
+    },
+    "meaning": "The bill in a restaurant.",
+    "mistake": "A bill for electricity or a repair is *une facture*."
+  },
+  "la-carte": {
+    "headword": "la carte",
+    "picture": {
+      "meaning": "🃏🗺️🍽️"
+    },
+    "meaning": "A card, a map or a menu.",
+    "mistake": "*Le menu* in a restaurant is a set meal at one price. To see all the dishes, ask for *la carte*."
+  },
+  "la-viande": {
+    "headword": "la viande",
+    "picture": {
+      "meaning": "🥩"
+    },
+    "meaning": "Meat."
+  },
+  "desirer": {
+    "headword": "désirer",
+    "picture": {
+      "meaning": "💭"
+    },
+    "meaning": "To want, in polite shop talk: *Vous désirez ?* means “What would you like?”"
+  },
+  "actuellement": {
+    "headword": "actuellement",
+    "picture": {
+      "meaning": "📍🕐"
+    },
+    "meaning": "Currently, right now.",
+    "mistake": "It is not “actually”. For that, say *en fait*.",
+    "articles": [
+      "false-friends"
+    ]
+  },
+  "l-incendie": {
+    "headword": "l’incendie",
+    "picture": {
+      "meaning": "🔥🏚️"
+    },
+    "meaning": "A fire that destroys things. *Le feu* is fire in general, or a small one you make."
+  },
+  "le-fleuve": {
+    "headword": "le fleuve",
+    "picture": {
+      "meaning": "🏞️➡️🌊"
+    },
+    "meaning": "A big river that runs into the sea, such as *la Seine*. *Une rivière* runs into another river."
   }
 }
