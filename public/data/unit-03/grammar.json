@@ -60,6 +60,29 @@
           "en": "Do you speak French?"
         }
       ]
+    },
+    {
+      "title": "2. One present tense",
+      "body": [
+        "French has one present tense where English has several. Je travaille means “I work”, “I am working” and “I do work”.",
+        "It can also describe the near future when the time is clear, as in Nous sortons vendredi."
+      ],
+      "examples": [
+        {
+          "fr": "Robert cherche un emploi.",
+          "en": "Robert is looking for a job.",
+          "audio": "audio/03.06/02.mp3"
+        },
+        {
+          "fr": "Nous sortons vendredi.",
+          "en": "We’re going out on Friday.",
+          "audio": "audio/07.01/06.mp3"
+        },
+        {
+          "fr": "Aujourd’hui, je ne travaille pas.",
+          "en": "Today I’m not working."
+        }
+      ]
     }
   ],
   "expressions": []
