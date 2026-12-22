@@ -1209,6 +1209,243 @@
           ]
         }
       ]
+    },
+    {
+      "title": "Ways to travel",
+      "extra": true,
+      "words": [
+        {
+          "forms": [
+            {
+              "fr": "en autobus",
+              "ipa": "ɑ̃n‿otobys",
+              "say": "ah(n)-noh-toh-BEWSS"
+            }
+          ],
+          "en": "by bus",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Je vais au travail en autobus.",
+              "en": "I go to work by bus."
+            },
+            {
+              "fr": "On y va en autobus ?",
+              "en": "Shall we go by bus?"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "en voiture",
+              "ipa": "ɑ̃ vwatyʁ",
+              "say": "ah(n) vwah-TEWR"
+            }
+          ],
+          "en": "by car",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Nous arrivons en voiture.",
+              "en": "We’re arriving by car."
+            },
+            {
+              "fr": "En voiture, c’est rapide.",
+              "en": "By car, it’s fast."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "en métro",
+              "ipa": "ɑ̃ metʁo",
+              "say": "ah(n) may-TROH"
+            }
+          ],
+          "en": "by subway",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Tu viens en métro ?",
+              "en": "Are you coming by subway?"
+            },
+            {
+              "fr": "Je voyage en métro.",
+              "en": "I travel by subway."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "en train",
+              "ipa": "ɑ̃ tʁɛ̃",
+              "say": "ah(n) TREH(N)"
+            }
+          ],
+          "en": "by train",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Elle arrive en train.",
+              "en": "She’s arriving by train."
+            },
+            {
+              "fr": "J’aime voyager en train.",
+              "en": "I like traveling by train."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "en avion",
+              "ipa": "ɑ̃n‿avjɔ̃",
+              "say": "ah(n)-nah-VYOH(N)"
+            }
+          ],
+          "en": "by plane",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Il voyage en avion.",
+              "en": "He travels by plane."
+            },
+            {
+              "fr": "En avion, c’est une heure.",
+              "en": "By plane, it takes an hour."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "en bateau",
+              "ipa": "ɑ̃ bato",
+              "say": "ah(n) bah-TOH"
+            }
+          ],
+          "en": "by boat",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "On traverse en bateau.",
+              "en": "We cross by boat."
+            },
+            {
+              "fr": "J’aime voyager en bateau.",
+              "en": "I like traveling by boat."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "en camion",
+              "ipa": "ɑ̃ kamjɔ̃",
+              "say": "ah(n) kah-MYOH(N)"
+            }
+          ],
+          "en": "by truck",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Il transporte les meubles en camion.",
+              "en": "He moves the furniture by truck."
+            },
+            {
+              "fr": "Les fruits arrivent en camion.",
+              "en": "The fruit arrives by truck."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "en autocar",
+              "ipa": "ɑ̃n‿otokaʁ",
+              "say": "ah(n)-noh-toh-KAR"
+            }
+          ],
+          "en": "by coach, by intercity bus",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Nous allons à Québec en autocar.",
+              "en": "We’re going to Québec City by coach."
+            },
+            {
+              "fr": "En autocar, c’est moins cher.",
+              "en": "By coach, it’s cheaper."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "à vélo",
+              "ipa": "a velo",
+              "say": "ah vay-LOH"
+            }
+          ],
+          "en": "by bike",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Je vais à l’école à vélo.",
+              "en": "I go to school by bike."
+            },
+            {
+              "fr": "À vélo, c’est facile.",
+              "en": "By bike, it’s easy."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "à moto",
+              "ipa": "a mɔto",
+              "say": "ah moh-TOH"
+            }
+          ],
+          "en": "by motorcycle",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Il arrive à moto.",
+              "en": "He’s arriving by motorcycle."
+            },
+            {
+              "fr": "Elle traverse la ville à moto.",
+              "en": "She crosses the city by motorcycle."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "à cheval",
+              "ipa": "a ʃəval",
+              "say": "ah shuh-VAHL"
+            }
+          ],
+          "en": "on horseback",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Elle se promène à cheval.",
+              "en": "She’s out riding."
+            },
+            {
+              "fr": "Le roi arrive à cheval.",
+              "en": "The king arrives on horseback."
+            }
+          ]
+        }
+      ]
     }
   ]
 }
