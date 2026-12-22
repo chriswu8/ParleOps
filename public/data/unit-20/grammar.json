@@ -248,6 +248,9 @@
           "fr": "N’avez-vous pas compris ?",
           "en": "Didn’t you understand?"
         }
+      ],
+      "articles": [
+        "asking-questions"
       ]
     },
     {
@@ -350,6 +353,9 @@
           "fr": "Ils vécurent heureux et eurent beaucoup d’enfants.",
           "en": "They lived happily ever after and had many children."
         }
+      ],
+      "articles": [
+        "il-with-nobody"
       ]
     },
     {
