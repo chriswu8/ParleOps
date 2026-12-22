@@ -1,0 +1,49 @@
+{
+  "grammar": [
+    {
+      "title": "1. Auquel: à + lequel",
+      "body": [
+        "When a verb needs à, use auquel, à laquelle, auxquels or auxquelles for things. The choice depends on the noun before it.",
+        "For people, à qui is more natural: l’ami à qui j’écris."
+      ],
+      "table": {
+        "headers": [
+          "",
+          "One",
+          "Several"
+        ],
+        "rows": [
+          [
+            "Masculine",
+            "auquel",
+            "auxquels"
+          ],
+          [
+            "Feminine",
+            "à laquelle",
+            "auxquelles"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "fr": "le projet auquel je pense",
+          "en": "the project I’m thinking of"
+        },
+        {
+          "fr": "la lettre à laquelle j’ai répondu",
+          "en": "the letter I answered"
+        },
+        {
+          "fr": "les cours auxquels il assiste",
+          "en": "the classes he attends"
+        },
+        {
+          "fr": "l’ami à qui je parle",
+          "en": "the friend I’m talking to"
+        }
+      ]
+    }
+  ],
+  "expressions": []
+}
