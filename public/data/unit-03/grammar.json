@@ -107,6 +107,29 @@
           "audio": "audio/03.05/01.mp3"
         }
       ]
+    },
+    {
+      "title": "4. Likes and dislikes",
+      "body": [
+        "After aimer, adorer and détester, use a noun with le, la or les, even for things in general: J’aime la musique.",
+        "You can also add a second verb. Only the first verb changes, and the second stays in its -er form. Aimer mieux means “to prefer”."
+      ],
+      "examples": [
+        {
+          "fr": "J’adore la musique !",
+          "en": "I love music!"
+        },
+        {
+          "fr": "J’aime danser.",
+          "en": "I like to dance.",
+          "audio": "audio/07.09/01.mp3"
+        },
+        {
+          "fr": "Nous aimons mieux regarder un film.",
+          "en": "We prefer to watch a movie.",
+          "audio": "audio/03.05/09.mp3"
+        }
+      ]
     }
   ],
   "expressions": []
