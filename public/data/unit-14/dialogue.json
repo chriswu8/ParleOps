@@ -1,0 +1,173 @@
+{
+  "setting": "David signs up for a library card in Montréal. The librarian does not know him, so they say vous. He has to spell everything.",
+  "speakers": {
+    "David": "male",
+    "La bibliothécaire": "female"
+  },
+  "lines": [
+    {
+      "speaker": "La bibliothécaire",
+      "fr": "Bonjour ! C’est à quel nom ?",
+      "en": "Hello! What name is it under?",
+      "guide": [
+        {
+          "word": "à quel nom",
+          "ipa": "a kɛl nɔ̃",
+          "say": "ah kel NOH(N)"
+        }
+      ]
+    },
+    {
+      "speaker": "David",
+      "fr": "Miller. David Miller.",
+      "en": "Miller. David Miller."
+    },
+    {
+      "speaker": "La bibliothécaire",
+      "fr": "Ça s’écrit comment ?",
+      "en": "How is that spelled?",
+      "guide": [
+        {
+          "word": "s’écrit",
+          "ipa": "sekʁi",
+          "say": "say-KREE"
+        }
+      ]
+    },
+    {
+      "speaker": "David",
+      "fr": "M, I, deux L, E, R.",
+      "en": "M, I, double L, E, R.",
+      "guide": [
+        {
+          "word": "deux L",
+          "ipa": "dø ɛl",
+          "say": "duh EL"
+        }
+      ]
+    },
+    {
+      "speaker": "La bibliothécaire",
+      "fr": "Très bien. Et votre adresse ?",
+      "en": "Very good. And your address?",
+      "guide": [
+        {
+          "word": "adresse",
+          "ipa": "adʁɛs",
+          "say": "ah-DRESS"
+        }
+      ]
+    },
+    {
+      "speaker": "David",
+      "fr": "Douze, rue de l’Église. Église avec un accent aigu.",
+      "en": "Twelve, rue de l’Église. Église with an acute accent.",
+      "guide": [
+        {
+          "word": "Église",
+          "ipa": "eɡliz",
+          "say": "ay-GLEEZ"
+        },
+        {
+          "word": "accent aigu",
+          "ipa": "aksɑ̃ ɛɡy",
+          "say": "ahk-sah(n) eh-GEW"
+        }
+      ]
+    },
+    {
+      "speaker": "La bibliothécaire",
+      "fr": "Vous avez une adresse électronique ?",
+      "en": "Do you have an email address?",
+      "guide": [
+        {
+          "word": "électronique",
+          "ipa": "elɛktʁɔnik",
+          "say": "ay-lek-troh-NEEK"
+        }
+      ]
+    },
+    {
+      "speaker": "David",
+      "fr": "Oui : david, point, miller, arobase, courriel, point, ca.",
+      "en": "Yes: david, dot, miller, at, courriel, dot, ca.",
+      "guide": [
+        {
+          "word": "point",
+          "ipa": "pwɛ̃",
+          "say": "PWEH(N)"
+        },
+        {
+          "word": "arobase",
+          "ipa": "aʁɔbaz",
+          "say": "ah-roh-BAHZ"
+        },
+        {
+          "word": "courriel",
+          "ipa": "kuʁjɛl",
+          "say": "koo-RYEL"
+        }
+      ]
+    },
+    {
+      "speaker": "La bibliothécaire",
+      "fr": "Tout en minuscules ?",
+      "en": "All in lowercase?",
+      "guide": [
+        {
+          "word": "minuscules",
+          "ipa": "minyskyl",
+          "say": "mee-newss-KEWL"
+        }
+      ]
+    },
+    {
+      "speaker": "David",
+      "fr": "Oui, tout attaché.",
+      "en": "Yes, all one word.",
+      "guide": [
+        {
+          "word": "tout attaché",
+          "ipa": "tut‿ataʃe",
+          "say": "too-tah-tah-SHAY"
+        }
+      ]
+    },
+    {
+      "speaker": "La bibliothécaire",
+      "fr": "Parfait. Vous parlez bien français !",
+      "en": "Perfect. You speak French well!",
+      "guide": [
+        {
+          "word": "Parfait",
+          "ipa": "paʁfɛ",
+          "say": "par-FEH"
+        }
+      ]
+    },
+    {
+      "speaker": "David",
+      "fr": "Merci, mais les accents me donnent du fil à retordre.",
+      "en": "Thank you, but the accents give me a hard time.",
+      "guide": [
+        {
+          "word": "du fil à retordre",
+          "ipa": "dy fil a ʁətɔʁdʁ",
+          "say": "dew feel ah ruh-TORDR"
+        }
+      ]
+    },
+    {
+      "speaker": "La bibliothécaire",
+      "fr": "Ça viendra ! Voici votre carte.",
+      "en": "It will come! Here is your card.",
+      "guide": [
+        {
+          "word": "Ça viendra",
+          "ipa": "sa vjɛ̃dʁa",
+          "say": "sah vyeh(n)-DRAH"
+        }
+      ]
+    }
+  ]
+}
