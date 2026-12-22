@@ -7428,5 +7428,355 @@
       "en": "I have very little time."
     },
     "mistake": "*Un peu* means “a little”, which is positive. *Peu* means “not much”."
+  },
+  "de-temps-en-temps": {
+    "headword": "de temps en temps",
+    "literal": "from time in time",
+    "words": [
+      {
+        "word": "de",
+        "en": "of"
+      },
+      {
+        "word": "temps",
+        "en": "time"
+      },
+      {
+        "word": "en",
+        "en": "in"
+      },
+      {
+        "word": "temps",
+        "en": "time"
+      }
+    ],
+    "picture": {
+      "literal": "🕐…🕔",
+      "meaning": "🔁"
+    },
+    "meaning": "Now and then, from time to time.",
+    "example": {
+      "fr": "On va au cinéma de temps en temps.",
+      "en": "We go to the movies now and then."
+    }
+  },
+  "de-temps-a-autre": {
+    "headword": "de temps à autre",
+    "literal": "from time to other",
+    "words": [
+      {
+        "word": "de",
+        "en": "of"
+      },
+      {
+        "word": "temps",
+        "en": "time"
+      },
+      {
+        "word": "à",
+        "en": "to, at"
+      },
+      {
+        "word": "autre",
+        "en": "other"
+      }
+    ],
+    "picture": {
+      "literal": "🕐…🕘",
+      "meaning": "🔁"
+    },
+    "meaning": "Now and then. It is a slightly more careful way to say *de temps en temps*.",
+    "example": {
+      "fr": "Il m’écrit de temps à autre.",
+      "en": "He writes to me now and then."
+    }
+  },
+  "par-moments": {
+    "headword": "par moments",
+    "literal": "by moments",
+    "words": [
+      {
+        "word": "par",
+        "en": "through, by"
+      },
+      {
+        "word": "moments",
+        "en": "moments"
+      }
+    ],
+    "picture": {
+      "literal": "⚡…⚡",
+      "meaning": "🌦️"
+    },
+    "meaning": "At times, on and off.",
+    "example": {
+      "fr": "Par moments, j’ai envie de tout arrêter.",
+      "en": "At times I feel like stopping everything."
+    }
+  },
+  "a-ce-moment-la": {
+    "headword": "à ce moment-là",
+    "literal": "at that moment there",
+    "words": [
+      {
+        "word": "à",
+        "en": "to, at"
+      },
+      {
+        "word": "ce",
+        "en": "that"
+      },
+      {
+        "word": "moment",
+        "en": "moment"
+      },
+      {
+        "word": "là",
+        "en": "there"
+      }
+    ],
+    "picture": {
+      "literal": "👉🕐",
+      "meaning": "📖"
+    },
+    "meaning": "At that moment, just then.",
+    "example": {
+      "fr": "À ce moment-là, le téléphone a sonné.",
+      "en": "At that moment the phone rang."
+    },
+    "mistake": "The *là* points to a time away from now. For now, say *en ce moment*."
+  },
+  "a-cette-epoque-la": {
+    "headword": "à cette époque-là",
+    "literal": "at that period there",
+    "words": [
+      {
+        "word": "à",
+        "en": "to, at"
+      },
+      {
+        "word": "cette",
+        "en": "this, that"
+      },
+      {
+        "word": "époque",
+        "en": "time, period"
+      },
+      {
+        "word": "là",
+        "en": "there"
+      }
+    ],
+    "picture": {
+      "literal": "👉📜",
+      "meaning": "🕰️"
+    },
+    "meaning": "In those days, back then.",
+    "example": {
+      "fr": "À cette époque-là, on n’avait pas d’ordinateur.",
+      "en": "Back then we didn’t have a computer."
+    }
+  },
+  "de-bonne-heure": {
+    "headword": "de bonne heure",
+    "literal": "of good hour",
+    "words": [
+      {
+        "word": "de",
+        "en": "of"
+      },
+      {
+        "word": "bonne",
+        "en": "good"
+      },
+      {
+        "word": "heure",
+        "en": "hour"
+      }
+    ],
+    "picture": {
+      "literal": "🌅",
+      "meaning": "⏰"
+    },
+    "meaning": "Early in the day.",
+    "example": {
+      "fr": "Je me couche de bonne heure.",
+      "en": "I go to bed early."
+    },
+    "mistake": "It does not mean “at a good time”. *Tôt* means the same and is shorter."
+  },
+  "quelque-chose": {
+    "headword": "quelque chose",
+    "literal": "some thing",
+    "words": [
+      {
+        "word": "quelque",
+        "en": "some"
+      },
+      {
+        "word": "chose",
+        "en": "thing"
+      }
+    ],
+    "picture": {
+      "literal": "❓📦",
+      "meaning": "👉"
+    },
+    "meaning": "Something.",
+    "example": {
+      "fr": "Il y a quelque chose dans la boîte.",
+      "en": "There’s something in the box."
+    },
+    "mistake": "Before an adjective, add *de*: *quelque chose de beau*. In a “no”, use *rien*: *je ne vois rien*."
+  },
+  "en-revanche": {
+    "headword": "en revanche",
+    "literal": "in return",
+    "words": [
+      {
+        "word": "en",
+        "en": "in"
+      },
+      {
+        "word": "revanche",
+        "en": "getting even"
+      }
+    ],
+    "picture": {
+      "literal": "↔️",
+      "meaning": "⚖️"
+    },
+    "meaning": "On the other hand. It introduces a contrast.",
+    "usage": "A little careful. In speech, *par contre* is more common.",
+    "example": {
+      "fr": "Il ne chante pas. En revanche, il danse bien.",
+      "en": "He doesn’t sing. On the other hand, he dances well."
+    },
+    "mistake": "*Revanche* looks like “revenge”, but there is none here."
+  },
+  "avec-plaisir": {
+    "headword": "avec plaisir",
+    "words": [
+      {
+        "word": "avec",
+        "en": "with"
+      },
+      {
+        "word": "plaisir",
+        "en": "pleasure"
+      }
+    ],
+    "picture": {
+      "literal": "🤲",
+      "meaning": "😊"
+    },
+    "meaning": "Gladly. It is a warm yes to an offer.",
+    "example": {
+      "fr": "Tu viens dîner ? Avec plaisir !",
+      "en": "Will you come to dinner? With pleasure!"
+    },
+    "mistake": "In the south of France, you will also hear it for “you’re welcome”."
+  },
+  "moi-de-meme": {
+    "headword": "moi de même",
+    "literal": "me of same",
+    "words": [
+      {
+        "word": "moi",
+        "en": "me"
+      },
+      {
+        "word": "de",
+        "en": "of"
+      },
+      {
+        "word": "même",
+        "en": "same, even"
+      }
+    ],
+    "picture": {
+      "literal": "🤝",
+      "meaning": "🔁"
+    },
+    "meaning": "Likewise, me too. A polite reply when you meet someone.",
+    "example": {
+      "fr": "Ravie de vous voir. Moi de même.",
+      "en": "Delighted to see you. Likewise."
+    },
+    "mistake": "It is polite and a little formal. With friends, say *moi aussi*."
+  },
+  "j-aimerais-bien": {
+    "headword": "j’aimerais bien",
+    "literal": "I would like well",
+    "words": [
+      {
+        "word": "j’",
+        "en": "I"
+      },
+      {
+        "word": "aimerais",
+        "en": "would like"
+      },
+      {
+        "word": "bien",
+        "en": "well, good"
+      }
+    ],
+    "picture": {
+      "literal": "💭",
+      "meaning": "😊"
+    },
+    "meaning": "I’*d* like that, or I’*d* like to.",
+    "example": {
+      "fr": "J’aimerais bien visiter Québec.",
+      "en": "I’d like to visit Québec City."
+    },
+    "mistake": "*Bien* softens it: *aimer bien* is weaker than *aimer*. *J’aime bien* Paul means “I like Paul”, not “I love Paul”."
+  },
+  "c-est-dommage": {
+    "headword": "c’est dommage",
+    "literal": "it is damage",
+    "words": [
+      {
+        "word": "c’",
+        "en": "it, that"
+      },
+      {
+        "word": "est",
+        "en": "is"
+      },
+      {
+        "word": "dommage",
+        "en": "damage, pity"
+      }
+    ],
+    "picture": {
+      "literal": "😕",
+      "meaning": "🤷"
+    },
+    "meaning": "It’s a pity, that’s too bad.",
+    "scene": {
+      "situation": "A friend cancels.",
+      "lines": [
+        {
+          "speaker": "A",
+          "fr": "Je ne peux pas venir samedi.",
+          "en": "I can’t come on Saturday.",
+          "voice": "female"
+        },
+        {
+          "speaker": "B",
+          "fr": "C’est dommage ! Une autre fois ?",
+          "en": "That’s too bad! Another time?",
+          "voice": "male"
+        }
+      ],
+      "why": "He is sorry, but not angry."
+    },
+    "example": {
+      "fr": "Quel dommage, le musée est fermé !",
+      "en": "What a pity, the museum is closed!"
+    },
+    "mistake": "Real damage is *les dégâts*."
   }
 }
