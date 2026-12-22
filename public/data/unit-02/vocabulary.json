@@ -706,6 +706,211 @@
           ]
         }
       ]
+    },
+    {
+      "title": "Verbs and small words",
+      "words": [
+        {
+          "forms": [
+            {
+              "fr": "avoir",
+              "ipa": "avwaʁ",
+              "say": "ah-VWAR"
+            }
+          ],
+          "en": "to have",
+          "inDialogue": true,
+          "examples": [
+            {
+              "fr": "J’ai un dictionnaire.",
+              "en": "I have a dictionary.",
+              "audio": "audio/02.10/04-answer.mp3"
+            },
+            {
+              "fr": "Mes parents ont un nouvel appartement.",
+              "en": "My parents have a new apartment.",
+              "audio": "audio/02.10/06-question.mp3"
+            },
+            {
+              "fr": "Tu as un chien ?",
+              "en": "Do you have a dog?"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "il y a",
+              "ipa": "il‿ij‿a",
+              "say": "eel-ee-YAH"
+            }
+          ],
+          "en": "there is, there are",
+          "inDialogue": true,
+          "examples": [
+            {
+              "fr": "Il y a trop de touristes en ville.",
+              "en": "There are too many tourists in town.",
+              "audio": "audio/02.09/08.mp3"
+            },
+            {
+              "fr": "Il y a un lit dans la chambre.",
+              "en": "There’s a bed in the bedroom."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "avoir faim",
+              "ipa": "avwaʁ fɛ̃",
+              "say": "ah-vwar FEH(N)"
+            }
+          ],
+          "en": "to be hungry",
+          "inDialogue": true,
+          "examples": [
+            {
+              "fr": "Nous avons faim ! Nous avons envie de déjeuner.",
+              "en": "We’re hungry! We feel like having lunch.",
+              "audio": "audio/02.11/05.mp3"
+            },
+            {
+              "fr": "Tu as faim ?",
+              "en": "Are you hungry?"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "avoir soif",
+              "ipa": "avwaʁ swaf",
+              "say": "ah-vwar SWAHF"
+            }
+          ],
+          "en": "to be thirsty",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Les enfants ont soif.",
+              "en": "The children are thirsty.",
+              "audio": "audio/02.11/07.mp3"
+            },
+            {
+              "fr": "J’ai soif.",
+              "en": "I’m thirsty."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "dans",
+              "ipa": "dɑ̃",
+              "say": "DAH(N)"
+            }
+          ],
+          "en": "in",
+          "inDialogue": true,
+          "examples": [
+            {
+              "fr": "Le lit est dans la chambre.",
+              "en": "The bed is in the bedroom."
+            },
+            {
+              "fr": "Il y a un piano dans le salon.",
+              "en": "There’s a piano in the living room."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "devant",
+              "ipa": "dəvɑ̃",
+              "say": "duh-VAH(N)"
+            }
+          ],
+          "en": "in front of",
+          "inDialogue": true,
+          "examples": [
+            {
+              "fr": "Nous sommes devant la bibliothèque.",
+              "en": "We are in front of the library.",
+              "audio": "audio/02.03/04.mp3"
+            },
+            {
+              "fr": "Marc est là-bas, devant la pharmacie.",
+              "en": "Marc is over there, in front of the pharmacy.",
+              "audio": "audio/02.07/12.mp3"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "avec",
+              "ipa": "avɛk",
+              "say": "ah-VEK"
+            }
+          ],
+          "en": "with",
+          "inDialogue": true,
+          "examples": [
+            {
+              "fr": "Marc est avec Rachelle.",
+              "en": "Marc is with Rachelle."
+            },
+            {
+              "fr": "un appartement avec un jardin",
+              "en": "an apartment with a garden"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "mais",
+              "ipa": "mɛ",
+              "say": "MEH"
+            }
+          ],
+          "en": "but",
+          "inDialogue": true,
+          "examples": [
+            {
+              "fr": "Il est petit, mais agréable.",
+              "en": "It’s small but pleasant."
+            },
+            {
+              "fr": "J’ai un chat, mais je n’ai pas de chien.",
+              "en": "I have a cat, but I don’t have a dog."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "aussi",
+              "ipa": "osi",
+              "say": "oh-SEE"
+            }
+          ],
+          "en": "also, too",
+          "inDialogue": true,
+          "examples": [
+            {
+              "fr": "Moi aussi, j’ai faim !",
+              "en": "I’m hungry too!"
+            },
+            {
+              "fr": "Elle a aussi un vélo.",
+              "en": "She also has a bicycle."
+            }
+          ]
+        }
+      ]
     }
   ]
 }
