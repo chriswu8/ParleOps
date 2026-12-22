@@ -251,6 +251,187 @@
           ]
         }
       ]
+    },
+    {
+      "title": "Past forms with avoir",
+      "words": [
+        {
+          "forms": [
+            {
+              "fr": "fait",
+              "ipa": "fɛ",
+              "say": "FEH"
+            }
+          ],
+          "en": "done, made (faire)",
+          "inDialogue": true,
+          "examples": [
+            {
+              "fr": "Nous avons fait le ménage.",
+              "en": "We did the housework.",
+              "audio": "audio/13.03/01.mp3"
+            },
+            {
+              "fr": "Qu’est-ce que tu as fait ?",
+              "en": "What did you do?"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "vu",
+              "ipa": "vy",
+              "say": "VEW"
+            }
+          ],
+          "en": "seen (voir)",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Avez-vous vu vos amis samedi soir ?",
+              "en": "Did you see your friends on Saturday evening?",
+              "audio": "audio/13.05/02-question.mp3"
+            },
+            {
+              "fr": "J’ai vu un bon film.",
+              "en": "I saw a good movie."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "pris",
+              "ipa": "pʁi",
+              "say": "PREE"
+            }
+          ],
+          "en": "taken (prendre)",
+          "inDialogue": true,
+          "examples": [
+            {
+              "fr": "Nous avons pris le train.",
+              "en": "We took the train."
+            },
+            {
+              "fr": "J’ai pris un café.",
+              "en": "I had a coffee."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "mis",
+              "ipa": "mi",
+              "say": "MEE"
+            }
+          ],
+          "en": "put, put on (mettre)",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "J’ai mis une cravate.",
+              "en": "I put on a tie.",
+              "audio": "audio/13.03/06.mp3"
+            },
+            {
+              "fr": "Elle a mis son manteau.",
+              "en": "She put on her coat."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "bu",
+              "ipa": "by",
+              "say": "BEW"
+            }
+          ],
+          "en": "drunk (boire)",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Tu as bu un thé.",
+              "en": "You drank a tea.",
+              "audio": "audio/13.03/05.mp3"
+            },
+            {
+              "fr": "Nous avons bu de l’eau minérale.",
+              "en": "We drank mineral water.",
+              "audio": "audio/13.09/03-question.mp3"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "lu",
+              "ipa": "ly",
+              "say": "LEW"
+            }
+          ],
+          "en": "read (lire)",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "As-tu lu un roman de Balzac ?",
+              "en": "Have you read a novel by Balzac?",
+              "audio": "audio/13.05/01-question.mp3"
+            },
+            {
+              "fr": "J’ai lu ton message.",
+              "en": "I read your message."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "écrit",
+              "ipa": "ekʁi",
+              "say": "ay-KREE"
+            }
+          ],
+          "en": "written (écrire)",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Isabelle a écrit une lettre.",
+              "en": "Isabelle wrote a letter.",
+              "audio": "audio/13.03/02.mp3"
+            },
+            {
+              "fr": "Tu as écrit à Mamie ?",
+              "en": "Did you write to Grandma?"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "perdu",
+              "ipa": "pɛʁdy",
+              "say": "pehr-DEW"
+            }
+          ],
+          "en": "lost (perdre)",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Elle a perdu ses clés.",
+              "en": "She lost her keys.",
+              "audio": "audio/13.02/03.mp3"
+            },
+            {
+              "fr": "J’ai perdu mon billet.",
+              "en": "I lost my ticket."
+            }
+          ]
+        }
+      ]
     }
   ]
 }
