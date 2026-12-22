@@ -5100,5 +5100,442 @@
     "articles": [
       "avoir-where-english-says-to-be"
     ]
+  },
+  "avoir-de-la-chance": {
+    "headword": "avoir de la chance",
+    "literal": "to have some luck",
+    "words": [
+      {
+        "word": "avoir",
+        "en": "to have"
+      },
+      {
+        "word": "de",
+        "en": "some"
+      },
+      {
+        "word": "la",
+        "en": "the"
+      },
+      {
+        "word": "chance",
+        "en": "luck"
+      }
+    ],
+    "picture": {
+      "literal": "🍀",
+      "meaning": "😄"
+    },
+    "meaning": "To be lucky.",
+    "scene": {
+      "situation": "A friend has two weeks off.",
+      "lines": [
+        {
+          "speaker": "B",
+          "fr": "Je pars deux semaines en Italie !",
+          "en": "I’m going to Italy for two weeks!",
+          "voice": "male"
+        },
+        {
+          "speaker": "A",
+          "fr": "Tu as de la chance !",
+          "en": "You’re lucky!",
+          "voice": "female"
+        }
+      ],
+      "why": "She would like to be in his place."
+    },
+    "example": {
+      "fr": "On n’a pas eu de chance avec le temps.",
+      "en": "We were unlucky with the weather."
+    },
+    "mistake": "After “not”, *de la* becomes *de*: *je n’ai pas de chance*. *Bonne chance !* wishes someone good luck.",
+    "articles": [
+      "avoir-where-english-says-to-be"
+    ]
+  },
+  "avoir-lieu": {
+    "headword": "avoir lieu",
+    "literal": "to have place",
+    "words": [
+      {
+        "word": "avoir",
+        "en": "to have"
+      },
+      {
+        "word": "lieu",
+        "en": "place"
+      }
+    ],
+    "picture": {
+      "literal": "📍📅",
+      "meaning": "🎤"
+    },
+    "meaning": "To take place, to happen at a set time and place. The subject is always an event.",
+    "example": {
+      "fr": "Le mariage aura lieu en juin.",
+      "en": "The wedding will take place in June."
+    },
+    "mistake": "It is for planned events and accidents. For “What’s happening?”, say *Qu’est-ce qui se passe ?*"
+  },
+  "etre-a-l-heure": {
+    "headword": "être à l’heure",
+    "literal": "to be at the hour",
+    "words": [
+      {
+        "word": "être",
+        "en": "to be"
+      },
+      {
+        "word": "à",
+        "en": "to, at"
+      },
+      {
+        "word": "l’",
+        "en": "the"
+      },
+      {
+        "word": "heure",
+        "en": "hour"
+      }
+    ],
+    "picture": {
+      "literal": "⏰✅",
+      "meaning": "🙂"
+    },
+    "meaning": "To be on time.",
+    "example": {
+      "fr": "Le train est à l’heure, pour une fois !",
+      "en": "The train is on time, for once!"
+    },
+    "mistake": "Early is *en avance* and late is *en retard*."
+  },
+  "etre-en-avance": {
+    "headword": "être en avance",
+    "literal": "to be in advance",
+    "words": [
+      {
+        "word": "être",
+        "en": "to be"
+      },
+      {
+        "word": "en",
+        "en": "in"
+      },
+      {
+        "word": "avance",
+        "en": "advance"
+      }
+    ],
+    "picture": {
+      "literal": "⏰⬅️",
+      "meaning": "🙂"
+    },
+    "meaning": "To arrive before the time you planned.",
+    "example": {
+      "fr": "On est en avance, prenons un café.",
+      "en": "We’re early, let’s have a coffee."
+    },
+    "mistake": "*Tôt* means early in the day. *En avance* means before the agreed time."
+  },
+  "en-retard": {
+    "headword": "en retard",
+    "literal": "in delay",
+    "words": [
+      {
+        "word": "en",
+        "en": "in"
+      },
+      {
+        "word": "retard",
+        "en": "delay"
+      }
+    ],
+    "picture": {
+      "literal": "⏰➡️",
+      "meaning": "😰"
+    },
+    "meaning": "Late, after the agreed time.",
+    "usage": "Use it with *être* or *arriver*.",
+    "scene": {
+      "situation": "Someone runs into a meeting.",
+      "lines": [
+        {
+          "speaker": "A",
+          "fr": "Désolée, je suis en retard !",
+          "en": "Sorry, I’m late!",
+          "voice": "female"
+        },
+        {
+          "speaker": "B",
+          "fr": "Pas de problème, on commence.",
+          "en": "No problem, we’re just starting.",
+          "voice": "male"
+        }
+      ],
+      "why": "The meeting had a set time, and she missed it."
+    },
+    "example": {
+      "fr": "Le bus a dix minutes de retard.",
+      "en": "The bus is ten minutes late."
+    },
+    "mistake": "*Tard* means late in the day: *il est tard*. *En retard* means not on time."
+  },
+  "etre-de-retour": {
+    "headword": "être de retour",
+    "literal": "to be of return",
+    "words": [
+      {
+        "word": "être",
+        "en": "to be"
+      },
+      {
+        "word": "de",
+        "en": "of"
+      },
+      {
+        "word": "retour",
+        "en": "return"
+      }
+    ],
+    "picture": {
+      "literal": "🔙🏠",
+      "meaning": "👋"
+    },
+    "meaning": "To be back.",
+    "example": {
+      "fr": "Je serai de retour à six heures.",
+      "en": "I’ll be back at six."
+    }
+  },
+  "etre-en-vacances": {
+    "headword": "être en vacances",
+    "literal": "to be in vacation",
+    "words": [
+      {
+        "word": "être",
+        "en": "to be"
+      },
+      {
+        "word": "en",
+        "en": "in"
+      },
+      {
+        "word": "vacances",
+        "en": "vacation"
+      }
+    ],
+    "picture": {
+      "literal": "🏖️",
+      "meaning": "😎"
+    },
+    "meaning": "To be on vacation.",
+    "example": {
+      "fr": "Mes voisins sont en vacances jusqu’à lundi.",
+      "en": "My neighbors are on vacation until Monday."
+    },
+    "mistake": "*Vacances* is always plural in this sense, even for one day."
+  },
+  "etre-en-train-de": {
+    "headword": "être en train de",
+    "literal": "to be in the process of",
+    "words": [
+      {
+        "word": "être",
+        "en": "to be"
+      },
+      {
+        "word": "en",
+        "en": "in"
+      },
+      {
+        "word": "train",
+        "en": "train, course of action"
+      },
+      {
+        "word": "de",
+        "en": "of"
+      }
+    ],
+    "picture": {
+      "literal": "⏳",
+      "meaning": "🔨"
+    },
+    "meaning": "To be in the middle of doing something. It has nothing to do with trains here.",
+    "usage": "French has no “-ing” form for this. The normal present is enough, so use *en train de* only to stress “right now”.",
+    "scene": {
+      "situation": "The phone rings during dinner.",
+      "lines": [
+        {
+          "speaker": "A",
+          "fr": "Je te dérange ?",
+          "en": "Am I disturbing you?",
+          "voice": "female"
+        },
+        {
+          "speaker": "B",
+          "fr": "On est en train de manger. Je te rappelle ?",
+          "en": "We’re in the middle of eating. Can I call you back?",
+          "voice": "male"
+        }
+      ],
+      "why": "He stresses that the meal is going on at this moment."
+    },
+    "example": {
+      "fr": "Ne fais pas de bruit, il est en train de dormir.",
+      "en": "Don’t make noise, he’s sleeping."
+    },
+    "mistake": "Do not use it for every “-ing”. “I’m coming” is simply *j’arrive*.",
+    "articles": [
+      "one-present"
+    ]
+  },
+  "etre-pret-a": {
+    "headword": "être prêt à",
+    "words": [
+      {
+        "word": "être",
+        "en": "to be"
+      },
+      {
+        "word": "prêt",
+        "en": "ready"
+      },
+      {
+        "word": "à",
+        "en": "to, at"
+      }
+    ],
+    "picture": {
+      "literal": "✅",
+      "meaning": "🏁"
+    },
+    "meaning": "To be ready to do something, or willing to do it.",
+    "example": {
+      "fr": "Tu es prête à partir ?",
+      "en": "Are you ready to leave?"
+    },
+    "mistake": "*Prêt à* (ready to) is not *près de* (near). A woman is *prête*, and then you hear the t."
+  },
+  "etre-sur-le-point-de": {
+    "headword": "être sur le point de",
+    "literal": "to be on the point of",
+    "words": [
+      {
+        "word": "être",
+        "en": "to be"
+      },
+      {
+        "word": "sur",
+        "en": "on"
+      },
+      {
+        "word": "le",
+        "en": "the"
+      },
+      {
+        "word": "point",
+        "en": "point"
+      },
+      {
+        "word": "de",
+        "en": "of"
+      }
+    ],
+    "picture": {
+      "literal": "📍",
+      "meaning": "⏱️"
+    },
+    "meaning": "To be just about to do something.",
+    "example": {
+      "fr": "Le film est sur le point de commencer.",
+      "en": "The movie is about to start."
+    },
+    "mistake": "The next verb stays in its basic form: *de partir*, *de commencer*."
+  },
+  "faire-attention-a": {
+    "headword": "faire attention à",
+    "literal": "to make attention to",
+    "words": [
+      {
+        "word": "faire",
+        "en": "to make, to do"
+      },
+      {
+        "word": "attention",
+        "en": "attention"
+      },
+      {
+        "word": "à",
+        "en": "to, at"
+      }
+    ],
+    "picture": {
+      "literal": "⚠️",
+      "meaning": "👀"
+    },
+    "meaning": "To be careful, or to pay attention. French “makes” attention, English “pays” it.",
+    "scene": {
+      "situation": "A child is about to cross the street.",
+      "lines": [
+        {
+          "speaker": "A",
+          "fr": "Fais attention aux voitures !",
+          "en": "Watch out for the cars!",
+          "voice": "female"
+        },
+        {
+          "speaker": "B",
+          "fr": "Oui, maman.",
+          "en": "Yes, Mom.",
+          "voice": "male"
+        }
+      ],
+      "why": "She warns him about a danger. *Aux* is *à* + *les*."
+    },
+    "example": {
+      "fr": "Faites attention, le sol est mouillé.",
+      "en": "Be careful, the floor is wet."
+    },
+    "mistake": "Do not say *payer attention*.",
+    "articles": [
+      "faire-makes-and-does"
+    ]
+  },
+  "faire-la-connaissance-de": {
+    "headword": "faire la connaissance de",
+    "literal": "to make the acquaintance of",
+    "words": [
+      {
+        "word": "faire",
+        "en": "to make, to do"
+      },
+      {
+        "word": "la",
+        "en": "the"
+      },
+      {
+        "word": "connaissance",
+        "en": "acquaintance"
+      },
+      {
+        "word": "de",
+        "en": "of"
+      }
+    ],
+    "picture": {
+      "literal": "🤝",
+      "meaning": "😊"
+    },
+    "meaning": "To meet someone for the first time.",
+    "example": {
+      "fr": "Je suis ravi de faire votre connaissance.",
+      "en": "I’m delighted to meet you. (a man speaking)",
+      "voice": "male"
+    },
+    "mistake": "*Rencontrer* also works. *Connaître* means to know someone already.",
+    "articles": [
+      "faire-makes-and-does"
+    ]
   }
 }
