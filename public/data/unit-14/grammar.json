@@ -396,6 +396,27 @@
           "en": "The green worm goes toward the glass."
         }
       ]
+    },
+    {
+      "title": "8. French punctuation",
+      "body": [
+        "French puts a space before the question mark, exclamation point and colon. Quotation marks are « and », with a space inside.",
+        "Numbers swap signs. 2,5 is two and a half, and 1 000 has a space, not a comma. Days, months and languages have no capital letter."
+      ],
+      "examples": [
+        {
+          "fr": "Il a dit : « À demain ! »",
+          "en": "He said, “See you tomorrow!”"
+        },
+        {
+          "fr": "Ça coûte deux euros cinquante.",
+          "en": "It costs two euros fifty."
+        },
+        {
+          "fr": "Je parle français le mardi.",
+          "en": "I speak French on Tuesdays."
+        }
+      ]
     }
   ],
   "expressions": []
