@@ -151,6 +151,27 @@
           "en": "Given that everything is closed, let’s stay here."
         }
       ]
+    },
+    {
+      "title": "5. Saying what happened as a result",
+      "body": [
+        "Donc and alors are the everyday words for “so”. Par conséquent is formal, and du coup is casual.",
+        "Tellement... que and si... que mean “so... that”. Si bien que means “so much so that”."
+      ],
+      "examples": [
+        {
+          "fr": "Il neige, donc l’école est fermée.",
+          "en": "It’s snowing, so school is closed."
+        },
+        {
+          "fr": "Il était si fatigué qu’il s’est endormi.",
+          "en": "He was so tired that he fell asleep."
+        },
+        {
+          "fr": "Il a plu, si bien que la rue est sous l’eau.",
+          "en": "It rained so much that the street is under water."
+        }
+      ]
     }
   ],
   "expressions": []
