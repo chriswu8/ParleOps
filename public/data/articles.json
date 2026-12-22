@@ -188,6 +188,90 @@
       ],
       "mistake": "*Je suis chaud* for “I’m hot”. It can sound sexual. Say *j’ai chaud*.",
       "lesson": "unit-02/grammar/avoir-where-english-says-to-be"
+    },
+    {
+      "slug": "faire-makes-and-does",
+      "title": "Faire: one verb for “make”, “do” and the weather",
+      "summary": "Why French “makes” a walk, a nap and a nice day.",
+      "group": "Meaning behind the words",
+      "body": [
+        {
+          "text": "*Faire* covers both “to make” and “to do”. It also goes into many set phrases where English uses another verb."
+        },
+        {
+          "table": {
+            "headers": [
+              "French",
+              "Word for word",
+              "Real meaning"
+            ],
+            "rows": [
+              [
+                "faire un gâteau",
+                "to make a cake",
+                "to make a cake"
+              ],
+              [
+                "faire la vaisselle",
+                "to make the dishes",
+                "to do the dishes"
+              ],
+              [
+                "faire une promenade",
+                "to make a walk",
+                "to go for a walk"
+              ],
+              [
+                "faire attention",
+                "to make attention",
+                "to be careful"
+              ],
+              [
+                "il fait beau",
+                "it makes beautiful",
+                "the weather is nice"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Activities"
+        },
+        {
+          "text": "For sports, music and studies, use *faire du*, *faire de la* or *faire de l’*."
+        },
+        {
+          "examples": [
+            {
+              "fr": "Elle fait du vélo.",
+              "en": "She goes cycling.",
+              "literal": "She makes some bike."
+            },
+            {
+              "fr": "Je fais de la guitare.",
+              "en": "I play the guitar.",
+              "literal": "I make some guitar."
+            }
+          ]
+        },
+        {
+          "heading": "Someone else does it"
+        },
+        {
+          "text": "*Faire* + another verb means that you get something done."
+        },
+        {
+          "examples": [
+            {
+              "fr": "Je fais réparer ma voiture.",
+              "en": "I’m having my car repaired.",
+              "literal": "I make repair my car."
+            }
+          ]
+        }
+      ],
+      "mistake": "Using *jouer* for every activity. *Jouer à* is for games: *jouer au tennis*. Swimming and yoga use *faire*: *faire du yoga*.",
+      "lesson": "unit-06/grammar/faire-and-vouloir"
     }
   ]
 }
