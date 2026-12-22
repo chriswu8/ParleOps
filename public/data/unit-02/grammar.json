@@ -234,5 +234,29 @@
       ]
     }
   ],
-  "expressions": []
+  "expressions": [
+    {
+      "title": "Ils ont or ils sont?",
+      "body": [
+        "These two sound almost the same, and only one consonant tells them apart. Ils ont (they have) links with a soft z. Ils sont (they are) has a sharp s.",
+        "Practice them as a pair until you can hear the difference."
+      ],
+      "examples": [
+        {
+          "fr": "Ils ont un chien.",
+          "en": "They have a dog."
+        },
+        {
+          "fr": "Ils sont français.",
+          "en": "They are French.",
+          "audio": "audio/02.01/07.mp3"
+        },
+        {
+          "fr": "Elles ont des idées concrètes.",
+          "en": "They have concrete ideas.",
+          "audio": "audio/02.10/08-answer.mp3"
+        }
+      ]
+    }
+  ]
 }
