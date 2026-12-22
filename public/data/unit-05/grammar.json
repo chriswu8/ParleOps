@@ -1,0 +1,58 @@
+{
+  "grammar": [
+    {
+      "title": "1. Some: du, de la, de l’, des",
+      "body": [
+        "To talk about an amount you do not count, French needs a small word that English often leaves out: Je mange du pain (I eat bread).",
+        "Use du for masculine, de la for feminine, de l’ before a vowel and des for plural."
+      ],
+      "table": {
+        "headers": [
+          "",
+          "Word",
+          "Example"
+        ],
+        "rows": [
+          [
+            "Masculine",
+            "du",
+            "du pain"
+          ],
+          [
+            "Feminine",
+            "de la",
+            "de la viande"
+          ],
+          [
+            "Before a vowel",
+            "de l’",
+            "de l’eau"
+          ],
+          [
+            "Plural",
+            "des",
+            "des frites"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "fr": "Il boit du chocolat chaud tous les matins.",
+          "en": "He drinks hot chocolate every morning.",
+          "audio": "audio/09.03/08.mp3"
+        },
+        {
+          "fr": "de la salade et des fruits",
+          "en": "some salad and some fruit",
+          "audio": "audio/04.11/01-question.mp3"
+        },
+        {
+          "fr": "Bois de l’eau !",
+          "en": "Drink some water!",
+          "audio": "audio/11.13/04-question.mp3"
+        }
+      ]
+    }
+  ],
+  "expressions": []
+}
