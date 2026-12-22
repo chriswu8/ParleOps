@@ -49,6 +49,31 @@
           "en": "The thief will be arrested."
         }
       ]
+    },
+    {
+      "title": "2. Par or de, and how to avoid the passive",
+      "body": [
+        "Par names who did it. With feelings and descriptions, use de: aimé de tous, couvert de neige.",
+        "French uses the passive less than English. Say on instead, or a verb with se when no person matters."
+      ],
+      "examples": [
+        {
+          "fr": "Elle est aimée de tout le monde.",
+          "en": "She is loved by everyone."
+        },
+        {
+          "fr": "On m’a volé mon vélo.",
+          "en": "My bike was stolen."
+        },
+        {
+          "fr": "Ce plat se mange froid.",
+          "en": "This dish is eaten cold."
+        },
+        {
+          "fr": "Ici, on parle français.",
+          "en": "French is spoken here."
+        }
+      ]
     }
   ],
   "expressions": []
