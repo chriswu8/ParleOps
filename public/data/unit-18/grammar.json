@@ -69,6 +69,27 @@
           "en": "Don’t let it get you down!"
         }
       ]
+    },
+    {
+      "title": "4. Where the pronouns go",
+      "body": [
+        "With faire + a verb, put the pronoun before faire: Je la fais réparer. In a command, it goes after: Fais-la réparer !",
+        "With two people or things, the one who acts takes lui or leur: Je lui fais lire le livre."
+      ],
+      "examples": [
+        {
+          "fr": "Ma voiture ? Je la fais réparer.",
+          "en": "My car? I’m having it repaired."
+        },
+        {
+          "fr": "Je lui fais écouter ma chanson.",
+          "en": "I’m having him listen to my song."
+        },
+        {
+          "fr": "Fais-les entrer.",
+          "en": "Have them come in."
+        }
+      ]
     }
   ],
   "expressions": []
