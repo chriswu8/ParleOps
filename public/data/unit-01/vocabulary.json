@@ -2458,6 +2458,309 @@
           ]
         }
       ]
+    },
+    {
+      "title": "Character and style",
+      "extra": true,
+      "words": [
+        {
+          "forms": [
+            {
+              "fr": "optimiste",
+              "ipa": "ɔptimist",
+              "say": "up-tee-MEEST"
+            }
+          ],
+          "en": "optimistic",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Marc est optimiste.",
+              "en": "Marc is optimistic."
+            },
+            {
+              "fr": "Je suis plutôt optimiste.",
+              "en": "I’m rather optimistic."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "pessimiste",
+              "ipa": "pɛsimist",
+              "say": "peh-see-MEEST"
+            }
+          ],
+          "en": "pessimistic",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Elle est pessimiste.",
+              "en": "She’s pessimistic."
+            },
+            {
+              "fr": "un film pessimiste",
+              "en": "a pessimistic movie"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "pratique",
+              "ipa": "pʁatik",
+              "say": "prah-TEEK"
+            }
+          ],
+          "en": "practical, handy",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "C’est très pratique !",
+              "en": "It’s very handy!"
+            },
+            {
+              "fr": "une amie pratique",
+              "en": "a practical friend"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "sérieux",
+              "ipa": "seʁjø",
+              "say": "say-RYUH"
+            },
+            {
+              "fr": "sérieuse",
+              "ipa": "seʁjøz",
+              "say": "say-RYUHZ"
+            }
+          ],
+          "en": "serious",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Il est sérieux.",
+              "en": "He’s serious."
+            },
+            {
+              "fr": "une étudiante sérieuse",
+              "en": "a serious student"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "généreux",
+              "ipa": "ʒeneʁø",
+              "say": "zhay-nay-RUH"
+            },
+            {
+              "fr": "généreuse",
+              "ipa": "ʒeneʁøz",
+              "say": "zhay-nay-RUHZ"
+            }
+          ],
+          "en": "generous",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Mon père est généreux.",
+              "en": "My father is generous."
+            },
+            {
+              "fr": "Elle est généreuse.",
+              "en": "She’s generous."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "sportif",
+              "ipa": "spɔʁtif",
+              "say": "spor-TEEF"
+            },
+            {
+              "fr": "sportive",
+              "ipa": "spɔʁtiv",
+              "say": "spor-TEEV"
+            }
+          ],
+          "en": "athletic",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Il est sportif.",
+              "en": "He’s athletic."
+            },
+            {
+              "fr": "Ma sœur est sportive.",
+              "en": "My sister is athletic."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "travailleur",
+              "ipa": "tʁavajœʁ",
+              "say": "trah-vah-YUHR"
+            },
+            {
+              "fr": "travailleuse",
+              "ipa": "tʁavajøz",
+              "say": "trah-vah-YUHZ"
+            }
+          ],
+          "en": "hardworking",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "un étudiant travailleur",
+              "en": "a hardworking student"
+            },
+            {
+              "fr": "Elle est travailleuse.",
+              "en": "She’s hardworking."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "conservateur",
+              "ipa": "kɔ̃sɛʁvatœʁ",
+              "say": "koh(n)-sehr-vah-TUHR"
+            },
+            {
+              "fr": "conservatrice",
+              "ipa": "kɔ̃sɛʁvatʁis",
+              "say": "koh(n)-sehr-vah-TREESS"
+            }
+          ],
+          "en": "conservative",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Il est conservateur.",
+              "en": "He’s conservative."
+            },
+            {
+              "fr": "une ville conservatrice",
+              "en": "a conservative city"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "naturel",
+              "ipa": "natyʁɛl",
+              "say": "nah-tew-REL"
+            },
+            {
+              "fr": "naturelle",
+              "ipa": "natyʁɛl",
+              "say": "nah-tew-REL"
+            }
+          ],
+          "en": "natural",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "C’est naturel.",
+              "en": "It’s natural."
+            },
+            {
+              "fr": "une beauté naturelle",
+              "en": "a natural beauty"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "naïf",
+              "ipa": "naif",
+              "say": "nah-EEF"
+            },
+            {
+              "fr": "naïve",
+              "ipa": "naiv",
+              "say": "nah-EEV"
+            }
+          ],
+          "en": "naive",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Je suis naïf ?",
+              "en": "Am I naive?"
+            },
+            {
+              "fr": "une question naïve",
+              "en": "a naive question"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "parisien",
+              "ipa": "paʁizjɛ̃",
+              "say": "pah-ree-ZYEH(N)"
+            },
+            {
+              "fr": "parisienne",
+              "ipa": "paʁizjɛn",
+              "say": "pah-ree-ZYEN"
+            }
+          ],
+          "en": "Parisian",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "un café parisien",
+              "en": "a Parisian café"
+            },
+            {
+              "fr": "une rue parisienne",
+              "en": "a Parisian street"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "chaleureux",
+              "ipa": "ʃaløʁø",
+              "say": "shah-luh-RUH"
+            },
+            {
+              "fr": "chaleureuse",
+              "ipa": "ʃaløʁøz",
+              "say": "shah-luh-RUHZ"
+            }
+          ],
+          "en": "warm, friendly",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "un accueil chaleureux",
+              "en": "a warm welcome"
+            },
+            {
+              "fr": "une famille chaleureuse",
+              "en": "a warm family"
+            }
+          ]
+        }
+      ]
     }
   ]
 }
