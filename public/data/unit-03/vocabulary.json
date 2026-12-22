@@ -169,6 +169,149 @@
           ]
         }
       ]
+    },
+    {
+      "title": "Parts of the day and week",
+      "words": [
+        {
+          "forms": [
+            {
+              "fr": "le matin",
+              "ipa": "lə matɛ̃",
+              "say": "luh mah-TEH(N)",
+              "gender": "m."
+            }
+          ],
+          "en": "the morning, in the morning",
+          "inDialogue": true,
+          "examples": [
+            {
+              "fr": "J’écoute la radio le matin.",
+              "en": "I listen to the radio in the morning.",
+              "audio": "audio/03.05/01.mp3"
+            },
+            {
+              "fr": "Ils sont en classe ce matin.",
+              "en": "They are in class this morning.",
+              "audio": "audio/02.10/05-question.mp3"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "l’après-midi",
+              "ipa": "lapʁɛmidi",
+              "say": "lah-preh-mee-DEE",
+              "gender": "m."
+            }
+          ],
+          "en": "the afternoon, in the afternoon",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Je vais arriver cet après-midi.",
+              "en": "I’m going to arrive this afternoon.",
+              "audio": "audio/06.03/01.mp3"
+            },
+            {
+              "fr": "L’après-midi, j’étudie.",
+              "en": "In the afternoon, I study."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le soir",
+              "ipa": "lə swaʁ",
+              "say": "luh SWAR",
+              "gender": "m."
+            }
+          ],
+          "en": "the evening, in the evening",
+          "inDialogue": true,
+          "examples": [
+            {
+              "fr": "Je lis le soir.",
+              "en": "I read in the evening.",
+              "audio": "audio/07.03/01.mp3"
+            },
+            {
+              "fr": "Le soir, nous regardons la télé.",
+              "en": "In the evening, we watch TV."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le week-end",
+              "ipa": "lə wikɛnd",
+              "say": "luh wee-KEND",
+              "gender": "m."
+            }
+          ],
+          "en": "the weekend, on weekends",
+          "inDialogue": true,
+          "examples": [
+            {
+              "fr": "Le week-end, nous sommes libres de regarder la télévision.",
+              "en": "On weekends, we’re free to watch television.",
+              "audio": "audio/03.07/07.mp3"
+            },
+            {
+              "fr": "Bon week-end !",
+              "en": "Have a good weekend!"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la semaine",
+              "ipa": "la səmɛn",
+              "say": "lah suh-MEN",
+              "gender": "f."
+            }
+          ],
+          "en": "the week",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Les élèves sont en classe toute la semaine.",
+              "en": "The pupils are in class all week.",
+              "audio": "audio/06.04/03.mp3"
+            },
+            {
+              "fr": "Bonne semaine !",
+              "en": "Have a good week!"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "aujourd’hui",
+              "ipa": "oʒuʁdɥi",
+              "say": "oh-zhoor-DWEE"
+            }
+          ],
+          "en": "today",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Nous avons un rendez-vous aujourd’hui.",
+              "en": "We have an appointment today.",
+              "audio": "audio/02.10/02-answer.mp3"
+            },
+            {
+              "fr": "Aujourd’hui, je ne travaille pas.",
+              "en": "Today I’m not working."
+            }
+          ]
+        }
+      ]
     }
   ]
 }
