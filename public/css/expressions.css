@@ -1,0 +1,38 @@
+/* Fixed expressions inside sentences, and the box that explains them */
+.expression {
+  display: inline;
+  padding: 0;
+  border: 0;
+  background: none;
+  text-align: inherit;
+  text-decoration: underline dotted var(--accent) 2px;
+  text-underline-offset: 0.25em;
+}
+
+.expression:hover {
+  background: var(--tint);
+}
+
+.tip-box {
+  position: absolute;
+  inset: auto;
+  width: min(22rem, calc(100vw - 1rem));
+  margin: 0;
+  padding: 0.9rem 1rem;
+  border: 1px solid var(--line);
+  border-radius: 0.5rem;
+  background: var(--surface);
+  color: var(--text);
+  box-shadow: 0 0.5rem 1.5rem rgb(0 0 0 / 0.2);
+}
+
+.tip-title {
+  margin: 0;
+  font-size: 1.15rem;
+  font-weight: 600;
+}
+
+.tip-link {
+  display: inline-block;
+  margin-top: 0.75rem;
+}
