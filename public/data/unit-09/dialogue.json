@@ -1,0 +1,211 @@
+{
+  "setting": "David and Rachelle are at the train station in Montréal. They are going to Québec City to visit Rachelle’s family.",
+  "speakers": {
+    "Rachelle": "female",
+    "David": "male",
+    "L’employé": "male"
+  },
+  "lines": [
+    {
+      "speaker": "L’employé",
+      "fr": "Bonjour. Où allez-vous ?",
+      "en": "Hello. Where are you going?"
+    },
+    {
+      "speaker": "Rachelle",
+      "fr": "À Québec. Deux billets, s’il vous plaît.",
+      "en": "To Québec City. Two tickets, please.",
+      "guide": [
+        {
+          "word": "billets",
+          "ipa": "bijɛ",
+          "say": "bee-YEH"
+        }
+      ]
+    },
+    {
+      "speaker": "L’employé",
+      "fr": "Aller simple ou aller-retour ?",
+      "en": "One way or round trip?",
+      "guide": [
+        {
+          "word": "Aller simple",
+          "ipa": "ale sɛ̃pl",
+          "say": "ah-lay SEH(N)PL"
+        },
+        {
+          "word": "aller-retour",
+          "ipa": "ale ʁətuʁ",
+          "say": "ah-lay ruh-TOOR"
+        }
+      ]
+    },
+    {
+      "speaker": "Rachelle",
+      "fr": "Aller-retour. Nous revenons dimanche.",
+      "en": "Round trip. We’re coming back on Sunday.",
+      "guide": [
+        {
+          "word": "revenons",
+          "ipa": "ʁəvənɔ̃",
+          "say": "ruh-vuh-NOH(N)"
+        }
+      ]
+    },
+    {
+      "speaker": "L’employé",
+      "fr": "Le prochain train part à onze heures, quai numéro trois.",
+      "en": "The next train leaves at eleven, platform number three.",
+      "guide": [
+        {
+          "word": "prochain",
+          "ipa": "pʁɔʃɛ̃",
+          "say": "proh-SHEH(N)"
+        },
+        {
+          "word": "part",
+          "ipa": "paʁ",
+          "say": "PAR"
+        },
+        {
+          "word": "quai",
+          "ipa": "kɛ",
+          "say": "KEH"
+        }
+      ]
+    },
+    {
+      "speaker": "David",
+      "fr": "On doit changer de train ?",
+      "en": "Do we have to change trains?",
+      "guide": [
+        {
+          "word": "doit",
+          "ipa": "dwa",
+          "say": "DWAH"
+        },
+        {
+          "word": "changer",
+          "ipa": "ʃɑ̃ʒe",
+          "say": "shah(n)-ZHAY"
+        }
+      ]
+    },
+    {
+      "speaker": "L’employé",
+      "fr": "Non, monsieur, c’est direct. Le voyage dure trois heures.",
+      "en": "No, sir, it’s direct. The trip takes three hours.",
+      "guide": [
+        {
+          "word": "voyage",
+          "ipa": "vwajaʒ",
+          "say": "vwah-YAHZH"
+        },
+        {
+          "word": "dure",
+          "ipa": "dyʁ",
+          "say": "DEWR"
+        }
+      ]
+    },
+    {
+      "speaker": "David",
+      "fr": "Merci ! Rachelle, tu as ta valise ?",
+      "en": "Thanks! Rachelle, do you have your suitcase?",
+      "guide": [
+        {
+          "word": "valise",
+          "ipa": "valiz",
+          "say": "vah-LEEZ"
+        }
+      ]
+    },
+    {
+      "speaker": "Rachelle",
+      "fr": "Oui, la voici. Et toi, où est ton passeport ?",
+      "en": "Yes, here it is. And you, where’s your passport?",
+      "guide": [
+        {
+          "word": "la voici",
+          "ipa": "la vwasi",
+          "say": "lah vwah-SEE"
+        },
+        {
+          "word": "passeport",
+          "ipa": "paspɔʁ",
+          "say": "pahss-POR"
+        }
+      ]
+    },
+    {
+      "speaker": "David",
+      "fr": "Mon passeport ? Mais nous restons au Canada !",
+      "en": "My passport? But we’re staying in Canada!",
+      "guide": [
+        {
+          "word": "restons",
+          "ipa": "ʁɛstɔ̃",
+          "say": "ress-TOH(N)"
+        }
+      ]
+    },
+    {
+      "speaker": "Rachelle",
+      "fr": "Je sais ! Je plaisante.",
+      "en": "I know! I’m joking.",
+      "guide": [
+        {
+          "word": "plaisante",
+          "ipa": "plɛzɑ̃t",
+          "say": "pleh-ZAH(N)T"
+        }
+      ]
+    },
+    {
+      "speaker": "David",
+      "fr": "Tu vas souvent à Québec ?",
+      "en": "Do you go to Québec City often?"
+    },
+    {
+      "speaker": "Rachelle",
+      "fr": "J’y vais chaque mois. J’adore cette ville.",
+      "en": "I go there every month. I love that city.",
+      "guide": [
+        {
+          "word": "J’y vais",
+          "ipa": "ʒi vɛ",
+          "say": "zhee VEH"
+        },
+        {
+          "word": "chaque mois",
+          "ipa": "ʃak mwa",
+          "say": "shahk MWAH"
+        }
+      ]
+    },
+    {
+      "speaker": "David",
+      "fr": "Un jour, je veux aller en France et au Maroc.",
+      "en": "One day, I want to go to France and Morocco.",
+      "guide": [
+        {
+          "word": "au Maroc",
+          "ipa": "o maʁɔk",
+          "say": "oh mah-RUK"
+        }
+      ]
+    },
+    {
+      "speaker": "Rachelle",
+      "fr": "Moi aussi ! Vite, notre train arrive !",
+      "en": "Me too! Quick, our train is coming!",
+      "guide": [
+        {
+          "word": "Vite",
+          "ipa": "vit",
+          "say": "VEET"
+        }
+      ]
+    }
+  ]
+}
