@@ -3260,6 +3260,222 @@
           ]
         }
       ]
+    },
+    {
+      "title": "Verbs like attendre",
+      "extra": true,
+      "words": [
+        {
+          "forms": [
+            {
+              "fr": "attendre",
+              "ipa": "atɑ̃dʁ",
+              "say": "ah-TAH(N)DR"
+            }
+          ],
+          "en": "to wait for",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "J’attends l’autobus.",
+              "en": "I’m waiting for the bus."
+            },
+            {
+              "fr": "Attends-moi !",
+              "en": "Wait for me!"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "entendre",
+              "ipa": "ɑ̃tɑ̃dʁ",
+              "say": "ah(n)-TAH(N)DR"
+            }
+          ],
+          "en": "to hear",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "J’entends un bruit.",
+              "en": "I hear a noise."
+            },
+            {
+              "fr": "Tu entends la musique ?",
+              "en": "Do you hear the music?"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "descendre",
+              "ipa": "dɛsɑ̃dʁ",
+              "say": "deh-SAH(N)DR"
+            }
+          ],
+          "en": "to go down, to get off",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Je descends ici.",
+              "en": "I’m getting off here."
+            },
+            {
+              "fr": "Elle descend l’escalier.",
+              "en": "She’s going down the stairs."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "répondre à",
+              "ipa": "ʁepɔ̃dʁ a",
+              "say": "ray-POH(N)DR ah"
+            }
+          ],
+          "en": "to answer",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Il répond à la question.",
+              "en": "He answers the question."
+            },
+            {
+              "fr": "Tu ne réponds pas ?",
+              "en": "You’re not answering?"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "perdre",
+              "ipa": "pɛʁdʁ",
+              "say": "PEHRDR"
+            }
+          ],
+          "en": "to lose",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Je perds toujours mes clés.",
+              "en": "I always lose my keys."
+            },
+            {
+              "fr": "Nous perdons du temps.",
+              "en": "We’re wasting time."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "vendre",
+              "ipa": "vɑ̃dʁ",
+              "say": "VAH(N)DR"
+            }
+          ],
+          "en": "to sell",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Il vend son vélo.",
+              "en": "He’s selling his bike."
+            },
+            {
+              "fr": "Vous vendez des livres ?",
+              "en": "Do you sell books?"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "rendre",
+              "ipa": "ʁɑ̃dʁ",
+              "say": "RAH(N)DR"
+            }
+          ],
+          "en": "to give back",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Je rends le livre lundi.",
+              "en": "I’m returning the book on Monday."
+            },
+            {
+              "fr": "Rends-moi mon stylo !",
+              "en": "Give me back my pen!"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "rendre visite à",
+              "ipa": "ʁɑ̃dʁ vizit a",
+              "say": "rah(n)dr vee-ZEET ah"
+            }
+          ],
+          "en": "to visit (a person)",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Je rends visite à Marc.",
+              "en": "I’m visiting Marc."
+            },
+            {
+              "fr": "Nous rendons visite à nos amis.",
+              "en": "We’re visiting our friends."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "défendre",
+              "ipa": "defɑ̃dʁ",
+              "say": "day-FAH(N)DR"
+            }
+          ],
+          "en": "to defend, to forbid",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Il défend son frère.",
+              "en": "He defends his brother."
+            },
+            {
+              "fr": "Je te défends de sortir.",
+              "en": "I forbid you to go out."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "tendre",
+              "ipa": "tɑ̃dʁ",
+              "say": "TAH(N)DR"
+            }
+          ],
+          "en": "to hold out, to stretch",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Il tend la main.",
+              "en": "He holds out his hand."
+            },
+            {
+              "fr": "Elle me tend un livre.",
+              "en": "She holds out a book to me."
+            }
+          ]
+        }
+      ]
     }
   ]
 }
