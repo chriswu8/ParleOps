@@ -3025,6 +3025,308 @@
           ]
         }
       ]
+    },
+    {
+      "title": "More sports and studies with faire",
+      "extra": true,
+      "words": [
+        {
+          "forms": [
+            {
+              "fr": "faire de l’exercice",
+              "ipa": "fɛʁ də lɛɡzɛʁsis",
+              "say": "fehr duh leg-zehr-SEESS"
+            }
+          ],
+          "en": "to exercise",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Je fais de l’exercice le matin.",
+              "en": "I exercise in the morning."
+            },
+            {
+              "fr": "Il faut faire de l’exercice.",
+              "en": "You have to exercise.",
+              "audio": "audio/11.10/01-question.mp3"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "faire de l’aérobic",
+              "ipa": "fɛʁ də laeʁɔbik",
+              "say": "fehr duh lah-ay-roh-BEEK"
+            }
+          ],
+          "en": "to do aerobics",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Elle fait de l’aérobic.",
+              "en": "She does aerobics."
+            },
+            {
+              "fr": "On fait de l’aérobic le jeudi.",
+              "en": "We do aerobics on Thursdays."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "faire du jogging",
+              "ipa": "fɛʁ dy dʒɔɡiŋ",
+              "say": "fehr dew dzhoh-GEENG",
+              "audio": "audio/12.14/06-question.mp3"
+            }
+          ],
+          "en": "to go jogging",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Tu fais du jogging ?",
+              "en": "Do you go jogging?"
+            },
+            {
+              "fr": "Je fais du jogging au parc.",
+              "en": "I go jogging in the park."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "faire du golf",
+              "ipa": "fɛʁ dy ɡɔlf",
+              "say": "fehr dew GULF"
+            }
+          ],
+          "en": "to play golf",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Mon père fait du golf.",
+              "en": "My father plays golf."
+            },
+            {
+              "fr": "On va faire du golf dimanche.",
+              "en": "We’re going to play golf on Sunday."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "faire du ski",
+              "ipa": "fɛʁ dy ski",
+              "say": "fehr dew SKEE"
+            }
+          ],
+          "en": "to ski",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Nous faisons du ski en hiver.",
+              "en": "We ski in winter."
+            },
+            {
+              "fr": "Je veux faire du ski.",
+              "en": "I want to go skiing."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "faire des langues modernes",
+              "ipa": "fɛʁ de lɑ̃ɡ mɔdɛʁn",
+              "say": "fehr day lah(n)g moh-DEHRN"
+            }
+          ],
+          "en": "to study modern languages",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Elle fait des langues modernes.",
+              "en": "She’s studying modern languages."
+            },
+            {
+              "fr": "Je fais des langues modernes à Lyon.",
+              "en": "I’m studying modern languages in Lyon."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "faire de la littérature",
+              "ipa": "fɛʁ də la liteʁatyʁ",
+              "say": "fehr duh lah lee-tay-rah-TEWR"
+            }
+          ],
+          "en": "to study literature",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Il fait de la littérature.",
+              "en": "He’s studying literature."
+            },
+            {
+              "fr": "On fait de la littérature française.",
+              "en": "We’re studying French literature."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "faire de la médecine",
+              "ipa": "fɛʁ də la medəsin",
+              "say": "fehr duh lah may-duh-SEEN"
+            }
+          ],
+          "en": "to study medicine",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Ma sœur fait de la médecine.",
+              "en": "My sister is studying medicine."
+            },
+            {
+              "fr": "Il veut faire de la médecine.",
+              "en": "He wants to study medicine."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "faire un stage",
+              "ipa": "fɛʁ ɛ̃ staʒ",
+              "say": "fehr eh(n) STAHZH"
+            }
+          ],
+          "en": "to do an internship",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Je fais un stage cet été.",
+              "en": "I’m doing an internship this summer."
+            },
+            {
+              "fr": "Elle fait un stage à Paris.",
+              "en": "She’s doing an internship in Paris."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "faire de la couture",
+              "ipa": "fɛʁ də la kutyʁ",
+              "say": "fehr duh lah koo-TEWR"
+            }
+          ],
+          "en": "to sew",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Mamie fait de la couture.",
+              "en": "Grandma sews."
+            },
+            {
+              "fr": "J’aime faire de la couture.",
+              "en": "I like sewing."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "faire de la peinture",
+              "ipa": "fɛʁ də la pɛ̃tyʁ",
+              "say": "fehr duh lah peh(n)-TEWR"
+            }
+          ],
+          "en": "to paint",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Tu fais de la peinture ?",
+              "en": "Do you paint?"
+            },
+            {
+              "fr": "Il fait de la peinture le soir.",
+              "en": "He paints in the evening."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "faire de la photographie",
+              "ipa": "fɛʁ də la fɔtɔɡʁafi",
+              "say": "fehr duh lah foh-toh-grah-FEE"
+            }
+          ],
+          "en": "to do photography",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Elle fait de la photographie.",
+              "en": "She does photography."
+            },
+            {
+              "fr": "Je fais de la photographie en voyage.",
+              "en": "I take photographs when I travel."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "faire de la poésie",
+              "ipa": "fɛʁ də la pɔezi",
+              "say": "fehr duh lah poh-ay-ZEE"
+            }
+          ],
+          "en": "to write poetry",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Il fait de la poésie.",
+              "en": "He writes poetry."
+            },
+            {
+              "fr": "Elle aime faire de la poésie.",
+              "en": "She likes writing poetry."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "faire de la poterie",
+              "ipa": "fɛʁ də la pɔtʁi",
+              "say": "fehr duh lah poh-TREE"
+            }
+          ],
+          "en": "to do pottery",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "On fait de la poterie le samedi.",
+              "en": "We do pottery on Saturdays."
+            },
+            {
+              "fr": "Je veux faire de la poterie.",
+              "en": "I want to do pottery."
+            }
+          ]
+        }
+      ]
     }
   ]
 }
