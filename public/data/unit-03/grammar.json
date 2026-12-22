@@ -153,6 +153,28 @@
           "audio": "audio/03.11/04.mp3"
         }
       ]
+    },
+    {
+      "title": "6. Verbs that hide a small word",
+      "body": [
+        "Écouter already means “listen to”, regarder means “look at” and chercher means “look for”. Do not add another word after them.",
+        "Jouer does need one. Say jouer au for a sport or game, and jouer du or de la for an instrument."
+      ],
+      "examples": [
+        {
+          "fr": "J’écoute la musique.",
+          "en": "I listen to the music."
+        },
+        {
+          "fr": "Elle joue au tennis.",
+          "en": "She plays tennis."
+        },
+        {
+          "fr": "Raoul joue de la guitare, n’est-ce pas ?",
+          "en": "Raoul plays the guitar, doesn’t he?",
+          "audio": "audio/03.08/07-answer.mp3"
+        }
+      ]
     }
   ],
   "expressions": []
