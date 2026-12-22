@@ -941,6 +941,166 @@
           ]
         }
       ]
+    },
+    {
+      "title": "On the table",
+      "extra": true,
+      "words": [
+        {
+          "forms": [
+            {
+              "fr": "l’assiette",
+              "ipa": "lasjɛt",
+              "say": "lah-SYET",
+              "gender": "f."
+            }
+          ],
+          "en": "the plate",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "L’assiette est chaude.",
+              "en": "The plate is hot."
+            },
+            {
+              "fr": "Il finit son assiette.",
+              "en": "He finishes his plate."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la bouteille",
+              "ipa": "la butɛj",
+              "say": "lah boo-TAY",
+              "gender": "f."
+            }
+          ],
+          "en": "the bottle",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "une bouteille d’eau",
+              "en": "a bottle of water"
+            },
+            {
+              "fr": "La bouteille est vide.",
+              "en": "The bottle is empty."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le couteau",
+              "ipa": "lə kuto",
+              "say": "luh koo-TOH",
+              "gender": "m."
+            }
+          ],
+          "en": "the knife",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Je n’ai pas de couteau.",
+              "en": "I don’t have a knife."
+            },
+            {
+              "fr": "Ce couteau coupe bien.",
+              "en": "This knife cuts well."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la fourchette",
+              "ipa": "la fuʁʃɛt",
+              "say": "lah foor-SHET",
+              "gender": "f."
+            }
+          ],
+          "en": "the fork",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "La fourchette est à gauche.",
+              "en": "The fork is on the left."
+            },
+            {
+              "fr": "Une autre fourchette, s’il vous plaît.",
+              "en": "Another fork, please."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la cuillère",
+              "ipa": "la kɥijɛʁ",
+              "say": "lah kwee-YEHR",
+              "gender": "f."
+            }
+          ],
+          "en": "the spoon",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "une cuillère de miel",
+              "en": "a spoonful of honey"
+            },
+            {
+              "fr": "Il me faut une cuillère.",
+              "en": "I need a spoon."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la petite cuillère",
+              "ipa": "la pətit kɥijɛʁ",
+              "say": "lah puh-teet kwee-YEHR",
+              "gender": "f."
+            }
+          ],
+          "en": "the teaspoon",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "une petite cuillère de sucre",
+              "en": "a teaspoon of sugar"
+            },
+            {
+              "fr": "Où sont les petites cuillères ?",
+              "en": "Where are the teaspoons?"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la serviette",
+              "ipa": "la sɛʁvjɛt",
+              "say": "lah sehr-VYET",
+              "gender": "f."
+            }
+          ],
+          "en": "the napkin, the towel",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "La serviette est sur la table.",
+              "en": "The napkin is on the table."
+            },
+            {
+              "fr": "Je voudrais une serviette.",
+              "en": "I’d like a napkin."
+            }
+          ]
+        }
+      ]
     }
   ]
 }
