@@ -83,6 +83,30 @@
           "en": "Today I’m not working."
         }
       ]
+    },
+    {
+      "title": "3. Days and habits",
+      "body": [
+        "A day by itself means one particular day: samedi is this Saturday. Put le in front to mean every week: le samedi is on Saturdays.",
+        "The same goes for le matin, l’après-midi and le soir. You do not add a word for “on” or “in”. Days are written with a small letter."
+      ],
+      "examples": [
+        {
+          "fr": "Qui arrive samedi ?",
+          "en": "Who is arriving on Saturday?",
+          "audio": "audio/03.11/01.mp3"
+        },
+        {
+          "fr": "On n’aime pas travailler le samedi.",
+          "en": "We don’t like working on Saturdays.",
+          "audio": "audio/03.05/03.mp3"
+        },
+        {
+          "fr": "J’écoute la radio le matin.",
+          "en": "I listen to the radio in the morning.",
+          "audio": "audio/03.05/01.mp3"
+        }
+      ]
     }
   ],
   "expressions": []
