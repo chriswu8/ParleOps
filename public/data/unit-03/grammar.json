@@ -262,6 +262,29 @@
           "audio": "audio/03.10/03.mp3"
         }
       ]
+    },
+    {
+      "title": "Where your voice goes",
+      "body": [
+        "In a yes or no question, your voice rises at the end. With a question word such as quand, it usually starts high and falls.",
+        "In a long sentence, each group of words rises a little, and only the last one falls."
+      ],
+      "examples": [
+        {
+          "fr": "Aimez-vous la musique ?",
+          "en": "Do you like music?",
+          "audio": "audio/03.10/04.mp3"
+        },
+        {
+          "fr": "Quand étudies-tu ?",
+          "en": "When do you study?",
+          "audio": "audio/03.12/10.mp3"
+        },
+        {
+          "fr": "Le samedi, je joue au tennis.",
+          "en": "On Saturdays, I play tennis."
+        }
+      ]
     }
   ]
 }
