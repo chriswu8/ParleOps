@@ -162,6 +162,35 @@
           "audio": "audio/12.01/08.mp3"
         }
       ]
+    },
+    {
+      "title": "5. Never, nothing, nobody",
+      "body": [
+        "Swap pas for another word to change the meaning: ne... jamais (never), ne... rien (nothing), ne... personne (nobody), ne... plus (no longer).",
+        "French keeps the ne with all of them, so the sentence has two parts."
+      ],
+      "examples": [
+        {
+          "fr": "Je ne regarde jamais les actualités.",
+          "en": "I never watch the news.",
+          "audio": "audio/11.02/04-answer.mp3"
+        },
+        {
+          "fr": "Je n’apprends rien dans ce cours-ci.",
+          "en": "I’m learning nothing in this class.",
+          "audio": "audio/11.02/02-answer.mp3"
+        },
+        {
+          "fr": "Il n’y a personne au téléphone.",
+          "en": "There’s nobody on the phone.",
+          "audio": "audio/11.02/10-answer.mp3"
+        },
+        {
+          "fr": "Nous n’allons plus à la plage chaque été.",
+          "en": "We no longer go to the beach every summer.",
+          "audio": "audio/11.02/09-answer.mp3"
+        }
+      ]
     }
   ],
   "expressions": []
