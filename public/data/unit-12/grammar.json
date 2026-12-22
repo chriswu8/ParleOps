@@ -240,6 +240,28 @@
           "voice": "male"
         }
       ]
+    },
+    {
+      "title": "Ils ont dit oui: when not to link",
+      "body": [
+        "Some words refuse a link. Never link after et, and never link before oui, onze or a strong h such as héros.",
+        "So les onze enfants is lay OH(N)Z, with no z sound after les."
+      ],
+      "examples": [
+        {
+          "fr": "Ils ont dit oui !",
+          "en": "They said yes!"
+        },
+        {
+          "fr": "Il est onze heures.",
+          "en": "It’s eleven o’clock."
+        },
+        {
+          "fr": "les héros courageux",
+          "en": "the brave heroes",
+          "audio": "audio/01.07/07.mp3"
+        }
+      ]
     }
   ]
 }
