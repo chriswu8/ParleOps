@@ -155,6 +155,95 @@
           ]
         }
       ]
+    },
+    {
+      "title": "Borrow, lend and more pairs",
+      "words": [
+        {
+          "forms": [
+            {
+              "fr": "emménager",
+              "ipa": "ɑ̃menaʒe",
+              "say": "ah(n)-may-nah-ZHAY"
+            }
+          ],
+          "en": "to move in",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "J’emménage samedi.",
+              "en": "I’m moving in on Saturday."
+            },
+            {
+              "fr": "Ils ont emménagé en mai.",
+              "en": "They moved in in May."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "ramener",
+              "ipa": "ʁamne",
+              "say": "rahm-NAY"
+            }
+          ],
+          "en": "to bring back",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Je te ramène chez toi.",
+              "en": "I’ll take you home."
+            },
+            {
+              "fr": "Ramène les enfants à midi.",
+              "en": "Bring the children back at noon."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "ressentir",
+              "ipa": "ʁəsɑ̃tiʁ",
+              "say": "ruh-sah(n)-TEER"
+            }
+          ],
+          "en": "to feel (an emotion)",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Je ressens de la joie.",
+              "en": "I feel joy."
+            },
+            {
+              "fr": "Que ressens-tu ?",
+              "en": "What do you feel?"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "se méfier de",
+              "ipa": "sə mefje də",
+              "say": "suh may-FYAY duh"
+            }
+          ],
+          "en": "to be wary of",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Méfie-toi du chien !",
+              "en": "Watch out for the dog!"
+            },
+            {
+              "fr": "Je me méfie de lui.",
+              "en": "I don’t trust him."
+            }
+          ]
+        }
+      ]
     }
   ]
 }
