@@ -262,6 +262,27 @@
           "audio": "audio/01.07/07.mp3"
         }
       ]
+    },
+    {
+      "title": "Saying you miss someone",
+      "body": [
+        "French turns the sentence around. Tu me manques means “I miss you”, literally “you are missing to me”.",
+        "Finish with a warm goodbye: À bientôt !, À la prochaine ! or Bonne continuation !, which wishes someone well with what they are doing."
+      ],
+      "examples": [
+        {
+          "fr": "Tu me manques.",
+          "en": "I miss you."
+        },
+        {
+          "fr": "À la prochaine !",
+          "en": "See you next time!"
+        },
+        {
+          "fr": "Bonne continuation !",
+          "en": "All the best!"
+        }
+      ]
     }
   ]
 }
