@@ -2564,6 +2564,453 @@
           ]
         }
       ]
+    },
+    {
+      "title": "Art and crafts",
+      "extra": true,
+      "words": [
+        {
+          "forms": [
+            {
+              "fr": "l’art",
+              "ipa": "laʁ",
+              "say": "LAR",
+              "gender": "m."
+            }
+          ],
+          "en": "art",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "J’ai étudié l’art.",
+              "en": "I studied art."
+            },
+            {
+              "fr": "l’art moderne",
+              "en": "modern art"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "l’exposition",
+              "ipa": "lɛkspozisjɔ̃",
+              "say": "leks-poh-zee-SYOH(N)",
+              "gender": "f."
+            }
+          ],
+          "en": "the exhibition",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "On a visité une exposition.",
+              "en": "We visited an exhibition."
+            },
+            {
+              "fr": "L’exposition finit dimanche.",
+              "en": "The exhibition ends on Sunday."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le dessin",
+              "ipa": "lə dɛsɛ̃",
+              "say": "luh deh-SEH(N)",
+              "gender": "m."
+            }
+          ],
+          "en": "drawing, the drawing",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Il a fait un beau dessin.",
+              "en": "He made a beautiful drawing."
+            },
+            {
+              "fr": "un cours de dessin",
+              "en": "a drawing class"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "l’aquarelle",
+              "ipa": "lakwaʁɛl",
+              "say": "lah-kwah-REL",
+              "gender": "f."
+            }
+          ],
+          "en": "the watercolor",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Elle a peint une aquarelle.",
+              "en": "She painted a watercolor."
+            },
+            {
+              "fr": "une aquarelle du port",
+              "en": "a watercolor of the harbor"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la peinture à l’huile",
+              "ipa": "la pɛ̃tyʁ a lɥil",
+              "say": "lah peh(n)-tewr ah LWEEL",
+              "gender": "f."
+            }
+          ],
+          "en": "oil painting",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "J’ai essayé la peinture à l’huile.",
+              "en": "I tried oil painting."
+            },
+            {
+              "fr": "une peinture à l’huile",
+              "en": "an oil painting"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la sculpture",
+              "ipa": "la skyltyʁ",
+              "say": "lah skewl-TEWR",
+              "gender": "f.",
+              "audio": "audio/01.01/12.mp3"
+            }
+          ],
+          "en": "the sculpture",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "On a vu une sculpture de Rodin.",
+              "en": "We saw a sculpture by Rodin."
+            },
+            {
+              "fr": "La sculpture est en bois.",
+              "en": "The sculpture is made of wood."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la photographie",
+              "ipa": "la fɔtɔɡʁafi",
+              "say": "lah foh-toh-grah-FEE",
+              "gender": "f."
+            }
+          ],
+          "en": "photography",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Elle a appris la photographie.",
+              "en": "She learned photography."
+            },
+            {
+              "fr": "un livre de photographie",
+              "en": "a photography book"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la caméra",
+              "ipa": "la kameʁa",
+              "say": "lah kah-may-RAH",
+              "gender": "f."
+            }
+          ],
+          "en": "the movie camera",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Il a acheté une caméra.",
+              "en": "He bought a movie camera."
+            },
+            {
+              "fr": "La caméra tourne.",
+              "en": "The camera is rolling."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le caméscope",
+              "ipa": "lə kameskɔp",
+              "say": "luh kah-mayss-KUP",
+              "gender": "m."
+            }
+          ],
+          "en": "the camcorder",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Papa a trouvé son vieux caméscope.",
+              "en": "Dad found his old camcorder."
+            },
+            {
+              "fr": "Le caméscope ne marche plus.",
+              "en": "The camcorder doesn’t work anymore."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "l’artisanat",
+              "ipa": "laʁtizana",
+              "say": "lar-tee-zah-NAH",
+              "gender": "m."
+            }
+          ],
+          "en": "crafts",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "un marché d’artisanat",
+              "en": "a craft market"
+            },
+            {
+              "fr": "L’artisanat marocain est célèbre.",
+              "en": "Moroccan crafts are famous."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la poterie",
+              "ipa": "la pɔtʁi",
+              "say": "lah poh-TREE",
+              "gender": "f."
+            }
+          ],
+          "en": "pottery",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "J’ai fait de la poterie.",
+              "en": "I did some pottery."
+            },
+            {
+              "fr": "une poterie ancienne",
+              "en": "an old piece of pottery"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la céramique",
+              "ipa": "la seʁamik",
+              "say": "lah say-rah-MEEK",
+              "gender": "f."
+            }
+          ],
+          "en": "ceramics",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "une assiette en céramique",
+              "en": "a ceramic plate"
+            },
+            {
+              "fr": "Elle a étudié la céramique.",
+              "en": "She studied ceramics."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la menuiserie",
+              "ipa": "la mənɥizʁi",
+              "say": "lah muh-nweez-REE",
+              "gender": "f."
+            }
+          ],
+          "en": "woodworking",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Il a appris la menuiserie.",
+              "en": "He learned woodworking."
+            },
+            {
+              "fr": "un atelier de menuiserie",
+              "en": "a woodworking shop"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le vitrail",
+              "ipa": "lə vitʁaj",
+              "say": "luh vee-TRAH-ee",
+              "gender": "m."
+            }
+          ],
+          "en": "the stained-glass window",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "un vitrail ancien",
+              "en": "an old stained-glass window"
+            },
+            {
+              "fr": "Le vitrail est magnifique.",
+              "en": "The stained glass is magnificent."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la couture",
+              "ipa": "la kutyʁ",
+              "say": "lah koo-TEWR",
+              "gender": "f."
+            }
+          ],
+          "en": "sewing",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Elle a fait de la couture.",
+              "en": "She did some sewing."
+            },
+            {
+              "fr": "un cours de couture",
+              "en": "a sewing class"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le tricot",
+              "ipa": "lə tʁiko",
+              "say": "luh tree-KOH",
+              "gender": "m."
+            }
+          ],
+          "en": "knitting",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Mamie a fini son tricot.",
+              "en": "Grandma finished her knitting."
+            },
+            {
+              "fr": "J’aime le tricot.",
+              "en": "I like knitting."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le crochet",
+              "ipa": "lə kʁɔʃɛ",
+              "say": "luh kroh-SHEH",
+              "gender": "m."
+            }
+          ],
+          "en": "crochet",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Il a appris le crochet.",
+              "en": "He learned to crochet."
+            },
+            {
+              "fr": "un sac au crochet",
+              "en": "a crocheted bag"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la broderie",
+              "ipa": "la bʁɔdʁi",
+              "say": "lah broh-DREE",
+              "gender": "f."
+            }
+          ],
+          "en": "embroidery",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "une broderie très fine",
+              "en": "very delicate embroidery"
+            },
+            {
+              "fr": "Elle fait de la broderie.",
+              "en": "She does embroidery."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la tapisserie",
+              "ipa": "la tapisʁi",
+              "say": "lah tah-peess-REE",
+              "gender": "f."
+            }
+          ],
+          "en": "tapestry, needlepoint",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "On a vu une tapisserie ancienne.",
+              "en": "We saw an old tapestry."
+            },
+            {
+              "fr": "Elle fait de la tapisserie.",
+              "en": "She does needlepoint."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le tissage",
+              "ipa": "lə tisaʒ",
+              "say": "luh tee-SAHZH",
+              "gender": "m."
+            }
+          ],
+          "en": "weaving",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "J’ai essayé le tissage.",
+              "en": "I tried weaving."
+            },
+            {
+              "fr": "un atelier de tissage",
+              "en": "a weaving workshop"
+            }
+          ]
+        }
+      ]
     }
   ]
 }
