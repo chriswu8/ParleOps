@@ -187,6 +187,28 @@
           "audio": "audio/04.08/03-answer.mp3"
         }
       ]
+    },
+    {
+      "title": "Silent letters in time words",
+      "body": [
+        "The p and s of temps are silent, so it sounds like TAH(N). Temps means both “weather” and “time”.",
+        "The t of vingt is silent on its own, but you hear it in vingt et un and in vingt-deux."
+      ],
+      "examples": [
+        {
+          "fr": "Quel temps fait-il aujourd’hui ?",
+          "en": "What’s the weather like today?",
+          "audio": "audio/06.14/03-question.mp3"
+        },
+        {
+          "fr": "J’ai vingt ans.",
+          "en": "I’m twenty years old."
+        },
+        {
+          "fr": "vingt-deux",
+          "en": "twenty-two"
+        }
+      ]
     }
   ]
 }
