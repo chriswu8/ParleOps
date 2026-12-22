@@ -1,0 +1,160 @@
+{
+  "categories": [
+    {
+      "title": "False friends in the dialogue",
+      "words": [
+        {
+          "forms": [
+            {
+              "fr": "le faux ami",
+              "ipa": "lə foz‿ami",
+              "say": "luh foh-zah-MEE",
+              "gender": "m."
+            }
+          ],
+          "en": "the false friend",
+          "inDialogue": true,
+          "examples": [
+            {
+              "fr": "« Rester » est un faux ami.",
+              "en": "“Rester” is a false friend."
+            },
+            {
+              "fr": "une liste de faux amis",
+              "en": "a list of false friends"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la librairie",
+              "ipa": "la libʁɛʁi",
+              "say": "lah lee-breh-REE",
+              "gender": "f."
+            }
+          ],
+          "en": "the bookstore (not the library)",
+          "inDialogue": true,
+          "examples": [
+            {
+              "fr": "J’achète mes livres à la librairie.",
+              "en": "I buy my books at the bookstore."
+            },
+            {
+              "fr": "une petite librairie",
+              "en": "a small bookstore"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le conservateur",
+              "ipa": "lə kɔ̃sɛʁvatœʁ",
+              "say": "luh koh(n)-sehr-vah-TUHR",
+              "gender": "m."
+            }
+          ],
+          "en": "the preservative (in food)",
+          "inDialogue": true,
+          "examples": [
+            {
+              "fr": "du pain sans conservateur",
+              "en": "bread without preservatives"
+            },
+            {
+              "fr": "Il y a trop de conservateurs.",
+              "en": "There are too many preservatives."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "sensible",
+              "ipa": "sɑ̃sibl",
+              "say": "sah(n)-SEEBL"
+            }
+          ],
+          "en": "sensitive (not sensible)",
+          "inDialogue": true,
+          "examples": [
+            {
+              "fr": "une peau sensible",
+              "en": "sensitive skin"
+            },
+            {
+              "fr": "Il est très sensible.",
+              "en": "He’s very sensitive."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "raisonnable",
+              "ipa": "ʁɛzɔnabl",
+              "say": "reh-zoh-NAHBL"
+            }
+          ],
+          "en": "sensible, reasonable",
+          "inDialogue": true,
+          "examples": [
+            {
+              "fr": "Sois raisonnable !",
+              "en": "Be sensible!"
+            },
+            {
+              "fr": "un prix raisonnable",
+              "en": "a reasonable price"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "confondre",
+              "ipa": "kɔ̃fɔ̃dʁ",
+              "say": "koh(n)-FOH(N)DR"
+            }
+          ],
+          "en": "to mix up",
+          "inDialogue": true,
+          "examples": [
+            {
+              "fr": "Je confonds les deux mots.",
+              "en": "I mix up the two words."
+            },
+            {
+              "fr": "On me confond avec mon frère.",
+              "en": "People mistake me for my brother."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "se tromper",
+              "ipa": "sə tʁɔ̃pe",
+              "say": "suh troh(n)-PAY"
+            }
+          ],
+          "en": "to be wrong, to make a mistake",
+          "inDialogue": true,
+          "examples": [
+            {
+              "fr": "Tu te trompes.",
+              "en": "You’re wrong."
+            },
+            {
+              "fr": "Je me suis trompé de porte.",
+              "en": "I got the wrong door. (a man speaking)",
+              "voice": "male"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
