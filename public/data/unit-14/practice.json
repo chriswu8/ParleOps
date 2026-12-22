@@ -1,0 +1,71 @@
+{
+  "exercises": [
+    {
+      "type": "listen",
+      "title": "Listen and identify",
+      "instructions": "Play each sentence, then choose what you heard or what it means.",
+      "items": [
+        {
+          "fr": "J comme Jacques.",
+          "en": "J as in Jacques.",
+          "choices": [
+            "G",
+            "J",
+            "I"
+          ],
+          "answer": "J"
+        },
+        {
+          "fr": "Il y a un G dans mon nom.",
+          "en": "There’s a G in my name.",
+          "choices": [
+            "J",
+            "G",
+            "C"
+          ],
+          "answer": "G"
+        },
+        {
+          "fr": "Je voudrais le dessert.",
+          "en": "I’d like the dessert.",
+          "choices": [
+            "désert",
+            "dessert",
+            "des airs"
+          ],
+          "answer": "dessert"
+        },
+        {
+          "fr": "Il a de beaux cheveux.",
+          "en": "He has beautiful hair.",
+          "choices": [
+            "chevaux",
+            "cheveux",
+            "chevreuils"
+          ],
+          "answer": "cheveux"
+        },
+        {
+          "fr": "Le poisson est sur la table.",
+          "en": "The fish is on the table.",
+          "choices": [
+            "poison",
+            "poisson",
+            "pension"
+          ],
+          "answer": "poisson"
+        },
+        {
+          "fr": "Elle est jeune.",
+          "en": "She is young.",
+          "choices": [
+            "jeune",
+            "jaune",
+            "gène"
+          ],
+          "answer": "jeune"
+        }
+      ]
+    }
+  ]
+}
