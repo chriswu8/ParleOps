@@ -1,0 +1,25 @@
+{
+  "grammar": [
+    {
+      "title": "1. Saying what someone says",
+      "body": [
+        "To pass on words in the present, use dire que, penser que or répondre que. Never leave out que. The person changes just as in English: Je suis prêt becomes Il dit qu’il est prêt."
+      ],
+      "examples": [
+        {
+          "fr": "Elle dit qu’elle arrive.",
+          "en": "She says she’s on her way."
+        },
+        {
+          "fr": "Marc pense que tu as raison.",
+          "en": "Marc thinks you’re right."
+        },
+        {
+          "fr": "Il répond qu’il ne sait pas.",
+          "en": "He answers that he doesn’t know."
+        }
+      ]
+    }
+  ],
+  "expressions": []
+}
