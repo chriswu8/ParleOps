@@ -1707,6 +1707,233 @@
           ]
         }
       ]
+    },
+    {
+      "title": "Meat, fish and eggs",
+      "extra": true,
+      "words": [
+        {
+          "forms": [
+            {
+              "fr": "le bœuf",
+              "ipa": "lə bœf",
+              "say": "luh BUHF",
+              "gender": "m."
+            }
+          ],
+          "en": "beef",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "du bœuf avec des carottes",
+              "en": "beef with carrots"
+            },
+            {
+              "fr": "Elle ne mange pas de bœuf.",
+              "en": "She doesn’t eat beef."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le bifteck",
+              "ipa": "lə biftɛk",
+              "say": "luh beef-TEK",
+              "gender": "m."
+            }
+          ],
+          "en": "the steak",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "un bifteck avec des frites",
+              "en": "a steak with fries"
+            },
+            {
+              "fr": "Le bifteck est trop cuit.",
+              "en": "The steak is overcooked."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le veau",
+              "ipa": "lə vo",
+              "say": "luh VOH",
+              "gender": "m."
+            }
+          ],
+          "en": "veal, the calf",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Je voudrais du veau.",
+              "en": "I’d like some veal."
+            },
+            {
+              "fr": "Le veau est cher.",
+              "en": "Veal is expensive."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le porc",
+              "ipa": "lə pɔʁ",
+              "say": "luh POR",
+              "gender": "m."
+            }
+          ],
+          "en": "pork, the pig",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Il ne mange pas de porc.",
+              "en": "He doesn’t eat pork."
+            },
+            {
+              "fr": "une côte de porc",
+              "en": "a pork chop"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le jambon",
+              "ipa": "lə ʒɑ̃bɔ̃",
+              "say": "luh zhah(n)-BOH(N)",
+              "gender": "m."
+            }
+          ],
+          "en": "ham",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "un sandwich au jambon",
+              "en": "a ham sandwich"
+            },
+            {
+              "fr": "une tranche de jambon",
+              "en": "a slice of ham"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le lard",
+              "ipa": "lə laʁ",
+              "say": "luh LAR",
+              "gender": "m."
+            }
+          ],
+          "en": "bacon",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "une omelette au lard",
+              "en": "a bacon omelet"
+            },
+            {
+              "fr": "un peu de lard",
+              "en": "a little bacon"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la saucisse",
+              "ipa": "la sosis",
+              "say": "lah soh-SEESS",
+              "gender": "f."
+            }
+          ],
+          "en": "the sausage",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "des saucisses avec de la moutarde",
+              "en": "sausages with mustard"
+            },
+            {
+              "fr": "La saucisse est bonne.",
+              "en": "The sausage is good."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "les crevettes",
+              "ipa": "le kʁəvɛt",
+              "say": "lay kruh-VET",
+              "gender": "f."
+            }
+          ],
+          "en": "the shrimp",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "une salade de crevettes",
+              "en": "a shrimp salad"
+            },
+            {
+              "fr": "Je prends les crevettes.",
+              "en": "I’ll have the shrimp."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le homard",
+              "ipa": "lə ɔmaʁ",
+              "say": "luh oh-MAR",
+              "gender": "m."
+            }
+          ],
+          "en": "the lobster",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Le homard est cher.",
+              "en": "Lobster is expensive."
+            },
+            {
+              "fr": "On mange du homard ce soir.",
+              "en": "We’re eating lobster tonight."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "l’œuf",
+              "ipa": "lœf",
+              "say": "LUHF",
+              "gender": "m."
+            }
+          ],
+          "en": "the egg",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Je mange un œuf.",
+              "en": "I’m eating an egg."
+            },
+            {
+              "fr": "une douzaine d’œufs",
+              "en": "a dozen eggs",
+              "audio": "audio/09.04/01.mp3"
+            }
+          ]
+        }
+      ]
     }
   ]
 }
