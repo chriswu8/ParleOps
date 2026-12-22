@@ -190,6 +190,30 @@
           "audio": "audio/09.05/05-answer.mp3"
         }
       ]
+    },
+    {
+      "title": "6. Verbs that change their spelling",
+      "body": [
+        "Acheter gets an accent when the ending is silent: j’achète, but nous achetons. The accent shows that you now hear an open eh.",
+        "In payer and essayer, y often becomes i before a silent ending: je paie, but vous payez."
+      ],
+      "examples": [
+        {
+          "fr": "Qu’achètes-tu ?",
+          "en": "What are you buying?",
+          "audio": "audio/05.05/08.mp3"
+        },
+        {
+          "fr": "Je n’achète pas les provisions.",
+          "en": "I’m not buying the groceries.",
+          "audio": "audio/05.05/15.mp3"
+        },
+        {
+          "fr": "Nous payons leur salaire.",
+          "en": "We pay their salary.",
+          "audio": "audio/05.08/13.mp3"
+        }
+      ]
     }
   ],
   "expressions": []
