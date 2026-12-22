@@ -10694,5 +10694,273 @@
     },
     "meaning": "With a time after it, it means “by”: between here and then.",
     "mistake": "*D’ici* also keeps its normal sense: *loin d’ici*, “far from here”."
+  },
+  "a-partir-de": {
+    "headword": "à partir de",
+    "literal": "at to leave from",
+    "words": [
+      {
+        "word": "à",
+        "en": "to, at"
+      },
+      {
+        "word": "partir",
+        "en": "to leave"
+      },
+      {
+        "word": "de",
+        "en": "of"
+      }
+    ],
+    "picture": {
+      "literal": "🚩➡️",
+      "meaning": "📅"
+    },
+    "meaning": "From a time on, starting from.",
+    "mistake": "It points to a start that goes on. For a start and an end, say *de... à*: *de lundi à jeudi*."
+  },
+  "je-n-y-arrive-pas": {
+    "headword": "je n’y arrive pas",
+    "literal": "I do not arrive there",
+    "words": [
+      {
+        "word": "je",
+        "en": "I"
+      },
+      {
+        "word": "n’",
+        "en": "not (first part)"
+      },
+      {
+        "word": "y",
+        "en": "there"
+      },
+      {
+        "word": "arrive",
+        "en": "arrive"
+      },
+      {
+        "word": "pas",
+        "en": "not (second part)"
+      }
+    ],
+    "picture": {
+      "literal": "🧗",
+      "meaning": "😣"
+    },
+    "meaning": "I can’t do it, I can’t manage. You are not “getting there”.",
+    "mistake": "*Je ne peux pas* is about being able or allowed. *Je n’y arrive pas* means you tried and it did not work.",
+    "articles": [
+      "y-and-en"
+    ]
+  },
+  "ce-n-est-pas-la-peine": {
+    "headword": "ce n’est pas la peine",
+    "literal": "it is not the trouble",
+    "words": [
+      {
+        "word": "ce",
+        "en": "it, that"
+      },
+      {
+        "word": "n’",
+        "en": "not (first part)"
+      },
+      {
+        "word": "est",
+        "en": "is"
+      },
+      {
+        "word": "pas",
+        "en": "not (second part)"
+      },
+      {
+        "word": "la",
+        "en": "the"
+      },
+      {
+        "word": "peine",
+        "en": "trouble"
+      }
+    ],
+    "picture": {
+      "literal": "🤷",
+      "meaning": "🙂"
+    },
+    "meaning": "There’s no need, it’s not worth the trouble.",
+    "mistake": "Here *peine* means effort. It is not about sadness.",
+    "articles": [
+      "ne-pas"
+    ]
+  },
+  "tant-de": {
+    "headword": "tant de",
+    "literal": "so much of",
+    "words": [
+      {
+        "word": "tant",
+        "en": "so much"
+      },
+      {
+        "word": "de",
+        "en": "of"
+      }
+    ],
+    "picture": {
+      "literal": "📦📦",
+      "meaning": "😮"
+    },
+    "meaning": "So much, so many.",
+    "mistake": "Before an adjective, use *si* or *tellement*: *si grand*. *Tant* is for amounts."
+  },
+  "la-salle-de-bains": {
+    "headword": "la salle de bains",
+    "literal": "room of baths",
+    "words": [
+      {
+        "word": "salle",
+        "en": "room"
+      },
+      {
+        "word": "de",
+        "en": "of"
+      },
+      {
+        "word": "bains",
+        "en": "baths"
+      }
+    ],
+    "picture": {
+      "meaning": "🚪🛁"
+    },
+    "meaning": "The room where you wash.",
+    "mistake": "In many French homes the toilet is in a separate room. Ask for *les toilettes* if that is what you need.",
+    "articles": [
+      "words-built-from-words"
+    ]
+  },
+  "la-salle-a-manger": {
+    "headword": "la salle à manger",
+    "literal": "room to eat",
+    "words": [
+      {
+        "word": "salle",
+        "en": "room"
+      },
+      {
+        "word": "à",
+        "en": "for"
+      },
+      {
+        "word": "manger",
+        "en": "to eat"
+      }
+    ],
+    "picture": {
+      "meaning": "🚪🍽️"
+    },
+    "meaning": "The room where you eat. *À* + a verb often says what a thing is for.",
+    "articles": [
+      "words-built-from-words"
+    ]
+  },
+  "la-bas": {
+    "headword": "là-bas",
+    "literal": "there low",
+    "words": [
+      {
+        "word": "là",
+        "en": "there"
+      },
+      {
+        "word": "bas",
+        "en": "low"
+      }
+    ],
+    "picture": {
+      "meaning": "👉🏔️"
+    },
+    "meaning": "Over there, a bit far away. *Bas* has lost its meaning of “low” here."
+  },
+  "l-apres-midi": {
+    "headword": "l’après-midi",
+    "literal": "after noon",
+    "words": [
+      {
+        "word": "après",
+        "en": "after"
+      },
+      {
+        "word": "midi",
+        "en": "noon"
+      }
+    ],
+    "picture": {
+      "meaning": "🕛➡️🌇"
+    },
+    "meaning": "The afternoon. *Midi* is noon, so it is the same idea as in English.",
+    "articles": [
+      "words-built-from-words"
+    ]
+  },
+  "aujourd-hui": {
+    "headword": "aujourd’hui",
+    "literal": "on the day of today",
+    "words": [
+      {
+        "word": "aujourd’",
+        "en": "on the day of"
+      },
+      {
+        "word": "hui",
+        "en": "today (old word)"
+      }
+    ],
+    "picture": {
+      "meaning": "📅"
+    },
+    "meaning": "Today. It is an old phrase, *au jour d’hui*, that became one word. *Hui* already meant “today”."
+  },
+  "est-ce-que": {
+    "headword": "est-ce que",
+    "literal": "is it that",
+    "words": [
+      {
+        "word": "est",
+        "en": "is"
+      },
+      {
+        "word": "ce",
+        "en": "it, that"
+      },
+      {
+        "word": "que",
+        "en": "that"
+      }
+    ],
+    "picture": {
+      "meaning": "❓"
+    },
+    "meaning": "You put it at the start of a sentence to turn it into a question. In English it is often “do” or “does”. The rest of the sentence does not change.",
+    "mistake": "Do not translate it word by word. Say it as one sound: ess-kuh.",
+    "articles": [
+      "asking-questions"
+    ]
+  },
+  "les-devoirs": {
+    "headword": "les devoirs",
+    "picture": {
+      "meaning": "📚✏️"
+    },
+    "meaning": "Homework. Devoir also means “to have to”, so these are the things you must do.",
+    "mistake": "It is plural in this sense: *j’ai des devoirs*."
+  },
+  "les-gens": {
+    "headword": "les gens",
+    "picture": {
+      "meaning": "👥"
+    },
+    "meaning": "People in general.",
+    "mistake": "It is always plural: *les gens sont*. For a number, use *personnes*: *trois personnes*, not *trois gens*."
   }
 }
