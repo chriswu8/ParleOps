@@ -254,6 +254,27 @@
           "audio": "audio/05.05/11.mp3"
         }
       ]
+    },
+    {
+      "title": "At the table",
+      "body": [
+        "Say Bon appétit ! before people start to eat, and Santé ! when you raise a glass. The server will not bring the check until you ask for it.",
+        "Call the server with Monsieur, Madame or S’il vous plaît. The old word garçon is rude today."
+      ],
+      "examples": [
+        {
+          "fr": "Bon appétit !",
+          "en": "Enjoy your meal!"
+        },
+        {
+          "fr": "Santé !",
+          "en": "Cheers!"
+        },
+        {
+          "fr": "L’addition, s’il vous plaît.",
+          "en": "The check, please."
+        }
+      ]
     }
   ]
 }
