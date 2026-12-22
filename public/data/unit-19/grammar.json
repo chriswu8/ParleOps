@@ -275,6 +275,26 @@
           "en": "Let’s go somewhere else."
         }
       ]
+    },
+    {
+      "title": "Asking what others think",
+      "body": [
+        "With tu, say Qu’est-ce que tu en penses ? With vous, say Qu’en pensez-vous ? or Quel est votre avis ?"
+      ],
+      "examples": [
+        {
+          "fr": "Qu’en pensez-vous ?",
+          "en": "What do you think about it?"
+        },
+        {
+          "fr": "Et toi, tu es pour ou contre ?",
+          "en": "And you, are you for or against?"
+        },
+        {
+          "fr": "Quel est votre avis ?",
+          "en": "What is your opinion?"
+        }
+      ]
     }
   ]
 }
