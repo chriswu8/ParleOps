@@ -118,6 +118,38 @@
           "hint": "I’m twenty. (ans or années)"
         }
       ]
+    },
+    {
+      "type": "repeat",
+      "title": "Repeat after me",
+      "instructions": "You hear each sentence twice, with a pause in between for you to speak. Try 0.75x first.",
+      "items": [
+        {
+          "fr": "Elle a de beaux yeux.",
+          "en": "She has beautiful eyes.",
+          "tip": "Link beaux and yeux with a z: boh-ZYUH."
+        },
+        {
+          "fr": "un œuf, des œufs",
+          "en": "an egg, eggs",
+          "tip": "You hear the f in one egg only: uh(n)-NUFF, day-ZUH."
+        },
+        {
+          "fr": "C’est inutile.",
+          "en": "It’s useless.",
+          "tip": "The in- is not nasal here: ee-new-TEEL."
+        },
+        {
+          "fr": "Je suis rouge comme une tomate.",
+          "en": "I’m as red as a tomato.",
+          "tip": "Rouge ends in a soft zh."
+        },
+        {
+          "fr": "un vieil arbre",
+          "en": "an old tree",
+          "tip": "Vieil sounds like vieille: vyay."
+        }
+      ]
     }
   ]
 }
