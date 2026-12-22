@@ -2490,6 +2490,87 @@
       ],
       "mistake": "Making the capitals too loud. The last syllable is a little longer, not shouted.",
       "lesson": "unit-01/grammar/the-french-u"
+    },
+    {
+      "slug": "tu-or-vous",
+      "title": "Tu or vous?",
+      "summary": "Two words for “you”, and how to choose.",
+      "group": "Talking to people",
+      "body": [
+        {
+          "text": "*Tu* is for one person you are close to. *Vous* is for a person you do not know well, and for any group."
+        },
+        {
+          "table": {
+            "headers": [
+              "Use tu with",
+              "Use vous with"
+            ],
+            "rows": [
+              [
+                "family and friends",
+                "a stranger or a shop worker"
+              ],
+              [
+                "children and pets",
+                "a boss or a teacher, unless they say tu"
+              ],
+              [
+                "people of your own age, in relaxed places",
+                "two or more people, always"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "If you are not sure"
+        },
+        {
+          "text": "Start with *vous*. Nobody is hurt by it. The other person may offer to change."
+        },
+        {
+          "examples": [
+            {
+              "fr": "On peut se tutoyer ?",
+              "en": "Can we say tu to each other?"
+            }
+          ]
+        },
+        {
+          "heading": "Other words change too"
+        },
+        {
+          "table": {
+            "headers": [
+              "With tu",
+              "With vous"
+            ],
+            "rows": [
+              [
+                "s’il te plaît",
+                "s’il vous plaît"
+              ],
+              [
+                "ton, ta, tes",
+                "votre, vos"
+              ],
+              [
+                "ça va ?",
+                "comment allez-vous ?"
+              ],
+              [
+                "salut",
+                "bonjour, au revoir"
+              ]
+            ]
+          }
+        },
+        {
+          "text": "In Québec, people move to *tu* faster than in France."
+        }
+      ],
+      "mistake": "Mixing the two in one sentence: *s’il vous plaît*, *tu peux m’aider ?* Pick one and stay with it.",
+      "lesson": "unit-01/grammar/tu-or-vous"
     }
   ]
 }
