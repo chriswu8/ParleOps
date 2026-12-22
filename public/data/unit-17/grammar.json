@@ -222,6 +222,27 @@
           "en": "I’m looking for someone who can cook."
         }
       ]
+    },
+    {
+      "title": "7. Elle s’est lavée, elle s’est lavé les mains",
+      "body": [
+        "With se verbs, the participle matches the person when se is the direct object: Elle s’est lavée.",
+        "If the object comes after, there is no match: Elle s’est lavé les mains. Verbs with à do not match either: Ils se sont parlé."
+      ],
+      "examples": [
+        {
+          "fr": "Elles se sont habillées.",
+          "en": "They got dressed."
+        },
+        {
+          "fr": "Elle s’est brossé les dents.",
+          "en": "She brushed her teeth."
+        },
+        {
+          "fr": "Ils se sont téléphoné.",
+          "en": "They called each other."
+        }
+      ]
     }
   ],
   "expressions": []
