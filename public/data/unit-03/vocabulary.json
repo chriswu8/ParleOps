@@ -506,6 +506,177 @@
           ]
         }
       ]
+    },
+    {
+      "title": "Likes and dislikes",
+      "words": [
+        {
+          "forms": [
+            {
+              "fr": "aimer",
+              "ipa": "eme",
+              "say": "ay-MAY"
+            }
+          ],
+          "en": "to like, to love",
+          "inDialogue": true,
+          "examples": [
+            {
+              "fr": "Aimez-vous la musique ?",
+              "en": "Do you like music?",
+              "audio": "audio/03.10/04.mp3"
+            },
+            {
+              "fr": "Nous aimons mieux regarder un film.",
+              "en": "We prefer to watch a movie.",
+              "audio": "audio/03.05/09.mp3"
+            },
+            {
+              "fr": "J’aime Montréal.",
+              "en": "I love Montréal."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "adorer",
+              "ipa": "adɔʁe",
+              "say": "ah-doh-RAY"
+            }
+          ],
+          "en": "to love, to adore",
+          "inDialogue": true,
+          "examples": [
+            {
+              "fr": "Les enfants adorent manger des bonbons.",
+              "en": "Children love eating candy.",
+              "audio": "audio/05.09/12.mp3"
+            },
+            {
+              "fr": "J’adore la musique !",
+              "en": "I love music!"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "détester",
+              "ipa": "detɛste",
+              "say": "day-tess-TAY"
+            }
+          ],
+          "en": "to hate",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "il déteste",
+              "en": "he hates",
+              "audio": "audio/03.02/08.mp3"
+            },
+            {
+              "fr": "Nous détestons travailler tard.",
+              "en": "We hate working late.",
+              "audio": "audio/07.08/07.mp3"
+            },
+            {
+              "fr": "Je déteste le lundi !",
+              "en": "I hate Mondays!"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la musique",
+              "ipa": "la myzik",
+              "say": "lah mew-ZEEK",
+              "gender": "f."
+            }
+          ],
+          "en": "the music",
+          "inDialogue": true,
+          "examples": [
+            {
+              "fr": "Pourquoi les étudiants aiment-ils la musique ?",
+              "en": "Why do the students like music?",
+              "audio": "audio/03.12/07.mp3"
+            },
+            {
+              "fr": "J’écoute la musique le soir.",
+              "en": "I listen to music in the evening."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le sport",
+              "ipa": "lə spɔʁ",
+              "say": "luh SPOR",
+              "gender": "m."
+            }
+          ],
+          "en": "the sport, sports",
+          "inDialogue": true,
+          "examples": [
+            {
+              "fr": "Il aime le sport.",
+              "en": "He likes sports."
+            },
+            {
+              "fr": "Je n’aime pas le sport.",
+              "en": "I don’t like sports."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la télé",
+              "ipa": "la tele",
+              "say": "lah tay-LAY",
+              "gender": "f."
+            }
+          ],
+          "en": "the TV",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Je regarde la télé.",
+              "en": "I watch TV."
+            },
+            {
+              "fr": "La télé est dans le salon.",
+              "en": "The TV is in the living room."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la fête",
+              "ipa": "la fɛt",
+              "say": "lah FET",
+              "gender": "f."
+            }
+          ],
+          "en": "the party, the holiday",
+          "inDialogue": true,
+          "examples": [
+            {
+              "fr": "une fête élégante",
+              "en": "an elegant party",
+              "audio": "audio/03.14/03.mp3"
+            },
+            {
+              "fr": "La fête est vendredi soir.",
+              "en": "The party is on Friday evening."
+            }
+          ]
+        }
+      ]
     }
   ]
 }
