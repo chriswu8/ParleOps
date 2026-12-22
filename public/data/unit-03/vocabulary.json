@@ -2874,6 +2874,392 @@
           ]
         }
       ]
+    },
+    {
+      "title": "Verbs like finir",
+      "extra": true,
+      "words": [
+        {
+          "forms": [
+            {
+              "fr": "finir",
+              "ipa": "finiʁ",
+              "say": "fee-NEER"
+            }
+          ],
+          "en": "to finish",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Je finis à cinq heures.",
+              "en": "I finish at five."
+            },
+            {
+              "fr": "Nous finissons le travail.",
+              "en": "We’re finishing the work."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "réfléchir",
+              "ipa": "ʁefleʃiʁ",
+              "say": "ray-flay-SHEER"
+            }
+          ],
+          "en": "to think, to consider",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Je réfléchis.",
+              "en": "I’m thinking."
+            },
+            {
+              "fr": "Elle réfléchit à la question.",
+              "en": "She’s thinking about the question."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "remplir",
+              "ipa": "ʁɑ̃pliʁ",
+              "say": "rah(n)-PLEER"
+            }
+          ],
+          "en": "to fill",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Il remplit mon verre.",
+              "en": "He’s filling my glass."
+            },
+            {
+              "fr": "Remplissez la page.",
+              "en": "Fill in the page."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "réussir",
+              "ipa": "ʁeysiʁ",
+              "say": "ray-ew-SEER"
+            }
+          ],
+          "en": "to succeed",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Elle réussit toujours.",
+              "en": "She always succeeds."
+            },
+            {
+              "fr": "Je réussis à parler français.",
+              "en": "I manage to speak French."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "agir",
+              "ipa": "aʒiʁ",
+              "say": "ah-ZHEER"
+            }
+          ],
+          "en": "to act",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Il faut agir vite.",
+              "en": "We must act fast."
+            },
+            {
+              "fr": "Tu agis comme un enfant.",
+              "en": "You’re acting like a child."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "grandir",
+              "ipa": "ɡʁɑ̃diʁ",
+              "say": "grah(n)-DEER"
+            }
+          ],
+          "en": "to grow up",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Les enfants grandissent vite.",
+              "en": "Children grow up fast."
+            },
+            {
+              "fr": "Il grandit !",
+              "en": "He’s growing!"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "grossir",
+              "ipa": "ɡʁosiʁ",
+              "say": "groh-SEER"
+            }
+          ],
+          "en": "to gain weight",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Mon chat grossit.",
+              "en": "My cat is gaining weight."
+            },
+            {
+              "fr": "Je grossis en hiver.",
+              "en": "I gain weight in winter."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "maigrir",
+              "ipa": "mɛɡʁiʁ",
+              "say": "meh-GREER"
+            }
+          ],
+          "en": "to lose weight",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Il maigrit.",
+              "en": "He’s losing weight."
+            },
+            {
+              "fr": "Le chien maigrit un peu.",
+              "en": "The dog is losing a little weight."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "vieillir",
+              "ipa": "vjɛjiʁ",
+              "say": "vyeh-YEER"
+            }
+          ],
+          "en": "to grow old",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Nous vieillissons.",
+              "en": "We’re growing old."
+            },
+            {
+              "fr": "Elle vieillit bien.",
+              "en": "She’s aging well."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "rougir",
+              "ipa": "ʁuʒiʁ",
+              "say": "roo-ZHEER"
+            }
+          ],
+          "en": "to blush, to turn red",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Elle rougit facilement.",
+              "en": "She blushes easily."
+            },
+            {
+              "fr": "Pourquoi rougis-tu ?",
+              "en": "Why are you blushing?"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "pâlir",
+              "ipa": "paliʁ",
+              "say": "pah-LEER"
+            }
+          ],
+          "en": "to turn pale",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Il pâlit.",
+              "en": "He’s turning pale."
+            },
+            {
+              "fr": "Les couleurs pâlissent.",
+              "en": "The colors are fading."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "brunir",
+              "ipa": "bʁyniʁ",
+              "say": "brew-NEER"
+            }
+          ],
+          "en": "to tan, to turn brown",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Je brunis vite au soleil.",
+              "en": "I tan quickly in the sun."
+            },
+            {
+              "fr": "Les pommes brunissent.",
+              "en": "The apples are turning brown."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "blanchir",
+              "ipa": "blɑ̃ʃiʁ",
+              "say": "blah(n)-SHEER"
+            }
+          ],
+          "en": "to whiten, to turn white",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Ses cheveux blanchissent.",
+              "en": "His hair is turning white."
+            },
+            {
+              "fr": "Ce savon blanchit la chemise.",
+              "en": "This soap whitens the shirt."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "jaunir",
+              "ipa": "ʒoniʁ",
+              "say": "zhoh-NEER"
+            }
+          ],
+          "en": "to turn yellow",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Les feuilles jaunissent.",
+              "en": "The leaves are turning yellow.",
+              "audio": "audio/04.09/09.mp3"
+            },
+            {
+              "fr": "Le papier jaunit.",
+              "en": "The paper is turning yellow."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "ralentir",
+              "ipa": "ʁalɑ̃tiʁ",
+              "say": "rah-lah(n)-TEER"
+            }
+          ],
+          "en": "to slow down",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Le train ralentit.",
+              "en": "The train is slowing down."
+            },
+            {
+              "fr": "Ralentissez !",
+              "en": "Slow down!"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "élargir",
+              "ipa": "elaʁʒiʁ",
+              "say": "ay-lar-ZHEER"
+            }
+          ],
+          "en": "to widen",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "On élargit la rue.",
+              "en": "They’re widening the street.",
+              "audio": "audio/04.09/06.mp3"
+            },
+            {
+              "fr": "Il élargit la porte.",
+              "en": "He’s widening the door."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "rétrécir",
+              "ipa": "ʁetʁesiʁ",
+              "say": "ray-tray-SEER"
+            }
+          ],
+          "en": "to shrink",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Le pull rétrécit.",
+              "en": "The sweater is shrinking."
+            },
+            {
+              "fr": "La rue rétrécit ici.",
+              "en": "The street narrows here."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "salir",
+              "ipa": "saliʁ",
+              "say": "sah-LEER"
+            }
+          ],
+          "en": "to get something dirty",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Tu salis le tapis !",
+              "en": "You’re getting the rug dirty!"
+            },
+            {
+              "fr": "Il salit ses chaussures.",
+              "en": "He’s getting his shoes dirty."
+            }
+          ]
+        }
+      ]
     }
   ]
 }
