@@ -677,6 +677,143 @@
           ]
         }
       ]
+    },
+    {
+      "title": "Small words",
+      "words": [
+        {
+          "forms": [
+            {
+              "fr": "est-ce que",
+              "ipa": "ɛskə",
+              "say": "ESS-kuh"
+            }
+          ],
+          "en": "(turns a sentence into a question)",
+          "inDialogue": true,
+          "examples": [
+            {
+              "fr": "Est-ce que tu travailles dans une librairie ?",
+              "en": "Do you work in a bookstore?",
+              "audio": "audio/03.08/06-answer.mp3"
+            },
+            {
+              "fr": "Est-ce que tu aimes le café ?",
+              "en": "Do you like coffee?"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "quand",
+              "ipa": "kɑ̃",
+              "say": "KAH(N)"
+            }
+          ],
+          "en": "when",
+          "inDialogue": true,
+          "examples": [
+            {
+              "fr": "Quand arrivons-nous au cinéma ?",
+              "en": "When do we get to the movies?",
+              "audio": "audio/03.12/02.mp3"
+            },
+            {
+              "fr": "Quand est-ce que tu travailles ?",
+              "en": "When do you work?"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "beaucoup",
+              "ipa": "boku",
+              "say": "boh-KOO"
+            }
+          ],
+          "en": "a lot, much",
+          "inDialogue": true,
+          "examples": [
+            {
+              "fr": "Nous n’étudions pas beaucoup.",
+              "en": "We don’t study much.",
+              "audio": "audio/03.06/05.mp3"
+            },
+            {
+              "fr": "Il parle beaucoup.",
+              "en": "He talks a lot."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "souvent",
+              "ipa": "suvɑ̃",
+              "say": "soo-VAH(N)"
+            }
+          ],
+          "en": "often",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Elles sont souvent au café.",
+              "en": "They are often at the café.",
+              "audio": "audio/02.07/06.mp3"
+            },
+            {
+              "fr": "Je joue souvent au tennis.",
+              "en": "I often play tennis."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "toujours",
+              "ipa": "tuʒuʁ",
+              "say": "too-ZHOOR"
+            }
+          ],
+          "en": "always, still",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Nous sommes toujours à l’heure.",
+              "en": "We are always on time.",
+              "audio": "audio/02.07/07.mp3"
+            },
+            {
+              "fr": "Le professeur a toujours raison ?",
+              "en": "Is the teacher always right?",
+              "audio": "audio/02.12/09-question.mp3"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "chez",
+              "ipa": "ʃe",
+              "say": "SHAY"
+            }
+          ],
+          "en": "at the home of",
+          "inDialogue": true,
+          "examples": [
+            {
+              "fr": "Je suis chez Marc.",
+              "en": "I’m at Marc’s place."
+            },
+            {
+              "fr": "Je travaille chez moi.",
+              "en": "I work at home."
+            }
+          ]
+        }
+      ]
     }
   ]
 }
