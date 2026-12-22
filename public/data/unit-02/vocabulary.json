@@ -1957,6 +1957,328 @@
           ]
         }
       ]
+    },
+    {
+      "title": "How much and how often",
+      "extra": true,
+      "words": [
+        {
+          "forms": [
+            {
+              "fr": "ici",
+              "ipa": "isi",
+              "say": "ee-SEE"
+            }
+          ],
+          "en": "here",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Je suis ici.",
+              "en": "I’m here."
+            },
+            {
+              "fr": "Il y a un chat ici.",
+              "en": "There’s a cat here."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "là-bas",
+              "ipa": "laba",
+              "say": "lah-BAH"
+            }
+          ],
+          "en": "over there",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Marc est là-bas.",
+              "en": "Marc is over there."
+            },
+            {
+              "fr": "La porte est là-bas.",
+              "en": "The door is over there."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "maintenant",
+              "ipa": "mɛ̃tnɑ̃",
+              "say": "meh(n)t-NAH(N)"
+            }
+          ],
+          "en": "now",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Je suis à la maison maintenant.",
+              "en": "I’m at home now."
+            },
+            {
+              "fr": "Et maintenant ?",
+              "en": "And now?"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "bien",
+              "ipa": "bjɛ̃",
+              "say": "BYEH(N)"
+            }
+          ],
+          "en": "well",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Je vais bien.",
+              "en": "I’m doing well."
+            },
+            {
+              "fr": "Elle parle bien français.",
+              "en": "She speaks French well."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "assez",
+              "ipa": "ase",
+              "say": "ah-SAY"
+            }
+          ],
+          "en": "enough, rather",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "C’est assez grand.",
+              "en": "It’s big enough."
+            },
+            {
+              "fr": "Il est assez timide.",
+              "en": "He’s rather shy."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "trop",
+              "ipa": "tʁo",
+              "say": "TROH"
+            }
+          ],
+          "en": "too, too much",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "C’est trop petit.",
+              "en": "It’s too small."
+            },
+            {
+              "fr": "Il y a trop de meubles.",
+              "en": "There’s too much furniture."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "peu",
+              "ipa": "pø",
+              "say": "PUH"
+            }
+          ],
+          "en": "little, not very",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Il parle peu.",
+              "en": "He doesn’t talk much."
+            },
+            {
+              "fr": "C’est peu intéressant.",
+              "en": "It’s not very interesting."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "très peu",
+              "ipa": "tʁɛ pø",
+              "say": "treh PUH"
+            }
+          ],
+          "en": "very little",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Il parle très peu.",
+              "en": "He says very little."
+            },
+            {
+              "fr": "Il y a très peu de lumière.",
+              "en": "There’s very little light."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "plutôt",
+              "ipa": "plyto",
+              "say": "plew-TOH"
+            }
+          ],
+          "en": "rather",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "L’appartement est plutôt grand.",
+              "en": "The apartment is rather big."
+            },
+            {
+              "fr": "Je suis plutôt fatigué.",
+              "en": "I’m rather tired. (a man speaking)",
+              "voice": "male"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "parfois",
+              "ipa": "paʁfwa",
+              "say": "par-FWAH"
+            }
+          ],
+          "en": "sometimes",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Je suis parfois triste.",
+              "en": "I’m sometimes sad."
+            },
+            {
+              "fr": "Il est parfois en retard.",
+              "en": "He’s sometimes late."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "quelquefois",
+              "ipa": "kɛlkəfwa",
+              "say": "kel-kuh-FWAH"
+            }
+          ],
+          "en": "sometimes",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Elle est quelquefois timide.",
+              "en": "She’s sometimes shy."
+            },
+            {
+              "fr": "Je mange quelquefois ici.",
+              "en": "I sometimes eat here."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "rarement",
+              "ipa": "ʁaʁmɑ̃",
+              "say": "rar-MAH(N)"
+            }
+          ],
+          "en": "rarely",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Il est rarement à la maison.",
+              "en": "He’s rarely at home."
+            },
+            {
+              "fr": "J’ai rarement faim le matin.",
+              "en": "I’m rarely hungry in the morning."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "en général",
+              "ipa": "ɑ̃ ʒeneʁal",
+              "say": "ah(n) zhay-nay-RAHL"
+            }
+          ],
+          "en": "generally",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "En général, je suis à l’heure.",
+              "en": "I’m generally on time."
+            },
+            {
+              "fr": "En général, il y a du bruit ici.",
+              "en": "There’s generally noise here."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "donc",
+              "ipa": "dɔ̃k",
+              "say": "DOH(N)K"
+            }
+          ],
+          "en": "so, therefore",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "J’ai faim, donc je mange.",
+              "en": "I’m hungry, so I’m eating."
+            },
+            {
+              "fr": "Il est malade, donc il est au lit.",
+              "en": "He’s sick, so he’s in bed."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "ou",
+              "ipa": "u",
+              "say": "OO"
+            }
+          ],
+          "en": "or",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Un chat ou un chien ?",
+              "en": "A cat or a dog?"
+            },
+            {
+              "fr": "Tu es fatigué ou malade ?",
+              "en": "Are you tired or sick?"
+            }
+          ]
+        }
+      ]
     }
   ]
 }
