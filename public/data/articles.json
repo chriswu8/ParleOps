@@ -1484,6 +1484,85 @@
       ],
       "mistake": "*Je vois le* for “I see him”. Say *je le vois*.",
       "lesson": "unit-08/grammar/it-and-them-le-la-les"
+    },
+    {
+      "slug": "describing-words",
+      "title": "Une maison blanche: where describing words go",
+      "summary": "They follow the noun, and they match it.",
+      "group": "How French sentences work",
+      "body": [
+        {
+          "text": "Most French describing words come after the noun: a “house white”, not a “white house”. They also change to match it."
+        },
+        {
+          "table": {
+            "headers": [
+              "Noun",
+              "Describing word"
+            ],
+            "rows": [
+              [
+                "un chat noir",
+                "masculine"
+              ],
+              [
+                "une voiture noire",
+                "feminine, add e"
+              ],
+              [
+                "des chats noirs",
+                "several, add s"
+              ],
+              [
+                "des voitures noires",
+                "feminine and several, add es"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "A few go first"
+        },
+        {
+          "text": "Short, common ones come before the noun: *petit*, *grand*, *beau*, *bon*, *jeune*, *vieux*, *nouveau*."
+        },
+        {
+          "examples": [
+            {
+              "fr": "C’est une petite maison blanche.",
+              "en": "It’s a little white house.",
+              "literal": "It is a little house white."
+            }
+          ]
+        },
+        {
+          "heading": "The place can change the meaning"
+        },
+        {
+          "table": {
+            "headers": [
+              "Before",
+              "After"
+            ],
+            "rows": [
+              [
+                "mon ancien prof: my former teacher",
+                "un meuble ancien: an old piece of furniture"
+              ],
+              [
+                "ma propre voiture: my own car",
+                "une voiture propre: a clean car"
+              ],
+              [
+                "mon cher ami: my dear friend",
+                "un sac cher: an expensive bag"
+              ]
+            ]
+          }
+        }
+      ],
+      "mistake": "Forgetting the match in words you can hear: *une voiture vert* should be *une voiture verte*, with a t sound at the end.",
+      "lesson": "unit-21/grammar/before-or-after-the-meaning-changes"
     }
   ]
 }
