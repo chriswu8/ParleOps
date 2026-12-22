@@ -173,6 +173,30 @@
           "audio": "audio/15.05/03.mp3"
         }
       ]
+    },
+    {
+      "title": "5. Giving advice",
+      "body": [
+        "Tu devrais (you should) is the friendly way to give advice. Il faut (you have to) is stronger, and it never changes its form.",
+        "Both are followed by a verb in its basic form."
+      ],
+      "examples": [
+        {
+          "fr": "Tu devrais faire de l’exercice.",
+          "en": "You should exercise.",
+          "audio": "audio/15.05/05.mp3"
+        },
+        {
+          "fr": "Vous devriez manger mieux.",
+          "en": "You should eat better.",
+          "audio": "audio/15.09/03.mp3"
+        },
+        {
+          "fr": "Il faut boire assez d’eau.",
+          "en": "You have to drink enough water.",
+          "audio": "audio/11.10/02-question.mp3"
+        }
+      ]
     }
   ],
   "expressions": []
