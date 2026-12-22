@@ -105,6 +105,68 @@
           "audio": "audio/10.08/02.mp3"
         }
       ]
+    },
+    {
+      "title": "4. Pouvoir: asking and offering",
+      "body": [
+        "Je peux... ? is the everyday way to ask permission: Je peux essayer ? Vous pouvez... ? asks someone else to do something.",
+        "The second verb stays in its basic form."
+      ],
+      "table": {
+        "headers": [
+          "Person",
+          "pouvoir",
+          "mettre"
+        ],
+        "rows": [
+          [
+            "je",
+            "peux",
+            "mets"
+          ],
+          [
+            "tu",
+            "peux",
+            "mets"
+          ],
+          [
+            "il, elle, on",
+            "peut",
+            "met"
+          ],
+          [
+            "nous",
+            "pouvons",
+            "mettons"
+          ],
+          [
+            "vous",
+            "pouvez",
+            "mettez"
+          ],
+          [
+            "ils, elles",
+            "peuvent",
+            "mettent"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "fr": "Je peux payer par carte ?",
+          "en": "Can I pay by card?"
+        },
+        {
+          "fr": "Pouvez-vous lire ceci ?",
+          "en": "Can you read this?",
+          "audio": "audio/07.06/01.mp3"
+        },
+        {
+          "fr": "Nous ne pouvons pas venir ce soir.",
+          "en": "We can’t come this evening.",
+          "audio": "audio/07.06/06.mp3"
+        }
+      ]
     }
   ],
   "expressions": []
