@@ -40,7 +40,7 @@
       "number": 6,
       "title": "Le temps qui passe",
       "summary": "Tell the time, talk about the weather and make plans.",
-      "ready": false
+      "ready": true
     },
     {
       "id": "unit-07",
