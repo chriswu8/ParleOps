@@ -97,6 +97,77 @@
           "audio": "audio/15.04/02.mp3"
         }
       ]
+    },
+    {
+      "type": "fill",
+      "title": "Fill in the blank",
+      "instructions": "Type the missing word. Missing accents are accepted, and the correct spelling is shown.",
+      "items": [
+        {
+          "fr": "Olivier achètera ses billets.",
+          "en": "Olivier will buy his tickets.",
+          "prompt": "Olivier ___ ses billets.",
+          "answer": "achètera",
+          "hint": "Olivier will buy his tickets. (acheter)",
+          "audio": "audio/15.01/02.mp3"
+        },
+        {
+          "fr": "Où serez-vous l’année prochaine ?",
+          "en": "Where will you be next year?",
+          "prompt": "Où ___-vous l’année prochaine ?",
+          "answer": "serez",
+          "hint": "Where will you be next year? (être)",
+          "audio": "audio/15.03/03-question.mp3"
+        },
+        {
+          "fr": "Elle viendra, si nous l’invitons.",
+          "en": "She’ll come if we invite her.",
+          "prompt": "Elle ___, si nous l’invitons.",
+          "answer": "viendra",
+          "hint": "She’ll come if we invite her. (venir)",
+          "audio": "audio/15.02/02.mp3"
+        },
+        {
+          "fr": "Si j’ai l’argent, j’irai à Québec cet été.",
+          "en": "If I have the money, I’ll go to Québec City this summer.",
+          "prompt": "Si j’ai l’argent, j’___ à Québec cet été.",
+          "answer": "irai",
+          "hint": "If I have the money, I’ll go to Québec City this summer. (aller)",
+          "audio": "audio/15.02/05.mp3"
+        },
+        {
+          "fr": "Ils voudraient voyager.",
+          "en": "They would like to travel.",
+          "prompt": "Ils ___ voyager.",
+          "answer": "voudraient",
+          "hint": "They would like to travel. (vouloir)",
+          "audio": "audio/15.04/02.mp3"
+        },
+        {
+          "fr": "Si j’étais libre, je serais avec toi.",
+          "en": "If I were free, I would be with you.",
+          "prompt": "Si j’___ libre, je serais avec toi.",
+          "answer": "étais",
+          "hint": "If I were free, I would be with you. (être)",
+          "audio": "audio/15.05/01.mp3"
+        },
+        {
+          "fr": "Tu devrais faire de l’exercice.",
+          "en": "You should exercise.",
+          "prompt": "Tu ___ faire de l’exercice.",
+          "answer": "devrais",
+          "hint": "You should exercise. (devoir)",
+          "audio": "audio/15.05/05.mp3"
+        },
+        {
+          "fr": "Il faut boire assez d’eau.",
+          "en": "You have to drink enough water.",
+          "prompt": "Il ___ boire assez d’eau.",
+          "answer": "faut",
+          "hint": "You have to drink enough water.",
+          "audio": "audio/11.10/02-question.mp3"
+        }
+      ]
     }
   ]
 }
