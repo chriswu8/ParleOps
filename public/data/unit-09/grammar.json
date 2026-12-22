@@ -404,6 +404,27 @@
           "en": "I’m leaving my suitcase here."
         }
       ]
+    },
+    {
+      "title": "11. Commands with it, me and there",
+      "body": [
+        "In a positive command, the pronoun goes after the verb with a hyphen. Me and te become moi and toi. In a negative command, it goes back in front.",
+        "Before y and en, a tu command keeps its -s so you can link: Vas-y !"
+      ],
+      "examples": [
+        {
+          "fr": "Attends-moi !",
+          "en": "Wait for me!"
+        },
+        {
+          "fr": "Prenez-le !",
+          "en": "Take it!"
+        },
+        {
+          "fr": "Ne me quitte pas !",
+          "en": "Don’t leave me!"
+        }
+      ]
     }
   ],
   "expressions": [
