@@ -1,0 +1,99 @@
+{
+  "exercises": [
+    {
+      "type": "listen",
+      "title": "Listen and identify",
+      "instructions": "Play each sentence, then choose what you heard or what it means.",
+      "items": [
+        {
+          "fr": "Tournez à droite.",
+          "en": "Turn right.",
+          "answer": "à droite",
+          "choices": [
+            "tout droit",
+            "à droite",
+            "à gauche"
+          ]
+        },
+        {
+          "fr": "Allez tout droit.",
+          "en": "Go straight ahead.",
+          "answer": "tout droit",
+          "choices": [
+            "tout droit",
+            "à droite",
+            "tout près"
+          ]
+        },
+        {
+          "fr": "Je vais à la banque.",
+          "en": "I’m going to the bank.",
+          "answer": "à la banque",
+          "choices": [
+            "à la gare",
+            "au parc",
+            "à la banque"
+          ],
+          "audio": "audio/09.09/01-question.mp3"
+        },
+        {
+          "fr": "Où êtes-vous ?",
+          "en": "Where are you?",
+          "answer": "Où êtes-vous ?",
+          "choices": [
+            "Où êtes-vous ?",
+            "Qui êtes-vous ?",
+            "D’où êtes-vous ?"
+          ]
+        },
+        {
+          "fr": "Comment vont les enfants ?",
+          "en": "How are the children?",
+          "answer": "vont",
+          "choices": [
+            "vont",
+            "font",
+            "sont"
+          ],
+          "audio": "audio/06.01/06.mp3"
+        },
+        {
+          "fr": "Il faut tourner à gauche au coin.",
+          "en": "You have to turn left at the corner.",
+          "answer": "You have to turn left at the corner.",
+          "choices": [
+            "You have to turn left at the corner.",
+            "You have to turn right at the corner.",
+            "You have to go straight ahead."
+          ],
+          "choiceLang": "en",
+          "audio": "audio/10.11/02.mp3"
+        },
+        {
+          "fr": "Tu vas trouver la poste tout près.",
+          "en": "You’ll find the post office close by.",
+          "answer": "The post office is close by.",
+          "choices": [
+            "The post office is far away.",
+            "The post office is closed.",
+            "The post office is close by."
+          ],
+          "choiceLang": "en",
+          "audio": "audio/10.11/05.mp3"
+        },
+        {
+          "fr": "Nous préférons aller à pied.",
+          "en": "We prefer to go on foot.",
+          "answer": "We prefer to walk.",
+          "choices": [
+            "We prefer the subway.",
+            "We prefer to walk.",
+            "We like the park."
+          ],
+          "choiceLang": "en",
+          "audio": "audio/07.09/02.mp3"
+        }
+      ]
+    }
+  ]
+}
