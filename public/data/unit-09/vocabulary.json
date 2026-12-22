@@ -1682,6 +1682,298 @@
           ]
         }
       ]
+    },
+    {
+      "title": "Canadian provinces and some states",
+      "extra": true,
+      "words": [
+        {
+          "forms": [
+            {
+              "fr": "le Québec",
+              "ipa": "lə kebɛk",
+              "say": "luh kay-BEK",
+              "gender": "m."
+            }
+          ],
+          "en": "Québec (the province)",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Il travaille au Québec.",
+              "en": "He works in Québec."
+            },
+            {
+              "fr": "Le Québec est grand.",
+              "en": "Québec is big."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "l’Ontario",
+              "ipa": "lɔ̃taʁjo",
+              "say": "loh(n)-tah-RYOH",
+              "gender": "m."
+            }
+          ],
+          "en": "Ontario",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Toronto est en Ontario.",
+              "en": "Toronto is in Ontario."
+            },
+            {
+              "fr": "Je reviens de l’Ontario.",
+              "en": "I’m coming back from Ontario."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la Colombie-Britannique",
+              "ipa": "la kɔlɔ̃bibʁitanik",
+              "say": "lah koh-loh(n)-bee-bree-tah-NEEK",
+              "gender": "f."
+            }
+          ],
+          "en": "British Columbia",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Vancouver est en Colombie-Britannique.",
+              "en": "Vancouver is in British Columbia."
+            },
+            {
+              "fr": "La Colombie-Britannique est belle.",
+              "en": "British Columbia is beautiful."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "l’Alberta",
+              "ipa": "lalbɛʁta",
+              "say": "lahl-behr-TAH",
+              "gender": "m."
+            }
+          ],
+          "en": "Alberta",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Calgary est en Alberta.",
+              "en": "Calgary is in Alberta."
+            },
+            {
+              "fr": "L’Alberta a de grandes montagnes.",
+              "en": "Alberta has big mountains."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la Saskatchewan",
+              "ipa": "la saskatʃwan",
+              "say": "lah sahss-kaht-SHWAHN",
+              "gender": "f."
+            }
+          ],
+          "en": "Saskatchewan",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Il fait froid en Saskatchewan.",
+              "en": "It’s cold in Saskatchewan."
+            },
+            {
+              "fr": "Elle vient de la Saskatchewan.",
+              "en": "She comes from Saskatchewan."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le Manitoba",
+              "ipa": "lə manitɔba",
+              "say": "luh mah-nee-toh-BAH",
+              "gender": "m."
+            }
+          ],
+          "en": "Manitoba",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Winnipeg est au Manitoba.",
+              "en": "Winnipeg is in Manitoba."
+            },
+            {
+              "fr": "Nous traversons le Manitoba.",
+              "en": "We’re crossing Manitoba."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le Nouveau-Brunswick",
+              "ipa": "lə nuvobʁɛ̃swik",
+              "say": "luh noo-voh-breh(n)-SWEEK",
+              "gender": "m."
+            }
+          ],
+          "en": "New Brunswick",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "On parle français au Nouveau-Brunswick.",
+              "en": "People speak French in New Brunswick."
+            },
+            {
+              "fr": "Il vient du Nouveau-Brunswick.",
+              "en": "He comes from New Brunswick."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la Nouvelle-Écosse",
+              "ipa": "la nuvɛlekɔs",
+              "say": "lah noo-veh-lay-KUSS",
+              "gender": "f."
+            }
+          ],
+          "en": "Nova Scotia",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Halifax est en Nouvelle-Écosse.",
+              "en": "Halifax is in Nova Scotia."
+            },
+            {
+              "fr": "Je visite la Nouvelle-Écosse.",
+              "en": "I’m visiting Nova Scotia."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "l’Île-du-Prince-Édouard",
+              "ipa": "lil dy pʁɛ̃s edwaʁ",
+              "say": "leel dew preh(n)ss ay-DWAR",
+              "gender": "f."
+            }
+          ],
+          "en": "Prince Edward Island",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "On va à l’Île-du-Prince-Édouard.",
+              "en": "We’re going to Prince Edward Island."
+            },
+            {
+              "fr": "L’Île-du-Prince-Édouard est petite.",
+              "en": "Prince Edward Island is small."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "Terre-Neuve-et-Labrador",
+              "ipa": "tɛʁnœvelabʁadɔʁ",
+              "say": "tehr-nuh-vay-lah-brah-DOR",
+              "gender": "f."
+            }
+          ],
+          "en": "Newfoundland and Labrador",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Elle habite à Terre-Neuve-et-Labrador.",
+              "en": "She lives in Newfoundland and Labrador."
+            },
+            {
+              "fr": "Terre-Neuve est une île.",
+              "en": "Newfoundland is an island."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la Californie",
+              "ipa": "la kalifɔʁni",
+              "say": "lah kah-lee-for-NEE",
+              "gender": "f."
+            }
+          ],
+          "en": "California",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Il fait beau en Californie.",
+              "en": "The weather is nice in California."
+            },
+            {
+              "fr": "Elle vient de Californie.",
+              "en": "She comes from California."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la Floride",
+              "ipa": "la flɔʁid",
+              "say": "lah floh-REED",
+              "gender": "f."
+            }
+          ],
+          "en": "Florida",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Mes grands-parents vont en Floride.",
+              "en": "My grandparents go to Florida."
+            },
+            {
+              "fr": "La Floride est chaude.",
+              "en": "Florida is hot."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la Louisiane",
+              "ipa": "la lwizjan",
+              "say": "lah lwee-ZYAHN",
+              "gender": "f."
+            }
+          ],
+          "en": "Louisiana",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "On parle un peu français en Louisiane.",
+              "en": "People speak a little French in Louisiana."
+            },
+            {
+              "fr": "J’aime la cuisine de Louisiane.",
+              "en": "I like the cooking of Louisiana."
+            }
+          ]
+        }
+      ]
     }
   ]
 }
