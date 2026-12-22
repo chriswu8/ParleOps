@@ -518,6 +518,252 @@
           ]
         }
       ]
+    },
+    {
+      "title": "New Year and other celebrations",
+      "extra": true,
+      "words": [
+        {
+          "forms": [
+            {
+              "fr": "le Nouvel An",
+              "ipa": "lə nuvɛl ɑ̃",
+              "say": "luh noo-vel AH(N)",
+              "gender": "m."
+            }
+          ],
+          "en": "New Year’s",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "On fête le Nouvel An.",
+              "en": "We’re celebrating New Year’s."
+            },
+            {
+              "fr": "le premier jour du Nouvel An",
+              "en": "the first day of the new year"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "bonne année",
+              "ipa": "bɔn ane",
+              "say": "bun ah-NAY"
+            }
+          ],
+          "en": "happy new year",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Bonne année à tous !",
+              "en": "Happy new year, everyone!"
+            },
+            {
+              "fr": "Bonne année et bonne santé !",
+              "en": "Happy new year and good health!"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la bonne résolution",
+              "ipa": "la bɔn ʁezɔlysjɔ̃",
+              "say": "lah bun ray-zoh-lew-SYOH(N)",
+              "gender": "f."
+            }
+          ],
+          "en": "the resolution",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Quelles sont tes bonnes résolutions ?",
+              "en": "What are your resolutions?"
+            },
+            {
+              "fr": "J’ai pris une bonne résolution.",
+              "en": "I made a resolution."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le feu d’artifice",
+              "ipa": "lə fø daʁtifis",
+              "say": "luh fuh dar-tee-FEESS",
+              "gender": "m."
+            }
+          ],
+          "en": "the fireworks",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Le feu d’artifice est à minuit.",
+              "en": "The fireworks are at midnight."
+            },
+            {
+              "fr": "un beau feu d’artifice",
+              "en": "beautiful fireworks"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le défilé",
+              "ipa": "lə defile",
+              "say": "luh day-fee-LAY",
+              "gender": "m."
+            }
+          ],
+          "en": "the parade",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "On regarde le défilé.",
+              "en": "We’re watching the parade."
+            },
+            {
+              "fr": "le défilé du quatorze juillet",
+              "en": "the July 14 parade"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "l’Halloween",
+              "ipa": "lalɔwin",
+              "say": "lah-loh-WEEN",
+              "gender": "f."
+            }
+          ],
+          "en": "Halloween",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "À l’Halloween, on se déguise.",
+              "en": "On Halloween we dress up."
+            },
+            {
+              "fr": "les bonbons de l’Halloween",
+              "en": "Halloween candy"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le déguisement",
+              "ipa": "lə deɡizmɑ̃",
+              "say": "luh day-geez-MAH(N)",
+              "gender": "m."
+            }
+          ],
+          "en": "the costume",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "un déguisement de pirate",
+              "en": "a pirate costume"
+            },
+            {
+              "fr": "J’adore ton déguisement !",
+              "en": "I love your costume!"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la citrouille",
+              "ipa": "la sitʁuj",
+              "say": "lah see-TROO-ee",
+              "gender": "f."
+            }
+          ],
+          "en": "the pumpkin",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "une soupe à la citrouille",
+              "en": "pumpkin soup"
+            },
+            {
+              "fr": "La citrouille a deux yeux.",
+              "en": "The pumpkin has two eyes."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la sorcière",
+              "ipa": "la sɔʁsjɛʁ",
+              "say": "lah sor-SYEHR",
+              "gender": "f."
+            }
+          ],
+          "en": "the witch",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "le chapeau de la sorcière",
+              "en": "the witch’s hat"
+            },
+            {
+              "fr": "Elle se déguise en sorcière.",
+              "en": "She dresses up as a witch."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le fantôme",
+              "ipa": "lə fɑ̃tom",
+              "say": "luh fah(n)-TOHM",
+              "gender": "m."
+            }
+          ],
+          "en": "the ghost",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Tu crois aux fantômes ?",
+              "en": "Do you believe in ghosts?"
+            },
+            {
+              "fr": "une maison pleine de fantômes",
+              "en": "a house full of ghosts"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "Pâques",
+              "ipa": "pak",
+              "say": "PAHK"
+            }
+          ],
+          "en": "Easter",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "un œuf de Pâques",
+              "en": "an Easter egg"
+            },
+            {
+              "fr": "On part à Pâques.",
+              "en": "We’re going away at Easter."
+            }
+          ]
+        }
+      ]
     }
   ]
 }
