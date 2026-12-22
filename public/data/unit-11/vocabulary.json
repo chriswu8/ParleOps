@@ -419,6 +419,142 @@
           ]
         }
       ]
+    },
+    {
+      "title": "Then and now",
+      "words": [
+        {
+          "forms": [
+            {
+              "fr": "autrefois",
+              "ipa": "otʁəfwa",
+              "say": "oh-truh-FWAH"
+            }
+          ],
+          "en": "in the past, long ago",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Autrefois, il n’y avait pas de télé.",
+              "en": "Long ago, there was no TV."
+            },
+            {
+              "fr": "Autrefois, elle habitait à la campagne.",
+              "en": "In the past, she lived in the country."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "d’habitude",
+              "ipa": "dabityd",
+              "say": "dah-bee-TEWD"
+            }
+          ],
+          "en": "usually",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "D’habitude, je me lève tôt.",
+              "en": "Usually, I get up early."
+            },
+            {
+              "fr": "D’habitude, on mangeait à midi.",
+              "en": "Usually, we ate at noon."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "tous les jours",
+              "ipa": "tu le ʒuʁ",
+              "say": "too lay ZHOOR"
+            }
+          ],
+          "en": "every day",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Papa se rase tous les jours.",
+              "en": "Dad shaves every day.",
+              "audio": "audio/12.01/06.mp3"
+            },
+            {
+              "fr": "Je marchais tous les jours.",
+              "en": "I used to walk every day."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "jamais",
+              "ipa": "ʒamɛ",
+              "say": "zhah-MEH",
+              "audio": "audio/11.03/01-answer.mp3"
+            }
+          ],
+          "en": "never",
+          "inDialogue": true,
+          "examples": [
+            {
+              "fr": "Je ne regarde jamais les actualités.",
+              "en": "I never watch the news.",
+              "audio": "audio/11.02/04-answer.mp3"
+            },
+            {
+              "fr": "Je ne sors jamais danser.",
+              "en": "I never go out dancing.",
+              "audio": "audio/11.02/08-answer.mp3"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "tout le monde",
+              "ipa": "tu lə mɔ̃d",
+              "say": "tool MOH(N)D"
+            }
+          ],
+          "en": "everyone",
+          "inDialogue": true,
+          "examples": [
+            {
+              "fr": "Tout le monde chantait.",
+              "en": "Everyone was singing."
+            },
+            {
+              "fr": "Tout le monde est là.",
+              "en": "Everyone is here."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "vrai",
+              "ipa": "vʁɛ",
+              "say": "VREH"
+            }
+          ],
+          "en": "true, real",
+          "inDialogue": true,
+          "examples": [
+            {
+              "fr": "Il croit que c’est vrai.",
+              "en": "He believes it’s true.",
+              "audio": "audio/08.04/09.mp3"
+            },
+            {
+              "fr": "C’est vrai ?",
+              "en": "Is that true?"
+            }
+          ]
+        }
+      ]
     }
   ]
 }
