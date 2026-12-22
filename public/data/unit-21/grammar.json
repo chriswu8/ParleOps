@@ -59,6 +59,74 @@
           "en": "Can you close the door again?"
         }
       ]
+    },
+    {
+      "title": "2. Endings that build a word",
+      "body": [
+        "The ending tells you what kind of word you have, and often its gender. Learn a few and you can guess hundreds of words."
+      ],
+      "table": {
+        "headers": [
+          "Ending",
+          "Meaning",
+          "Example"
+        ],
+        "rows": [
+          [
+            "-eur, -euse",
+            "person who does",
+            "le vendeur, la vendeuse"
+          ],
+          [
+            "-iste",
+            "job or belief",
+            "le dentiste"
+          ],
+          [
+            "-té (f.)",
+            "quality",
+            "la beauté, la liberté"
+          ],
+          [
+            "-esse (f.)",
+            "quality",
+            "la tristesse"
+          ],
+          [
+            "-able, -ible",
+            "can be done",
+            "buvable, lisible"
+          ],
+          [
+            "-ette (f.)",
+            "small",
+            "la fillette"
+          ],
+          [
+            "-erie (f.)",
+            "shop",
+            "la boulangerie"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "fr": "Ce chanteur a une belle voix.",
+          "en": "This singer has a beautiful voice."
+        },
+        {
+          "fr": "Sa gentillesse me touche.",
+          "en": "Her kindness touches me."
+        },
+        {
+          "fr": "Cette eau est buvable.",
+          "en": "This water is drinkable."
+        },
+        {
+          "fr": "Une maisonnette au bord du lac.",
+          "en": "A little house by the lake."
+        }
+      ]
     }
   ],
   "expressions": []
