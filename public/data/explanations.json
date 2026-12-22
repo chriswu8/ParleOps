@@ -13431,5 +13431,266 @@
       "meaning": "↔️"
     },
     "meaning": "Even if, even though."
+  },
+  "a-peine": {
+    "headword": "à peine",
+    "literal": "at trouble",
+    "words": [
+      {
+        "word": "à",
+        "en": "to, at"
+      },
+      {
+        "word": "peine",
+        "en": "trouble"
+      }
+    ],
+    "picture": {
+      "meaning": "🤏"
+    },
+    "meaning": "Hardly, scarcely."
+  },
+  "le-faux-ami": {
+    "headword": "le faux ami",
+    "words": [
+      {
+        "word": "faux",
+        "en": "false"
+      },
+      {
+        "word": "ami",
+        "en": "friend"
+      }
+    ],
+    "picture": {
+      "meaning": "🎭"
+    },
+    "meaning": "A word that looks like an English word but means something else. *Librairie* is one: it is a bookshop.",
+    "articles": [
+      "false-friends",
+      "words-built-from-words"
+    ]
+  },
+  "se-tromper": {
+    "headword": "se tromper",
+    "literal": "to deceive oneself",
+    "words": [
+      {
+        "word": "se",
+        "en": "oneself"
+      },
+      {
+        "word": "tromper",
+        "en": "to deceive"
+      }
+    ],
+    "picture": {
+      "meaning": "❌"
+    },
+    "meaning": "To be wrong, to make a mistake.",
+    "mistake": "*Tromper* someone, without *se*, means to deceive or cheat on them.",
+    "articles": [
+      "false-friends",
+      "verbs-with-se"
+    ]
+  },
+  "passer-un-examen": {
+    "headword": "passer un examen",
+    "literal": "to pass through an exam",
+    "words": [
+      {
+        "word": "passer",
+        "en": "to go through"
+      },
+      {
+        "word": "un",
+        "en": "a"
+      },
+      {
+        "word": "examen",
+        "en": "exam"
+      }
+    ],
+    "picture": {
+      "meaning": "📝"
+    },
+    "meaning": "To take an exam. It says nothing about the result.",
+    "mistake": "To pass is *réussir un examen*. To fail is *rater un examen*.",
+    "articles": [
+      "false-friends"
+    ]
+  },
+  "les-heures-supplementaires": {
+    "headword": "les heures supplémentaires",
+    "literal": "extra hours",
+    "words": [
+      {
+        "word": "heures",
+        "en": "hours"
+      },
+      {
+        "word": "supplémentaires",
+        "en": "extra"
+      }
+    ],
+    "picture": {
+      "meaning": "⏰➕"
+    },
+    "meaning": "Overtime.",
+    "articles": [
+      "words-built-from-words"
+    ]
+  },
+  "le-permis-de-conduire": {
+    "headword": "le permis de conduire",
+    "literal": "permit to drive",
+    "words": [
+      {
+        "word": "permis",
+        "en": "permit"
+      },
+      {
+        "word": "de",
+        "en": "of"
+      },
+      {
+        "word": "conduire",
+        "en": "to drive"
+      }
+    ],
+    "picture": {
+      "meaning": "🪪🚗"
+    },
+    "meaning": "A driver’s license.",
+    "articles": [
+      "words-built-from-words"
+    ]
+  },
+  "le-sens-interdit": {
+    "headword": "le sens interdit",
+    "literal": "direction forbidden",
+    "words": [
+      {
+        "word": "sens",
+        "en": "direction"
+      },
+      {
+        "word": "interdit",
+        "en": "forbidden"
+      }
+    ],
+    "picture": {
+      "meaning": "⛔"
+    },
+    "meaning": "A street you cannot enter from this side.",
+    "mistake": "*Sens* means direction here. It can also mean “sense” or “meaning”.",
+    "articles": [
+      "words-built-from-words"
+    ]
+  },
+  "le-rond-point": {
+    "headword": "le rond-point",
+    "literal": "round point",
+    "words": [
+      {
+        "word": "rond",
+        "en": "round"
+      },
+      {
+        "word": "point",
+        "en": "point"
+      }
+    ],
+    "picture": {
+      "meaning": "🔄🚗"
+    },
+    "meaning": "A traffic circle. The cars already in it usually go first.",
+    "articles": [
+      "words-built-from-words"
+    ]
+  },
+  "le-passage-pieton": {
+    "headword": "le passage piéton",
+    "literal": "passage pedestrian",
+    "words": [
+      {
+        "word": "passage",
+        "en": "passage"
+      },
+      {
+        "word": "piéton",
+        "en": "for walkers"
+      }
+    ],
+    "picture": {
+      "meaning": "🚸"
+    },
+    "meaning": "A crosswalk.",
+    "articles": [
+      "words-built-from-words"
+    ]
+  },
+  "la-bande-dessinee": {
+    "headword": "la bande dessinée",
+    "literal": "strip drawn",
+    "words": [
+      {
+        "word": "bande",
+        "en": "strip"
+      },
+      {
+        "word": "dessinée",
+        "en": "drawn"
+      }
+    ],
+    "picture": {
+      "meaning": "💬🖼️"
+    },
+    "meaning": "A comic book. People often say *une BD*, said bay-day.",
+    "articles": [
+      "words-built-from-words"
+    ]
+  },
+  "le-dessin-anime": {
+    "headword": "le dessin animé",
+    "literal": "drawing animated",
+    "words": [
+      {
+        "word": "dessin",
+        "en": "drawing"
+      },
+      {
+        "word": "animé",
+        "en": "moving"
+      }
+    ],
+    "picture": {
+      "meaning": "🎬✏️"
+    },
+    "meaning": "A cartoon on a screen.",
+    "articles": [
+      "words-built-from-words"
+    ]
+  },
+  "le-roman-policier": {
+    "headword": "le roman policier",
+    "literal": "novel police",
+    "words": [
+      {
+        "word": "roman",
+        "en": "novel"
+      },
+      {
+        "word": "policier",
+        "en": "about the police"
+      }
+    ],
+    "picture": {
+      "meaning": "🕵️📖"
+    },
+    "meaning": "A detective novel. Casually, people say *un polar*.",
+    "articles": [
+      "words-built-from-words"
+    ]
   }
 }
