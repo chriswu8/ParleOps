@@ -493,6 +493,114 @@
           ]
         }
       ]
+    },
+    {
+      "title": "Useful words",
+      "words": [
+        {
+          "forms": [
+            {
+              "fr": "prochain",
+              "ipa": "pʁɔʃɛ̃",
+              "say": "proh-SHEH(N)",
+              "gender": "m."
+            },
+            {
+              "fr": "prochaine",
+              "ipa": "pʁɔʃɛn",
+              "say": "proh-SHEN",
+              "gender": "f."
+            }
+          ],
+          "en": "next",
+          "inDialogue": true,
+          "examples": [
+            {
+              "fr": "Nous allons voyager l’année prochaine.",
+              "en": "We’re going to travel next year.",
+              "audio": "audio/06.03/03.mp3"
+            },
+            {
+              "fr": "Le prochain train est à midi.",
+              "en": "The next train is at noon."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "dernier",
+              "ipa": "dɛʁnje",
+              "say": "dehr-NYAY",
+              "gender": "m."
+            },
+            {
+              "fr": "dernière",
+              "ipa": "dɛʁnjɛʁ",
+              "say": "dehr-NYEHR",
+              "gender": "f."
+            }
+          ],
+          "en": "last",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "les derniers trains",
+              "en": "the last trains",
+              "audio": "audio/01.06/09-answer.mp3"
+            },
+            {
+              "fr": "C’est la dernière place.",
+              "en": "It’s the last seat."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "vite",
+              "ipa": "vit",
+              "say": "VEET"
+            }
+          ],
+          "en": "fast, quickly",
+          "inDialogue": true,
+          "examples": [
+            {
+              "fr": "Tu conduis vite !",
+              "en": "You drive fast!",
+              "audio": "audio/08.07/08.mp3"
+            },
+            {
+              "fr": "Vite, le train part !",
+              "en": "Quick, the train is leaving!"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "y",
+              "ipa": "i",
+              "say": "EE"
+            }
+          ],
+          "en": "there",
+          "inDialogue": true,
+          "examples": [
+            {
+              "fr": "J’y vais.",
+              "en": "I’m going there.",
+              "audio": "audio/09.09/01-answer.mp3"
+            },
+            {
+              "fr": "J’y vais bientôt.",
+              "en": "I’m going there soon.",
+              "audio": "audio/09.11/03-answer.mp3"
+            }
+          ]
+        }
+      ]
     }
   ]
 }
