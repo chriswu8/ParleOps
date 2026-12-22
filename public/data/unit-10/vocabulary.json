@@ -137,6 +137,120 @@
           ]
         }
       ]
+    },
+    {
+      "title": "Telling a story",
+      "words": [
+        {
+          "forms": [
+            {
+              "fr": "d’abord",
+              "ipa": "dabɔʁ",
+              "say": "dah-BOR"
+            }
+          ],
+          "en": "first",
+          "inDialogue": true,
+          "examples": [
+            {
+              "fr": "D’abord, vous avez déjeuné.",
+              "en": "First, you had lunch.",
+              "audio": "audio/13.06/01.mp3"
+            },
+            {
+              "fr": "D’abord, on mange !",
+              "en": "First, we eat!"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "puis",
+              "ipa": "pɥi",
+              "say": "PWEE"
+            }
+          ],
+          "en": "then",
+          "inDialogue": true,
+          "examples": [
+            {
+              "fr": "Puis, nous avons fait la vaisselle.",
+              "en": "Then we did the dishes.",
+              "audio": "audio/13.06/02.mp3"
+            },
+            {
+              "fr": "Puis, elle est partie.",
+              "en": "Then she left."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "ensuite",
+              "ipa": "ɑ̃sɥit",
+              "say": "ah(n)-SWEET"
+            }
+          ],
+          "en": "next, after that",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Ensuite, nous avons visité le musée.",
+              "en": "Next, we visited the museum."
+            },
+            {
+              "fr": "Et ensuite ?",
+              "en": "And after that?"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "enfin",
+              "ipa": "ɑ̃fɛ̃",
+              "say": "ah(n)-FEH(N)"
+            }
+          ],
+          "en": "finally, at last",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Enfin, nous sommes arrivés ensemble à Montpellier.",
+              "en": "Finally, we arrived together in Montpellier.",
+              "audio": "audio/13.08/09.mp3"
+            },
+            {
+              "fr": "Enfin, le train est arrivé.",
+              "en": "At last, the train arrived."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "finalement",
+              "ipa": "finalmɑ̃",
+              "say": "fee-nahl-MAH(N)"
+            }
+          ],
+          "en": "in the end",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Finalement, j’ai quitté la maison.",
+              "en": "In the end, I left the house.",
+              "audio": "audio/13.06/03.mp3"
+            },
+            {
+              "fr": "Finalement, on est restés ici.",
+              "en": "In the end, we stayed here."
+            }
+          ]
+        }
+      ]
     }
   ]
 }
