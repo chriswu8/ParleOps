@@ -531,6 +531,99 @@
           ]
         }
       ]
+    },
+    {
+      "title": "Making plans",
+      "words": [
+        {
+          "forms": [
+            {
+              "fr": "faire",
+              "ipa": "fɛʁ",
+              "say": "FEHR"
+            }
+          ],
+          "en": "to do, to make",
+          "inDialogue": true,
+          "examples": [
+            {
+              "fr": "Nous devons faire les devoirs.",
+              "en": "We have to do the homework.",
+              "audio": "audio/07.06/12.mp3"
+            },
+            {
+              "fr": "Qu’est-ce que tu fais ?",
+              "en": "What are you doing?"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "vouloir",
+              "ipa": "vulwaʁ",
+              "say": "vool-WAR"
+            }
+          ],
+          "en": "to want",
+          "inDialogue": true,
+          "examples": [
+            {
+              "fr": "Tu veux faire une promenade avec nous ?",
+              "en": "Do you want to take a walk with us?",
+              "audio": "audio/07.08/03.mp3"
+            },
+            {
+              "fr": "Ils veulent acheter une maison.",
+              "en": "They want to buy a house.",
+              "audio": "audio/07.06/10.mp3"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "libre",
+              "ipa": "libʁ",
+              "say": "LEEBR"
+            }
+          ],
+          "en": "free",
+          "inDialogue": true,
+          "examples": [
+            {
+              "fr": "La table est libre ? Vous permettez ?",
+              "en": "Is the table free? May I?",
+              "audio": "audio/07.04/02.mp3"
+            },
+            {
+              "fr": "Je suis libre ce soir.",
+              "en": "I’m free this evening."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "d’accord",
+              "ipa": "dakɔʁ",
+              "say": "dah-KOR"
+            }
+          ],
+          "en": "OK, agreed",
+          "inDialogue": true,
+          "examples": [
+            {
+              "fr": "D’accord, à demain !",
+              "en": "OK, see you tomorrow!"
+            },
+            {
+              "fr": "Je suis d’accord.",
+              "en": "I agree."
+            }
+          ]
+        }
+      ]
     }
   ]
 }
