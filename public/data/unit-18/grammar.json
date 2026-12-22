@@ -316,6 +316,26 @@
           "en": "I can’t do it."
         }
       ]
+    },
+    {
+      "title": "Set phrases with en",
+      "body": [
+        "En here points to nothing in particular. J’en ai assez and j’en ai marre mean you have had enough. Où en es-tu ? asks how far along you are."
+      ],
+      "examples": [
+        {
+          "fr": "Où en es-tu ?",
+          "en": "How far have you got?"
+        },
+        {
+          "fr": "On n’en sait rien.",
+          "en": "We know nothing about it."
+        },
+        {
+          "fr": "Il en fait trop.",
+          "en": "He overdoes it."
+        }
+      ]
     }
   ]
 }
