@@ -351,6 +351,26 @@
           "en": "They lived happily ever after and had many children."
         }
       ]
+    },
+    {
+      "title": "What a...!: exclamations",
+      "body": [
+        "Use quel or quelle before a noun with no word for “a”. Use que or comme before a whole sentence."
+      ],
+      "examples": [
+        {
+          "fr": "Quelle belle histoire !",
+          "en": "What a beautiful story!"
+        },
+        {
+          "fr": "Que tu es drôle !",
+          "en": "You’re so funny!"
+        },
+        {
+          "fr": "Comme il fait froid !",
+          "en": "How cold it is!"
+        }
+      ]
     }
   ]
 }
