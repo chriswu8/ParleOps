@@ -69,6 +69,55 @@
           "answer": "My bike was stolen."
         }
       ]
+    },
+    {
+      "type": "fill",
+      "title": "Fill in the blank",
+      "instructions": "Type the missing word. Missing accents are accepted, and the correct spelling is shown.",
+      "items": [
+        {
+          "fr": "La lettre a été écrite par Marc.",
+          "en": "The letter was written by Marc.",
+          "prompt": "La lettre a ___ écrite par Marc.",
+          "answer": "été",
+          "hint": "The letter was written by Marc. (être)"
+        },
+        {
+          "fr": "Les écoles sont fermées.",
+          "en": "The schools are closed.",
+          "prompt": "Les écoles sont ___.",
+          "answer": "fermées",
+          "hint": "The schools are closed. (fermer)"
+        },
+        {
+          "fr": "On est en retard à cause de la neige.",
+          "en": "We’re late because of the snow.",
+          "prompt": "On est en retard à ___ de la neige.",
+          "answer": "cause",
+          "hint": "We’re late because of the snow."
+        },
+        {
+          "fr": "J’ai réussi grâce à toi.",
+          "en": "I succeeded thanks to you.",
+          "prompt": "J’ai réussi ___ à toi.",
+          "answer": "grâce",
+          "hint": "I succeeded thanks to you."
+        },
+        {
+          "fr": "Il reste deux places.",
+          "en": "There are two seats left.",
+          "prompt": "Il ___ deux places.",
+          "answer": "reste",
+          "hint": "There are two seats left. (rester)"
+        },
+        {
+          "fr": "Il était si fatigué qu’il s’est endormi.",
+          "en": "He was so tired that he fell asleep.",
+          "prompt": "Il était si fatigué ___ s’est endormi.",
+          "answer": "qu’il",
+          "hint": "He was so tired that he fell asleep."
+        }
+      ]
     }
   ]
 }
