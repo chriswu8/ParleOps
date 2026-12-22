@@ -1157,6 +1157,210 @@
           ]
         }
       ]
+    },
+    {
+      "title": "Musical instruments and babies’ favorite toys",
+      "extra": true,
+      "words": [
+        {
+          "forms": [
+            {
+              "fr": "la batterie",
+              "ipa": "la batʁi",
+              "say": "lah bah-TREE",
+              "gender": "f."
+            }
+          ],
+          "en": "the drums, the battery",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Il joue de la batterie.",
+              "en": "He plays the drums."
+            },
+            {
+              "fr": "La batterie est à plat.",
+              "en": "The battery is dead."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la trompette",
+              "ipa": "la tʁɔ̃pɛt",
+              "say": "lah troh(n)-PET",
+              "gender": "f."
+            }
+          ],
+          "en": "the trumpet",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "jouer de la trompette",
+              "en": "to play the trumpet"
+            },
+            {
+              "fr": "un air de trompette",
+              "en": "a trumpet tune"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la harpe",
+              "ipa": "la aʁp",
+              "say": "lah ARP",
+              "gender": "f."
+            }
+          ],
+          "en": "the harp",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Elle joue de la harpe.",
+              "en": "She plays the harp."
+            },
+            {
+              "fr": "une grande harpe",
+              "en": "a big harp"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le tambour",
+              "ipa": "lə tɑ̃buʁ",
+              "say": "luh tah(n)-BOOR",
+              "gender": "m."
+            }
+          ],
+          "en": "the drum",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "un petit tambour",
+              "en": "a little drum"
+            },
+            {
+              "fr": "J’entends un tambour.",
+              "en": "I hear a drum."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "l’accordéon",
+              "ipa": "lakɔʁdeɔ̃",
+              "say": "lah-kor-day-OH(N)",
+              "gender": "m."
+            }
+          ],
+          "en": "the accordion",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "un air d’accordéon",
+              "en": "an accordion tune"
+            },
+            {
+              "fr": "Mamie joue de l’accordéon.",
+              "en": "Grandma plays the accordion."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la clarinette",
+              "ipa": "la klaʁinɛt",
+              "say": "lah klah-ree-NET",
+              "gender": "f."
+            }
+          ],
+          "en": "the clarinet",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "un solo de clarinette",
+              "en": "a clarinet solo"
+            },
+            {
+              "fr": "J’apprends la clarinette.",
+              "en": "I’m learning the clarinet."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le jouet",
+              "ipa": "lə ʒwɛ",
+              "say": "luh ZHWEH",
+              "gender": "m."
+            }
+          ],
+          "en": "the toy",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Range tes jouets.",
+              "en": "Put away your toys."
+            },
+            {
+              "fr": "un jouet en bois",
+              "en": "a wooden toy"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "l’ours en peluche",
+              "ipa": "luʁs ɑ̃ pəlyʃ",
+              "say": "loors ah(n) puh-LEWSH",
+              "gender": "m."
+            }
+          ],
+          "en": "the teddy bear",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Il dort avec son ours en peluche.",
+              "en": "He sleeps with his teddy bear."
+            },
+            {
+              "fr": "un vieil ours en peluche",
+              "en": "an old teddy bear"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la poupée",
+              "ipa": "la pupe",
+              "say": "lah poo-PAY",
+              "gender": "f."
+            }
+          ],
+          "en": "the doll",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "une poupée russe",
+              "en": "a Russian doll"
+            },
+            {
+              "fr": "Sa poupée s’appelle Zoé.",
+              "en": "Her doll’s name is Zoé."
+            }
+          ]
+        }
+      ]
     }
   ]
 }
