@@ -1,0 +1,68 @@
+{
+  "grammar": [
+    {
+      "title": "1. The verb aller (to go)",
+      "body": [
+        "Aller ends in -er, but it does not follow the -er pattern. Learn its forms as they are.",
+        "You already use it to ask how people are: Comment vas-tu ? means “How are you going?”"
+      ],
+      "table": {
+        "headers": [
+          "Person",
+          "French",
+          "Sounds like"
+        ],
+        "rows": [
+          [
+            "I",
+            "je vais",
+            "zhuh VEH"
+          ],
+          [
+            "you (informal)",
+            "tu vas",
+            "tew VAH"
+          ],
+          [
+            "he, she, we (everyday)",
+            "il, elle, on va",
+            "eel, el, oh(n) VAH"
+          ],
+          [
+            "we",
+            "nous allons",
+            "noo-zah-LOH(N)"
+          ],
+          [
+            "you (polite or plural)",
+            "vous allez",
+            "voo-zah-LAY"
+          ],
+          [
+            "they",
+            "ils, elles vont",
+            "eel, el VOH(N)"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "fr": "Je vais à la banque.",
+          "en": "I’m going to the bank.",
+          "audio": "audio/09.09/01-question.mp3"
+        },
+        {
+          "fr": "Où allez-vous aller ?",
+          "en": "Where are you going to go?",
+          "audio": "audio/06.03/05.mp3"
+        },
+        {
+          "fr": "Comment vont les enfants ?",
+          "en": "How are the children?",
+          "audio": "audio/06.01/06.mp3"
+        }
+      ]
+    }
+  ],
+  "expressions": []
+}
