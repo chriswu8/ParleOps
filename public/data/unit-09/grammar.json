@@ -119,6 +119,69 @@
           "audio": "audio/07.01/02.mp3"
         }
       ]
+    },
+    {
+      "title": "3. Devoir: having to",
+      "body": [
+        "Devoir and a second verb say what you must do: Je dois partir. In the negative, Tu ne dois pas means “you must not”.",
+        "It can also express a good guess: Il doit être malade means “He must be sick”."
+      ],
+      "table": {
+        "headers": [
+          "Person",
+          "devoir",
+          "savoir"
+        ],
+        "rows": [
+          [
+            "je",
+            "dois",
+            "sais"
+          ],
+          [
+            "tu",
+            "dois",
+            "sais"
+          ],
+          [
+            "il, elle, on",
+            "doit",
+            "sait"
+          ],
+          [
+            "nous",
+            "devons",
+            "savons"
+          ],
+          [
+            "vous",
+            "devez",
+            "savez"
+          ],
+          [
+            "ils, elles",
+            "doivent",
+            "savent"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "fr": "Dois-tu partir ?",
+          "en": "Do you have to leave?",
+          "audio": "audio/07.09/04.mp3"
+        },
+        {
+          "fr": "Tu ne dois pas mentir.",
+          "en": "You must not lie.",
+          "audio": "audio/07.06/04.mp3"
+        },
+        {
+          "fr": "Anne n’est pas ici; elle doit être malade.",
+          "en": "Anne isn’t here. She must be sick.",
+          "audio": "audio/07.06/07.mp3"
+        }
+      ]
     }
   ],
   "expressions": []
