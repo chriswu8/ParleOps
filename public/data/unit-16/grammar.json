@@ -126,6 +126,31 @@
           "en": "Her arrival surprised everyone."
         }
       ]
+    },
+    {
+      "title": "4. Saying why",
+      "body": [
+        "Before a noun, use à cause de for a bad cause, grâce à for a good one and faute de for something missing.",
+        "Before a sentence, use parce que. Puisque gives a reason you both know. Comme starts the sentence. Étant donné que is formal."
+      ],
+      "examples": [
+        {
+          "fr": "On annule à cause du vent.",
+          "en": "We’re cancelling because of the wind."
+        },
+        {
+          "fr": "Puisque tu es là, aide-moi.",
+          "en": "Since you’re here, help me."
+        },
+        {
+          "fr": "Comme il pleuvait, on est rentrés.",
+          "en": "As it was raining, we went home."
+        },
+        {
+          "fr": "Étant donné que tout est fermé, restons ici.",
+          "en": "Given that everything is closed, let’s stay here."
+        }
+      ]
     }
   ],
   "expressions": []
