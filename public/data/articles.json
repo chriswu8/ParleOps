@@ -948,6 +948,77 @@
       ],
       "mistake": "*Je vais à le marché*. Say *je vais au marché*.",
       "lesson": "unit-04/grammar/going-to-a-place-a-au-aux"
+    },
+    {
+      "slug": "the-little-apostrophe",
+      "title": "J’ai, l’eau, qu’il: where the letter went",
+      "summary": "Why small words lose their last letter before a vowel.",
+      "group": "How French sentences work",
+      "body": [
+        {
+          "text": "French does not like two vowel sounds next to each other after a small word. So the small word drops its last letter, and an apostrophe takes its place."
+        },
+        {
+          "table": {
+            "headers": [
+              "Full word",
+              "Before a vowel",
+              "Example"
+            ],
+            "rows": [
+              [
+                "je",
+                "j’",
+                "j’ai"
+              ],
+              [
+                "le, la",
+                "l’",
+                "l’eau"
+              ],
+              [
+                "ne",
+                "n’",
+                "je n’aime pas"
+              ],
+              [
+                "de",
+                "d’",
+                "un verre d’eau"
+              ],
+              [
+                "que",
+                "qu’",
+                "qu’il est beau"
+              ],
+              [
+                "se",
+                "s’",
+                "il s’appelle"
+              ],
+              [
+                "ce",
+                "c’",
+                "c’est"
+              ]
+            ]
+          }
+        },
+        {
+          "text": "It also happens before most words that start with h, because the h is silent: *l’homme*, *l’heure*."
+        },
+        {
+          "text": "Say the two pieces as one word. *J’ai* is one sound: ZHAY."
+        },
+        {
+          "heading": "Words that do not join"
+        },
+        {
+          "text": "A few words with h block it, such as *le haricot*, *le héros* and *la Hollande*. So does *le onze*."
+        }
+      ],
+      "mistake": "Dropping the letter of *tu* or *elle* in writing. *T’as* and similar forms are only for casual texts. *Si* loses its letter only before *il* and *ils*: *s’il*.",
+      "lesson": "unit-03/grammar/verbs-that-hide-a-small-word"
     }
   ]
 }
