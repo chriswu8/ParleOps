@@ -293,6 +293,73 @@
           "en": "Their house is older than ours."
         }
       ]
+    },
+    {
+      "title": "8. Dire, lire and écrire",
+      "body": [
+        "These three verbs share a pattern, but dire has an unusual vous form: vous dites.",
+        "Dire and écrire take à before a person: j’écris à ma mère."
+      ],
+      "table": {
+        "headers": [
+          "Person",
+          "dire",
+          "lire",
+          "écrire"
+        ],
+        "rows": [
+          [
+            "je",
+            "dis",
+            "lis",
+            "écris"
+          ],
+          [
+            "tu",
+            "dis",
+            "lis",
+            "écris"
+          ],
+          [
+            "il, elle, on",
+            "dit",
+            "lit",
+            "écrit"
+          ],
+          [
+            "nous",
+            "disons",
+            "lisons",
+            "écrivons"
+          ],
+          [
+            "vous",
+            "dites",
+            "lisez",
+            "écrivez"
+          ],
+          [
+            "ils, elles",
+            "disent",
+            "lisent",
+            "écrivent"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "fr": "Que dites-vous ?",
+          "en": "What are you saying?"
+        },
+        {
+          "fr": "Mon père lit le journal.",
+          "en": "My father reads the newspaper."
+        },
+        {
+          "fr": "J’écris à ma cousine.",
+          "en": "I’m writing to my cousin."
+        }
+      ]
     }
   ],
   "expressions": [
