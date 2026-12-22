@@ -154,6 +154,158 @@
           ]
         }
       ]
+    },
+    {
+      "title": "Joining ideas",
+      "words": [
+        {
+          "forms": [
+            {
+              "fr": "pourtant",
+              "ipa": "puʁtɑ̃",
+              "say": "poor-TAH(N)"
+            }
+          ],
+          "en": "and yet",
+          "inDialogue": true,
+          "examples": [
+            {
+              "fr": "Il est riche, et pourtant il est triste.",
+              "en": "He’s rich, and yet he’s sad."
+            },
+            {
+              "fr": "C’est pourtant facile !",
+              "en": "It’s easy, though!"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "cependant",
+              "ipa": "səpɑ̃dɑ̃",
+              "say": "suh-pah(n)-DAH(N)"
+            }
+          ],
+          "en": "however",
+          "inDialogue": true,
+          "examples": [
+            {
+              "fr": "C’est beau. Cependant, c’est cher.",
+              "en": "It’s beautiful. However, it’s expensive."
+            },
+            {
+              "fr": "Il est jeune, cependant il sait tout.",
+              "en": "He’s young, however he knows everything."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "malgré",
+              "ipa": "malɡʁe",
+              "say": "mahl-GRAY"
+            }
+          ],
+          "en": "in spite of",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "On sort malgré la pluie.",
+              "en": "We’re going out in spite of the rain."
+            },
+            {
+              "fr": "malgré tout",
+              "en": "in spite of everything"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "même si",
+              "ipa": "mɛm si",
+              "say": "mem SEE"
+            }
+          ],
+          "en": "even if, even though",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Je viendrai même s’il pleut.",
+              "en": "I’ll come even if it rains."
+            },
+            {
+              "fr": "Même si c’est loin, j’y vais.",
+              "en": "Even though it’s far, I’m going."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "d’ailleurs",
+              "ipa": "dajœʁ",
+              "say": "dah-YUHR"
+            }
+          ],
+          "en": "besides, by the way",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "D’ailleurs, il l’a dit.",
+              "en": "Besides, he said so."
+            },
+            {
+              "fr": "Je n’ai pas faim. D’ailleurs, il est tard.",
+              "en": "I’m not hungry. Besides, it’s late."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "bref",
+              "ipa": "bʁɛf",
+              "say": "BREF"
+            }
+          ],
+          "en": "in short",
+          "inDialogue": true,
+          "examples": [
+            {
+              "fr": "Bref, c’est non.",
+              "en": "In short, it’s no."
+            },
+            {
+              "fr": "Bref, on a bien ri.",
+              "en": "In short, we had a good laugh."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "afin de",
+              "ipa": "afɛ̃ də",
+              "say": "ah-FEH(N) duh"
+            }
+          ],
+          "en": "in order to",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Il court afin d’arriver à l’heure.",
+              "en": "He’s running in order to arrive on time."
+            },
+            {
+              "fr": "afin de mieux comprendre",
+              "en": "in order to understand better"
+            }
+          ]
+        }
+      ]
     }
   ]
 }
