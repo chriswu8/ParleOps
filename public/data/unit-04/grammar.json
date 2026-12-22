@@ -190,6 +190,27 @@
           "audio": "audio/03.12/01.mp3"
         }
       ]
+    },
+    {
+      "title": "6. First, second, third",
+      "body": [
+        "Add -ième to the number: trois, troisième. If the number ends in -e, drop the -e first: quatre, quatrième. Two spellings change: cinquième and neuvième.",
+        "“First” is premier or première. In a French building, le premier étage is one floor above the street."
+      ],
+      "examples": [
+        {
+          "fr": "Prenez la deuxième rue à gauche.",
+          "en": "Take the second street on the left."
+        },
+        {
+          "fr": "C’est ma première visite.",
+          "en": "It’s my first visit."
+        },
+        {
+          "fr": "J’habite au cinquième étage.",
+          "en": "I live on the sixth floor."
+        }
+      ]
     }
   ],
   "expressions": [
