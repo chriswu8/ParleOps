@@ -1343,6 +1343,276 @@
           ]
         }
       ]
+    },
+    {
+      "title": "Animals at the zoo",
+      "extra": true,
+      "words": [
+        {
+          "forms": [
+            {
+              "fr": "le lion",
+              "ipa": "lə ljɔ̃",
+              "say": "luh LYOH(N)",
+              "gender": "m."
+            }
+          ],
+          "en": "the lion",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Le lion dormait.",
+              "en": "The lion was sleeping."
+            },
+            {
+              "fr": "le roi lion",
+              "en": "the lion king"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le tigre",
+              "ipa": "lə tiɡʁ",
+              "say": "luh TEEGR",
+              "gender": "m."
+            }
+          ],
+          "en": "the tiger",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "un tigre blanc",
+              "en": "a white tiger"
+            },
+            {
+              "fr": "Le tigre est dangereux.",
+              "en": "The tiger is dangerous."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "l’éléphant",
+              "ipa": "lelefɑ̃",
+              "say": "lay-lay-FAH(N)",
+              "gender": "m."
+            }
+          ],
+          "en": "the elephant",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "L’éléphant buvait beaucoup.",
+              "en": "The elephant drank a lot."
+            },
+            {
+              "fr": "un jeune éléphant",
+              "en": "a young elephant"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la girafe",
+              "ipa": "la ʒiʁaf",
+              "say": "lah zhee-RAHF",
+              "gender": "f."
+            }
+          ],
+          "en": "the giraffe",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "La girafe a un long cou.",
+              "en": "The giraffe has a long neck."
+            },
+            {
+              "fr": "une girafe au zoo",
+              "en": "a giraffe at the zoo"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le zèbre",
+              "ipa": "lə zɛbʁ",
+              "say": "luh ZEBR",
+              "gender": "m."
+            }
+          ],
+          "en": "the zebra",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Le zèbre est noir et blanc.",
+              "en": "The zebra is black and white."
+            },
+            {
+              "fr": "un zèbre rapide",
+              "en": "a fast zebra"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la gazelle",
+              "ipa": "la ɡazɛl",
+              "say": "lah gah-ZEL",
+              "gender": "f."
+            }
+          ],
+          "en": "the gazelle",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "La gazelle court vite.",
+              "en": "The gazelle runs fast."
+            },
+            {
+              "fr": "une gazelle élégante",
+              "en": "an elegant gazelle"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le singe",
+              "ipa": "lə sɛ̃ʒ",
+              "say": "luh SEH(N)ZH",
+              "gender": "m."
+            }
+          ],
+          "en": "the monkey",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Le singe mangeait une banane.",
+              "en": "The monkey was eating a banana."
+            },
+            {
+              "fr": "un singe drôle",
+              "en": "a funny monkey"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le chimpanzé",
+              "ipa": "lə ʃɛ̃pɑ̃ze",
+              "say": "luh sheh(n)-pah(n)-ZAY",
+              "gender": "m."
+            }
+          ],
+          "en": "the chimpanzee",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Le chimpanzé jouait avec moi.",
+              "en": "The chimpanzee was playing with me."
+            },
+            {
+              "fr": "un vieux chimpanzé",
+              "en": "an old chimpanzee"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le gorille",
+              "ipa": "lə ɡɔʁij",
+              "say": "luh goh-REE-yuh",
+              "gender": "m."
+            }
+          ],
+          "en": "the gorilla",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Le gorille est très fort.",
+              "en": "The gorilla is very strong."
+            },
+            {
+              "fr": "un gorille tranquille",
+              "en": "a calm gorilla"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le chameau",
+              "ipa": "lə ʃamo",
+              "say": "luh shah-MOH",
+              "gender": "m."
+            }
+          ],
+          "en": "the camel",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Le chameau traverse le désert.",
+              "en": "The camel crosses the desert."
+            },
+            {
+              "fr": "On montait sur un chameau.",
+              "en": "We were riding a camel."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le kangourou",
+              "ipa": "lə kɑ̃ɡuʁu",
+              "say": "luh kah(n)-goo-ROO",
+              "gender": "m."
+            }
+          ],
+          "en": "the kangaroo",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Le kangourou saute loin.",
+              "en": "The kangaroo jumps far."
+            },
+            {
+              "fr": "un kangourou australien",
+              "en": "an Australian kangaroo"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le crocodile",
+              "ipa": "lə kʁɔkɔdil",
+              "say": "luh kroh-koh-DEEL",
+              "gender": "m."
+            }
+          ],
+          "en": "the crocodile",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Le crocodile attendait dans l’eau.",
+              "en": "The crocodile was waiting in the water."
+            },
+            {
+              "fr": "J’ai peur des crocodiles.",
+              "en": "I’m afraid of crocodiles."
+            }
+          ]
+        }
+      ]
     }
   ]
 }
