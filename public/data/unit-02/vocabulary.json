@@ -1127,6 +1127,584 @@
           ]
         }
       ]
+    },
+    {
+      "title": "More things at home",
+      "extra": true,
+      "words": [
+        {
+          "forms": [
+            {
+              "fr": "la bibliothèque",
+              "ipa": "la biblijɔtɛk",
+              "say": "lah bee-blee-yoh-TEK",
+              "gender": "f."
+            }
+          ],
+          "en": "the library, the bookcase",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "La bibliothèque est pleine.",
+              "en": "The bookcase is full."
+            },
+            {
+              "fr": "J’étudie à la bibliothèque.",
+              "en": "I study at the library."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la salle à manger",
+              "ipa": "la sal a mɑ̃ʒe",
+              "say": "lah sahl ah mah(n)-ZHAY",
+              "gender": "f."
+            }
+          ],
+          "en": "the dining room",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "La salle à manger est petite.",
+              "en": "The dining room is small."
+            },
+            {
+              "fr": "On mange dans la salle à manger.",
+              "en": "We eat in the dining room."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la terrasse",
+              "ipa": "la tɛʁas",
+              "say": "lah teh-RAHSS",
+              "gender": "f."
+            }
+          ],
+          "en": "the patio, the terrace",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Le chat est sur la terrasse.",
+              "en": "The cat is on the patio."
+            },
+            {
+              "fr": "Il y a une grande terrasse.",
+              "en": "There’s a big terrace."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le foyer",
+              "ipa": "lə fwaje",
+              "say": "luh fwah-YAY",
+              "gender": "m."
+            }
+          ],
+          "en": "the hearth, the home, the entryway",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Le foyer est au centre de la maison.",
+              "en": "The hearth is in the center of the house."
+            },
+            {
+              "fr": "Le chien dort près du foyer.",
+              "en": "The dog sleeps near the hearth."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la cheminée",
+              "ipa": "la ʃəmine",
+              "say": "lah shuh-mee-NAY",
+              "gender": "f."
+            }
+          ],
+          "en": "the fireplace, the chimney",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Il y a une cheminée dans le salon.",
+              "en": "There’s a fireplace in the living room."
+            },
+            {
+              "fr": "La cheminée est vieille.",
+              "en": "The fireplace is old."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le mur",
+              "ipa": "lə myʁ",
+              "say": "luh MEWR",
+              "gender": "m."
+            }
+          ],
+          "en": "the wall",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Les murs sont blancs.",
+              "en": "The walls are white."
+            },
+            {
+              "fr": "Il y a une photo sur le mur.",
+              "en": "There’s a photo on the wall."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le plafond",
+              "ipa": "lə plafɔ̃",
+              "say": "luh plah-FOH(N)",
+              "gender": "m."
+            }
+          ],
+          "en": "the ceiling",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Le plafond est haut.",
+              "en": "The ceiling is high."
+            },
+            {
+              "fr": "La lampe est au plafond.",
+              "en": "The lamp is on the ceiling."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le plancher",
+              "ipa": "lə plɑ̃ʃe",
+              "say": "luh plah(n)-SHAY",
+              "gender": "m."
+            }
+          ],
+          "en": "the floor",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Le plancher est propre.",
+              "en": "The floor is clean."
+            },
+            {
+              "fr": "Le livre est sur le plancher.",
+              "en": "The book is on the floor."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "les rideaux",
+              "ipa": "le ʁido",
+              "say": "lay ree-DOH",
+              "gender": "m."
+            }
+          ],
+          "en": "the curtains",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Les rideaux sont longs.",
+              "en": "The curtains are long."
+            },
+            {
+              "fr": "J’ai des rideaux bleus.",
+              "en": "I have blue curtains."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le tapis",
+              "ipa": "lə tapi",
+              "say": "luh tah-PEE",
+              "gender": "m."
+            }
+          ],
+          "en": "the rug",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Le chat dort sur le tapis.",
+              "en": "The cat sleeps on the rug."
+            },
+            {
+              "fr": "C’est un vieux tapis.",
+              "en": "It’s an old rug."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le tableau",
+              "ipa": "lə tablo",
+              "say": "luh tah-BLOH",
+              "gender": "m."
+            }
+          ],
+          "en": "the painting, the picture",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "J’aime ce tableau.",
+              "en": "I like this painting."
+            },
+            {
+              "fr": "Le tableau est dans le salon.",
+              "en": "The painting is in the living room."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le canapé",
+              "ipa": "lə kanape",
+              "say": "luh kah-nah-PAY",
+              "gender": "m."
+            }
+          ],
+          "en": "the sofa",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Le canapé est confortable.",
+              "en": "The sofa is comfortable."
+            },
+            {
+              "fr": "Nous avons un canapé gris.",
+              "en": "We have a gray sofa."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le fauteuil",
+              "ipa": "lə fotœj",
+              "say": "luh foh-TUH-ee",
+              "gender": "m."
+            }
+          ],
+          "en": "the armchair",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Le fauteuil est vieux.",
+              "en": "The armchair is old."
+            },
+            {
+              "fr": "Il est dans son fauteuil.",
+              "en": "He’s in his armchair."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le placard",
+              "ipa": "lə plakaʁ",
+              "say": "luh plah-KAR",
+              "gender": "m."
+            }
+          ],
+          "en": "the closet, the cupboard",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Les tasses sont dans le placard.",
+              "en": "The cups are in the cupboard."
+            },
+            {
+              "fr": "Le placard est spacieux.",
+              "en": "The closet is roomy."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le frigo",
+              "ipa": "lə fʁiɡo",
+              "say": "luh free-GOH",
+              "gender": "m."
+            }
+          ],
+          "en": "the fridge",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Le lait est dans le frigo.",
+              "en": "The milk is in the fridge."
+            },
+            {
+              "fr": "Le frigo est vide.",
+              "en": "The fridge is empty."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le four",
+              "ipa": "lə fuʁ",
+              "say": "luh FOOR",
+              "gender": "m."
+            }
+          ],
+          "en": "the oven",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Le gâteau est dans le four.",
+              "en": "The cake is in the oven."
+            },
+            {
+              "fr": "Le four est chaud.",
+              "en": "The oven is hot."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la cuisinière",
+              "ipa": "la kɥizinjɛʁ",
+              "say": "lah kwee-zee-NYEHR",
+              "gender": "f."
+            }
+          ],
+          "en": "the stove",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "La cuisinière est neuve.",
+              "en": "The stove is new."
+            },
+            {
+              "fr": "J’ai une petite cuisinière.",
+              "en": "I have a small stove."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la glace",
+              "ipa": "la ɡlas",
+              "say": "lah GLAHSS",
+              "gender": "f."
+            }
+          ],
+          "en": "the mirror",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Il y a une glace dans la chambre.",
+              "en": "There’s a mirror in the bedroom."
+            },
+            {
+              "fr": "Elle est devant la glace.",
+              "en": "She’s in front of the mirror."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le réveil",
+              "ipa": "lə ʁevɛj",
+              "say": "luh ray-VAY",
+              "gender": "m."
+            }
+          ],
+          "en": "the alarm clock",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Le réveil sonne à six heures.",
+              "en": "The alarm clock rings at six."
+            },
+            {
+              "fr": "Je n’ai pas de réveil.",
+              "en": "I don’t have an alarm clock."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le piano",
+              "ipa": "lə pjano",
+              "say": "luh pyah-NOH",
+              "gender": "m."
+            }
+          ],
+          "en": "the piano",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Tu as un piano ?",
+              "en": "Do you have a piano?"
+            },
+            {
+              "fr": "Le piano est dans le salon.",
+              "en": "The piano is in the living room."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la vidéo",
+              "ipa": "la video",
+              "say": "lah vee-day-OH",
+              "gender": "f."
+            }
+          ],
+          "en": "the video",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Je regarde une vidéo.",
+              "en": "I’m watching a video."
+            },
+            {
+              "fr": "La vidéo est drôle.",
+              "en": "The video is funny."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la clé",
+              "ipa": "la kle",
+              "say": "lah KLAY",
+              "gender": "f."
+            }
+          ],
+          "en": "the key",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Où est la clé ?",
+              "en": "Where is the key?"
+            },
+            {
+              "fr": "J’ai mes clés.",
+              "en": "I have my keys."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le bois",
+              "ipa": "lə bwa",
+              "say": "luh BWAH",
+              "gender": "m."
+            }
+          ],
+          "en": "the wood, the woods",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "La table est en bois.",
+              "en": "The table is made of wood."
+            },
+            {
+              "fr": "Nous avons du bois pour la cheminée.",
+              "en": "We have wood for the fireplace."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le cahier",
+              "ipa": "lə kaje",
+              "say": "luh kah-YAY",
+              "gender": "m."
+            }
+          ],
+          "en": "the notebook",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Mon cahier est bleu.",
+              "en": "My notebook is blue."
+            },
+            {
+              "fr": "J’écris dans le cahier.",
+              "en": "I write in the notebook."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le crayon",
+              "ipa": "lə kʁɛjɔ̃",
+              "say": "luh kreh-YOH(N)",
+              "gender": "m."
+            }
+          ],
+          "en": "the pencil",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Tu as un crayon ?",
+              "en": "Do you have a pencil?"
+            },
+            {
+              "fr": "Le crayon est sur la table.",
+              "en": "The pencil is on the table."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le stylo",
+              "ipa": "lə stilo",
+              "say": "luh stee-LOH",
+              "gender": "m."
+            }
+          ],
+          "en": "the pen",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "C’est ton stylo ?",
+              "en": "Is this your pen?"
+            },
+            {
+              "fr": "J’ai un stylo rouge.",
+              "en": "I have a red pen."
+            }
+          ]
+        }
+      ]
     }
   ]
 }
