@@ -3011,6 +3011,298 @@
           ]
         }
       ]
+    },
+    {
+      "title": "Games and hobbies",
+      "extra": true,
+      "words": [
+        {
+          "forms": [
+            {
+              "fr": "le jeu de société",
+              "ipa": "lə ʒø də sɔsjete",
+              "say": "luh zhuh duh soh-syay-TAY",
+              "gender": "m."
+            }
+          ],
+          "en": "the board game",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "On a joué à un jeu de société.",
+              "en": "We played a board game."
+            },
+            {
+              "fr": "J’adore les jeux de société.",
+              "en": "I love board games."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "les cartes",
+              "ipa": "le kaʁt",
+              "say": "lay KART",
+              "gender": "f."
+            }
+          ],
+          "en": "the cards",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Ils ont joué aux cartes.",
+              "en": "They played cards."
+            },
+            {
+              "fr": "un jeu de cartes",
+              "en": "a deck of cards"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le bridge",
+              "ipa": "lə bʁidʒ",
+              "say": "luh BREEDZH",
+              "gender": "m."
+            }
+          ],
+          "en": "bridge",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Mes grands-parents ont joué au bridge.",
+              "en": "My grandparents played bridge."
+            },
+            {
+              "fr": "Le bridge se joue à quatre.",
+              "en": "Bridge is played by four people."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le poker",
+              "ipa": "lə pɔkɛʁ",
+              "say": "luh poh-KEHR",
+              "gender": "m."
+            }
+          ],
+          "en": "poker",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Il a perdu au poker.",
+              "en": "He lost at poker."
+            },
+            {
+              "fr": "une partie de poker",
+              "en": "a poker game"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "les jeux de hasard",
+              "ipa": "le ʒø də azaʁ",
+              "say": "lay zhuh duh ah-ZAR",
+              "gender": "m."
+            }
+          ],
+          "en": "games of chance",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Je n’aime pas les jeux de hasard.",
+              "en": "I don’t like games of chance."
+            },
+            {
+              "fr": "Il a perdu aux jeux de hasard.",
+              "en": "He lost at gambling."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "les échecs",
+              "ipa": "lez‿eʃɛk",
+              "say": "lay-zay-SHEK",
+              "gender": "m."
+            }
+          ],
+          "en": "chess",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "J’ai gagné aux échecs !",
+              "en": "I won at chess!"
+            },
+            {
+              "fr": "une partie d’échecs",
+              "en": "a game of chess"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "les dames",
+              "ipa": "le dam",
+              "say": "lay DAHM",
+              "gender": "f."
+            }
+          ],
+          "en": "checkers",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "On a joué aux dames.",
+              "en": "We played checkers."
+            },
+            {
+              "fr": "un jeu de dames",
+              "en": "a checkers set"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le jeu électronique",
+              "ipa": "lə ʒø elɛktʁɔnik",
+              "say": "luh zhuh ay-lek-troh-NEEK",
+              "gender": "m."
+            }
+          ],
+          "en": "the video game",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Il a acheté un jeu électronique.",
+              "en": "He bought a video game."
+            },
+            {
+              "fr": "Ce jeu électronique est difficile.",
+              "en": "This video game is difficult."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "les mots croisés",
+              "ipa": "le mo kʁwaze",
+              "say": "lay moh krwah-ZAY",
+              "gender": "m."
+            }
+          ],
+          "en": "the crossword",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Papa a fini ses mots croisés.",
+              "en": "Dad finished his crossword."
+            },
+            {
+              "fr": "J’adore les mots croisés.",
+              "en": "I love crosswords."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le sudoku",
+              "ipa": "lə sydɔky",
+              "say": "luh sew-doh-KEW",
+              "gender": "m."
+            }
+          ],
+          "en": "sudoku",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "J’ai fait un sudoku dans le train.",
+              "en": "I did a sudoku on the train."
+            },
+            {
+              "fr": "un sudoku facile",
+              "en": "an easy sudoku"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la lecture",
+              "ipa": "la lɛktyʁ",
+              "say": "lah lek-TEWR",
+              "gender": "f."
+            }
+          ],
+          "en": "reading",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "La lecture me détend.",
+              "en": "Reading relaxes me."
+            },
+            {
+              "fr": "un livre de lecture",
+              "en": "a reading book"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le jardinage",
+              "ipa": "lə ʒaʁdinaʒ",
+              "say": "luh zhar-dee-NAHZH",
+              "gender": "m."
+            }
+          ],
+          "en": "gardening",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "On a fait du jardinage.",
+              "en": "We did some gardening."
+            },
+            {
+              "fr": "Elle adore le jardinage.",
+              "en": "She loves gardening."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "l’observation des oiseaux",
+              "ipa": "lɔbsɛʁvasjɔ̃ dez wazo",
+              "say": "lub-sehr-vah-syoh(n) dayz wah-ZOH",
+              "gender": "f."
+            }
+          ],
+          "en": "bird-watching",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "J’ai essayé l’observation des oiseaux.",
+              "en": "I tried bird-watching."
+            },
+            {
+              "fr": "un club d’observation des oiseaux",
+              "en": "a bird-watching club"
+            }
+          ]
+        }
+      ]
     }
   ]
 }
