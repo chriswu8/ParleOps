@@ -1,0 +1,209 @@
+{
+  "setting": "It is snowing. Mamie tells David and Rachelle an old story by the fire. She uses book French for the story itself.",
+  "speakers": {
+    "Mamie": "female",
+    "David": "male",
+    "Rachelle": "female"
+  },
+  "lines": [
+    {
+      "speaker": "David",
+      "fr": "Raconte-nous une histoire, Mamie !",
+      "en": "Tell us a story, Mamie!",
+      "guide": [
+        {
+          "word": "Raconte-nous",
+          "ipa": "ʁakɔ̃tnu",
+          "say": "rah-koh(n)t-NOO"
+        }
+      ]
+    },
+    {
+      "speaker": "Mamie",
+      "fr": "Il était une fois un bûcheron qui vivait seul dans la forêt.",
+      "en": "Once upon a time there was a woodcutter who lived alone in the forest.",
+      "guide": [
+        {
+          "word": "Il était une fois",
+          "ipa": "il etɛt yn fwa",
+          "say": "eel ay-tet ewn FWAH"
+        },
+        {
+          "word": "bûcheron",
+          "ipa": "byʃʁɔ̃",
+          "say": "bewsh-ROH(N)"
+        },
+        {
+          "word": "vivait",
+          "ipa": "vivɛ",
+          "say": "vee-VEH"
+        }
+      ]
+    },
+    {
+      "speaker": "Mamie",
+      "fr": "Un soir, il entendit frapper à la porte.",
+      "en": "One evening he heard a knock at the door.",
+      "guide": [
+        {
+          "word": "entendit",
+          "ipa": "ɑ̃tɑ̃di",
+          "say": "ah(n)-tah(n)-DEE"
+        },
+        {
+          "word": "frapper",
+          "ipa": "fʁape",
+          "say": "frah-PAY"
+        }
+      ]
+    },
+    {
+      "speaker": "Rachelle",
+      "fr": "Qui était-ce ?",
+      "en": "Who was it?",
+      "guide": [
+        {
+          "word": "était-ce",
+          "ipa": "etɛs",
+          "say": "ay-TESS"
+        }
+      ]
+    },
+    {
+      "speaker": "Mamie",
+      "fr": "Il ouvrit. Une vieille femme entra, tenant une étoile dans la main.",
+      "en": "He opened. An old woman came in, holding a star in her hand.",
+      "guide": [
+        {
+          "word": "ouvrit",
+          "ipa": "uvʁi",
+          "say": "oo-VREE"
+        },
+        {
+          "word": "entra",
+          "ipa": "ɑ̃tʁa",
+          "say": "ah(n)-TRAH"
+        },
+        {
+          "word": "tenant",
+          "ipa": "tənɑ̃",
+          "say": "tuh-NAH(N)"
+        },
+        {
+          "word": "étoile",
+          "ipa": "etwal",
+          "say": "ay-TWAHL"
+        }
+      ]
+    },
+    {
+      "speaker": "David",
+      "fr": "Une étoile ? Impossible !",
+      "en": "A star? Impossible!"
+    },
+    {
+      "speaker": "Mamie",
+      "fr": "« Gardez-la jusqu’au matin », dit-elle. Puis elle disparut.",
+      "en": "“Keep it until morning,” she said. Then she disappeared.",
+      "guide": [
+        {
+          "word": "dit-elle",
+          "ipa": "ditɛl",
+          "say": "dee-TEL"
+        },
+        {
+          "word": "disparut",
+          "ipa": "dispaʁy",
+          "say": "deess-pah-REW"
+        }
+      ]
+    },
+    {
+      "speaker": "Rachelle",
+      "fr": "Et le bûcheron, que fit-il ?",
+      "en": "And the woodcutter, what did he do?",
+      "guide": [
+        {
+          "word": "fit-il",
+          "ipa": "fitil",
+          "say": "fee-TEEL"
+        }
+      ]
+    },
+    {
+      "speaker": "Mamie",
+      "fr": "Dès qu’il eut fermé les yeux, la forêt se mit à briller.",
+      "en": "As soon as he had closed his eyes, the forest began to shine.",
+      "guide": [
+        {
+          "word": "eut fermé",
+          "ipa": "y fɛʁme",
+          "say": "ew fehr-MAY"
+        },
+        {
+          "word": "se mit à",
+          "ipa": "sə mit a",
+          "say": "suh MEET ah"
+        },
+        {
+          "word": "briller",
+          "ipa": "bʁije",
+          "say": "bree-YAY"
+        }
+      ]
+    },
+    {
+      "speaker": "David",
+      "fr": "J’en ai la chair de poule !",
+      "en": "It gives me goosebumps!",
+      "guide": [
+        {
+          "word": "la chair de poule",
+          "ipa": "la ʃɛʁ də pul",
+          "say": "lah shehr duh POOL"
+        }
+      ]
+    },
+    {
+      "speaker": "Mamie",
+      "fr": "Depuis ce jour, il ne fut plus jamais seul.",
+      "en": "From that day on, he was never alone again.",
+      "guide": [
+        {
+          "word": "il ne fut plus",
+          "ipa": "il nə fy ply",
+          "say": "eel nuh few PLEW"
+        }
+      ]
+    },
+    {
+      "speaker": "Rachelle",
+      "fr": "Peut-être l’étoile est-elle encore là !",
+      "en": "Perhaps the star is still there!",
+      "guide": [
+        {
+          "word": "Peut-être",
+          "ipa": "pøtɛtʁ",
+          "say": "puh-TETR"
+        },
+        {
+          "word": "est-elle",
+          "ipa": "ɛtɛl",
+          "say": "eh-TEL"
+        }
+      ]
+    },
+    {
+      "speaker": "Mamie",
+      "fr": "Regardez par la fenêtre, mes enfants...",
+      "en": "Look out of the window, children...",
+      "guide": [
+        {
+          "word": "la fenêtre",
+          "ipa": "la fənɛtʁ",
+          "say": "lah fuh-NETR"
+        }
+      ]
+    }
+  ]
+}
