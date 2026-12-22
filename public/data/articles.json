@@ -1091,6 +1091,74 @@
       ],
       "mistake": "*Je mange pain*. The small word is missing. Say *je mange du pain*.",
       "lesson": "unit-05/grammar/some-du-de-la-de-l-des"
+    },
+    {
+      "slug": "just-de",
+      "title": "When du and des shrink to de",
+      "summary": "After “not” and after an amount.",
+      "group": "How French sentences work",
+      "body": [
+        {
+          "text": "*Du*, *de la* and *des* mean “some”. In two situations they become a plain *de*, or *d’* before a vowel."
+        },
+        {
+          "heading": "After “not”"
+        },
+        {
+          "examples": [
+            {
+              "fr": "J’ai un chien. Je n’ai pas de chien.",
+              "en": "I have a dog. I don’t have a dog."
+            },
+            {
+              "fr": "Il y a du lait. Il n’y a pas de lait.",
+              "en": "There’s milk. There’s no milk."
+            }
+          ]
+        },
+        {
+          "heading": "After an amount"
+        },
+        {
+          "table": {
+            "headers": [
+              "Amount",
+              "French",
+              "English"
+            ],
+            "rows": [
+              [
+                "beaucoup de",
+                "beaucoup de monde",
+                "a lot of people"
+              ],
+              [
+                "un peu de",
+                "un peu de sel",
+                "a little salt"
+              ],
+              [
+                "un kilo de",
+                "un kilo de tomates",
+                "a kilo of tomatoes"
+              ],
+              [
+                "trop de",
+                "trop de bruit",
+                "too much noise"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "One exception"
+        },
+        {
+          "text": "After *être*, nothing changes: *ce n’est pas du sucre*, “it isn’t sugar”. After *aimer*, *le* and *la* stay: *je n’aime pas le sucre*."
+        }
+      ],
+      "mistake": "*Beaucoup des gens* for “a lot of people”. Say *beaucoup de gens*.",
+      "lesson": "unit-05/grammar/just-de-after-a-quantity-or-a-no"
     }
   ]
 }
