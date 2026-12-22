@@ -29,7 +29,9 @@ export async function speakText(text, isCancelled, gender) {
   if (isCancelled()) return;
   const voice = pickVoice(synth.getVoices(), settings.lang, gender);
   if (!voice) {
-    throw new Error('No French voice is installed. Add one in your system language settings.');
+    throw new Error(
+      'This browser has no French voice. Open the app in Microsoft Edge, or add French in your system speech settings.',
+    );
   }
   const lowered = gender === 'male' && voiceGender(voice) !== 'male';
   if (lowered) warnNoMaleVoice();
@@ -46,6 +48,12 @@ export async function speakText(text, isCancelled, gender) {
     };
     synth.speak(current);
   });
+}
+
+export async function hasFrenchVoice() {
+  if (!synth) return false;
+  await voicesReady();
+  return pickVoice(synth.getVoices(), settings.lang) !== undefined;
 }
 
 export function stopSpeech() {
