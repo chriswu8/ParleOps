@@ -97,6 +97,76 @@
           "audio": "audio/07.02/01.mp3"
         }
       ]
+    },
+    {
+      "type": "fill",
+      "title": "Fill in the blank",
+      "instructions": "Type the missing word. Missing accents are accepted, and the correct spelling is shown.",
+      "items": [
+        {
+          "fr": "Le fils de ma tante est mon cousin.",
+          "en": "My aunt’s son is my cousin.",
+          "prompt": "Le fils de ma tante est mon ___.",
+          "answer": "cousin",
+          "hint": "My aunt’s son is my cousin.",
+          "audio": "audio/10.12/02.mp3"
+        },
+        {
+          "fr": "C’est mon amie Nadia.",
+          "en": "This is my friend Nadia.",
+          "prompt": "C’est ___ amie Nadia.",
+          "answer": "mon",
+          "hint": "This is my friend Nadia. (my)"
+        },
+        {
+          "fr": "Où est votre famille ?",
+          "en": "Where is your family?",
+          "prompt": "Où est ___ famille ?",
+          "answer": "votre",
+          "hint": "Where is your family? (polite)",
+          "audio": "audio/03.13/02-question.mp3"
+        },
+        {
+          "fr": "le sac du professeur",
+          "en": "the teacher’s bag",
+          "prompt": "le sac ___ professeur",
+          "answer": "du",
+          "hint": "the teacher’s bag",
+          "audio": "audio/06.06/03.mp3"
+        },
+        {
+          "fr": "les livres des enfants",
+          "en": "the children’s books",
+          "prompt": "les livres ___ enfants",
+          "answer": "des",
+          "hint": "the children’s books",
+          "audio": "audio/06.06/05.mp3"
+        },
+        {
+          "fr": "Jeanne est architecte. Elle est travailleuse.",
+          "en": "Jeanne is an architect. She’s hardworking.",
+          "prompt": "Jeanne est architecte. ___ est travailleuse.",
+          "answer": "Elle",
+          "hint": "Jeanne is an architect. She’s hardworking.",
+          "audio": "audio/02.04/01.mp3"
+        },
+        {
+          "fr": "Elles viennent plus tard.",
+          "en": "They’re coming later.",
+          "prompt": "Elles ___ plus tard.",
+          "answer": "viennent",
+          "hint": "They’re coming later. (venir)",
+          "audio": "audio/07.02/03.mp3"
+        },
+        {
+          "fr": "Il revient à deux heures.",
+          "en": "He’s coming back at two.",
+          "prompt": "Il revient à deux ___.",
+          "answer": "heures",
+          "hint": "He’s coming back at two.",
+          "audio": "audio/07.02/01.mp3"
+        }
+      ]
     }
   ]
 }
