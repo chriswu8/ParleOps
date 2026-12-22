@@ -1,0 +1,58 @@
+import { renderAudioControls } from './audio-controls.js';
+import { loadSection, loadUnits } from './data.js';
+import { h } from './dom.js';
+import { stop } from './player.js';
+import { renderDialogue } from './views/dialogue.js';
+import { renderGrammar } from './views/grammar.js';
+import { renderHome } from './views/home.js';
+import { renderPractice } from './views/practice.js';
+import { renderUnitHeader } from './views/unit-header.js';
+import { renderVocabulary } from './views/vocabulary.js';
+
+const SECTIONS = {
+  dialogue: { title: 'Dialogue', render: renderDialogue },
+  vocabulary: { title: 'Vocabulary', render: renderVocabulary },
+  grammar: { title: 'Grammar', render: renderGrammar },
+  practice: { title: 'Practice', render: renderPractice },
+};
+
+const view = document.querySelector('#view');
+let navigation = 0;
+
+// Routes look like #/unit-01/dialogue.
+async function buildPage(hash) {
+  const [unitId, sectionId = 'dialogue'] = hash.replace(/^#\/?/, '').split('/');
+  const { units } = await loadUnits();
+  if (!unitId) return { title: 'ParleOps', content: renderHome(units) };
+
+  const unit = units.find(({ id }) => id === unitId);
+  const section = Object.hasOwn(SECTIONS, sectionId) ? SECTIONS[sectionId] : null;
+  if (!unit?.ready || !section) {
+    return { title: 'Not found', content: [h('p', {}, 'That page does not exist yet.')] };
+  }
+  const data = await loadSection(unitId, sectionId);
+  return {
+    title: `${section.title}, Unit ${unit.number} | ParleOps`,
+    content: [renderUnitHeader(unit, SECTIONS, sectionId), ...section.render(data)],
+  };
+}
+
+async function navigate() {
+  stop();
+  navigation += 1;
+  const mine = navigation;
+  let page;
+  try {
+    page = await buildPage(location.hash);
+  } catch (error) {
+    page = { title: 'ParleOps', content: [h('p', { role: 'alert' }, error.message)] };
+  }
+  if (mine !== navigation) return;
+  document.title = page.title;
+  view.replaceChildren(...page.content);
+  window.scrollTo(0, 0);
+}
+
+renderAudioControls(document.querySelector('#audio-controls'));
+window.addEventListener('hashchange', navigate);
+navigate();
