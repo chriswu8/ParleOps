@@ -323,6 +323,66 @@
           "en": "The noses are red."
         }
       ]
+    },
+    {
+      "title": "10. Feminine endings that change",
+      "body": [
+        "Some endings change in a regular way: -eux becomes -euse, -if becomes -ive, -eur becomes -euse or -rice, and -el and -en double the last letter.",
+        "You hear the difference each time except with -el."
+      ],
+      "table": {
+        "headers": [
+          "Ending",
+          "Masculine",
+          "Feminine"
+        ],
+        "rows": [
+          [
+            "-eux",
+            "généreux",
+            "généreuse"
+          ],
+          [
+            "-if",
+            "sportif",
+            "sportive"
+          ],
+          [
+            "-eur",
+            "travailleur",
+            "travailleuse"
+          ],
+          [
+            "-teur",
+            "conservateur",
+            "conservatrice"
+          ],
+          [
+            "-el",
+            "naturel",
+            "naturelle"
+          ],
+          [
+            "-en",
+            "parisien",
+            "parisienne"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "fr": "Il est sérieux, elle est sérieuse.",
+          "en": "He’s serious, she’s serious."
+        },
+        {
+          "fr": "Marc est sportif et sa sœur est sportive.",
+          "en": "Marc is athletic and his sister is athletic."
+        },
+        {
+          "fr": "une étudiante travailleuse",
+          "en": "a hardworking student"
+        }
+      ]
     }
   ],
   "expressions": [
