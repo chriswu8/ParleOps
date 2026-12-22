@@ -1025,6 +1025,276 @@
           ]
         }
       ]
+    },
+    {
+      "title": "Accessories",
+      "extra": true,
+      "words": [
+        {
+          "forms": [
+            {
+              "fr": "la ceinture",
+              "ipa": "la sɛ̃tyʁ",
+              "say": "lah seh(n)-TEWR",
+              "gender": "f."
+            }
+          ],
+          "en": "the belt",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "une ceinture marron",
+              "en": "a brown belt"
+            },
+            {
+              "fr": "Cette ceinture est trop grande.",
+              "en": "This belt is too big."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "les gants",
+              "ipa": "le ɡɑ̃",
+              "say": "lay GAH(N)",
+              "gender": "m."
+            }
+          ],
+          "en": "the gloves",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Mets tes gants !",
+              "en": "Put on your gloves!"
+            },
+            {
+              "fr": "J’ai perdu mes gants.",
+              "en": "I lost my gloves."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "l’écharpe",
+              "ipa": "leʃaʁp",
+              "say": "lay-SHARP",
+              "gender": "f."
+            }
+          ],
+          "en": "the scarf (warm)",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "une écharpe en laine",
+              "en": "a wool scarf"
+            },
+            {
+              "fr": "Je préfère cette écharpe.",
+              "en": "I prefer this scarf."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le foulard",
+              "ipa": "lə fulaʁ",
+              "say": "luh foo-LAR",
+              "gender": "m."
+            }
+          ],
+          "en": "the scarf (light)",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "un foulard en soie",
+              "en": "a silk scarf"
+            },
+            {
+              "fr": "Ce foulard est élégant.",
+              "en": "This scarf is elegant."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le parapluie",
+              "ipa": "lə paʁaplɥi",
+              "say": "luh pah-rah-PLWEE",
+              "gender": "m."
+            }
+          ],
+          "en": "the umbrella",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Il pleut, prends un parapluie.",
+              "en": "It’s raining, take an umbrella."
+            },
+            {
+              "fr": "un parapluie noir",
+              "en": "a black umbrella"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la montre",
+              "ipa": "la mɔ̃tʁ",
+              "say": "lah MOH(N)TR",
+              "gender": "f."
+            }
+          ],
+          "en": "the watch",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Ma montre est cassée.",
+              "en": "My watch is broken."
+            },
+            {
+              "fr": "une montre suisse",
+              "en": "a Swiss watch"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le portefeuille",
+              "ipa": "lə pɔʁtəfœj",
+              "say": "luh por-tuh-FUH-ee",
+              "gender": "m."
+            }
+          ],
+          "en": "the wallet",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Mon portefeuille est dans mon sac.",
+              "en": "My wallet is in my bag."
+            },
+            {
+              "fr": "J’ai oublié mon portefeuille.",
+              "en": "I forgot my wallet."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "les boucles d’oreille",
+              "ipa": "le bukl dɔʁɛj",
+              "say": "lay bookl doh-RAY",
+              "gender": "f."
+            }
+          ],
+          "en": "the earrings",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "de belles boucles d’oreille",
+              "en": "beautiful earrings"
+            },
+            {
+              "fr": "Elle porte des boucles d’oreille.",
+              "en": "She’s wearing earrings."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le bracelet",
+              "ipa": "lə bʁaslɛ",
+              "say": "luh brahss-LEH",
+              "gender": "m."
+            }
+          ],
+          "en": "the bracelet",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "un bracelet en or",
+              "en": "a gold bracelet"
+            },
+            {
+              "fr": "Ce bracelet coûte cher.",
+              "en": "This bracelet is expensive."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le collier",
+              "ipa": "lə kɔlje",
+              "say": "luh koh-LYAY",
+              "gender": "m."
+            }
+          ],
+          "en": "the necklace",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Ce collier est plus joli.",
+              "en": "This necklace is prettier."
+            },
+            {
+              "fr": "Il lui offre un collier.",
+              "en": "He’s giving her a necklace."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "l’appareil-photo",
+              "ipa": "lapaʁɛjfɔto",
+              "say": "lah-pah-ray-foh-TOH",
+              "gender": "m."
+            }
+          ],
+          "en": "the camera",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Mon appareil-photo est vieux.",
+              "en": "My camera is old."
+            },
+            {
+              "fr": "un appareil-photo japonais",
+              "en": "a Japanese camera"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le portable",
+              "ipa": "lə pɔʁtabl",
+              "say": "luh por-TAHBL",
+              "gender": "m."
+            }
+          ],
+          "en": "the cell phone, the laptop",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Mon portable ne marche pas.",
+              "en": "My cell phone doesn’t work."
+            },
+            {
+              "fr": "Où est ton portable ?",
+              "en": "Where is your cell phone?"
+            }
+          ]
+        }
+      ]
     }
   ]
 }
