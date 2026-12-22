@@ -209,6 +209,26 @@
           "en": "He wanted to pay. Now, he had no money."
         }
       ]
+    },
+    {
+      "title": "8. Dire, parler, raconter",
+      "body": [
+        "Dire is for the words themselves: dire bonjour. Parler is to talk, à someone and de something. Raconter is to tell a story."
+      ],
+      "examples": [
+        {
+          "fr": "Il m’a dit la vérité.",
+          "en": "He told me the truth."
+        },
+        {
+          "fr": "On a parlé de toi.",
+          "en": "We talked about you."
+        },
+        {
+          "fr": "Mamie nous raconte sa jeunesse.",
+          "en": "Grandma tells us about her youth."
+        }
+      ]
     }
   ],
   "expressions": []
