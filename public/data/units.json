@@ -145,7 +145,7 @@
       "number": 21,
       "title": "Le mot juste",
       "summary": "Build new words, avoid false friends and choose between look-alikes.",
-      "ready": false
+      "ready": true
     },
     {
       "id": "unit-22",
