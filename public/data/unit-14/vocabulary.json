@@ -964,6 +964,187 @@
           ]
         }
       ]
+    },
+    {
+      "title": "Measuring things",
+      "extra": true,
+      "words": [
+        {
+          "forms": [
+            {
+              "fr": "la longueur",
+              "ipa": "la lɔ̃ɡœʁ",
+              "say": "lah loh(n)-GUHR",
+              "gender": "f."
+            }
+          ],
+          "en": "the length",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "la longueur de la table",
+              "en": "the length of the table"
+            },
+            {
+              "fr": "deux mètres de longueur",
+              "en": "two meters long"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la largeur",
+              "ipa": "la laʁʒœʁ",
+              "say": "lah lar-ZHUHR",
+              "gender": "f."
+            }
+          ],
+          "en": "the width",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Quelle est la largeur du lit ?",
+              "en": "What is the width of the bed?"
+            },
+            {
+              "fr": "la largeur de la rue",
+              "en": "the width of the street"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la hauteur",
+              "ipa": "la otœʁ",
+              "say": "lah oh-TUHR",
+              "gender": "f."
+            }
+          ],
+          "en": "the height",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "la hauteur du mur",
+              "en": "the height of the wall"
+            },
+            {
+              "fr": "à la hauteur des yeux",
+              "en": "at eye level"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le poids",
+              "ipa": "lə pwa",
+              "say": "luh PWAH",
+              "gender": "m."
+            }
+          ],
+          "en": "the weight",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Il a perdu du poids.",
+              "en": "He has lost weight."
+            },
+            {
+              "fr": "le poids de la valise",
+              "en": "the weight of the suitcase"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "mesurer",
+              "ipa": "məzyʁe",
+              "say": "muh-zew-RAY"
+            }
+          ],
+          "en": "to measure, to be ... tall",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Je mesure un mètre soixante-dix.",
+              "en": "I’m one meter seventy tall."
+            },
+            {
+              "fr": "Mesure la fenêtre.",
+              "en": "Measure the window."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le centimètre",
+              "ipa": "lə sɑ̃timɛtʁ",
+              "say": "luh sah(n)-tee-METR",
+              "gender": "m."
+            }
+          ],
+          "en": "the centimeter",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "dix centimètres",
+              "en": "ten centimeters"
+            },
+            {
+              "fr": "quelques centimètres de neige",
+              "en": "a few centimeters of snow"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la moitié",
+              "ipa": "la mwatje",
+              "say": "lah mwah-TYAY",
+              "gender": "f."
+            }
+          ],
+          "en": "the half",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "la moitié du gâteau",
+              "en": "half the cake"
+            },
+            {
+              "fr": "J’ai lu la moitié du livre.",
+              "en": "I’ve read half the book."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le quart d’heure",
+              "ipa": "lə kaʁ dœʁ",
+              "say": "luh kar DUHR",
+              "gender": "m."
+            }
+          ],
+          "en": "the quarter of an hour",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "dans un quart d’heure",
+              "en": "in a quarter of an hour"
+            },
+            {
+              "fr": "un quart d’heure de marche",
+              "en": "a fifteen-minute walk"
+            }
+          ]
+        }
+      ]
     }
   ]
 }
