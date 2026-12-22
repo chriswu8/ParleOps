@@ -199,5 +199,29 @@
       ]
     }
   ],
-  "expressions": []
+  "expressions": [
+    {
+      "title": "The r in the middle",
+      "body": [
+        "The r is the sign of the future, so make it clear: parlera is par-luh-RAH. The e before it is weak and often disappears: par-LRAH.",
+        "Compare il parla, which you may see in books, with il parlera."
+      ],
+      "examples": [
+        {
+          "fr": "Il parlera demain.",
+          "en": "He will speak tomorrow."
+        },
+        {
+          "fr": "Olivier achètera ses billets.",
+          "en": "Olivier will buy his tickets.",
+          "audio": "audio/15.01/02.mp3"
+        },
+        {
+          "fr": "Je serai à l’université de Montréal.",
+          "en": "I will be at the Université de Montréal.",
+          "audio": "audio/15.03/03-answer.mp3"
+        }
+      ]
+    }
+  ]
 }
