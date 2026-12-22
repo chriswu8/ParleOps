@@ -1369,5 +1369,665 @@
       "y-and-en",
       "ne-pas"
     ]
+  },
+  "tomber-amoureux-de": {
+    "headword": "tomber amoureux de",
+    "literal": "to fall in love of",
+    "words": [
+      {
+        "word": "tomber",
+        "en": "to fall"
+      },
+      {
+        "word": "amoureux",
+        "en": "in love"
+      },
+      {
+        "word": "de",
+        "en": "of"
+      }
+    ],
+    "picture": {
+      "literal": "💘",
+      "meaning": "🥰"
+    },
+    "meaning": "To fall in love with someone or something. French uses *tomber* (to fall) as English does, but *amoureux* is an adjective: you “fall loving”.",
+    "usage": "Use it for people, and also for places and things.",
+    "scene": {
+      "situation": "Someone comes back from a trip.",
+      "lines": [
+        {
+          "speaker": "B",
+          "fr": "Alors, Lisbonne ?",
+          "en": "So, Lisbon?",
+          "voice": "male"
+        },
+        {
+          "speaker": "A",
+          "fr": "Je suis tombée amoureuse de cette ville !",
+          "en": "I fell in love with that city!",
+          "voice": "female"
+        }
+      ],
+      "why": "She liked the city so much that she uses the word for people."
+    },
+    "example": {
+      "fr": "Il est tombé amoureux de sa voisine.",
+      "en": "He fell in love with his neighbor."
+    },
+    "mistake": "Use *de*, never *avec*. In the past, use *être*: *je suis tombé*, not *j’ai tombé*.",
+    "articles": [
+      "learn-an-idiom"
+    ]
+  },
+  "avoir-un-faible-pour": {
+    "headword": "avoir un faible pour",
+    "literal": "to have a weak one for",
+    "words": [
+      {
+        "word": "avoir",
+        "en": "to have"
+      },
+      {
+        "word": "un",
+        "en": "a"
+      },
+      {
+        "word": "faible",
+        "en": "weak, a weakness"
+      },
+      {
+        "word": "pour",
+        "en": "for"
+      }
+    ],
+    "picture": {
+      "literal": "🍫😋",
+      "meaning": "💗"
+    },
+    "meaning": "To like something or someone a little too much to resist. *Faible* means weak, so this is your weak point.",
+    "usage": "Use it for food, people, music, anything you find hard to refuse.",
+    "scene": {
+      "situation": "A waiter brings the dessert menu.",
+      "lines": [
+        {
+          "speaker": "A",
+          "fr": "Tu prends un dessert ?",
+          "en": "Are you having dessert?",
+          "voice": "female"
+        },
+        {
+          "speaker": "B",
+          "fr": "Oui, j’ai un faible pour les tartes.",
+          "en": "Yes, I have a weakness for tarts.",
+          "voice": "male"
+        }
+      ],
+      "why": "He cannot say no to a tart."
+    },
+    "example": {
+      "fr": "Elle a un faible pour les vieux films.",
+      "en": "She has a soft spot for old movies."
+    },
+    "mistake": "Do not say *une faiblesse pour here*. The set phrase is *un faible pour*.",
+    "articles": [
+      "learn-an-idiom"
+    ]
+  },
+  "avoir-le-coeur-sur-la-main": {
+    "headword": "avoir le cœur sur la main",
+    "literal": "to have the heart on the hand",
+    "words": [
+      {
+        "word": "avoir",
+        "en": "to have"
+      },
+      {
+        "word": "le",
+        "en": "the"
+      },
+      {
+        "word": "cœur",
+        "en": "heart"
+      },
+      {
+        "word": "sur",
+        "en": "on"
+      },
+      {
+        "word": "la",
+        "en": "the"
+      },
+      {
+        "word": "main",
+        "en": "hand"
+      }
+    ],
+    "picture": {
+      "literal": "❤️✋",
+      "meaning": "🎁🤗"
+    },
+    "meaning": "To be very generous. Your heart is already in your hand, ready to give.",
+    "usage": "Say it to praise someone who gives and helps easily.",
+    "scene": {
+      "situation": "A neighbor has cooked for a sick friend.",
+      "lines": [
+        {
+          "speaker": "A",
+          "fr": "Inès a encore apporté de la soupe.",
+          "en": "Inès brought soup again.",
+          "voice": "female"
+        },
+        {
+          "speaker": "B",
+          "fr": "Elle a vraiment le cœur sur la main.",
+          "en": "She has a real heart of gold.",
+          "voice": "male"
+        }
+      ],
+      "why": "She keeps helping without being asked."
+    },
+    "example": {
+      "fr": "Mon oncle a le cœur sur la main.",
+      "en": "My uncle is very generous."
+    },
+    "mistake": "It does not mean “to wear your heart on your sleeve”. That is about showing feelings.",
+    "articles": [
+      "learn-an-idiom"
+    ]
+  },
+  "avoir-le-coeur-brise": {
+    "headword": "avoir le cœur brisé",
+    "literal": "to have the heart broken",
+    "words": [
+      {
+        "word": "avoir",
+        "en": "to have"
+      },
+      {
+        "word": "le",
+        "en": "the"
+      },
+      {
+        "word": "cœur",
+        "en": "heart"
+      },
+      {
+        "word": "brisé",
+        "en": "broken"
+      }
+    ],
+    "picture": {
+      "literal": "💔",
+      "meaning": "😢"
+    },
+    "meaning": "To be heartbroken. The words mean the same in both languages.",
+    "usage": "Use it for love, and for any deep sadness.",
+    "scene": {
+      "situation": "A friend has just ended a relationship.",
+      "lines": [
+        {
+          "speaker": "B",
+          "fr": "Comment va Léa ?",
+          "en": "How is Léa?",
+          "voice": "male"
+        },
+        {
+          "speaker": "A",
+          "fr": "Elle a le cœur brisé.",
+          "en": "She’s heartbroken.",
+          "voice": "female"
+        }
+      ],
+      "why": "The end of a relationship is a deep sadness."
+    },
+    "example": {
+      "fr": "Quand mon chien est mort, j’ai eu le cœur brisé.",
+      "en": "When my dog died, I was heartbroken."
+    },
+    "mistake": "French says “to have”, not “to be”. *Brisé* stays masculine because it describes *cœur*.",
+    "articles": [
+      "learn-an-idiom"
+    ]
+  },
+  "loin-des-yeux-loin-du-coeur": {
+    "headword": "loin des yeux, loin du cœur",
+    "literal": "far from the eyes, far from the heart",
+    "words": [
+      {
+        "word": "loin",
+        "en": "far"
+      },
+      {
+        "word": "des",
+        "en": "of the (de + les)"
+      },
+      {
+        "word": "yeux",
+        "en": "eyes"
+      },
+      {
+        "word": "loin",
+        "en": "far"
+      },
+      {
+        "word": "du",
+        "en": "of the (de + le)"
+      },
+      {
+        "word": "cœur",
+        "en": "heart"
+      }
+    ],
+    "picture": {
+      "literal": "👀↔️❤️",
+      "meaning": "📭🤷"
+    },
+    "meaning": "When you stop seeing someone, you slowly forget them.",
+    "usage": "A proverb about distance in love or friendship.",
+    "scene": {
+      "situation": "A friend’s boyfriend is moving abroad.",
+      "lines": [
+        {
+          "speaker": "A",
+          "fr": "Il part un an au Japon.",
+          "en": "He’s going to Japan for a year.",
+          "voice": "female"
+        },
+        {
+          "speaker": "B",
+          "fr": "J’espère que ce ne sera pas « loin des yeux, loin du cœur ».",
+          "en": "I hope it won’t be “out of sight, out of mind”.",
+          "voice": "male"
+        }
+      ],
+      "why": "He worries that distance will weaken the relationship."
+    },
+    "example": {
+      "fr": "On ne s’écrit plus. Loin des yeux, loin du cœur.",
+      "en": "We don’t write any more. Out of sight, out of mind."
+    },
+    "mistake": "*Des* is *de* + *les*, and *du* is *de* + *le*.",
+    "articles": [
+      "au-aux-du-des"
+    ]
+  },
+  "etre-fou-de": {
+    "headword": "être fou de",
+    "literal": "to be mad of",
+    "words": [
+      {
+        "word": "être",
+        "en": "to be"
+      },
+      {
+        "word": "fou",
+        "en": "mad"
+      },
+      {
+        "word": "de",
+        "en": "about, of"
+      }
+    ],
+    "picture": {
+      "literal": "🤪",
+      "meaning": "😍"
+    },
+    "meaning": "To love someone or something very much. As in English, love is a kind of madness.",
+    "usage": "Use it for a person, a hobby or a food.",
+    "scene": {
+      "situation": "Someone sees a wall covered in cat pictures.",
+      "lines": [
+        {
+          "speaker": "A",
+          "fr": "Il aime les chats, non ?",
+          "en": "He likes cats, doesn’t he?",
+          "voice": "female"
+        },
+        {
+          "speaker": "B",
+          "fr": "Il est fou de chats !",
+          "en": "He’s crazy about cats!",
+          "voice": "male"
+        }
+      ],
+      "why": "A whole wall of pictures shows that he loves them."
+    },
+    "example": {
+      "fr": "Elle est folle de jazz.",
+      "en": "She’s crazy about jazz."
+    },
+    "mistake": "Use *de*, not *à propos de*. The feminine is *folle*.",
+    "articles": [
+      "learn-an-idiom"
+    ]
+  },
+  "voir-la-vie-en-rose": {
+    "headword": "voir la vie en rose",
+    "literal": "to see life in pink",
+    "words": [
+      {
+        "word": "voir",
+        "en": "to see"
+      },
+      {
+        "word": "la",
+        "en": "the"
+      },
+      {
+        "word": "vie",
+        "en": "life"
+      },
+      {
+        "word": "en",
+        "en": "in"
+      },
+      {
+        "word": "rose",
+        "en": "pink"
+      }
+    ],
+    "picture": {
+      "literal": "🌸👓",
+      "meaning": "😊☀️"
+    },
+    "meaning": "To see only the good side of things. Everything looks pink, as if through colored glasses.",
+    "usage": "Use it for someone cheerful or newly in love. It is also the idea in a famous *Édith Piaf* song, *La Vie en rose*.",
+    "scene": {
+      "situation": "A friend is newly in love.",
+      "lines": [
+        {
+          "speaker": "A",
+          "fr": "Marc sourit tout le temps !",
+          "en": "Marc smiles all the time!",
+          "voice": "female"
+        },
+        {
+          "speaker": "B",
+          "fr": "Oui, il voit la vie en rose.",
+          "en": "Yes, he’s seeing life through rose-colored glasses.",
+          "voice": "male"
+        }
+      ],
+      "why": "He is in love, so everything looks good to him."
+    },
+    "example": {
+      "fr": "Après les vacances, je vois la vie en rose.",
+      "en": "After a vacation, everything looks bright to me."
+    },
+    "mistake": "With a color, *en* means “in”: *en rose*, *en noir*. *Rose* is the color pink here, not the flower.",
+    "articles": [
+      "learn-an-idiom"
+    ]
+  },
+  "etre-vert-de-jalousie": {
+    "headword": "être vert de jalousie",
+    "literal": "to be green of jealousy",
+    "words": [
+      {
+        "word": "être",
+        "en": "to be"
+      },
+      {
+        "word": "vert",
+        "en": "green"
+      },
+      {
+        "word": "de",
+        "en": "of"
+      },
+      {
+        "word": "jalousie",
+        "en": "jealousy"
+      }
+    ],
+    "picture": {
+      "literal": "🟢😠",
+      "meaning": "🚗👀"
+    },
+    "meaning": "To be very jealous. English uses the same color for envy.",
+    "usage": "Use it about someone who wants what another person has.",
+    "scene": {
+      "situation": "A neighbor has a new sports car.",
+      "lines": [
+        {
+          "speaker": "A",
+          "fr": "Tu as vu la voiture de Paul ?",
+          "en": "Have you seen Paul’s car?",
+          "voice": "female"
+        },
+        {
+          "speaker": "B",
+          "fr": "Oui, mon mari est vert de jalousie !",
+          "en": "Yes, my husband is green with envy!",
+          "voice": "male"
+        }
+      ],
+      "why": "He would love to have that car."
+    },
+    "example": {
+      "fr": "Elle était verte de jalousie devant mon bureau.",
+      "en": "She was green with envy at my office."
+    },
+    "mistake": "Use *de* before the feeling: *vert de jalousie*, *rouge de colère*. A woman is *verte*.",
+    "articles": [
+      "learn-an-idiom"
+    ]
+  },
+  "avoir-la-main-verte": {
+    "headword": "avoir la main verte",
+    "literal": "to have the green hand",
+    "words": [
+      {
+        "word": "avoir",
+        "en": "to have"
+      },
+      {
+        "word": "la",
+        "en": "the"
+      },
+      {
+        "word": "main",
+        "en": "hand"
+      },
+      {
+        "word": "verte",
+        "en": "green"
+      }
+    ],
+    "picture": {
+      "literal": "🟢✋",
+      "meaning": "🌱🪴"
+    },
+    "meaning": "To be good at growing plants. French has a green hand where English has a green thumb.",
+    "usage": "Say it when you see someone’s healthy plants, or joke that you do not have it.",
+    "scene": {
+      "situation": "A visitor admires a balcony full of flowers.",
+      "lines": [
+        {
+          "speaker": "A",
+          "fr": "Tes plantes sont magnifiques !",
+          "en": "Your plants are beautiful!",
+          "voice": "female"
+        },
+        {
+          "speaker": "B",
+          "fr": "Merci, ma mère aussi a la main verte.",
+          "en": "Thanks, my mother has a green thumb too.",
+          "voice": "male"
+        }
+      ],
+      "why": "Growing plants well seems to run in his family."
+    },
+    "example": {
+      "fr": "Chez moi, tout meurt. Je n’ai pas la main verte.",
+      "en": "At my place everything dies. I don’t have a green thumb."
+    },
+    "mistake": "Say *main* (hand), not *pouce* (thumb), in France. In Québec you may hear *le pouce vert*.",
+    "articles": [
+      "learn-an-idiom"
+    ]
+  },
+  "broyer-du-noir": {
+    "headword": "broyer du noir",
+    "literal": "to grind some black",
+    "words": [
+      {
+        "word": "broyer",
+        "en": "to grind"
+      },
+      {
+        "word": "du",
+        "en": "some (de + le)"
+      },
+      {
+        "word": "noir",
+        "en": "black"
+      }
+    ],
+    "picture": {
+      "literal": "⚫🌀",
+      "meaning": "😞💭"
+    },
+    "meaning": "To think sad thoughts over and over. You grind the black color finer and finer.",
+    "usage": "Use it for someone who stays in a gloomy mood, longer than *avoir le cafard*.",
+    "scene": {
+      "situation": "A friend has stayed home all weekend.",
+      "lines": [
+        {
+          "speaker": "A",
+          "fr": "Sors un peu, arrête de broyer du noir !",
+          "en": "Go out a bit, stop brooding!",
+          "voice": "female"
+        },
+        {
+          "speaker": "B",
+          "fr": "Tu as raison, j’arrive.",
+          "en": "You’re right, I’m coming.",
+          "voice": "male"
+        }
+      ],
+      "why": "He has been alone with sad thoughts, and going out will help."
+    },
+    "example": {
+      "fr": "Depuis l’examen, elle broie du noir.",
+      "en": "Since the exam, she’s been brooding."
+    },
+    "mistake": "The y becomes i in *je broie*, *il broie*: BRWAH.",
+    "articles": [
+      "learn-an-idiom"
+    ]
+  },
+  "donner-carte-blanche-a": {
+    "headword": "donner carte blanche à",
+    "literal": "to give a white card to",
+    "words": [
+      {
+        "word": "donner",
+        "en": "to give"
+      },
+      {
+        "word": "carte",
+        "en": "card"
+      },
+      {
+        "word": "blanche",
+        "en": "white, blank"
+      },
+      {
+        "word": "à",
+        "en": "to, at"
+      }
+    ],
+    "picture": {
+      "literal": "📄✋",
+      "meaning": "👍🎨"
+    },
+    "meaning": "To let someone do what they want. A blank card has no rules written on it.",
+    "usage": "Use it at work or for projects when you trust someone’s choices.",
+    "scene": {
+      "situation": "A couple is talking to a decorator.",
+      "lines": [
+        {
+          "speaker": "B",
+          "fr": "Quelle couleur pour le salon ?",
+          "en": "What color for the living room?",
+          "voice": "male"
+        },
+        {
+          "speaker": "A",
+          "fr": "On vous donne carte blanche.",
+          "en": "We’re giving you a free hand.",
+          "voice": "female"
+        }
+      ],
+      "why": "They trust the decorator to decide alone."
+    },
+    "example": {
+      "fr": "Le chef m’a donné carte blanche pour le menu.",
+      "en": "The chef gave me a free hand with the menu."
+    },
+    "mistake": "There is no *une* or *la* before *carte blanche*. *Blanche* is said BLAH(N)SH.",
+    "articles": [
+      "learn-an-idiom"
+    ]
+  },
+  "avoir-une-peur-bleue-de": {
+    "headword": "avoir une peur bleue de",
+    "literal": "to have a blue fear of",
+    "words": [
+      {
+        "word": "avoir",
+        "en": "to have"
+      },
+      {
+        "word": "une",
+        "en": "a"
+      },
+      {
+        "word": "peur",
+        "en": "fear"
+      },
+      {
+        "word": "bleue",
+        "en": "blue"
+      },
+      {
+        "word": "de",
+        "en": "of"
+      }
+    ],
+    "picture": {
+      "literal": "🔵😱",
+      "meaning": "🕷️🏃"
+    },
+    "meaning": "To be terrified of something. Blue makes the fear stronger, as if your face changed color.",
+    "usage": "Use it for strong fears: spiders, planes, the dentist.",
+    "scene": {
+      "situation": "Someone is standing on a chair.",
+      "lines": [
+        {
+          "speaker": "B",
+          "fr": "Qu’est-ce qui se passe ?",
+          "en": "What’s going on?",
+          "voice": "male"
+        },
+        {
+          "speaker": "A",
+          "fr": "Une souris ! J’en ai une peur bleue !",
+          "en": "A mouse! I’m terrified of them!",
+          "voice": "female"
+        }
+      ],
+      "why": "Standing on a chair shows more than a small fear."
+    },
+    "example": {
+      "fr": "Mon fils a une peur bleue du dentiste.",
+      "en": "My son is terrified of the dentist."
+    },
+    "mistake": "French has fear, it is not afraid: *j’ai peur*, never *je suis peur*. In English, “feeling blue” is sadness, not fear.",
+    "articles": [
+      "avoir-where-english-says-to-be"
+    ]
   }
 }
