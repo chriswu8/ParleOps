@@ -1295,6 +1295,628 @@
           ]
         }
       ]
+    },
+    {
+      "title": "At the drugstore",
+      "extra": true,
+      "words": [
+        {
+          "forms": [
+            {
+              "fr": "le savon",
+              "ipa": "lə savɔ̃",
+              "say": "luh sah-VOH(N)",
+              "gender": "m."
+            }
+          ],
+          "en": "the soap",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "un savon à la rose",
+              "en": "a rose soap"
+            },
+            {
+              "fr": "Il n’y a plus de savon.",
+              "en": "There’s no more soap."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le shampooing",
+              "ipa": "lə ʃɑ̃pwɛ̃",
+              "say": "luh shah(n)-PWEH(N)",
+              "gender": "m."
+            }
+          ],
+          "en": "the shampoo",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "J’achète du shampooing.",
+              "en": "I’m buying shampoo."
+            },
+            {
+              "fr": "un shampooing doux",
+              "en": "a gentle shampoo"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le démêlant",
+              "ipa": "lə demɛlɑ̃",
+              "say": "luh day-meh-LAH(N)",
+              "gender": "m."
+            }
+          ],
+          "en": "the hair conditioner",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "du shampooing et du démêlant",
+              "en": "shampoo and conditioner"
+            },
+            {
+              "fr": "Ce démêlant sent bon.",
+              "en": "This conditioner smells good."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le dentifrice",
+              "ipa": "lə dɑ̃tifʁis",
+              "say": "luh dah(n)-tee-FREESS",
+              "gender": "m."
+            }
+          ],
+          "en": "the toothpaste",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "un tube de dentifrice",
+              "en": "a tube of toothpaste"
+            },
+            {
+              "fr": "J’ai oublié le dentifrice.",
+              "en": "I forgot the toothpaste."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la brosse à dents",
+              "ipa": "la bʁɔs a dɑ̃",
+              "say": "lah bruss ah DAH(N)",
+              "gender": "f."
+            }
+          ],
+          "en": "the toothbrush",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "une nouvelle brosse à dents",
+              "en": "a new toothbrush"
+            },
+            {
+              "fr": "Où est ma brosse à dents ?",
+              "en": "Where is my toothbrush?"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la brosse à cheveux",
+              "ipa": "la bʁɔs a ʃəvø",
+              "say": "lah bruss ah shuh-VUH",
+              "gender": "f."
+            }
+          ],
+          "en": "the hairbrush",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "une grande brosse à cheveux",
+              "en": "a big hairbrush"
+            },
+            {
+              "fr": "Je cherche ma brosse à cheveux.",
+              "en": "I’m looking for my hairbrush."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le peigne",
+              "ipa": "lə pɛɲ",
+              "say": "luh PE-nyuh",
+              "gender": "m."
+            }
+          ],
+          "en": "the comb",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "un petit peigne",
+              "en": "a small comb"
+            },
+            {
+              "fr": "Tu as un peigne ?",
+              "en": "Do you have a comb?"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le sèche-cheveux",
+              "ipa": "lə sɛʃʃəvø",
+              "say": "luh sesh-shuh-VUH",
+              "gender": "m."
+            }
+          ],
+          "en": "the hair dryer",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Le sèche-cheveux fait du bruit.",
+              "en": "The hair dryer is noisy."
+            },
+            {
+              "fr": "Il y a un sèche-cheveux à l’hôtel.",
+              "en": "There’s a hair dryer at the hotel."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le miroir",
+              "ipa": "lə miʁwaʁ",
+              "say": "luh mee-RWAR",
+              "gender": "m."
+            }
+          ],
+          "en": "the mirror",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Je me regarde dans le miroir.",
+              "en": "I look at myself in the mirror."
+            },
+            {
+              "fr": "un petit miroir",
+              "en": "a small mirror"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le rasoir",
+              "ipa": "lə ʁazwaʁ",
+              "say": "luh rah-ZWAR",
+              "gender": "m."
+            }
+          ],
+          "en": "the razor",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "un rasoir électrique",
+              "en": "an electric razor"
+            },
+            {
+              "fr": "Papa cherche son rasoir.",
+              "en": "Dad is looking for his razor."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "les lames de rasoir",
+              "ipa": "le lam də ʁazwaʁ",
+              "say": "lay lahm duh rah-ZWAR",
+              "gender": "f."
+            }
+          ],
+          "en": "the razor blades",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "un paquet de lames de rasoir",
+              "en": "a pack of razor blades"
+            },
+            {
+              "fr": "Ces lames de rasoir sont chères.",
+              "en": "These razor blades are expensive."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la lotion",
+              "ipa": "la lɔsjɔ̃",
+              "say": "lah loh-SYOH(N)",
+              "gender": "f."
+            }
+          ],
+          "en": "the lotion",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "une lotion pour les mains",
+              "en": "a hand lotion"
+            },
+            {
+              "fr": "une lotion après-rasage",
+              "en": "an after-shave lotion"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le déodorant",
+              "ipa": "lə deɔdɔʁɑ̃",
+              "say": "luh day-oh-doh-RAH(N)",
+              "gender": "m."
+            }
+          ],
+          "en": "the deodorant",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "un déodorant sans parfum",
+              "en": "an unscented deodorant"
+            },
+            {
+              "fr": "J’ai besoin de déodorant.",
+              "en": "I need deodorant."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le parfum",
+              "ipa": "lə paʁfɛ̃",
+              "say": "luh par-FEH(N)",
+              "gender": "m."
+            }
+          ],
+          "en": "the perfume, the flavor",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Elle porte du parfum.",
+              "en": "She’s wearing perfume."
+            },
+            {
+              "fr": "Ce parfum est moins cher.",
+              "en": "This perfume is cheaper."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le maquillage",
+              "ipa": "lə makijaʒ",
+              "say": "luh mah-kee-YAHZH",
+              "gender": "m."
+            }
+          ],
+          "en": "the makeup",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Elle met du maquillage.",
+              "en": "She’s putting on makeup."
+            },
+            {
+              "fr": "un peu de maquillage",
+              "en": "a little makeup"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le rouge à lèvres",
+              "ipa": "lə ʁuʒ a lɛvʁ",
+              "say": "luh roozh ah LEVR",
+              "gender": "m."
+            }
+          ],
+          "en": "the lipstick",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "un rouge à lèvres rose",
+              "en": "a pink lipstick"
+            },
+            {
+              "fr": "Ce rouge à lèvres est joli.",
+              "en": "This lipstick is pretty."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le vernis à ongles",
+              "ipa": "lə vɛʁni a ɔ̃ɡl",
+              "say": "luh vehr-nee ah OH(N)GL",
+              "gender": "m."
+            }
+          ],
+          "en": "the nail polish",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "du vernis à ongles rouge",
+              "en": "red nail polish"
+            },
+            {
+              "fr": "Le vernis à ongles est sec.",
+              "en": "The nail polish is dry."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la lime à ongles",
+              "ipa": "la lim a ɔ̃ɡl",
+              "say": "lah leem ah OH(N)GL",
+              "gender": "f."
+            }
+          ],
+          "en": "the nail file",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "une petite lime à ongles",
+              "en": "a small nail file"
+            },
+            {
+              "fr": "Tu as une lime à ongles ?",
+              "en": "Do you have a nail file?"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la crème démaquillante",
+              "ipa": "la kʁɛm demakijɑ̃t",
+              "say": "lah krem day-mah-kee-YAH(N)T",
+              "gender": "f."
+            }
+          ],
+          "en": "the makeup remover cream",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "une crème démaquillante douce",
+              "en": "a gentle makeup remover"
+            },
+            {
+              "fr": "Je cherche une crème démaquillante.",
+              "en": "I’m looking for a makeup remover."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la crème solaire",
+              "ipa": "la kʁɛm sɔlɛʁ",
+              "say": "lah krem soh-LEHR",
+              "gender": "f."
+            }
+          ],
+          "en": "the sunscreen",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Mets de la crème solaire !",
+              "en": "Put on sunscreen!"
+            },
+            {
+              "fr": "J’ai oublié ma crème solaire.",
+              "en": "I forgot my sunscreen."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "les mouchoirs",
+              "ipa": "le muʃwaʁ",
+              "say": "lay moo-SHWAR",
+              "gender": "m."
+            }
+          ],
+          "en": "the tissues",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "un paquet de mouchoirs",
+              "en": "a pack of tissues"
+            },
+            {
+              "fr": "Tu as des mouchoirs ?",
+              "en": "Do you have any tissues?"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "l’éponge",
+              "ipa": "lepɔ̃ʒ",
+              "say": "lay-POH(N)ZH",
+              "gender": "f."
+            }
+          ],
+          "en": "the sponge",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "une éponge jaune",
+              "en": "a yellow sponge"
+            },
+            {
+              "fr": "J’achète deux éponges.",
+              "en": "I’m buying two sponges."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le papier hygiénique",
+              "ipa": "lə papje iʒjenik",
+              "say": "luh pah-pyay ee-zhyay-NEEK",
+              "gender": "m."
+            }
+          ],
+          "en": "the toilet paper",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Il n’y a plus de papier hygiénique.",
+              "en": "There’s no more toilet paper."
+            },
+            {
+              "fr": "six rouleaux de papier hygiénique",
+              "en": "six rolls of toilet paper"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "les couches",
+              "ipa": "le kuʃ",
+              "say": "lay KOOSH",
+              "gender": "f."
+            }
+          ],
+          "en": "the diapers",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "un paquet de couches",
+              "en": "a pack of diapers"
+            },
+            {
+              "fr": "Le bébé a besoin de couches.",
+              "en": "The baby needs diapers."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "les serviettes hygiéniques",
+              "ipa": "le sɛʁvjɛt iʒjenik",
+              "say": "lay sehr-vyet ee-zhyay-NEEK",
+              "gender": "f."
+            }
+          ],
+          "en": "the sanitary pads",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "un paquet de serviettes hygiéniques",
+              "en": "a pack of sanitary pads"
+            },
+            {
+              "fr": "Où sont les serviettes hygiéniques ?",
+              "en": "Where are the sanitary pads?"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "les tampons",
+              "ipa": "le tɑ̃pɔ̃",
+              "say": "lay tah(n)-POH(N)",
+              "gender": "m."
+            }
+          ],
+          "en": "the tampons",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "une boîte de tampons",
+              "en": "a box of tampons"
+            },
+            {
+              "fr": "Vous avez des tampons ?",
+              "en": "Do you have tampons?"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "l’aiguille",
+              "ipa": "lɛɡɥij",
+              "say": "leh-GWEE-yuh",
+              "gender": "f."
+            }
+          ],
+          "en": "the needle",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "une aiguille et du fil",
+              "en": "a needle and thread"
+            },
+            {
+              "fr": "L’aiguille est fine.",
+              "en": "The needle is fine."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le fil",
+              "ipa": "lə fil",
+              "say": "luh FEEL",
+              "gender": "m."
+            }
+          ],
+          "en": "the thread",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "du fil noir",
+              "en": "black thread"
+            },
+            {
+              "fr": "Je cherche du fil blanc.",
+              "en": "I’m looking for white thread."
+            }
+          ]
+        }
+      ]
     }
   ]
 }
