@@ -66,6 +66,55 @@
           "answer": "jeune"
         }
       ]
+    },
+    {
+      "type": "fill",
+      "title": "Fill in the blank",
+      "instructions": "Type the missing word. Missing accents are accepted, and the correct spelling is shown.",
+      "items": [
+        {
+          "fr": "Mon nom s’écrit avec un Y.",
+          "en": "My name is spelled with a Y.",
+          "prompt": "Mon nom s’___ avec un Y.",
+          "answer": "écrit",
+          "hint": "My name is spelled with a Y. (écrire)"
+        },
+        {
+          "fr": "Il a mal à la tête.",
+          "en": "He has a headache.",
+          "prompt": "Il ___ mal à la tête.",
+          "answer": "a",
+          "hint": "He has a headache. (a or à)"
+        },
+        {
+          "fr": "Où habitez-vous ?",
+          "en": "Where do you live?",
+          "prompt": "___ habitez-vous ?",
+          "answer": "Où",
+          "hint": "Where do you live? (ou or où)"
+        },
+        {
+          "fr": "Ils sont chez moi.",
+          "en": "They are at my place.",
+          "prompt": "Ils ___ chez moi.",
+          "answer": "sont",
+          "hint": "They are at my place. (son or sont)"
+        },
+        {
+          "fr": "« École » prend un accent aigu.",
+          "en": "“École” takes an acute accent.",
+          "prompt": "« École » prend un accent ___.",
+          "answer": "aigu",
+          "hint": "“École” takes an acute accent."
+        },
+        {
+          "fr": "david, point, miller, arobase, courriel, point, ca",
+          "en": "david, dot, miller, at, courriel, dot, ca",
+          "prompt": "david, point, miller, ___, courriel, point, ca",
+          "answer": "arobase",
+          "hint": "david, dot, miller, at, courriel, dot, ca (the at sign)"
+        }
+      ]
     }
   ]
 }
