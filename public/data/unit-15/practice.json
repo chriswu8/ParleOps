@@ -1,0 +1,73 @@
+{
+  "exercises": [
+    {
+      "type": "listen",
+      "title": "Listen and identify",
+      "instructions": "Play each sentence, then choose what you heard or what it means.",
+      "items": [
+        {
+          "fr": "Elle dit qu’elle arrive.",
+          "en": "She says she’s on her way.",
+          "choices": [
+            "a dit",
+            "dit",
+            "disait"
+          ],
+          "answer": "dit"
+        },
+        {
+          "fr": "Il a dit qu’il viendrait.",
+          "en": "He said he would come.",
+          "choices": [
+            "viendra",
+            "viendrait",
+            "venait"
+          ],
+          "answer": "viendrait"
+        },
+        {
+          "fr": "Dis-lui de ne pas attendre.",
+          "en": "Tell him not to wait.",
+          "choices": [
+            "Tell him to wait.",
+            "Tell him not to wait.",
+            "He told me to wait."
+          ],
+          "choiceLang": "en",
+          "answer": "Tell him not to wait."
+        },
+        {
+          "fr": "Personne n’a appelé.",
+          "en": "Nobody called.",
+          "choices": [
+            "Someone called.",
+            "Nobody called.",
+            "A person is calling."
+          ],
+          "choiceLang": "en",
+          "answer": "Nobody called."
+        },
+        {
+          "fr": "Je ne sais pas ce qu’il veut.",
+          "en": "I don’t know what he wants.",
+          "choices": [
+            "ce qui",
+            "ce qu’il",
+            "s’il"
+          ],
+          "answer": "ce qu’il"
+        },
+        {
+          "fr": "Il a tout fait lui-même.",
+          "en": "He did it all himself.",
+          "choices": [
+            "lui-même",
+            "eux-mêmes",
+            "moi-même"
+          ],
+          "answer": "lui-même"
+        }
+      ]
+    }
+  ]
+}
