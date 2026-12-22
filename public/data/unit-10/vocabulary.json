@@ -1058,6 +1058,321 @@
           ]
         }
       ]
+    },
+    {
+      "title": "Outdoor sports",
+      "extra": true,
+      "words": [
+        {
+          "forms": [
+            {
+              "fr": "la course",
+              "ipa": "la kuʁs",
+              "say": "lah KOORS",
+              "gender": "f."
+            }
+          ],
+          "en": "the race, running",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "J’ai fini la course !",
+              "en": "I finished the race!"
+            },
+            {
+              "fr": "une course à pied",
+              "en": "a foot race"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le jogging",
+              "ipa": "lə dʒɔɡiŋ",
+              "say": "luh dzhoh-GEENG",
+              "gender": "m."
+            }
+          ],
+          "en": "jogging",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "J’ai fait du jogging ce matin.",
+              "en": "I went jogging this morning."
+            },
+            {
+              "fr": "Le jogging me fait du bien.",
+              "en": "Jogging does me good."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le footing",
+              "ipa": "lə futiŋ",
+              "say": "luh foo-TEENG",
+              "gender": "m."
+            }
+          ],
+          "en": "jogging",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Il a fait son footing.",
+              "en": "He went for his jog."
+            },
+            {
+              "fr": "un footing de vingt minutes",
+              "en": "a twenty-minute jog"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le marathon",
+              "ipa": "lə maʁatɔ̃",
+              "say": "luh mah-rah-TOH(N)",
+              "gender": "m."
+            }
+          ],
+          "en": "the marathon",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Elle a couru un marathon.",
+              "en": "She ran a marathon."
+            },
+            {
+              "fr": "Le marathon est dimanche.",
+              "en": "The marathon is on Sunday."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la randonnée",
+              "ipa": "la ʁɑ̃dɔne",
+              "say": "lah rah(n)-doh-NAY",
+              "gender": "f."
+            }
+          ],
+          "en": "hiking, the hike",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "On a fait une longue randonnée.",
+              "en": "We went on a long hike."
+            },
+            {
+              "fr": "J’adore la randonnée.",
+              "en": "I love hiking."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "l’alpinisme",
+              "ipa": "lalpinism",
+              "say": "lahl-pee-NEESM",
+              "gender": "m."
+            }
+          ],
+          "en": "mountain climbing",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Il a fait de l’alpinisme en Suisse.",
+              "en": "He went mountain climbing in Switzerland."
+            },
+            {
+              "fr": "L’alpinisme est dangereux.",
+              "en": "Mountain climbing is dangerous."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le cyclisme",
+              "ipa": "lə siklism",
+              "say": "luh see-KLEESM",
+              "gender": "m.",
+              "audio": "audio/01.03/02.mp3"
+            }
+          ],
+          "en": "cycling",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Le cyclisme est populaire en France.",
+              "en": "Cycling is popular in France."
+            },
+            {
+              "fr": "une course de cyclisme",
+              "en": "a cycling race"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "l’équitation",
+              "ipa": "lekitasjɔ̃",
+              "say": "lay-kee-tah-SYOH(N)",
+              "gender": "f."
+            }
+          ],
+          "en": "horseback riding",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Elle a fait de l’équitation.",
+              "en": "She went horseback riding."
+            },
+            {
+              "fr": "J’aime l’équitation.",
+              "en": "I like horseback riding."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le ski",
+              "ipa": "lə ski",
+              "say": "luh SKEE",
+              "gender": "m."
+            }
+          ],
+          "en": "skiing",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Nous avons fait du ski.",
+              "en": "We went skiing."
+            },
+            {
+              "fr": "une station de ski",
+              "en": "a ski resort"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le snowboard",
+              "ipa": "lə snobɔʁd",
+              "say": "luh snoh-BORD",
+              "gender": "m."
+            }
+          ],
+          "en": "snowboarding",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Marc a essayé le snowboard.",
+              "en": "Marc tried snowboarding."
+            },
+            {
+              "fr": "Le snowboard est difficile.",
+              "en": "Snowboarding is difficult."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le patinage",
+              "ipa": "lə patinaʒ",
+              "say": "luh pah-tee-NAHZH",
+              "gender": "m."
+            }
+          ],
+          "en": "skating",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "On a regardé le patinage.",
+              "en": "We watched the skating."
+            },
+            {
+              "fr": "Le patinage artistique est beau.",
+              "en": "Figure skating is beautiful."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le roller",
+              "ipa": "lə ʁɔlœʁ",
+              "say": "luh roh-LUHR",
+              "gender": "m."
+            }
+          ],
+          "en": "inline skating",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "J’ai fait du roller au parc.",
+              "en": "I went inline skating in the park."
+            },
+            {
+              "fr": "Il est tombé en roller.",
+              "en": "He fell while inline skating."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la planche à roulettes",
+              "ipa": "la plɑ̃ʃ a ʁulɛt",
+              "say": "lah plah(n)sh ah roo-LET",
+              "gender": "f."
+            }
+          ],
+          "en": "skateboarding, the skateboard",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Il a cassé sa planche à roulettes.",
+              "en": "He broke his skateboard."
+            },
+            {
+              "fr": "Elle fait de la planche à roulettes.",
+              "en": "She skateboards."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le deltaplane",
+              "ipa": "lə dɛltaplan",
+              "say": "luh del-tah-PLAHN",
+              "gender": "m."
+            }
+          ],
+          "en": "hang gliding",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Il a fait du deltaplane.",
+              "en": "He went hang gliding."
+            },
+            {
+              "fr": "Le deltaplane me fait peur.",
+              "en": "Hang gliding scares me."
+            }
+          ]
+        }
+      ]
     }
   ]
 }
