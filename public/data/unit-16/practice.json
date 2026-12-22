@@ -118,6 +118,38 @@
           "hint": "He was so tired that he fell asleep."
         }
       ]
+    },
+    {
+      "type": "repeat",
+      "title": "Repeat after me",
+      "instructions": "You hear each sentence twice, with a pause in between for you to speak. Try 0.75x first.",
+      "items": [
+        {
+          "fr": "La lettre a été écrite par Marc.",
+          "en": "The letter was written by Marc.",
+          "tip": "Three vowels touch in a été écrite. Keep them separate and light."
+        },
+        {
+          "fr": "Il s’agit d’un accident.",
+          "en": "It’s about an accident.",
+          "tip": "Link un and accident with an n."
+        },
+        {
+          "fr": "Quel coup de chance !",
+          "en": "What a stroke of luck!",
+          "tip": "The p in coup is silent."
+        },
+        {
+          "fr": "Je finis d’ici vendredi.",
+          "en": "I’ll finish by Friday.",
+          "tip": "D’ici is dee-SEE."
+        },
+        {
+          "fr": "Il pleut des cordes !",
+          "en": "It’s pouring!",
+          "tip": "Pleut is PLUH. The t is silent."
+        }
+      ]
     }
   ]
 }
