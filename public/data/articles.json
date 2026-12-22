@@ -734,6 +734,75 @@
       ],
       "mistake": "*À chez moi*. *Chez* already contains “at” and “to”, so never add *à*.",
       "lesson": "unit-04/grammar/chez-en-and-a-for-getting-around"
+    },
+    {
+      "slug": "words-for-time",
+      "title": "Temps, heure, fois: three words for “time”",
+      "summary": "Time that passes, clock time and how many times.",
+      "group": "Meaning behind the words",
+      "body": [
+        {
+          "text": "English says “time” for three different ideas. French has a word for each."
+        },
+        {
+          "table": {
+            "headers": [
+              "Word",
+              "Idea",
+              "Example"
+            ],
+            "rows": [
+              [
+                "le temps",
+                "time that passes",
+                "Je n’ai pas le temps."
+              ],
+              [
+                "l’heure",
+                "time on the clock",
+                "Quelle heure est-il ?"
+              ],
+              [
+                "la fois",
+                "one occasion that you count",
+                "Je l’ai vu trois fois."
+              ]
+            ]
+          }
+        },
+        {
+          "text": "*Le temps* also means the weather. The rest of the sentence tells you which one."
+        },
+        {
+          "examples": [
+            {
+              "fr": "Quel temps fait-il ?",
+              "en": "What’s the weather like?",
+              "literal": "What weather makes it?"
+            }
+          ]
+        },
+        {
+          "heading": "An or année, jour or journée"
+        },
+        {
+          "text": "*Un jour* is a day you count. *Une journée* is the whole length of a day. *An* and *année* work the same way."
+        },
+        {
+          "examples": [
+            {
+              "fr": "Deux jours à Paris.",
+              "en": "Two days in Paris."
+            },
+            {
+              "fr": "Quelle belle journée !",
+              "en": "What a beautiful day!"
+            }
+          ]
+        }
+      ],
+      "mistake": "*Quel temps est-il ?* for the clock. Say *quelle heure est-il ?*",
+      "lesson": "unit-21/grammar/an-or-annee-jour-or-journee"
     }
   ]
 }
