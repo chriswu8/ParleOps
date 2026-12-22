@@ -1478,6 +1478,210 @@
           ]
         }
       ]
+    },
+    {
+      "title": "Continents",
+      "extra": true,
+      "words": [
+        {
+          "forms": [
+            {
+              "fr": "l’Europe",
+              "ipa": "løʁɔp",
+              "say": "luh-RUP",
+              "gender": "f."
+            }
+          ],
+          "en": "Europe",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Nous voyageons en Europe.",
+              "en": "We’re traveling in Europe."
+            },
+            {
+              "fr": "L’Europe est un continent.",
+              "en": "Europe is a continent."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "l’Afrique",
+              "ipa": "lafʁik",
+              "say": "lah-FREEK",
+              "gender": "f."
+            }
+          ],
+          "en": "Africa",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Elle travaille en Afrique.",
+              "en": "She works in Africa."
+            },
+            {
+              "fr": "L’Afrique est grande.",
+              "en": "Africa is big."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "l’Asie",
+              "ipa": "lazi",
+              "say": "lah-ZEE",
+              "gender": "f."
+            }
+          ],
+          "en": "Asia",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Il voyage en Asie.",
+              "en": "He’s traveling in Asia."
+            },
+            {
+              "fr": "L’Asie est loin d’ici.",
+              "en": "Asia is far from here."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "l’Amérique du Nord",
+              "ipa": "lameʁik dy nɔʁ",
+              "say": "lah-may-reek dew NOR",
+              "gender": "f."
+            }
+          ],
+          "en": "North America",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Le Canada est en Amérique du Nord.",
+              "en": "Canada is in North America."
+            },
+            {
+              "fr": "un voyage en Amérique du Nord",
+              "en": "a trip to North America"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "l’Amérique du Sud",
+              "ipa": "lameʁik dy syd",
+              "say": "lah-may-reek dew SEWD",
+              "gender": "f."
+            }
+          ],
+          "en": "South America",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Je rêve de l’Amérique du Sud.",
+              "en": "I dream of South America."
+            },
+            {
+              "fr": "Ils vont en Amérique du Sud.",
+              "en": "They’re going to South America."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "l’Australie",
+              "ipa": "lostʁali",
+              "say": "lohss-trah-LEE",
+              "gender": "f."
+            }
+          ],
+          "en": "Australia",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Ma cousine vit en Australie.",
+              "en": "My cousin lives in Australia."
+            },
+            {
+              "fr": "L’Australie a de belles plages.",
+              "en": "Australia has beautiful beaches."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "l’Antarctique",
+              "ipa": "lɑ̃taʁktik",
+              "say": "lah(n)-tark-TEEK",
+              "gender": "m."
+            }
+          ],
+          "en": "Antarctica",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Il fait très froid en Antarctique.",
+              "en": "It’s very cold in Antarctica."
+            },
+            {
+              "fr": "un voyage en Antarctique",
+              "en": "a trip to Antarctica"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "l’Arctique",
+              "ipa": "laʁktik",
+              "say": "lark-TEEK",
+              "gender": "m."
+            }
+          ],
+          "en": "the Arctic",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "L’ours blanc vit dans l’Arctique.",
+              "en": "The polar bear lives in the Arctic."
+            },
+            {
+              "fr": "L’Arctique est froid.",
+              "en": "The Arctic is cold."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "l’Océanie",
+              "ipa": "lɔseani",
+              "say": "loh-say-ah-NEE",
+              "gender": "f."
+            }
+          ],
+          "en": "Oceania",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "L’Australie est en Océanie.",
+              "en": "Australia is in Oceania."
+            },
+            {
+              "fr": "les îles d’Océanie",
+              "en": "the islands of Oceania"
+            }
+          ]
+        }
+      ]
     }
   ]
 }
