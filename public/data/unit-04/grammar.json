@@ -118,6 +118,28 @@
           "en": "I live next to the park."
         }
       ]
+    },
+    {
+      "title": "3. Saying where things are",
+      "body": [
+        "Some place words stand alone before the noun: devant la banque, entre la banque et le café, sur la table, sous la table.",
+        "Others need de: à côté de, en face de, près de, loin de. Remember that de + le becomes du."
+      ],
+      "examples": [
+        {
+          "fr": "Il y a une fenêtre à gauche du bureau du professeur.",
+          "en": "There’s a window to the left of the teacher’s desk.",
+          "audio": "audio/06.07/04.mp3"
+        },
+        {
+          "fr": "La gare est en face du parc.",
+          "en": "The station is opposite the park."
+        },
+        {
+          "fr": "J’habite près de la gare.",
+          "en": "I live near the station."
+        }
+      ]
     }
   ],
   "expressions": []
