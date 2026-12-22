@@ -1,0 +1,101 @@
+{
+  "exercises": [
+    {
+      "type": "listen",
+      "title": "Listen and identify",
+      "instructions": "Play each sentence, then choose what you heard or what it means.",
+      "items": [
+        {
+          "fr": "je commençais à lire",
+          "en": "I was starting to read",
+          "answer": "je commençais",
+          "choices": [
+            "je commence",
+            "j’ai commencé",
+            "je commençais"
+          ],
+          "audio": "audio/14.02/04.mp3"
+        },
+        {
+          "fr": "nous étions à la cuisine",
+          "en": "we were in the kitchen",
+          "answer": "étions",
+          "choices": [
+            "étions",
+            "sommes",
+            "avions"
+          ],
+          "audio": "audio/14.02/07.mp3"
+        },
+        {
+          "fr": "Papa prenait un bain",
+          "en": "Dad was taking a bath",
+          "answer": "prenait",
+          "choices": [
+            "prend",
+            "prenait",
+            "a pris"
+          ],
+          "audio": "audio/14.02/05.mp3"
+        },
+        {
+          "fr": "Je me lève à sept heures.",
+          "en": "I get up at seven.",
+          "answer": "me lève",
+          "choices": [
+            "me lave",
+            "me lève",
+            "m’habille"
+          ]
+        },
+        {
+          "fr": "Je ne regarde jamais les actualités.",
+          "en": "I never watch the news.",
+          "answer": "jamais",
+          "choices": [
+            "jamais",
+            "pas",
+            "plus"
+          ],
+          "audio": "audio/11.02/04-answer.mp3"
+        },
+        {
+          "fr": "Nous nous couchons assez tard.",
+          "en": "We go to bed quite late.",
+          "answer": "We go to bed quite late.",
+          "choices": [
+            "We get up quite late.",
+            "We go to bed quite late.",
+            "We go to bed early."
+          ],
+          "choiceLang": "en",
+          "audio": "audio/12.02/03.mp3"
+        },
+        {
+          "fr": "Il n’y a personne au téléphone.",
+          "en": "There’s nobody on the phone.",
+          "answer": "There’s nobody on the phone.",
+          "choices": [
+            "There’s someone on the phone.",
+            "He’s never on the phone.",
+            "There’s nobody on the phone."
+          ],
+          "choiceLang": "en",
+          "audio": "audio/11.02/10-answer.mp3"
+        },
+        {
+          "fr": "Quand je suis arrivée à Paris, il faisait beau.",
+          "en": "When I arrived in Paris, the weather was nice.",
+          "answer": "The weather was nice when I arrived in Paris.",
+          "choices": [
+            "It was raining when I arrived in Paris.",
+            "The weather was nice when I arrived in Paris.",
+            "The weather is nice in Paris."
+          ],
+          "choiceLang": "en",
+          "audio": "audio/14.05/01.mp3"
+        }
+      ]
+    }
+  ]
+}
