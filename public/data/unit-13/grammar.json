@@ -343,6 +343,26 @@
           "voice": "female"
         }
       ]
+    },
+    {
+      "title": "Making the plan",
+      "body": [
+        "To settle the details, offer to pick someone up, ask for a number and give a time."
+      ],
+      "examples": [
+        {
+          "fr": "Je pourrais venir vous chercher.",
+          "en": "I could come and pick you up."
+        },
+        {
+          "fr": "Quel est votre numéro ?",
+          "en": "What is your number?"
+        },
+        {
+          "fr": "Nous vous attendrons à huit heures.",
+          "en": "We’ll expect you at eight."
+        }
+      ]
     }
   ]
 }
