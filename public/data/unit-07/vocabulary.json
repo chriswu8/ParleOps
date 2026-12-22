@@ -2057,6 +2057,296 @@
           ]
         }
       ]
+    },
+    {
+      "title": "Jobs: arts and media",
+      "extra": true,
+      "words": [
+        {
+          "forms": [
+            {
+              "fr": "l’acteur",
+              "ipa": "laktœʁ",
+              "say": "lahk-TUHR",
+              "gender": "m."
+            },
+            {
+              "fr": "l’actrice",
+              "ipa": "laktʁis",
+              "say": "lahk-TREESS",
+              "gender": "f."
+            }
+          ],
+          "en": "the actor, the actress",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "C’est mon acteur préféré.",
+              "en": "He’s my favorite actor."
+            },
+            {
+              "fr": "Elle veut être actrice.",
+              "en": "She wants to be an actress."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le chanteur",
+              "ipa": "lə ʃɑ̃tœʁ",
+              "say": "luh shah(n)-TUHR",
+              "gender": "m."
+            },
+            {
+              "fr": "la chanteuse",
+              "ipa": "la ʃɑ̃tøz",
+              "say": "lah shah(n)-TUHZ",
+              "gender": "f."
+            }
+          ],
+          "en": "the singer",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Le chanteur est québécois.",
+              "en": "The singer is from Québec."
+            },
+            {
+              "fr": "Sa sœur est chanteuse.",
+              "en": "His sister is a singer."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le danseur",
+              "ipa": "lə dɑ̃sœʁ",
+              "say": "luh dah(n)-SUHR",
+              "gender": "m."
+            },
+            {
+              "fr": "la danseuse",
+              "ipa": "la dɑ̃søz",
+              "say": "lah dah(n)-SUHZ",
+              "gender": "f."
+            }
+          ],
+          "en": "the dancer",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Le danseur est élégant.",
+              "en": "The dancer is elegant."
+            },
+            {
+              "fr": "Elle est danseuse.",
+              "en": "She’s a dancer."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le musicien",
+              "ipa": "lə myzisjɛ̃",
+              "say": "luh mew-zee-SYEH(N)",
+              "gender": "m."
+            },
+            {
+              "fr": "la musicienne",
+              "ipa": "la myzisjɛn",
+              "say": "lah mew-zee-SYEN",
+              "gender": "f."
+            }
+          ],
+          "en": "the musician",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Son fils est musicien.",
+              "en": "Her son is a musician."
+            },
+            {
+              "fr": "une bonne musicienne",
+              "en": "a good musician"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le peintre",
+              "ipa": "lə pɛ̃tʁ",
+              "say": "luh PEH(N)TR",
+              "gender": "m."
+            }
+          ],
+          "en": "the painter",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Le peintre aime le bleu.",
+              "en": "The painter likes blue."
+            },
+            {
+              "fr": "Mon grand-père était peintre.",
+              "en": "My grandfather was a painter."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le photographe",
+              "ipa": "lə fɔtɔɡʁaf",
+              "say": "luh foh-toh-GRAHF",
+              "gender": "m."
+            },
+            {
+              "fr": "la photographe",
+              "ipa": "la fɔtɔɡʁaf",
+              "say": "lah foh-toh-GRAHF",
+              "gender": "f."
+            }
+          ],
+          "en": "the photographer",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Le photographe prend la famille en photo.",
+              "en": "The photographer takes the family’s picture."
+            },
+            {
+              "fr": "Elle est photographe.",
+              "en": "She’s a photographer."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le cinéaste",
+              "ipa": "lə sineast",
+              "say": "luh see-nay-AHST",
+              "gender": "m."
+            },
+            {
+              "fr": "la cinéaste",
+              "ipa": "la sineast",
+              "say": "lah see-nay-AHST",
+              "gender": "f."
+            }
+          ],
+          "en": "the filmmaker",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Le cinéaste tourne un film.",
+              "en": "The filmmaker is shooting a movie."
+            },
+            {
+              "fr": "une jeune cinéaste",
+              "en": "a young filmmaker"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "l’écrivain",
+              "ipa": "lekʁivɛ̃",
+              "say": "lay-kree-VEH(N)",
+              "gender": "m."
+            }
+          ],
+          "en": "the writer",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "C’est un grand écrivain.",
+              "en": "He’s a great writer."
+            },
+            {
+              "fr": "Mon oncle est écrivain.",
+              "en": "My uncle is a writer."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "l’auteur",
+              "ipa": "lotœʁ",
+              "say": "loh-TUHR",
+              "gender": "m."
+            }
+          ],
+          "en": "the author",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Qui est l’auteur ?",
+              "en": "Who is the author?"
+            },
+            {
+              "fr": "L’auteur est belge.",
+              "en": "The author is Belgian."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le journaliste",
+              "ipa": "lə ʒuʁnalist",
+              "say": "luh zhoor-nah-LEEST",
+              "gender": "m."
+            },
+            {
+              "fr": "la journaliste",
+              "ipa": "la ʒuʁnalist",
+              "say": "lah zhoor-nah-LEEST",
+              "gender": "f."
+            }
+          ],
+          "en": "the journalist",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Le journaliste pose des questions.",
+              "en": "The journalist asks questions."
+            },
+            {
+              "fr": "Ma cousine est journaliste.",
+              "en": "My cousin is a journalist."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "l’athlète",
+              "ipa": "latlɛt",
+              "say": "laht-LET",
+              "gender": "m."
+            }
+          ],
+          "en": "the athlete",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "L’athlète court vite.",
+              "en": "The athlete runs fast."
+            },
+            {
+              "fr": "Son frère est athlète.",
+              "en": "His brother is an athlete."
+            }
+          ]
+        }
+      ]
     }
   ]
 }
