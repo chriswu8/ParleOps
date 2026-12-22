@@ -257,6 +257,27 @@
           "en": "It’s been raining since this morning."
         }
       ]
+    },
+    {
+      "title": "9. Before, after, during, until",
+      "body": [
+        "Pendant gives the full length of an action. Pour gives a plan for the future. Dans says when something will start, and en says how long it takes to finish.",
+        "Avant de + verb means “before doing”. Jusqu’à means “until”."
+      ],
+      "examples": [
+        {
+          "fr": "Je pars dans une heure.",
+          "en": "I’m leaving in an hour."
+        },
+        {
+          "fr": "Je lis le journal en dix minutes.",
+          "en": "I read the newspaper in ten minutes."
+        },
+        {
+          "fr": "Elle va à Paris pour une semaine.",
+          "en": "She’s going to Paris for a week."
+        }
+      ]
     }
   ],
   "expressions": [
