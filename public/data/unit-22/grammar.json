@@ -435,6 +435,22 @@
           "en": "Love, see you soon!"
         }
       ]
+    },
+    {
+      "title": "Tous, tout: say the s or not",
+      "body": [
+        "Before a noun, tous is TOO: tous les jours. Alone, meaning “all of them”, it is TOOSS: ils sont tous là. Toute is always TOOT."
+      ],
+      "examples": [
+        {
+          "fr": "Tous les jours, ils viennent tous.",
+          "en": "Every day, they all come."
+        },
+        {
+          "fr": "Toute la famille est là.",
+          "en": "The whole family is here."
+        }
+      ]
     }
   ]
 }
