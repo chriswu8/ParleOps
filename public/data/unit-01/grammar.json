@@ -275,6 +275,70 @@
           "audio": "audio/03.13/01-answer.mp3"
         }
       ]
+    },
+    {
+      "title": "The French u",
+      "body": [
+        "The u in salut and tu does not exist in English. Say “ee”, hold your tongue still, and round your lips as if to whistle. The guide writes it as ew.",
+        "The ou in vous is the easier sound, like “oo” in “food”. Mixing them up changes the word: tu means “you”, while tout means “all”."
+      ],
+      "examples": [
+        {
+          "fr": "Salut ! Comment vas-tu ?",
+          "en": "Hi! How are you?"
+        },
+        {
+          "fr": "Tu es étudiante, n’est-ce pas ?",
+          "en": "You’re a student, aren’t you?",
+          "audio": "audio/03.08/01-answer.mp3"
+        },
+        {
+          "fr": "Et vous ?",
+          "en": "And you?"
+        }
+      ]
+    },
+    {
+      "title": "The French r",
+      "body": [
+        "The r is made at the back of the throat, close to where you say k, with a little friction. Keep the tip of your tongue down.",
+        "Start with merci, where the r is short, then try très and au revoir."
+      ],
+      "examples": [
+        {
+          "fr": "Merci beaucoup !",
+          "en": "Thank you very much!"
+        },
+        {
+          "fr": "Très bien, merci.",
+          "en": "Very well, thank you."
+        },
+        {
+          "fr": "Au revoir, monsieur !",
+          "en": "Goodbye, sir!"
+        }
+      ]
+    },
+    {
+      "title": "Sounding polite",
+      "body": [
+        "Add monsieur or madame after bonjour, merci and au revoir. It sounds friendly and respectful, and you do not need the person’s name.",
+        "Say bonjour when you walk into a shop, before you ask for anything. Skipping it can sound rude."
+      ],
+      "examples": [
+        {
+          "fr": "Bonjour, madame !",
+          "en": "Hello, ma’am!"
+        },
+        {
+          "fr": "Merci, monsieur.",
+          "en": "Thank you, sir."
+        },
+        {
+          "fr": "Au revoir, madame !",
+          "en": "Goodbye, ma’am!"
+        }
+      ]
     }
   ]
 }
