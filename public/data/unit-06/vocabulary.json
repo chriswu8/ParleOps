@@ -1038,6 +1038,430 @@
           ]
         }
       ]
+    },
+    {
+      "title": "The sky and the weather",
+      "extra": true,
+      "words": [
+        {
+          "forms": [
+            {
+              "fr": "le ciel",
+              "ipa": "lə sjɛl",
+              "say": "luh SYEL",
+              "gender": "m."
+            }
+          ],
+          "en": "the sky",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Le ciel est bleu.",
+              "en": "The sky is blue."
+            },
+            {
+              "fr": "Regarde le ciel !",
+              "en": "Look at the sky!"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le soleil",
+              "ipa": "lə sɔlɛj",
+              "say": "luh soh-LAY",
+              "gender": "m."
+            }
+          ],
+          "en": "the sun",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Il y a du soleil.",
+              "en": "It’s sunny."
+            },
+            {
+              "fr": "J’adore le soleil.",
+              "en": "I love the sun."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le nuage",
+              "ipa": "lə nɥaʒ",
+              "say": "luh NWAHZH",
+              "gender": "m."
+            }
+          ],
+          "en": "the cloud",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "un gros nuage noir",
+              "en": "a big black cloud"
+            },
+            {
+              "fr": "Il n’y a pas de nuages.",
+              "en": "There are no clouds."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la pluie",
+              "ipa": "la plɥi",
+              "say": "lah PLWEE",
+              "gender": "f."
+            }
+          ],
+          "en": "the rain",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Je marche sous la pluie.",
+              "en": "I’m walking in the rain."
+            },
+            {
+              "fr": "La pluie va arriver.",
+              "en": "The rain is coming."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la neige",
+              "ipa": "la nɛʒ",
+              "say": "lah NEZH",
+              "gender": "f."
+            }
+          ],
+          "en": "the snow",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "La neige est blanche.",
+              "en": "The snow is white."
+            },
+            {
+              "fr": "Les enfants aiment la neige.",
+              "en": "Children like snow."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le vent",
+              "ipa": "lə vɑ̃",
+              "say": "luh VAH(N)",
+              "gender": "m."
+            }
+          ],
+          "en": "the wind",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Il y a du vent.",
+              "en": "It’s windy."
+            },
+            {
+              "fr": "Le vent est froid.",
+              "en": "The wind is cold."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "l’orage",
+              "ipa": "lɔʁaʒ",
+              "say": "loh-RAHZH",
+              "gender": "m."
+            }
+          ],
+          "en": "the thunderstorm",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Il va y avoir un orage.",
+              "en": "There’s going to be a storm."
+            },
+            {
+              "fr": "Le chien a peur de l’orage.",
+              "en": "The dog is afraid of the storm."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la tempête",
+              "ipa": "la tɑ̃pɛt",
+              "say": "lah tah(n)-PET",
+              "gender": "f."
+            }
+          ],
+          "en": "the storm",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "une tempête de neige",
+              "en": "a snowstorm"
+            },
+            {
+              "fr": "La tempête arrive.",
+              "en": "The storm is coming."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le tonnerre",
+              "ipa": "lə tɔnɛʁ",
+              "say": "luh toh-NEHR",
+              "gender": "m."
+            }
+          ],
+          "en": "the thunder",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "J’entends le tonnerre.",
+              "en": "I hear thunder."
+            },
+            {
+              "fr": "Le tonnerre fait peur au chat.",
+              "en": "The thunder scares the cat."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la foudre",
+              "ipa": "la fudʁ",
+              "say": "lah FOODR",
+              "gender": "f."
+            }
+          ],
+          "en": "the lightning",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "La foudre tombe sur l’arbre.",
+              "en": "Lightning strikes the tree."
+            },
+            {
+              "fr": "Il a peur de la foudre.",
+              "en": "He’s afraid of lightning."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le brouillard",
+              "ipa": "lə bʁujaʁ",
+              "say": "luh broo-YAR",
+              "gender": "m."
+            }
+          ],
+          "en": "the fog",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Il y a du brouillard ce matin.",
+              "en": "It’s foggy this morning."
+            },
+            {
+              "fr": "Je conduis dans le brouillard.",
+              "en": "I’m driving in the fog."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la brume",
+              "ipa": "la bʁym",
+              "say": "lah BREWM",
+              "gender": "f."
+            }
+          ],
+          "en": "the mist",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "La brume est sur le lac.",
+              "en": "The mist is on the lake."
+            },
+            {
+              "fr": "une brume légère",
+              "en": "a light mist"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la lune",
+              "ipa": "la lyn",
+              "say": "lah LEWN",
+              "gender": "f."
+            }
+          ],
+          "en": "the moon",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "La lune est pleine.",
+              "en": "The moon is full."
+            },
+            {
+              "fr": "Je regarde la lune.",
+              "en": "I’m looking at the moon."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "l’étoile",
+              "ipa": "letwal",
+              "say": "lay-TWAHL",
+              "gender": "f."
+            }
+          ],
+          "en": "the star",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "une belle étoile",
+              "en": "a beautiful star"
+            },
+            {
+              "fr": "On voit les étoiles ce soir.",
+              "en": "You can see the stars tonight."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la comète",
+              "ipa": "la kɔmɛt",
+              "say": "lah koh-MET",
+              "gender": "f."
+            }
+          ],
+          "en": "the comet",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Une comète passe dans le ciel.",
+              "en": "A comet is crossing the sky."
+            },
+            {
+              "fr": "Tu vois la comète ?",
+              "en": "Do you see the comet?"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "l’aube",
+              "ipa": "lob",
+              "say": "LOHB",
+              "gender": "f."
+            }
+          ],
+          "en": "dawn",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Il part à l’aube.",
+              "en": "He leaves at dawn."
+            },
+            {
+              "fr": "L’aube est rose.",
+              "en": "The dawn is pink."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le lever du soleil",
+              "ipa": "lə ləve dy sɔlɛj",
+              "say": "luh luh-vay dew soh-LAY",
+              "gender": "m."
+            }
+          ],
+          "en": "the sunrise",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "On regarde le lever du soleil.",
+              "en": "We’re watching the sunrise."
+            },
+            {
+              "fr": "Le lever du soleil est à sept heures.",
+              "en": "Sunrise is at seven."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le coucher du soleil",
+              "ipa": "lə kuʃe dy sɔlɛj",
+              "say": "luh koo-shay dew soh-LAY",
+              "gender": "m."
+            }
+          ],
+          "en": "the sunset",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "un beau coucher du soleil",
+              "en": "a beautiful sunset"
+            },
+            {
+              "fr": "Le coucher du soleil est à cinq heures.",
+              "en": "Sunset is at five."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "l’atmosphère",
+              "ipa": "latmɔsfɛʁ",
+              "say": "laht-muss-FEHR",
+              "gender": "f."
+            }
+          ],
+          "en": "the atmosphere",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "l’atmosphère de la Terre",
+              "en": "the Earth’s atmosphere"
+            },
+            {
+              "fr": "L’atmosphère est calme.",
+              "en": "The atmosphere is calm."
+            }
+          ]
+        }
+      ]
     }
   ]
 }
