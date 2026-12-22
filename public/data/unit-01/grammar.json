@@ -1,0 +1,96 @@
+{
+  "grammar": [
+    {
+      "title": "1. The verb être (to be)",
+      "body": [
+        "Être tells people who you are, where you are from and how you are. It is the most useful French verb, and its forms do not follow a pattern, so learn them by ear.",
+        "On often replaces nous in everyday speech. It means “we” or “people”, and it takes the same form as il and elle."
+      ],
+      "table": {
+        "headers": [
+          "Person",
+          "French",
+          "Sounds like"
+        ],
+        "rows": [
+          [
+            "I am",
+            "je suis",
+            "zhuh SWEE"
+          ],
+          [
+            "you are (informal)",
+            "tu es",
+            "tew EH"
+          ],
+          [
+            "he is, she is",
+            "il est, elle est",
+            "ee-LEH, eh-LEH"
+          ],
+          [
+            "we are (everyday)",
+            "on est",
+            "oh(n)-NEH"
+          ],
+          [
+            "we are",
+            "nous sommes",
+            "noo SUM"
+          ],
+          [
+            "you are (polite or plural)",
+            "vous êtes",
+            "voo-ZET"
+          ],
+          [
+            "they are",
+            "ils sont, elles sont",
+            "eel SOH(N), el SOH(N)"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "fr": "Je suis de Québec.",
+          "en": "I’m from Québec City.",
+          "audio": "audio/03.13/03-answer.mp3"
+        },
+        {
+          "fr": "Tu es architecte ?",
+          "en": "Are you an architect?",
+          "audio": "audio/02.01/05.mp3"
+        },
+        {
+          "fr": "Elles sont au travail.",
+          "en": "They are at work.",
+          "audio": "audio/02.01/03.mp3"
+        }
+      ]
+    },
+    {
+      "title": "2. Tu or vous?",
+      "body": [
+        "Both words mean “you”. Say tu to one friend, relative or child. Say vous to a stranger, to someone you want to show respect, and to any group.",
+        "In the dialogue, Rachelle says vous to David because they have just met. She says tu to Marc because he is her friend. If you are not sure, start with vous."
+      ],
+      "examples": [
+        {
+          "fr": "Comment allez-vous ?",
+          "en": "How are you? (polite)",
+          "audio": "audio/03.12/06.mp3"
+        },
+        {
+          "fr": "Comment vas-tu ?",
+          "en": "How are you? (informal)",
+          "audio": "audio/03.12/04.mp3"
+        },
+        {
+          "fr": "Rosa et Mario, vous êtes italiens ?",
+          "en": "Rosa and Mario, are you Italian? (a group)"
+        }
+      ]
+    }
+  ],
+  "expressions": []
+}
