@@ -363,6 +363,27 @@
           "en": "We’ll expect you at eight."
         }
       ]
+    },
+    {
+      "title": "Soit, sois, soient",
+      "body": [
+        "Que je sois, que tu sois, qu’il soit and qu’ils soient all sound the same: swah. In the same way, aie, aies, ait and aient all sound like eh.",
+        "Aille sounds like “EYE”: que j’aille."
+      ],
+      "examples": [
+        {
+          "fr": "Il faut que je sois là.",
+          "en": "I have to be there."
+        },
+        {
+          "fr": "Il faut qu’ils soient là.",
+          "en": "They have to be there."
+        },
+        {
+          "fr": "Il faut que j’aille chez Inès.",
+          "en": "I have to go to Inès’s place."
+        }
+      ]
     }
   ]
 }
