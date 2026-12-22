@@ -4463,6 +4463,144 @@
           ]
         }
       ]
+    },
+    {
+      "title": "School and research",
+      "extra": true,
+      "words": [
+        {
+          "forms": [
+            {
+              "fr": "l’examen",
+              "ipa": "lɛɡzamɛ̃",
+              "say": "leg-zah-MEH(N)",
+              "gender": "m."
+            }
+          ],
+          "en": "the exam",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "J’ai réussi l’examen !",
+              "en": "I passed the exam!"
+            },
+            {
+              "fr": "L’examen a été difficile.",
+              "en": "The exam was difficult."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la dissertation",
+              "ipa": "la disɛʁtasjɔ̃",
+              "say": "lah dee-sehr-tah-SYOH(N)",
+              "gender": "f."
+            }
+          ],
+          "en": "the essay, the term paper",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "J’ai écrit ma dissertation.",
+              "en": "I wrote my paper."
+            },
+            {
+              "fr": "une dissertation de dix pages",
+              "en": "a ten-page paper"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la thèse",
+              "ipa": "la tɛz",
+              "say": "lah TEZ",
+              "gender": "f."
+            }
+          ],
+          "en": "the thesis",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Elle a fini sa thèse.",
+              "en": "She finished her thesis."
+            },
+            {
+              "fr": "une thèse sur Proust",
+              "en": "a thesis on Proust"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "l’étude",
+              "ipa": "letyd",
+              "say": "lay-TEWD",
+              "gender": "f."
+            }
+          ],
+          "en": "the study",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Une étude a montré le contraire.",
+              "en": "A study showed the opposite."
+            },
+            {
+              "fr": "une étude récente",
+              "en": "a recent study"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "les recherches",
+              "ipa": "le ʁəʃɛʁʃ",
+              "say": "lay ruh-SHEHRSH",
+              "gender": "f."
+            }
+          ],
+          "en": "research",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Il a fait des recherches.",
+              "en": "He did some research."
+            },
+            {
+              "fr": "des recherches sur le climat",
+              "en": "research on the climate"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le programme",
+              "ipa": "lə pʁɔɡʁam",
+              "say": "luh proh-GRAHM",
+              "gender": "m."
+            }
+          ],
+          "en": "the program",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "J’ai lu le programme du festival.",
+              "en": "I read the festival program."
+            },
+            {
+              "fr": "un programme d’études",
+              "en": "a course of study"
+            }
+          ]
+        }
+      ]
     }
   ]
 }
