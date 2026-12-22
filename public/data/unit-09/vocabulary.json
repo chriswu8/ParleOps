@@ -3044,6 +3044,474 @@
           ]
         }
       ]
+    },
+    {
+      "title": "More travel verbs",
+      "extra": true,
+      "words": [
+        {
+          "forms": [
+            {
+              "fr": "dormir",
+              "ipa": "dɔʁmiʁ",
+              "say": "dor-MEER"
+            }
+          ],
+          "en": "to sleep",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Je dors bien à l’hôtel.",
+              "en": "I sleep well at the hotel."
+            },
+            {
+              "fr": "Ils dorment dans le train.",
+              "en": "They’re sleeping on the train."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "sortir",
+              "ipa": "sɔʁtiʁ",
+              "say": "sor-TEER"
+            }
+          ],
+          "en": "to go out",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "On sort ce soir ?",
+              "en": "Shall we go out tonight?"
+            },
+            {
+              "fr": "Elle sort de la gare.",
+              "en": "She’s coming out of the station."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "servir",
+              "ipa": "sɛʁviʁ",
+              "say": "sehr-VEER"
+            }
+          ],
+          "en": "to serve",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "On sert le petit déjeuner à sept heures.",
+              "en": "Breakfast is served at seven."
+            },
+            {
+              "fr": "Ils servent du café dans le train.",
+              "en": "They serve coffee on the train."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "sentir",
+              "ipa": "sɑ̃tiʁ",
+              "say": "sah(n)-TEER"
+            }
+          ],
+          "en": "to smell, to feel",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Ça sent bon !",
+              "en": "That smells good!"
+            },
+            {
+              "fr": "Je sens la mer.",
+              "en": "I can smell the sea."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "mentir",
+              "ipa": "mɑ̃tiʁ",
+              "say": "mah(n)-TEER"
+            }
+          ],
+          "en": "to lie",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Il ne ment jamais.",
+              "en": "He never lies."
+            },
+            {
+              "fr": "Tu mens !",
+              "en": "You’re lying!"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "recevoir",
+              "ipa": "ʁəsəvwaʁ",
+              "say": "ruh-suh-VWAR"
+            }
+          ],
+          "en": "to receive, to have guests",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Je reçois un message.",
+              "en": "I’m receiving a message."
+            },
+            {
+              "fr": "Ils reçoivent des amis.",
+              "en": "They’re having friends over."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "apercevoir",
+              "ipa": "apɛʁsəvwaʁ",
+              "say": "ah-pehr-suh-VWAR"
+            }
+          ],
+          "en": "to catch sight of",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "J’aperçois la mer !",
+              "en": "I can see the sea!"
+            },
+            {
+              "fr": "On aperçoit la tour.",
+              "en": "You can just see the tower."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "décevoir",
+              "ipa": "desəvwaʁ",
+              "say": "day-suh-VWAR"
+            }
+          ],
+          "en": "to disappoint",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "L’hôtel nous déçoit.",
+              "en": "The hotel is disappointing us."
+            },
+            {
+              "fr": "Je ne veux pas te décevoir.",
+              "en": "I don’t want to disappoint you."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "conduire",
+              "ipa": "kɔ̃dɥiʁ",
+              "say": "koh(n)-DWEER"
+            }
+          ],
+          "en": "to drive",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Tu conduis trop vite.",
+              "en": "You drive too fast."
+            },
+            {
+              "fr": "Elle conduit bien.",
+              "en": "She drives well."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "traduire",
+              "ipa": "tʁadɥiʁ",
+              "say": "trah-DWEER"
+            }
+          ],
+          "en": "to translate",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Rachelle traduit pour moi.",
+              "en": "Rachelle translates for me."
+            },
+            {
+              "fr": "Traduisez cette phrase.",
+              "en": "Translate this sentence."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "construire",
+              "ipa": "kɔ̃stʁɥiʁ",
+              "say": "koh(n)ss-TRWEER"
+            }
+          ],
+          "en": "to build",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "On construit un nouvel hôtel.",
+              "en": "They’re building a new hotel."
+            },
+            {
+              "fr": "Ils construisent une maison.",
+              "en": "They’re building a house."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "détruire",
+              "ipa": "detʁɥiʁ",
+              "say": "day-TRWEER"
+            }
+          ],
+          "en": "to destroy",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "La tempête détruit la plage.",
+              "en": "The storm is destroying the beach."
+            },
+            {
+              "fr": "Le feu détruit la forêt.",
+              "en": "The fire is destroying the forest."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "produire",
+              "ipa": "pʁɔdɥiʁ",
+              "say": "proh-DWEER"
+            }
+          ],
+          "en": "to produce",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Cette région produit du vin.",
+              "en": "This region produces wine."
+            },
+            {
+              "fr": "La France produit beaucoup de fromages.",
+              "en": "France produces a lot of cheeses."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "réduire",
+              "ipa": "ʁedɥiʁ",
+              "say": "ray-DWEER"
+            }
+          ],
+          "en": "to reduce",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "On réduit le prix.",
+              "en": "They’re lowering the price."
+            },
+            {
+              "fr": "Réduisez votre vitesse.",
+              "en": "Reduce your speed."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "séduire",
+              "ipa": "sedɥiʁ",
+              "say": "say-DWEER"
+            }
+          ],
+          "en": "to charm",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Cette ville me séduit.",
+              "en": "This city charms me."
+            },
+            {
+              "fr": "Il séduit tout le monde.",
+              "en": "He charms everyone."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "suivre",
+              "ipa": "sɥivʁ",
+              "say": "SWEEVR"
+            }
+          ],
+          "en": "to follow, to take (a class)",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Suivez-moi !",
+              "en": "Follow me!"
+            },
+            {
+              "fr": "Je suis un cours de français.",
+              "en": "I’m taking a French class."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "poursuivre",
+              "ipa": "puʁsɥivʁ",
+              "say": "poor-SWEEVR"
+            }
+          ],
+          "en": "to continue, to pursue",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Nous poursuivons notre voyage.",
+              "en": "We’re continuing our trip."
+            },
+            {
+              "fr": "Le chien poursuit le chat.",
+              "en": "The dog is chasing the cat."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "vivre",
+              "ipa": "vivʁ",
+              "say": "VEEVR"
+            }
+          ],
+          "en": "to live",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Ils vivent à Montréal.",
+              "en": "They live in Montréal."
+            },
+            {
+              "fr": "On vit bien ici.",
+              "en": "Life is good here."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "survivre à",
+              "ipa": "syʁvivʁ a",
+              "say": "sewr-VEEVR ah"
+            }
+          ],
+          "en": "to survive",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Il a survécu à l’accident.",
+              "en": "He survived the accident."
+            },
+            {
+              "fr": "On survit sans téléphone !",
+              "en": "You can survive without a phone!"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "courir",
+              "ipa": "kuʁiʁ",
+              "say": "koo-REER"
+            }
+          ],
+          "en": "to run",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Je cours pour prendre le train.",
+              "en": "I’m running to catch the train."
+            },
+            {
+              "fr": "Ils courent dans la gare.",
+              "en": "They’re running through the station."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "parcourir",
+              "ipa": "paʁkuʁiʁ",
+              "say": "par-koo-REER"
+            }
+          ],
+          "en": "to travel through",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Nous parcourons l’Europe.",
+              "en": "We’re traveling through Europe."
+            },
+            {
+              "fr": "Elle parcourt le journal.",
+              "en": "She’s skimming the newspaper."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "connaître",
+              "ipa": "kɔnɛtʁ",
+              "say": "koh-NETR"
+            }
+          ],
+          "en": "to know (a person or place)",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Je connais bien Québec.",
+              "en": "I know Québec City well."
+            },
+            {
+              "fr": "Vous connaissez cet hôtel ?",
+              "en": "Do you know this hotel?"
+            }
+          ]
+        }
+      ]
     }
   ]
 }
