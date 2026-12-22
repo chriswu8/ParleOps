@@ -110,7 +110,7 @@
       "number": 16,
       "title": "Aux nouvelles",
       "summary": "Follow the news, and explain causes and results.",
-      "ready": false
+      "ready": true
     },
     {
       "id": "unit-17",

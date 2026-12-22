@@ -19,7 +19,7 @@ Work from the top. Each item should land as several small commits.
 - [x] Unit 13: Entre amis
 - [x] Unit 14: Ça s’écrit comment ?
 - [x] Unit 15: On m’a dit que...
-- [ ] Unit 16: Aux nouvelles
+- [x] Unit 16: Aux nouvelles
 - [ ] Unit 17: Quand tout sera prêt
 - [ ] Unit 18: Je me fais couper les cheveux
 - [ ] Unit 19: À mon avis
