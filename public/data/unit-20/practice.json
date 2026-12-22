@@ -118,6 +118,38 @@
           "hint": "What a beautiful story!"
         }
       ]
+    },
+    {
+      "type": "repeat",
+      "title": "Repeat after me",
+      "instructions": "You hear each sentence twice, with a pause in between for you to speak. Try 0.75x first.",
+      "items": [
+        {
+          "fr": "Il était une fois une princesse.",
+          "en": "Once upon a time there was a princess.",
+          "tip": "Link était and une with a t: ay-teh-tewn."
+        },
+        {
+          "fr": "« Pourquoi ? » demanda-t-elle.",
+          "en": "“Why?” she asked.",
+          "tip": "The t only joins the two vowels."
+        },
+        {
+          "fr": "J’ai la chair de poule.",
+          "en": "I have goosebumps.",
+          "tip": "Chair sounds just like cher."
+        },
+        {
+          "fr": "Ils vécurent heureux.",
+          "en": "They lived happily.",
+          "tip": "Vécurent is vay-KEWR. The -ent is silent."
+        },
+        {
+          "fr": "Où votre frère habite-t-il ?",
+          "en": "Where does your brother live?",
+          "tip": "Your voice falls at the end."
+        }
+      ]
     }
   ]
 }
