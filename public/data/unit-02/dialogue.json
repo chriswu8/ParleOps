@@ -1,0 +1,261 @@
+{
+  "setting": "Marc visits Rachelle in her new apartment in Montréal. They are friends, so they say tu.",
+  "lines": [
+    {
+      "speaker": "Rachelle",
+      "fr": "Salut, Marc ! Voilà mon nouvel appartement.",
+      "en": "Hi, Marc! Here’s my new apartment.",
+      "guide": [
+        {
+          "word": "nouvel appartement",
+          "ipa": "nuvɛl‿apaʁtəmɑ̃",
+          "say": "noo-veh-lah-par-tuh-MAH(N)"
+        }
+      ]
+    },
+    {
+      "speaker": "Marc",
+      "fr": "Il est très beau !",
+      "en": "It’s really nice!",
+      "guide": [
+        {
+          "word": "beau",
+          "ipa": "bo",
+          "say": "BOH"
+        }
+      ]
+    },
+    {
+      "speaker": "Rachelle",
+      "fr": "Merci ! Il est petit, mais agréable.",
+      "en": "Thanks! It’s small but pleasant.",
+      "guide": [
+        {
+          "word": "petit",
+          "ipa": "pəti",
+          "say": "puh-TEE"
+        },
+        {
+          "word": "mais agréable",
+          "ipa": "mɛz‿aɡʁeabl",
+          "say": "meh-zah-gray-AHBL"
+        }
+      ]
+    },
+    {
+      "speaker": "Rachelle",
+      "fr": "Il y a une chambre, une cuisine et un salon.",
+      "en": "There’s a bedroom, a kitchen and a living room.",
+      "guide": [
+        {
+          "word": "Il y a",
+          "ipa": "il‿ij‿a",
+          "say": "eel-ee-YAH"
+        },
+        {
+          "word": "chambre",
+          "ipa": "ʃɑ̃bʁ",
+          "say": "SHAH(N)BR"
+        },
+        {
+          "word": "cuisine",
+          "ipa": "kɥizin",
+          "say": "kwee-ZEEN"
+        }
+      ]
+    },
+    {
+      "speaker": "Marc",
+      "fr": "La cuisine est grande !",
+      "en": "The kitchen is big!",
+      "guide": [
+        {
+          "word": "grande",
+          "ipa": "ɡʁɑ̃d",
+          "say": "GRAH(N)D"
+        }
+      ]
+    },
+    {
+      "speaker": "Rachelle",
+      "fr": "Oui, et il y a une table avec quatre chaises.",
+      "en": "Yes, and there’s a table with four chairs.",
+      "guide": [
+        {
+          "word": "quatre chaises",
+          "ipa": "katʁə ʃɛz",
+          "say": "kah-truh SHEZ"
+        }
+      ]
+    },
+    {
+      "speaker": "Marc",
+      "fr": "Tu as un jardin ?",
+      "en": "Do you have a garden?",
+      "guide": [
+        {
+          "word": "as un",
+          "ipa": "a ɛ̃",
+          "say": "ah eh(n)"
+        },
+        {
+          "word": "jardin",
+          "ipa": "ʒaʁdɛ̃",
+          "say": "zhar-DEH(N)"
+        }
+      ]
+    },
+    {
+      "speaker": "Rachelle",
+      "fr": "Non, je n’ai pas de jardin.",
+      "en": "No, I don’t have a garden.",
+      "guide": [
+        {
+          "word": "n’ai pas",
+          "ipa": "ne pa",
+          "say": "nay PAH"
+        }
+      ]
+    },
+    {
+      "speaker": "Marc",
+      "fr": "Et dans le salon, qu’est-ce que tu as ?",
+      "en": "And in the living room, what do you have?",
+      "guide": [
+        {
+          "word": "qu’est-ce que",
+          "ipa": "kɛskə",
+          "say": "KESS-kuh"
+        }
+      ]
+    },
+    {
+      "speaker": "Rachelle",
+      "fr": "J’ai un vélo rouge.",
+      "en": "I have a red bicycle.",
+      "guide": [
+        {
+          "word": "vélo",
+          "ipa": "velo",
+          "say": "vay-LOH"
+        },
+        {
+          "word": "rouge",
+          "ipa": "ʁuʒ",
+          "say": "ROOZH"
+        }
+      ],
+      "audio": "audio/02.09/01.mp3"
+    },
+    {
+      "speaker": "Marc",
+      "fr": "As-tu un chat ?",
+      "en": "Do you have a cat?",
+      "guide": [
+        {
+          "word": "chat",
+          "ipa": "ʃa",
+          "say": "SHAH"
+        }
+      ],
+      "audio": "audio/03.09/01.mp3"
+    },
+    {
+      "speaker": "Rachelle",
+      "fr": "Oui, il est là-bas, devant la fenêtre.",
+      "en": "Yes, he’s over there, in front of the window.",
+      "guide": [
+        {
+          "word": "là-bas",
+          "ipa": "laba",
+          "say": "lah-BAH"
+        },
+        {
+          "word": "devant",
+          "ipa": "dəvɑ̃",
+          "say": "duh-VAH(N)"
+        },
+        {
+          "word": "fenêtre",
+          "ipa": "fənɛtʁ",
+          "say": "fuh-NETR"
+        }
+      ]
+    },
+    {
+      "speaker": "Marc",
+      "fr": "Ah oui, il est gris et blanc !",
+      "en": "Oh yes, he’s gray and white!",
+      "guide": [
+        {
+          "word": "gris",
+          "ipa": "ɡʁi",
+          "say": "GREE"
+        },
+        {
+          "word": "blanc",
+          "ipa": "blɑ̃",
+          "say": "BLAH(N)"
+        }
+      ]
+    },
+    {
+      "speaker": "Rachelle",
+      "fr": "Il a trois ans, et il a toujours faim.",
+      "en": "He’s three years old, and he’s always hungry.",
+      "guide": [
+        {
+          "word": "trois ans",
+          "ipa": "tʁwaz‿ɑ̃",
+          "say": "trwah-ZAH(N)"
+        },
+        {
+          "word": "faim",
+          "ipa": "fɛ̃",
+          "say": "FEH(N)"
+        }
+      ]
+    },
+    {
+      "speaker": "Marc",
+      "fr": "Moi aussi, j’ai faim !",
+      "en": "I’m hungry too!",
+      "guide": [
+        {
+          "word": "Moi aussi",
+          "ipa": "mwa osi",
+          "say": "mwah oh-SEE"
+        }
+      ]
+    },
+    {
+      "speaker": "Rachelle",
+      "fr": "Il y a un café à côté.",
+      "en": "There’s a café next door.",
+      "guide": [
+        {
+          "word": "à côté",
+          "ipa": "a kote",
+          "say": "ah koh-TAY"
+        }
+      ]
+    },
+    {
+      "speaker": "Marc",
+      "fr": "Parfait ! Tu es prête ?",
+      "en": "Perfect! Are you ready?",
+      "guide": [
+        {
+          "word": "Parfait",
+          "ipa": "paʁfɛ",
+          "say": "par-FEH"
+        },
+        {
+          "word": "prête",
+          "ipa": "pʁɛt",
+          "say": "PRET"
+        }
+      ]
+    }
+  ]
+}
