@@ -212,6 +212,27 @@
           "en": "We’ve known each other for ten years."
         }
       ]
+    },
+    {
+      "title": "7. When se changes the meaning",
+      "body": [
+        "Some verbs mean something new with se: entendre (to hear), s’entendre (to get along). Mettre (to put), se mettre à (to start). Tromper (to deceive), se tromper (to be mistaken).",
+        "Many need de: se souvenir de, s’occuper de, se passer de, se rendre compte de."
+      ],
+      "examples": [
+        {
+          "fr": "Je me souviens de cette maison.",
+          "en": "I remember this house."
+        },
+        {
+          "fr": "Il se mettait à chanter.",
+          "en": "He would start singing."
+        },
+        {
+          "fr": "Tu t’entends bien avec ta sœur ?",
+          "en": "Do you get along well with your sister?"
+        }
+      ]
     }
   ],
   "expressions": [
