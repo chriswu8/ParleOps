@@ -1934,6 +1934,320 @@
           ]
         }
       ]
+    },
+    {
+      "title": "Bread, breakfast and sweets",
+      "extra": true,
+      "words": [
+        {
+          "forms": [
+            {
+              "fr": "la baguette",
+              "ipa": "la baɡɛt",
+              "say": "lah bah-GET",
+              "gender": "f."
+            }
+          ],
+          "en": "the baguette",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Une baguette, s’il vous plaît.",
+              "en": "A baguette, please."
+            },
+            {
+              "fr": "La baguette est encore chaude.",
+              "en": "The baguette is still warm."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le croissant",
+              "ipa": "lə kʁwasɑ̃",
+              "say": "luh krwah-SAH(N)",
+              "gender": "m."
+            }
+          ],
+          "en": "the croissant",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "un café et un croissant",
+              "en": "a coffee and a croissant"
+            },
+            {
+              "fr": "Les croissants sont frais.",
+              "en": "The croissants are fresh."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le pain au chocolat",
+              "ipa": "lə pɛ̃ o ʃɔkɔla",
+              "say": "luh peh(n) oh shoh-koh-LAH",
+              "gender": "m."
+            }
+          ],
+          "en": "the chocolate croissant",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "deux pains au chocolat",
+              "en": "two chocolate croissants"
+            },
+            {
+              "fr": "Elle mange un pain au chocolat.",
+              "en": "She’s eating a chocolate croissant."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le petit pain",
+              "ipa": "lə pəti pɛ̃",
+              "say": "luh puh-tee PEH(N)",
+              "gender": "m."
+            }
+          ],
+          "en": "the roll",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "des petits pains chauds",
+              "en": "warm rolls"
+            },
+            {
+              "fr": "Il prend un petit pain.",
+              "en": "He’s having a roll."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la tartine",
+              "ipa": "la taʁtin",
+              "say": "lah tar-TEEN",
+              "gender": "f."
+            }
+          ],
+          "en": "the slice of bread with a spread",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "une tartine de confiture",
+              "en": "a slice of bread with jam"
+            },
+            {
+              "fr": "Je mange deux tartines.",
+              "en": "I eat two slices of bread and butter."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le beurre",
+              "ipa": "lə bœʁ",
+              "say": "luh BUHR",
+              "gender": "m."
+            }
+          ],
+          "en": "butter",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "du pain et du beurre",
+              "en": "bread and butter"
+            },
+            {
+              "fr": "Il n’y a pas de beurre.",
+              "en": "There’s no butter."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la confiture",
+              "ipa": "la kɔ̃fityʁ",
+              "say": "lah koh(n)-fee-TEWR",
+              "gender": "f."
+            }
+          ],
+          "en": "jam",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "de la confiture d’abricots",
+              "en": "apricot jam"
+            },
+            {
+              "fr": "J’aime la confiture.",
+              "en": "I like jam."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "les céréales",
+              "ipa": "le seʁeal",
+              "say": "lay say-ray-AHL",
+              "gender": "f."
+            }
+          ],
+          "en": "cereal",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "un bol de céréales",
+              "en": "a bowl of cereal"
+            },
+            {
+              "fr": "Je prends des céréales.",
+              "en": "I’m having cereal."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le yaourt",
+              "ipa": "lə jauʁt",
+              "say": "luh yah-OORT",
+              "gender": "m."
+            }
+          ],
+          "en": "yogurt",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "un yaourt aux fruits",
+              "en": "a fruit yogurt"
+            },
+            {
+              "fr": "Elle mange un yaourt.",
+              "en": "She’s eating a yogurt."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la crème",
+              "ipa": "la kʁɛm",
+              "say": "lah KREM",
+              "gender": "f."
+            }
+          ],
+          "en": "cream",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "un café crème",
+              "en": "a coffee with cream"
+            },
+            {
+              "fr": "des fraises avec de la crème",
+              "en": "strawberries with cream"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le chocolat",
+              "ipa": "lə ʃɔkɔla",
+              "say": "luh shoh-koh-LAH",
+              "gender": "m."
+            }
+          ],
+          "en": "chocolate",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "un gâteau au chocolat",
+              "en": "a chocolate cake"
+            },
+            {
+              "fr": "J’adore le chocolat noir.",
+              "en": "I love dark chocolate."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la glace",
+              "ipa": "la ɡlas",
+              "say": "lah GLAHSS",
+              "gender": "f."
+            }
+          ],
+          "en": "ice cream",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "une glace à la vanille",
+              "en": "a vanilla ice cream"
+            },
+            {
+              "fr": "Tu veux une glace ?",
+              "en": "Do you want an ice cream?"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la tarte",
+              "ipa": "la taʁt",
+              "say": "lah TART",
+              "gender": "f."
+            }
+          ],
+          "en": "the tart, the pie",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "une tarte aux pommes",
+              "en": "an apple pie"
+            },
+            {
+              "fr": "La tarte est dans le four.",
+              "en": "The pie is in the oven."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le sandwich",
+              "ipa": "lə sɑ̃dwitʃ",
+              "say": "luh sah(n)-DWEETSH",
+              "gender": "m."
+            }
+          ],
+          "en": "the sandwich",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "un sandwich au fromage",
+              "en": "a cheese sandwich"
+            },
+            {
+              "fr": "Je prends un sandwich.",
+              "en": "I’ll have a sandwich."
+            }
+          ]
+        }
+      ]
     }
   ]
 }
