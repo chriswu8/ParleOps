@@ -2576,6 +2576,684 @@
           ]
         }
       ]
+    },
+    {
+      "title": "Verbs like acheter, préférer and payer",
+      "extra": true,
+      "words": [
+        {
+          "forms": [
+            {
+              "fr": "préférer",
+              "ipa": "pʁefeʁe",
+              "say": "pray-fay-RAY"
+            }
+          ],
+          "en": "to prefer",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Je préfère la veste noire.",
+              "en": "I prefer the black jacket."
+            },
+            {
+              "fr": "Que préférez-vous ?",
+              "en": "What do you prefer?"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "amener",
+              "ipa": "amne",
+              "say": "ahm-NAY"
+            }
+          ],
+          "en": "to bring (someone)",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "J’amène ma sœur.",
+              "en": "I’m bringing my sister."
+            },
+            {
+              "fr": "Il amène ses enfants.",
+              "en": "He’s bringing his children."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "emmener",
+              "ipa": "ɑ̃mne",
+              "say": "ah(n)m-NAY"
+            }
+          ],
+          "en": "to take (someone)",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Je t’emmène au magasin.",
+              "en": "I’m taking you to the store."
+            },
+            {
+              "fr": "Elle emmène son fils à l’école.",
+              "en": "She takes her son to school."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "enlever",
+              "ipa": "ɑ̃lve",
+              "say": "ah(n)l-VAY"
+            }
+          ],
+          "en": "to take off, to remove",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Il enlève son manteau.",
+              "en": "He’s taking off his coat."
+            },
+            {
+              "fr": "Enlève tes chaussures.",
+              "en": "Take off your shoes."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "peser",
+              "ipa": "pəze",
+              "say": "puh-ZAY"
+            }
+          ],
+          "en": "to weigh",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Ce sac pèse deux kilos.",
+              "en": "This bag weighs two kilos."
+            },
+            {
+              "fr": "Combien pèses-tu ?",
+              "en": "How much do you weigh?"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "lever",
+              "ipa": "ləve",
+              "say": "luh-VAY"
+            }
+          ],
+          "en": "to raise, to lift",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Levez la main.",
+              "en": "Raise your hand."
+            },
+            {
+              "fr": "Il lève son verre.",
+              "en": "He raises his glass."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "élever",
+              "ipa": "elve",
+              "say": "ayl-VAY"
+            }
+          ],
+          "en": "to raise, to bring up",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Elle élève trois enfants.",
+              "en": "She’s raising three children."
+            },
+            {
+              "fr": "Ils élèvent des chevaux.",
+              "en": "They raise horses."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "soulever",
+              "ipa": "sulve",
+              "say": "sool-VAY"
+            }
+          ],
+          "en": "to lift up",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Je ne peux pas soulever ce sac.",
+              "en": "I can’t lift this bag."
+            },
+            {
+              "fr": "Il soulève la valise.",
+              "en": "He’s lifting the suitcase."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "mener",
+              "ipa": "məne",
+              "say": "muh-NAY"
+            }
+          ],
+          "en": "to lead",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Cette rue mène au marché.",
+              "en": "This street leads to the market."
+            },
+            {
+              "fr": "Elle mène une vie calme.",
+              "en": "She leads a quiet life."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "promener",
+              "ipa": "pʁɔmne",
+              "say": "prum-NAY"
+            }
+          ],
+          "en": "to walk (a dog)",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Je promène le chien.",
+              "en": "I’m walking the dog."
+            },
+            {
+              "fr": "Il promène son chien le soir.",
+              "en": "He walks his dog in the evening."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "achever",
+              "ipa": "aʃve",
+              "say": "ahsh-VAY"
+            }
+          ],
+          "en": "to finish, to complete",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Elle achève son travail.",
+              "en": "She’s completing her work."
+            },
+            {
+              "fr": "Il achève son roman.",
+              "en": "He’s finishing his novel."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "geler",
+              "ipa": "ʒəle",
+              "say": "zhuh-LAY"
+            }
+          ],
+          "en": "to freeze",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Il gèle ce matin.",
+              "en": "It’s freezing this morning."
+            },
+            {
+              "fr": "Le lac gèle en hiver.",
+              "en": "The lake freezes in winter."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "appeler",
+              "ipa": "aple",
+              "say": "ah-PLAY"
+            }
+          ],
+          "en": "to call",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Je t’appelle ce soir.",
+              "en": "I’ll call you tonight."
+            },
+            {
+              "fr": "Nous appelons la vendeuse.",
+              "en": "We’re calling the saleswoman."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "jeter",
+              "ipa": "ʒəte",
+              "say": "zhuh-TAY"
+            }
+          ],
+          "en": "to throw, to throw away",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Je jette ce vieux pull.",
+              "en": "I’m throwing away this old sweater."
+            },
+            {
+              "fr": "Ne jetez rien !",
+              "en": "Don’t throw anything away!"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "répéter",
+              "ipa": "ʁepete",
+              "say": "ray-pay-TAY"
+            }
+          ],
+          "en": "to repeat",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Répétez, s’il vous plaît.",
+              "en": "Repeat, please."
+            },
+            {
+              "fr": "Il répète la phrase.",
+              "en": "He’s repeating the sentence."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "célébrer",
+              "ipa": "selebʁe",
+              "say": "say-lay-BRAY"
+            }
+          ],
+          "en": "to celebrate",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "On célèbre son anniversaire.",
+              "en": "We’re celebrating his birthday."
+            },
+            {
+              "fr": "Ils célèbrent la victoire.",
+              "en": "They’re celebrating the victory."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "compléter",
+              "ipa": "kɔ̃plete",
+              "say": "koh(n)-play-TAY"
+            }
+          ],
+          "en": "to complete",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Complétez la phrase.",
+              "en": "Complete the sentence."
+            },
+            {
+              "fr": "Elle complète sa collection.",
+              "en": "She’s completing her collection."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "considérer",
+              "ipa": "kɔ̃sideʁe",
+              "say": "koh(n)-see-day-RAY"
+            }
+          ],
+          "en": "to consider",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Je considère Marc comme un frère.",
+              "en": "I consider Marc a brother."
+            },
+            {
+              "fr": "Il considère le prix.",
+              "en": "He’s considering the price."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "exagérer",
+              "ipa": "ɛɡzaʒeʁe",
+              "say": "eg-zah-zhay-RAY"
+            }
+          ],
+          "en": "to exaggerate",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Tu exagères !",
+              "en": "You’re exaggerating!"
+            },
+            {
+              "fr": "Il exagère toujours.",
+              "en": "He always exaggerates."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "inquiéter",
+              "ipa": "ɛ̃kjete",
+              "say": "eh(n)-kyay-TAY"
+            }
+          ],
+          "en": "to worry",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Ce prix m’inquiète.",
+              "en": "This price worries me."
+            },
+            {
+              "fr": "Tu inquiètes ta mère.",
+              "en": "You’re worrying your mother."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "posséder",
+              "ipa": "pɔsede",
+              "say": "poh-say-DAY"
+            }
+          ],
+          "en": "to own",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Elle possède deux magasins.",
+              "en": "She owns two stores."
+            },
+            {
+              "fr": "Il ne possède rien.",
+              "en": "He owns nothing."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "suggérer",
+              "ipa": "syɡʒeʁe",
+              "say": "sewg-zhay-RAY"
+            }
+          ],
+          "en": "to suggest",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Que suggérez-vous ?",
+              "en": "What do you suggest?"
+            },
+            {
+              "fr": "Je suggère le bleu.",
+              "en": "I suggest the blue one."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "révéler",
+              "ipa": "ʁevele",
+              "say": "ray-vay-LAY"
+            }
+          ],
+          "en": "to reveal",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Il révèle son secret.",
+              "en": "He’s revealing his secret."
+            },
+            {
+              "fr": "Ce livre révèle la vérité.",
+              "en": "This book reveals the truth."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "céder",
+              "ipa": "sede",
+              "say": "say-DAY"
+            }
+          ],
+          "en": "to give in, to give up",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Je ne cède pas !",
+              "en": "I’m not giving in!"
+            },
+            {
+              "fr": "Il cède sa place.",
+              "en": "He’s giving up his seat."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "pénétrer",
+              "ipa": "penetʁe",
+              "say": "pay-nay-TRAY"
+            }
+          ],
+          "en": "to enter, to penetrate",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "L’eau pénètre dans mes chaussures.",
+              "en": "Water is getting into my shoes."
+            },
+            {
+              "fr": "Le froid pénètre partout.",
+              "en": "The cold gets in everywhere."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "envoyer",
+              "ipa": "ɑ̃vwaje",
+              "say": "ah(n)-vwah-YAY"
+            }
+          ],
+          "en": "to send",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "J’envoie un message.",
+              "en": "I’m sending a message."
+            },
+            {
+              "fr": "Vous envoyez le paquet ?",
+              "en": "Are you sending the package?"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "employer",
+              "ipa": "ɑ̃plwaje",
+              "say": "ah(n)-plwah-YAY"
+            }
+          ],
+          "en": "to use, to employ",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Le magasin emploie dix personnes.",
+              "en": "The store employs ten people."
+            },
+            {
+              "fr": "J’emploie ce mot souvent.",
+              "en": "I use this word often."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "nettoyer",
+              "ipa": "nɛtwaje",
+              "say": "neh-twah-YAY"
+            }
+          ],
+          "en": "to clean",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Il nettoie ses chaussures.",
+              "en": "He’s cleaning his shoes."
+            },
+            {
+              "fr": "Nous nettoyons la cuisine.",
+              "en": "We’re cleaning the kitchen."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "essuyer",
+              "ipa": "esɥije",
+              "say": "ay-swee-YAY"
+            }
+          ],
+          "en": "to wipe",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "J’essuie mes lunettes.",
+              "en": "I’m wiping my glasses."
+            },
+            {
+              "fr": "Essuie la table.",
+              "en": "Wipe the table."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "appuyer sur",
+              "ipa": "apɥije syʁ",
+              "say": "ah-pwee-yay SEWR"
+            }
+          ],
+          "en": "to press",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Appuyez sur le bouton.",
+              "en": "Press the button."
+            },
+            {
+              "fr": "J’appuie sur la touche.",
+              "en": "I’m pressing the key."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "ennuyer",
+              "ipa": "ɑ̃nɥije",
+              "say": "ah(n)-nwee-YAY"
+            }
+          ],
+          "en": "to bore, to annoy",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Les magasins m’ennuient.",
+              "en": "Stores bore me."
+            },
+            {
+              "fr": "Je t’ennuie ?",
+              "en": "Am I bothering you?"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "aboyer",
+              "ipa": "abwaje",
+              "say": "ah-bwah-YAY"
+            }
+          ],
+          "en": "to bark",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Le chien aboie.",
+              "en": "The dog is barking."
+            },
+            {
+              "fr": "Pourquoi est-ce qu’il aboie ?",
+              "en": "Why is he barking?"
+            }
+          ]
+        }
+      ]
     }
   ]
 }
