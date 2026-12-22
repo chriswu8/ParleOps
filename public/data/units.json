@@ -19,7 +19,7 @@
       "number": 3,
       "title": "Ma semaine",
       "summary": "Talk about days, routines and what you like.",
-      "ready": false
+      "ready": true
     },
     {
       "id": "unit-04",

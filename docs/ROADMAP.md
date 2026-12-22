@@ -6,7 +6,7 @@ Work from the top. Each item should land as several small commits.
 
 - [x] Unit 1: Premières rencontres
 - [x] Unit 2: Autour de moi
-- [ ] Unit 3: Ma semaine
+- [x] Unit 3: Ma semaine
 - [ ] Units 4 to 12: confirm the textbook chapters, then write one unit at a time
 
 ## App
