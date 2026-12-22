@@ -27,6 +27,9 @@
           "en": "It’s ten past eight.",
           "audio": "audio/04.07/02-question.mp3"
         }
+      ],
+      "articles": [
+        "words-for-time"
       ]
     },
     {
@@ -74,6 +77,9 @@
           "fr": "J’ai froid.",
           "en": "I’m cold."
         }
+      ],
+      "articles": [
+        "il-with-nobody"
       ]
     },
     {
@@ -160,6 +166,9 @@
           "en": "They want to buy a house.",
           "audio": "audio/07.06/10.mp3"
         }
+      ],
+      "articles": [
+        "faire-makes-and-does"
       ]
     },
     {
@@ -235,6 +244,9 @@
           "fr": "trois mille étudiants",
           "en": "three thousand students"
         }
+      ],
+      "articles": [
+        "france-and-quebec"
       ]
     },
     {
@@ -256,6 +268,9 @@
           "fr": "Il pleut depuis ce matin.",
           "en": "It’s been raining since this morning."
         }
+      ],
+      "articles": [
+        "one-present"
       ]
     },
     {
@@ -303,6 +318,9 @@
           "en": "It’s six in the evening.",
           "audio": "audio/04.08/03-answer.mp3"
         }
+      ],
+      "articles": [
+        "linking-words"
       ]
     },
     {
@@ -325,6 +343,9 @@
           "fr": "vingt-deux",
           "en": "twenty-two"
         }
+      ],
+      "articles": [
+        "silent-letters"
       ]
     },
     {
@@ -390,6 +411,9 @@
           "fr": "Fais attention à la glace !",
           "en": "Watch out for the ice!"
         }
+      ],
+      "articles": [
+        "faire-makes-and-does"
       ]
     }
   ]
