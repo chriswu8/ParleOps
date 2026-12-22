@@ -252,6 +252,27 @@
           "en": "a poor man (no money)"
         }
       ]
+    },
+    {
+      "title": "5. Colors and adjectives that behave oddly",
+      "body": [
+        "Colors that are also things never change: des yeux marron, des vestes orange. Two-word colors do not change either: des yeux bleu clair.",
+        "Beau, nouveau, vieux, fou and mou have a second masculine form before a vowel: un bel homme, un nouvel ami, un vieil arbre."
+      ],
+      "examples": [
+        {
+          "fr": "Elle a les yeux bleu clair.",
+          "en": "She has light blue eyes."
+        },
+        {
+          "fr": "un vieil ami et une vieille amie",
+          "en": "an old friend (m.) and an old friend (f.)"
+        },
+        {
+          "fr": "une heure et demie, une demi-heure",
+          "en": "an hour and a half, half an hour"
+        }
+      ]
     }
   ],
   "expressions": []
