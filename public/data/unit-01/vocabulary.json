@@ -1541,6 +1541,388 @@
           ]
         }
       ]
+    },
+    {
+      "title": "What something is like",
+      "extra": true,
+      "words": [
+        {
+          "forms": [
+            {
+              "fr": "bon",
+              "ipa": "bɔ̃",
+              "say": "BOH(N)"
+            },
+            {
+              "fr": "bonne",
+              "ipa": "bɔn",
+              "say": "BUN"
+            }
+          ],
+          "en": "good",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "C’est un bon restaurant.",
+              "en": "It’s a good restaurant."
+            },
+            {
+              "fr": "C’est une bonne idée !",
+              "en": "That’s a good idea!"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "mauvais",
+              "ipa": "movɛ",
+              "say": "moh-VEH"
+            },
+            {
+              "fr": "mauvaise",
+              "ipa": "movɛz",
+              "say": "moh-VEZ"
+            }
+          ],
+          "en": "bad",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Le café est mauvais.",
+              "en": "The coffee is bad."
+            },
+            {
+              "fr": "C’est une mauvaise idée.",
+              "en": "That’s a bad idea."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "joli",
+              "ipa": "ʒɔli",
+              "say": "zhoh-LEE"
+            },
+            {
+              "fr": "jolie",
+              "ipa": "ʒɔli",
+              "say": "zhoh-LEE"
+            }
+          ],
+          "en": "pretty",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "C’est un joli jardin.",
+              "en": "It’s a pretty garden."
+            },
+            {
+              "fr": "Ta maison est jolie.",
+              "en": "Your house is pretty."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "laid",
+              "ipa": "lɛ",
+              "say": "LEH"
+            },
+            {
+              "fr": "laide",
+              "ipa": "lɛd",
+              "say": "LED"
+            }
+          ],
+          "en": "ugly",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Le bâtiment est laid.",
+              "en": "The building is ugly."
+            },
+            {
+              "fr": "Cette lampe est laide.",
+              "en": "This lamp is ugly."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "facile",
+              "ipa": "fasil",
+              "say": "fah-SEEL"
+            }
+          ],
+          "en": "easy",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "C’est facile !",
+              "en": "It’s easy!"
+            },
+            {
+              "fr": "un exercice facile",
+              "en": "an easy exercise"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "difficile",
+              "ipa": "difisil",
+              "say": "dee-fee-SEEL"
+            }
+          ],
+          "en": "difficult",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Le cours est difficile.",
+              "en": "The class is difficult."
+            },
+            {
+              "fr": "C’est une langue difficile ?",
+              "en": "Is it a difficult language?"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "agréable",
+              "ipa": "aɡʁeabl",
+              "say": "ah-gray-AHBL"
+            }
+          ],
+          "en": "pleasant",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "C’est une ville agréable.",
+              "en": "It’s a pleasant city."
+            },
+            {
+              "fr": "une soirée agréable",
+              "en": "a pleasant evening"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "intéressant",
+              "ipa": "ɛ̃teʁɛsɑ̃",
+              "say": "eh(n)-tay-reh-SAH(N)"
+            },
+            {
+              "fr": "intéressante",
+              "ipa": "ɛ̃teʁɛsɑ̃t",
+              "say": "eh(n)-tay-reh-SAH(N)T"
+            }
+          ],
+          "en": "interesting",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Le livre est intéressant.",
+              "en": "The book is interesting."
+            },
+            {
+              "fr": "une histoire intéressante",
+              "en": "an interesting story"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "excellent",
+              "ipa": "ɛksɛlɑ̃",
+              "say": "ek-seh-LAH(N)"
+            },
+            {
+              "fr": "excellente",
+              "ipa": "ɛksɛlɑ̃t",
+              "say": "ek-seh-LAH(N)T"
+            }
+          ],
+          "en": "excellent",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Le repas est excellent.",
+              "en": "The meal is excellent."
+            },
+            {
+              "fr": "C’est une excellente idée.",
+              "en": "It’s an excellent idea."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "fantastique",
+              "ipa": "fɑ̃tastik",
+              "say": "fah(n)-tahss-TEEK"
+            }
+          ],
+          "en": "wonderful",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Le film est fantastique.",
+              "en": "The movie is wonderful."
+            },
+            {
+              "fr": "C’est fantastique !",
+              "en": "That’s wonderful!"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "formidable",
+              "ipa": "fɔʁmidabl",
+              "say": "for-mee-DAHBL"
+            }
+          ],
+          "en": "fabulous, great",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Tu es formidable !",
+              "en": "You’re great!"
+            },
+            {
+              "fr": "un voyage formidable",
+              "en": "a fabulous trip"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "typique",
+              "ipa": "tipik",
+              "say": "tee-PEEK"
+            }
+          ],
+          "en": "typical",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "C’est un café typique.",
+              "en": "It’s a typical café."
+            },
+            {
+              "fr": "un plat typique",
+              "en": "a typical dish"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "bon marché",
+              "ipa": "bɔ̃ maʁʃe",
+              "say": "boh(n) mar-SHAY"
+            }
+          ],
+          "en": "inexpensive",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Le restaurant est bon marché.",
+              "en": "The restaurant is inexpensive."
+            },
+            {
+              "fr": "des chaussures bon marché",
+              "en": "inexpensive shoes"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "chic",
+              "ipa": "ʃik",
+              "say": "SHEEK"
+            }
+          ],
+          "en": "stylish",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Quel sac chic !",
+              "en": "What a stylish bag!"
+            },
+            {
+              "fr": "Tu es très chic ce soir.",
+              "en": "You’re very stylish tonight."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "premier",
+              "ipa": "pʁəmje",
+              "say": "pruh-MYAY"
+            },
+            {
+              "fr": "première",
+              "ipa": "pʁəmjɛʁ",
+              "say": "pruh-MYEHR"
+            }
+          ],
+          "en": "first",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "C’est mon premier cours.",
+              "en": "It’s my first class."
+            },
+            {
+              "fr": "la première rue",
+              "en": "the first street"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "ennuyeux",
+              "ipa": "ɑ̃nɥijø",
+              "say": "ah(n)-nwee-YUH"
+            },
+            {
+              "fr": "ennuyeuse",
+              "ipa": "ɑ̃nɥijøz",
+              "say": "ah(n)-nwee-YUHZ"
+            }
+          ],
+          "en": "boring",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Le film est ennuyeux.",
+              "en": "The movie is boring."
+            },
+            {
+              "fr": "une soirée ennuyeuse",
+              "en": "a boring evening"
+            }
+          ]
+        }
+      ]
     }
   ]
 }
