@@ -209,6 +209,23 @@
           "en": "Turn right."
         }
       ]
+    },
+    {
+      "title": "The letters oi",
+      "body": [
+        "Oi sounds like “wah”: droit, trois, moi, voiture. With an n, as in loin, it becomes a nasal sound: LWEH(N).",
+        "Do not say “oy”, as in the English word “boy”."
+      ],
+      "examples": [
+        {
+          "fr": "C’est loin ?",
+          "en": "Is it far?"
+        },
+        {
+          "fr": "Tu vois le parc ?",
+          "en": "Do you see the park?"
+        }
+      ]
     }
   ]
 }
