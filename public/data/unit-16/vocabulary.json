@@ -968,6 +968,185 @@
           ]
         }
       ]
+    },
+    {
+      "title": "Expressions with coup",
+      "extra": true,
+      "words": [
+        {
+          "forms": [
+            {
+              "fr": "un coup de chance",
+              "ipa": "ɛ̃ ku də ʃɑ̃s",
+              "say": "eh(n) koo duh SHAH(N)SS",
+              "gender": "m."
+            }
+          ],
+          "en": "a stroke of luck",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Quel coup de chance !",
+              "en": "What a stroke of luck!"
+            },
+            {
+              "fr": "C’était un coup de chance.",
+              "en": "It was a stroke of luck."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "un coup de main",
+              "ipa": "ɛ̃ ku də mɛ̃",
+              "say": "eh(n) koo duh MEH(N)",
+              "gender": "m."
+            }
+          ],
+          "en": "a helping hand",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Tu me donnes un coup de main ?",
+              "en": "Will you give me a hand?"
+            },
+            {
+              "fr": "Merci pour le coup de main.",
+              "en": "Thanks for the help."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "un coup de fil",
+              "ipa": "ɛ̃ ku də fil",
+              "say": "eh(n) koo duh FEEL",
+              "gender": "m."
+            }
+          ],
+          "en": "a phone call",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Passe-moi un coup de fil.",
+              "en": "Give me a call."
+            },
+            {
+              "fr": "J’ai reçu un coup de fil de Marc.",
+              "en": "I got a call from Marc."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "un coup d’œil",
+              "ipa": "ɛ̃ ku dœj",
+              "say": "eh(n) koo DUH-ee",
+              "gender": "m."
+            }
+          ],
+          "en": "a quick look",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Jette un coup d’œil à cet article.",
+              "en": "Take a quick look at this article."
+            },
+            {
+              "fr": "J’y ai jeté un coup d’œil.",
+              "en": "I took a quick look at it."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "un coup de soleil",
+              "ipa": "ɛ̃ ku də sɔlɛj",
+              "say": "eh(n) koo duh soh-LAY",
+              "gender": "m."
+            }
+          ],
+          "en": "a sunburn",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "J’ai pris un coup de soleil.",
+              "en": "I got a sunburn."
+            },
+            {
+              "fr": "un coup de soleil sur le nez",
+              "en": "a sunburned nose"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "tout à coup",
+              "ipa": "tut‿a ku",
+              "say": "too-tah KOO"
+            }
+          ],
+          "en": "suddenly",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Tout à coup, il s’est levé.",
+              "en": "Suddenly he stood up."
+            },
+            {
+              "fr": "Tout à coup, la lumière s’est éteinte.",
+              "en": "Suddenly the light went out."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "ça vaut le coup",
+              "ipa": "sa vo lə ku",
+              "say": "sah voh luh KOO"
+            }
+          ],
+          "en": "it’s worth it",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Va voir ce film, ça vaut le coup.",
+              "en": "Go see that film, it’s worth it."
+            },
+            {
+              "fr": "Ça ne vaut pas le coup.",
+              "en": "It’s not worth it."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "tenir le coup",
+              "ipa": "təniʁ lə ku",
+              "say": "tuh-neer luh KOO"
+            }
+          ],
+          "en": "to hold on, to cope",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Tiens le coup, c’est presque fini !",
+              "en": "Hang in there, it’s almost over!"
+            },
+            {
+              "fr": "Elle tient le coup.",
+              "en": "She’s coping."
+            }
+          ]
+        }
+      ]
     }
   ]
 }
