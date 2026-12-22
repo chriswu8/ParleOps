@@ -2887,6 +2887,243 @@
           ]
         }
       ]
+    },
+    {
+      "title": "Saying, reading, seeing",
+      "extra": true,
+      "words": [
+        {
+          "forms": [
+            {
+              "fr": "dire",
+              "ipa": "diʁ",
+              "say": "DEER"
+            }
+          ],
+          "en": "to say, to tell",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Que dit ta mère ?",
+              "en": "What does your mother say?"
+            },
+            {
+              "fr": "Vous dites la vérité.",
+              "en": "You’re telling the truth."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "lire",
+              "ipa": "liʁ",
+              "say": "LEER"
+            }
+          ],
+          "en": "to read",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Mon père lit le journal.",
+              "en": "My father reads the newspaper."
+            },
+            {
+              "fr": "Les enfants lisent bien.",
+              "en": "The children read well."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "écrire",
+              "ipa": "ekʁiʁ",
+              "say": "ay-KREER"
+            }
+          ],
+          "en": "to write",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "J’écris à mes parents.",
+              "en": "I’m writing to my parents."
+            },
+            {
+              "fr": "Nous écrivons souvent.",
+              "en": "We write often."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "décrire",
+              "ipa": "dekʁiʁ",
+              "say": "day-KREER"
+            }
+          ],
+          "en": "to describe",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Elle décrit sa famille.",
+              "en": "She’s describing her family."
+            },
+            {
+              "fr": "Décrivez votre maison.",
+              "en": "Describe your house."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "interdire",
+              "ipa": "ɛ̃tɛʁdiʁ",
+              "say": "eh(n)-tehr-DEER"
+            }
+          ],
+          "en": "to forbid",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Mon père interdit le téléphone à table.",
+              "en": "My father doesn’t allow phones at the table."
+            },
+            {
+              "fr": "C’est interdit !",
+              "en": "It’s forbidden!"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "contredire",
+              "ipa": "kɔ̃tʁədiʁ",
+              "say": "koh(n)-truh-DEER"
+            }
+          ],
+          "en": "to contradict",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Tu me contredis toujours !",
+              "en": "You always contradict me!"
+            },
+            {
+              "fr": "Il contredit son frère.",
+              "en": "He contradicts his brother."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "voir",
+              "ipa": "vwaʁ",
+              "say": "VWAR"
+            }
+          ],
+          "en": "to see",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Je vois mes cousins en été.",
+              "en": "I see my cousins in summer."
+            },
+            {
+              "fr": "Tu vois ?",
+              "en": "Do you see?"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "revoir",
+              "ipa": "ʁəvwaʁ",
+              "say": "ruh-VWAR"
+            }
+          ],
+          "en": "to see again",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Je veux revoir ma famille.",
+              "en": "I want to see my family again."
+            },
+            {
+              "fr": "Nous revoyons nos photos.",
+              "en": "We’re looking at our photos again."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "croire",
+              "ipa": "kʁwaʁ",
+              "say": "KRWAR"
+            }
+          ],
+          "en": "to believe, to think",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Je crois que oui.",
+              "en": "I think so."
+            },
+            {
+              "fr": "Mamie croit cette histoire.",
+              "en": "Grandma believes this story."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "rire",
+              "ipa": "ʁiʁ",
+              "say": "REER"
+            }
+          ],
+          "en": "to laugh",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Pourquoi ris-tu ?",
+              "en": "Why are you laughing?"
+            },
+            {
+              "fr": "Mes neveux rient beaucoup.",
+              "en": "My nephews laugh a lot."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "sourire",
+              "ipa": "suʁiʁ",
+              "say": "soo-REER"
+            }
+          ],
+          "en": "to smile",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Le bébé sourit.",
+              "en": "The baby is smiling."
+            },
+            {
+              "fr": "Souriez !",
+              "en": "Smile!"
+            }
+          ]
+        }
+      ]
     }
   ]
 }
