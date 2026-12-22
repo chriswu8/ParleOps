@@ -1,0 +1,50 @@
+# ParleOps
+
+A small French pronunciation course. Every French line, word and example has a
+Read Aloud button, with a slower speed for shadowing.
+
+The app is plain HTML, CSS and JavaScript in `public/`. There is no build step,
+no database and no package to install, so any static file server can host it.
+
+## Run it
+
+You need Node 20 or later.
+
+```
+npm start
+```
+
+Open http://localhost:8080. Set `PORT` to use another port.
+
+## Add the recordings
+
+The course recordings are copyrighted, so git ignores them. Copy the ones the
+lessons use into `public/audio`:
+
+```
+node tools/sync-audio.mjs "C:\path\to\Voice Recordings"
+```
+
+Without them, the app reads everything with the browser's French voice.
+
+## Layout
+
+| Path | Contents |
+| --- | --- |
+| `public/data/units.json` | The list of units |
+| `public/data/unit-01/` | One JSON file for each section of the unit |
+| `public/js/player.js` | Plays a recording, or falls back to text to speech |
+| `public/js/views/` | One file for each page |
+| `public/js/exercises/` | One file for each type of exercise |
+| `tools/` | Development server and audio scripts |
+
+## Add a unit
+
+1. Create `public/data/unit-NN/` with `dialogue.json`, `vocabulary.json`,
+   `grammar.json` and `practice.json`. Use Unit 1 as the model.
+2. Link sentences to recordings with
+   `node tools/link-audio.mjs "C:\path\to\Voice Recordings"`. It matches on the
+   exact sentence in `Transcript.txt`.
+3. Run `sync-audio.mjs` again to copy the new recordings.
+4. Set `"ready": true` for the unit in `units.json`.
+5. Run `npm test`.
