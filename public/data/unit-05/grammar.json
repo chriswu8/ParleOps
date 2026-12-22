@@ -168,6 +168,29 @@
           "audio": "audio/09.01/06.mp3"
         }
       ]
+    },
+    {
+      "title": "5. Ordering politely",
+      "body": [
+        "Je veux (I want) sounds blunt in a restaurant. Say Je voudrais (I would like) or Je vais prendre (I will have), and finish with s’il vous plaît.",
+        "To a friend, please is s’il te plaît."
+      ],
+      "examples": [
+        {
+          "fr": "Je voudrais un café.",
+          "en": "I’d like a coffee."
+        },
+        {
+          "fr": "Nous voudrions commander trois tasses de café.",
+          "en": "We would like to order three cups of coffee.",
+          "audio": "audio/15.05/07.mp3"
+        },
+        {
+          "fr": "Fais la vaisselle, s’il te plaît.",
+          "en": "Do the dishes, please.",
+          "audio": "audio/11.14/01.mp3"
+        }
+      ]
     }
   ],
   "expressions": []
