@@ -168,6 +168,60 @@
           "audio": "audio/11.10/02-question.mp3"
         }
       ]
+    },
+    {
+      "type": "repeat",
+      "title": "Repeat after me",
+      "instructions": "You hear each sentence twice, with a pause in between for you to speak. Try 0.75x first.",
+      "items": [
+        {
+          "fr": "Où serez-vous l’année prochaine ?",
+          "en": "Where will you be next year?",
+          "tip": "Serez is suh-RAY, with a clear r.",
+          "audio": "audio/15.03/03-question.mp3"
+        },
+        {
+          "fr": "Olivier achètera ses billets.",
+          "en": "Olivier will buy his tickets.",
+          "tip": "Billets has a y sound: bee-YEH.",
+          "audio": "audio/15.01/02.mp3"
+        },
+        {
+          "fr": "J’aimerais sortir.",
+          "en": "I would like to go out.",
+          "tip": "Finish aimerais on an open eh.",
+          "audio": "audio/15.04/01.mp3"
+        },
+        {
+          "fr": "Si j’étais libre, je serais avec toi.",
+          "en": "If I were free, I would be with you.",
+          "tip": "Pause lightly at the comma.",
+          "audio": "audio/15.05/01.mp3"
+        },
+        {
+          "fr": "Tu devrais faire de l’exercice.",
+          "en": "You should exercise.",
+          "tip": "Devrais is duh-VREH.",
+          "audio": "audio/15.05/05.mp3"
+        },
+        {
+          "fr": "Si j’ai l’argent, j’irai à Québec cet été.",
+          "en": "If I have the money, I’ll go to Québec City this summer.",
+          "tip": "J’irai is zhee-RAY. Link cet and été.",
+          "audio": "audio/15.02/05.mp3"
+        },
+        {
+          "fr": "Parlez-vous une autre langue ?",
+          "en": "Do you speak another language?",
+          "tip": "Langue ends in a hard g: LAH(N)G.",
+          "audio": "audio/05.03/03-question.mp3"
+        },
+        {
+          "fr": "Tu me manques.",
+          "en": "I miss you.",
+          "tip": "Manques is MAH(N)K. The ending is silent."
+        }
+      ]
     }
   ]
 }
