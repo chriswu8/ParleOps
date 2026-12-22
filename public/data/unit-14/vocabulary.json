@@ -681,6 +681,289 @@
           ]
         }
       ]
+    },
+    {
+      "title": "Shapes and patterns",
+      "extra": true,
+      "words": [
+        {
+          "forms": [
+            {
+              "fr": "le cercle",
+              "ipa": "lə sɛʁkl",
+              "say": "luh SEHRKL",
+              "gender": "m."
+            }
+          ],
+          "en": "the circle",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Dessine un cercle.",
+              "en": "Draw a circle."
+            },
+            {
+              "fr": "un cercle d’amis",
+              "en": "a circle of friends"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le carré",
+              "ipa": "lə kaʁe",
+              "say": "luh kah-RAY",
+              "gender": "m."
+            }
+          ],
+          "en": "the square",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "un carré de chocolat",
+              "en": "a square of chocolate"
+            },
+            {
+              "fr": "Un carré a quatre côtés.",
+              "en": "A square has four sides."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le triangle",
+              "ipa": "lə tʁijɑ̃ɡl",
+              "say": "luh tree-YAH(N)GL",
+              "gender": "m."
+            }
+          ],
+          "en": "the triangle",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "un triangle rouge",
+              "en": "a red triangle"
+            },
+            {
+              "fr": "Le triangle a trois côtés.",
+              "en": "The triangle has three sides."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le rectangle",
+              "ipa": "lə ʁɛktɑ̃ɡl",
+              "say": "luh rek-TAH(N)GL",
+              "gender": "m."
+            }
+          ],
+          "en": "the rectangle",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "La porte est un rectangle.",
+              "en": "The door is a rectangle."
+            },
+            {
+              "fr": "un grand rectangle",
+              "en": "a big rectangle"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la ligne",
+              "ipa": "la liɲ",
+              "say": "lah LEE-nyuh",
+              "gender": "f."
+            }
+          ],
+          "en": "the line",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "une ligne droite",
+              "en": "a straight line"
+            },
+            {
+              "fr": "Écrivez sur la ligne.",
+              "en": "Write on the line."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "rond",
+              "ipa": "ʁɔ̃",
+              "say": "ROH(N)"
+            },
+            {
+              "fr": "ronde",
+              "ipa": "ʁɔ̃d",
+              "say": "ROH(N)D"
+            }
+          ],
+          "en": "round",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "une table ronde",
+              "en": "a round table"
+            },
+            {
+              "fr": "Son visage est rond.",
+              "en": "His face is round."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "pointu",
+              "ipa": "pwɛ̃ty",
+              "say": "pweh(n)-TEW"
+            },
+            {
+              "fr": "pointue",
+              "ipa": "pwɛ̃ty",
+              "say": "pweh(n)-TEW"
+            }
+          ],
+          "en": "pointed",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "un crayon pointu",
+              "en": "a sharp pencil"
+            },
+            {
+              "fr": "Attention, c’est pointu !",
+              "en": "Careful, it’s sharp!"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "rayé",
+              "ipa": "ʁɛje",
+              "say": "reh-YAY"
+            },
+            {
+              "fr": "rayée",
+              "ipa": "ʁɛje",
+              "say": "reh-YAY"
+            }
+          ],
+          "en": "striped",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "une chemise rayée",
+              "en": "a striped shirt"
+            },
+            {
+              "fr": "un pantalon rayé",
+              "en": "striped pants"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "à carreaux",
+              "ipa": "a kaʁo",
+              "say": "ah kah-ROH"
+            }
+          ],
+          "en": "checked, plaid",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "une nappe à carreaux",
+              "en": "a checked tablecloth"
+            },
+            {
+              "fr": "Il porte une chemise à carreaux.",
+              "en": "He’s wearing a plaid shirt."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "à pois",
+              "ipa": "a pwa",
+              "say": "ah PWAH"
+            }
+          ],
+          "en": "polka-dot",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "une robe à pois",
+              "en": "a polka-dot dress"
+            },
+            {
+              "fr": "J’aime ce foulard à pois.",
+              "en": "I like this polka-dot scarf."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "à fleurs",
+              "ipa": "a flœʁ",
+              "say": "ah FLUHR"
+            }
+          ],
+          "en": "flowered",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "une jupe à fleurs",
+              "en": "a flowered skirt"
+            },
+            {
+              "fr": "des rideaux à fleurs",
+              "en": "flowered curtains"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "uni",
+              "ipa": "yni",
+              "say": "ew-NEE"
+            },
+            {
+              "fr": "unie",
+              "ipa": "yni",
+              "say": "ew-NEE"
+            }
+          ],
+          "en": "plain, one color",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "un pull uni",
+              "en": "a plain sweater"
+            },
+            {
+              "fr": "Je préfère une couleur unie.",
+              "en": "I prefer a solid color."
+            }
+          ]
+        }
+      ]
     }
   ]
 }
