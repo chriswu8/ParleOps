@@ -117,6 +117,38 @@
           "hint": "Tell me what you want."
         }
       ]
+    },
+    {
+      "type": "repeat",
+      "title": "Repeat after me",
+      "instructions": "You hear each sentence twice, with a pause in between for you to speak. Try 0.75x first.",
+      "items": [
+        {
+          "fr": "Elle a dit qu’elle était fatiguée.",
+          "en": "She said she was tired.",
+          "tip": "Qu’elle était links with an l: keh-lay-TEH."
+        },
+        {
+          "fr": "Dis-moi ce que tu veux.",
+          "en": "Tell me what you want.",
+          "tip": "In quick speech, ce que is one beat: skuh."
+        },
+        {
+          "fr": "Sans blague !",
+          "en": "No kidding!",
+          "tip": "Sans is nasal. Blague ends in a hard g."
+        },
+        {
+          "fr": "Il n’y a rien de nouveau.",
+          "en": "There’s nothing new.",
+          "tip": "Rien is RYEH(N), through the nose."
+        },
+        {
+          "fr": "Tout à fait !",
+          "en": "Absolutely!",
+          "tip": "Link the t: too-tah-FEH."
+        }
+      ]
     }
   ]
 }
