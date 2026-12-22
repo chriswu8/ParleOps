@@ -52,6 +52,8 @@ An example can also set `"voice": "male"` when the sentence is said by a man.
 
 1. Create `public/data/unit-NN/` with `dialogue.json`, `vocabulary.json`,
    `grammar.json` and `practice.json`. Use Unit 1 as the model.
+   Set `"extra": true` on a vocabulary group to put it under "More words", where
+   it stays closed until someone opens it.
 2. Link sentences to recordings with
    `node tools/link-audio.mjs "C:\path\to\Voice Recordings"`. It matches on the
    exact sentence in `Transcript.txt`.
