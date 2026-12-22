@@ -248,5 +248,26 @@
       ]
     }
   ],
-  "expressions": []
+  "expressions": [
+    {
+      "title": "Reading a headline",
+      "body": [
+        "French headlines drop verbs and use nouns: Fermeture de trois écoles. Add the verb yourself: Trois écoles ferment."
+      ],
+      "examples": [
+        {
+          "fr": "Fermeture de trois écoles.",
+          "en": "Three schools closed."
+        },
+        {
+          "fr": "Vol de bijoux au musée.",
+          "en": "Jewels stolen from museum."
+        },
+        {
+          "fr": "Grève des trains lundi.",
+          "en": "Train strike on Monday."
+        }
+      ]
+    }
+  ]
 }
