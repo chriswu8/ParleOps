@@ -52,6 +52,29 @@
           "audio": "audio/05.09/03.mp3"
         }
       ]
+    },
+    {
+      "title": "3. Talking about the weather",
+      "body": [
+        "Most weather phrases start with il fait, from the verb faire: il fait beau, il fait froid. Rain and snow have their own verbs: il pleut, il neige.",
+        "Keep people and weather apart. Il fait froid means the weather is cold. J’ai froid means you feel cold."
+      ],
+      "examples": [
+        {
+          "fr": "Quel temps fait-il aujourd’hui ?",
+          "en": "What’s the weather like today?",
+          "audio": "audio/06.14/03-question.mp3"
+        },
+        {
+          "fr": "Aujourd’hui, il fait beau, mais il fait frais.",
+          "en": "Today it’s nice out, but it’s cool.",
+          "audio": "audio/06.13/02.mp3"
+        },
+        {
+          "fr": "J’ai froid.",
+          "en": "I’m cold."
+        }
+      ]
     }
   ],
   "expressions": []
