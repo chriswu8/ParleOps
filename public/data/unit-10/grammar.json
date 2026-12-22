@@ -189,6 +189,28 @@
           "audio": "audio/13.06/06.mp3"
         }
       ]
+    },
+    {
+      "title": "Short words with u",
+      "body": [
+        "Vu, bu, lu and eu all use the French u. Say “ee” and round your lips.",
+        "If you say vous for vu, people may get lost, so practice the pair: vous avez vu."
+      ],
+      "examples": [
+        {
+          "fr": "Vous avez vu le film ?",
+          "en": "Did you see the movie?"
+        },
+        {
+          "fr": "Tu as bu un thé.",
+          "en": "You drank a tea.",
+          "audio": "audio/13.03/05.mp3"
+        },
+        {
+          "fr": "J’ai lu ton message.",
+          "en": "I read your message."
+        }
+      ]
     }
   ]
 }
