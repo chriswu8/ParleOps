@@ -95,6 +95,73 @@
           "audio": "audio/03.06/05.mp3"
         }
       ]
+    },
+    {
+      "type": "fill",
+      "title": "Fill in the blank",
+      "instructions": "Type the missing word. Missing accents are accepted, and the correct spelling is shown.",
+      "items": [
+        {
+          "fr": "Il travaille le soir.",
+          "en": "He works in the evening.",
+          "prompt": "Il ___ le soir.",
+          "answer": "travaille",
+          "hint": "He works in the evening. (travailler)"
+        },
+        {
+          "fr": "Nous étudions après les cours.",
+          "en": "We study after class.",
+          "prompt": "Nous ___ après les cours.",
+          "answer": "étudions",
+          "hint": "We study after class. (étudier)",
+          "audio": "audio/03.05/02.mp3"
+        },
+        {
+          "fr": "Vous parlez français ?",
+          "en": "Do you speak French?",
+          "prompt": "Vous ___ français ?",
+          "answer": "parlez",
+          "hint": "Do you speak French? (parler)"
+        },
+        {
+          "fr": "Ils aiment la musique.",
+          "en": "They like music.",
+          "prompt": "Ils ___ la musique.",
+          "answer": "aiment",
+          "hint": "They like music. (aimer)"
+        },
+        {
+          "fr": "J’aime danser.",
+          "en": "I like to dance.",
+          "prompt": "J’aime ___.",
+          "answer": "danser",
+          "hint": "I like to dance.",
+          "audio": "audio/07.09/01.mp3"
+        },
+        {
+          "fr": "Est-ce que tu travailles dans une librairie ?",
+          "en": "Do you work in a bookstore?",
+          "prompt": "___-ce que tu travailles dans une librairie ?",
+          "answer": "Est",
+          "hint": "Do you work in a bookstore?",
+          "audio": "audio/03.08/06-answer.mp3"
+        },
+        {
+          "fr": "J’écoute la radio le matin.",
+          "en": "I listen to the radio in the morning.",
+          "prompt": "J’écoute la radio ___ matin.",
+          "answer": "le",
+          "hint": "I listen to the radio in the morning.",
+          "audio": "audio/03.05/01.mp3"
+        },
+        {
+          "fr": "Elle joue au tennis.",
+          "en": "She plays tennis.",
+          "prompt": "Elle joue ___ tennis.",
+          "answer": "au",
+          "hint": "She plays tennis."
+        }
+      ]
     }
   ]
 }
