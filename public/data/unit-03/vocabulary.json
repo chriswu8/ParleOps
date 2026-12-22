@@ -814,6 +814,264 @@
           ]
         }
       ]
+    },
+    {
+      "title": "Months",
+      "extra": true,
+      "words": [
+        {
+          "forms": [
+            {
+              "fr": "janvier",
+              "ipa": "ʒɑ̃vje",
+              "say": "zhah(n)-VYAY"
+            }
+          ],
+          "en": "January",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Il fait froid en janvier.",
+              "en": "It’s cold in January."
+            },
+            {
+              "fr": "Le cours commence en janvier.",
+              "en": "The class starts in January."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "février",
+              "ipa": "fevʁije",
+              "say": "fay-vree-YAY"
+            }
+          ],
+          "en": "February",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Février est un mois court.",
+              "en": "February is a short month."
+            },
+            {
+              "fr": "Je voyage en février.",
+              "en": "I’m traveling in February."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "mars",
+              "ipa": "maʁs",
+              "say": "MARS"
+            }
+          ],
+          "en": "March",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Mon anniversaire est en mars.",
+              "en": "My birthday is in March."
+            },
+            {
+              "fr": "C’est le deux mars.",
+              "en": "It’s March second."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "avril",
+              "ipa": "avʁil",
+              "say": "ah-VREEL"
+            }
+          ],
+          "en": "April",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Il pleut souvent en avril.",
+              "en": "It often rains in April."
+            },
+            {
+              "fr": "Nous arrivons en avril.",
+              "en": "We arrive in April."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "mai",
+              "ipa": "mɛ",
+              "say": "MEH"
+            }
+          ],
+          "en": "May",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "J’adore le mois de mai.",
+              "en": "I love the month of May."
+            },
+            {
+              "fr": "le premier mai",
+              "en": "May first"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "juin",
+              "ipa": "ʒɥɛ̃",
+              "say": "ZHWEH(N)"
+            }
+          ],
+          "en": "June",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "L’école finit en juin.",
+              "en": "School ends in June."
+            },
+            {
+              "fr": "En juin, il fait beau.",
+              "en": "In June, the weather is nice."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "juillet",
+              "ipa": "ʒɥijɛ",
+              "say": "zhwee-YEH"
+            }
+          ],
+          "en": "July",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "En juillet, je ne travaille pas.",
+              "en": "In July, I don’t work."
+            },
+            {
+              "fr": "C’est le quatorze juillet.",
+              "en": "It’s July fourteenth."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "août",
+              "ipa": "ut",
+              "say": "OOT"
+            }
+          ],
+          "en": "August",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Il fait chaud en août.",
+              "en": "It’s hot in August."
+            },
+            {
+              "fr": "Paris est calme en août.",
+              "en": "Paris is quiet in August."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "septembre",
+              "ipa": "sɛptɑ̃bʁ",
+              "say": "sep-TAH(N)BR"
+            }
+          ],
+          "en": "September",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "L’école commence en septembre.",
+              "en": "School starts in September."
+            },
+            {
+              "fr": "Il arrive en septembre.",
+              "en": "He arrives in September."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "octobre",
+              "ipa": "ɔktɔbʁ",
+              "say": "uk-TUBR"
+            }
+          ],
+          "en": "October",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Les arbres sont rouges en octobre.",
+              "en": "The trees are red in October."
+            },
+            {
+              "fr": "C’est le trois octobre.",
+              "en": "It’s October third."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "novembre",
+              "ipa": "nɔvɑ̃bʁ",
+              "say": "noh-VAH(N)BR"
+            }
+          ],
+          "en": "November",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Novembre est gris.",
+              "en": "November is gray."
+            },
+            {
+              "fr": "Elle voyage en novembre.",
+              "en": "She’s traveling in November."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "décembre",
+              "ipa": "desɑ̃bʁ",
+              "say": "day-SAH(N)BR"
+            }
+          ],
+          "en": "December",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Il neige en décembre.",
+              "en": "It snows in December."
+            },
+            {
+              "fr": "La fête est en décembre.",
+              "en": "The party is in December."
+            }
+          ]
+        }
+      ]
     }
   ]
 }
