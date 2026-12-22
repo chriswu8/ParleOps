@@ -731,6 +731,201 @@
           ]
         }
       ]
+    },
+    {
+      "title": "Verbs that come in pairs",
+      "extra": true,
+      "words": [
+        {
+          "forms": [
+            {
+              "fr": "décrocher",
+              "ipa": "dekʁɔʃe",
+              "say": "day-kroh-SHAY"
+            }
+          ],
+          "en": "to pick up (the phone), to take down",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Décroche, ça sonne !",
+              "en": "Pick up, it’s ringing!"
+            },
+            {
+              "fr": "décrocher un tableau",
+              "en": "to take down a picture"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "raccrocher",
+              "ipa": "ʁakʁɔʃe",
+              "say": "rah-kroh-SHAY"
+            }
+          ],
+          "en": "to hang up",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Ne raccroche pas !",
+              "en": "Don’t hang up!"
+            },
+            {
+              "fr": "Il a raccroché.",
+              "en": "He hung up."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "surligner",
+              "ipa": "syʁliɲe",
+              "say": "sewr-lee-NYAY"
+            }
+          ],
+          "en": "to highlight",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Je surligne les mots nouveaux.",
+              "en": "I highlight the new words."
+            },
+            {
+              "fr": "Surligne la date.",
+              "en": "Highlight the date."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "souligner",
+              "ipa": "suliɲe",
+              "say": "soo-lee-NYAY"
+            }
+          ],
+          "en": "to underline, to stress",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Soulignez le verbe.",
+              "en": "Underline the verb."
+            },
+            {
+              "fr": "Je souligne que c’est gratuit.",
+              "en": "I stress that it’s free."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "observer",
+              "ipa": "ɔbsɛʁve",
+              "say": "ub-sehr-VAY"
+            }
+          ],
+          "en": "to observe",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "observer les oiseaux",
+              "en": "to watch birds"
+            },
+            {
+              "fr": "Observe bien le dessin.",
+              "en": "Look closely at the drawing."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "rapporter",
+              "ipa": "ʁapɔʁte",
+              "say": "rah-por-TAY"
+            }
+          ],
+          "en": "to bring back (a thing)",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Rapporte du pain !",
+              "en": "Bring back some bread!"
+            },
+            {
+              "fr": "J’ai rapporté un souvenir.",
+              "en": "I brought back a souvenir."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "aménager",
+              "ipa": "amenaʒe",
+              "say": "ah-may-nah-ZHAY"
+            }
+          ],
+          "en": "to fit out, to arrange",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "aménager une cuisine",
+              "en": "to fit out a kitchen"
+            },
+            {
+              "fr": "On aménage le salon.",
+              "en": "We’re arranging the living room."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "se douter de",
+              "ipa": "sə dute də",
+              "say": "suh doo-TAY duh"
+            }
+          ],
+          "en": "to suspect",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Je m’en doutais !",
+              "en": "I thought so!"
+            },
+            {
+              "fr": "Il ne se doute de rien.",
+              "en": "He suspects nothing."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "rappeler",
+              "ipa": "ʁaple",
+              "say": "rah-PLAY"
+            }
+          ],
+          "en": "to call back, to remind",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Je te rappelle ce soir.",
+              "en": "I’ll call you back tonight."
+            },
+            {
+              "fr": "Rappelle-moi la date.",
+              "en": "Remind me of the date."
+            }
+          ]
+        }
+      ]
     }
   ]
 }
