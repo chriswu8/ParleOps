@@ -2504,6 +2504,27 @@
         {
           "forms": [
             {
+              "fr": "désirer",
+              "ipa": "deziʁe",
+              "say": "day-zee-RAY"
+            }
+          ],
+          "en": "to want, to desire",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Vous désirez ?",
+              "en": "What would you like?"
+            },
+            {
+              "fr": "Désirez-vous un dessert ?",
+              "en": "Would you like dessert?"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
               "fr": "commander",
               "ipa": "kɔmɑ̃de",
               "say": "koh-mah(n)-DAY"
