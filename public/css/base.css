@@ -106,7 +106,7 @@ button {
   gap: 1rem;
 }
 
-.back {
+.site-nav .back {
   display: inline-flex;
   align-items: center;
   min-height: 2.25rem;
