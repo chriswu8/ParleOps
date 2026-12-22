@@ -121,6 +121,73 @@
       ],
       "mistake": "Using an idiom too often. One in a talk sounds natural. Five in a row sounds like a joke.",
       "lesson": "unit-20/vocabulary/poser-un-lapin-a"
+    },
+    {
+      "slug": "avoir-where-english-says-to-be",
+      "title": "Why French “has” hunger, cold and fear",
+      "summary": "J’ai faim, j’ai froid, j’ai peur: feelings you have, not things you are.",
+      "group": "Meaning behind the words",
+      "body": [
+        {
+          "text": "In English you are hungry. In French you have hunger. The feeling is a thing that you carry for a while, so French uses *avoir*, to have."
+        },
+        {
+          "examples": [
+            {
+              "fr": "J’ai faim.",
+              "en": "I’m hungry.",
+              "literal": "I have hunger."
+            },
+            {
+              "fr": "Elle a froid.",
+              "en": "She’s cold.",
+              "literal": "She has cold."
+            },
+            {
+              "fr": "Nous avons peur.",
+              "en": "We’re afraid.",
+              "literal": "We have fear."
+            },
+            {
+              "fr": "Il a vingt ans.",
+              "en": "He’s twenty.",
+              "literal": "He has twenty years."
+            }
+          ]
+        },
+        {
+          "text": "Age works the same way. You have your years, and you never leave out the word *ans*."
+        },
+        {
+          "heading": "When it is être after all"
+        },
+        {
+          "text": "*Être* is for describing words: *je suis fatigué* (tired), *je suis content* (happy), *je suis malade* (sick). The words after *avoir* in the list are nouns: *la faim*, *la peur*, *la chance*."
+        },
+        {
+          "table": {
+            "headers": [
+              "A person feels it",
+              "The weather",
+              "A thing"
+            ],
+            "rows": [
+              [
+                "J’ai chaud.",
+                "Il fait chaud.",
+                "La soupe est chaude."
+              ],
+              [
+                "J’ai froid.",
+                "Il fait froid.",
+                "L’eau est froide."
+              ]
+            ]
+          }
+        }
+      ],
+      "mistake": "*Je suis chaud* for “I’m hot”. It can sound sexual. Say *j’ai chaud*.",
+      "lesson": "unit-02/grammar/avoir-where-english-says-to-be"
     }
   ]
 }
