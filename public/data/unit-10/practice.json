@@ -168,6 +168,61 @@
           "audio": "audio/13.10/08.mp3"
         }
       ]
+    },
+    {
+      "type": "repeat",
+      "title": "Repeat after me",
+      "instructions": "You hear each sentence twice, with a pause in between for you to speak. Try 0.75x first.",
+      "items": [
+        {
+          "fr": "J’ai fini mon travail.",
+          "en": "I finished my work.",
+          "tip": "Travail ends in a y sound: trah-VAH-ee.",
+          "audio": "audio/13.02/01.mp3"
+        },
+        {
+          "fr": "Nous avons dîné à huit heures.",
+          "en": "We had dinner at eight.",
+          "tip": "Link nous avons with a z, and huit heures with a t.",
+          "audio": "audio/13.02/02.mp3"
+        },
+        {
+          "fr": "Elle a perdu ses clés.",
+          "en": "She lost her keys.",
+          "tip": "Perdu ends with the French u. Clés is KLAY.",
+          "audio": "audio/13.02/03.mp3"
+        },
+        {
+          "fr": "J’ai acheté un gâteau.",
+          "en": "I bought a cake.",
+          "tip": "Keep the é clear: ahsh-TAY.",
+          "audio": "audio/13.02/07.mp3"
+        },
+        {
+          "fr": "Isabelle a écrit une lettre.",
+          "en": "Isabelle wrote a letter.",
+          "tip": "Link écrit and une with a t if you can.",
+          "audio": "audio/13.03/02.mp3"
+        },
+        {
+          "fr": "Avez-vous déjà été en France ?",
+          "en": "Have you ever been to France?",
+          "tip": "Say déjà and été with short, clear é sounds: day-zhah ay-TAY.",
+          "audio": "audio/13.06/05.mp3"
+        },
+        {
+          "fr": "Finalement, j’ai quitté la maison.",
+          "en": "In the end, I left the house.",
+          "tip": "Finalement ends in a nasal vowel.",
+          "audio": "audio/13.06/03.mp3"
+        },
+        {
+          "fr": "Hier soir, elle a vu un beau coucher de soleil.",
+          "en": "Last night, she saw a beautiful sunset.",
+          "tip": "Hier is one syllable: YEHR.",
+          "audio": "audio/13.06/07.mp3"
+        }
+      ]
     }
   ]
 }
