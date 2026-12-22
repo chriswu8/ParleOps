@@ -1,0 +1,276 @@
+{
+  "setting": "David has a new apartment in Montréal. His friends have come to help him settle in, and a neighbor knocks at the door. David and Inès have just met, so they say vous.",
+  "speakers": {
+    "Rachelle": "female",
+    "David": "male",
+    "Marc": "male",
+    "Inès": "female"
+  },
+  "lines": [
+    {
+      "speaker": "Inès",
+      "fr": "Bonsoir ! Je m’appelle Inès. Je suis la voisine qui habite en face.",
+      "en": "Good evening! My name is Inès. I’m the neighbor who lives across the hall.",
+      "guide": [
+        {
+          "word": "voisine",
+          "ipa": "vwazin",
+          "say": "vwah-ZEEN"
+        },
+        {
+          "word": "qui habite",
+          "ipa": "ki abit",
+          "say": "kee ah-BEET"
+        },
+        {
+          "word": "en face",
+          "ipa": "ɑ̃ fas",
+          "say": "ah(n) FAHSS"
+        }
+      ]
+    },
+    {
+      "speaker": "David",
+      "fr": "Enchanté, moi, c’est David. Je vous présente mes amis, Rachelle et Marc.",
+      "en": "Pleased to meet you, I’m David. These are my friends, Rachelle and Marc.",
+      "guide": [
+        {
+          "word": "Enchanté",
+          "ipa": "ɑ̃ʃɑ̃te",
+          "say": "ah(n)-shah(n)-TAY"
+        },
+        {
+          "word": "Je vous présente",
+          "ipa": "ʒə vu pʁezɑ̃t",
+          "say": "zhuh voo pray-ZAH(N)T"
+        }
+      ]
+    },
+    {
+      "speaker": "Rachelle",
+      "fr": "Enchantée ! Entrez, entrez !",
+      "en": "Pleased to meet you! Come in, come in!",
+      "guide": [
+        {
+          "word": "Entrez",
+          "ipa": "ɑ̃tʁe",
+          "say": "ah(n)-TRAY"
+        }
+      ]
+    },
+    {
+      "speaker": "Inès",
+      "fr": "Je ne veux pas vous déranger. Vous êtes occupés ?",
+      "en": "I don’t want to disturb you. Are you busy?",
+      "guide": [
+        {
+          "word": "déranger",
+          "ipa": "deʁɑ̃ʒe",
+          "say": "day-rah(n)-ZHAY"
+        },
+        {
+          "word": "occupés",
+          "ipa": "ɔkype",
+          "say": "oh-kew-PAY"
+        }
+      ]
+    },
+    {
+      "speaker": "Marc",
+      "fr": "Il faut que je finisse cette étagère, mais David a perdu le marteau !",
+      "en": "I have to finish this shelf, but David has lost the hammer!",
+      "guide": [
+        {
+          "word": "Il faut que",
+          "ipa": "il fo kə",
+          "say": "eel foh KUH"
+        },
+        {
+          "word": "finisse",
+          "ipa": "finis",
+          "say": "fee-NEESS"
+        },
+        {
+          "word": "étagère",
+          "ipa": "etaʒɛʁ",
+          "say": "ay-tah-ZHEHR"
+        },
+        {
+          "word": "marteau",
+          "ipa": "maʁto",
+          "say": "mar-TOH"
+        }
+      ]
+    },
+    {
+      "speaker": "Inès",
+      "fr": "J’ai un marteau dont je ne me sers jamais. Je vous l’apporte ?",
+      "en": "I have a hammer that I never use. Shall I bring it to you?",
+      "guide": [
+        {
+          "word": "dont",
+          "ipa": "dɔ̃",
+          "say": "DOH(N)"
+        },
+        {
+          "word": "me sers",
+          "ipa": "mə sɛʁ",
+          "say": "muh SEHR"
+        }
+      ]
+    },
+    {
+      "speaker": "David",
+      "fr": "Avec plaisir ! C’est vraiment gentil.",
+      "en": "With pleasure! That’s really kind.",
+      "guide": [
+        {
+          "word": "Avec plaisir",
+          "ipa": "avɛk plɛziʁ",
+          "say": "ah-vek pleh-ZEER"
+        }
+      ]
+    },
+    {
+      "speaker": "Inès",
+      "fr": "Et vous, David, que faites-vous dans la vie ?",
+      "en": "And you, David, what do you do for a living?",
+      "guide": [
+        {
+          "word": "que faites-vous",
+          "ipa": "kə fɛtvu",
+          "say": "kuh fet-VOO"
+        },
+        {
+          "word": "la vie",
+          "ipa": "la vi",
+          "say": "lah VEE"
+        }
+      ]
+    },
+    {
+      "speaker": "David",
+      "fr": "Je suis professeur d’anglais. Et vous ?",
+      "en": "I’m an English teacher. And you?"
+    },
+    {
+      "speaker": "Inès",
+      "fr": "Je suis musicienne. J’espère que le piano ne vous dérange pas !",
+      "en": "I’m a musician. I hope the piano doesn’t bother you!",
+      "guide": [
+        {
+          "word": "musicienne",
+          "ipa": "myzisjɛn",
+          "say": "mew-zee-SYEN"
+        },
+        {
+          "word": "J’espère",
+          "ipa": "ʒɛspɛʁ",
+          "say": "zhess-PEHR"
+        }
+      ]
+    },
+    {
+      "speaker": "Rachelle",
+      "fr": "Au contraire ! Nous sommes ravis que David ait une voisine musicienne.",
+      "en": "On the contrary! We’re delighted that David has a neighbor who’s a musician.",
+      "guide": [
+        {
+          "word": "Au contraire",
+          "ipa": "o kɔ̃tʁɛʁ",
+          "say": "oh koh(n)-TREHR"
+        },
+        {
+          "word": "ravis",
+          "ipa": "ʁavi",
+          "say": "rah-VEE"
+        },
+        {
+          "word": "ait",
+          "ipa": "ɛ",
+          "say": "EH"
+        }
+      ]
+    },
+    {
+      "speaker": "David",
+      "fr": "Êtes-vous libre samedi ? Je fais une petite fête.",
+      "en": "Are you free on Saturday? I’m having a little party.",
+      "guide": [
+        {
+          "word": "libre",
+          "ipa": "libʁ",
+          "say": "LEEBR"
+        },
+        {
+          "word": "fête",
+          "ipa": "fɛt",
+          "say": "FET"
+        }
+      ]
+    },
+    {
+      "speaker": "Inès",
+      "fr": "Samedi ? C’est dommage, je suis prise jusqu’à neuf heures.",
+      "en": "Saturday? That’s too bad, I’m busy until nine.",
+      "guide": [
+        {
+          "word": "C’est dommage",
+          "ipa": "sɛ dɔmaʒ",
+          "say": "seh doh-MAHZH"
+        },
+        {
+          "word": "prise",
+          "ipa": "pʁiz",
+          "say": "PREEZ"
+        }
+      ]
+    },
+    {
+      "speaker": "Marc",
+      "fr": "Venez après ! Je ne pense pas que la fête finisse avant minuit.",
+      "en": "Come afterward! I don’t think the party will end before midnight.",
+      "guide": [
+        {
+          "word": "Venez",
+          "ipa": "vəne",
+          "say": "vuh-NAY"
+        },
+        {
+          "word": "minuit",
+          "ipa": "minɥi",
+          "say": "mee-NWEE"
+        }
+      ]
+    },
+    {
+      "speaker": "Inès",
+      "fr": "Volontiers ! Qu’est-ce que vous voulez que j’apporte ?",
+      "en": "Gladly! What would you like me to bring?",
+      "guide": [
+        {
+          "word": "Volontiers",
+          "ipa": "vɔlɔ̃tje",
+          "say": "voh-loh(n)-TYAY"
+        },
+        {
+          "word": "apporte",
+          "ipa": "apɔʁt",
+          "say": "ah-PORT"
+        }
+      ]
+    },
+    {
+      "speaker": "David",
+      "fr": "Votre musique, et un tournevis !",
+      "en": "Your music, and a screwdriver!",
+      "guide": [
+        {
+          "word": "tournevis",
+          "ipa": "tuʁnəvis",
+          "say": "toor-nuh-VEESS"
+        }
+      ]
+    }
+  ]
+}
