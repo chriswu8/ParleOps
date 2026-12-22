@@ -14980,5 +14980,117 @@
     "articles": [
       "casual-or-careful"
     ]
+  },
+  "la-bouffe": {
+    "headword": "la bouffe",
+    "picture": {
+      "meaning": "🍔"
+    },
+    "meaning": "Food. The neutral word is *la nourriture*.",
+    "register": "casual",
+    "articles": [
+      "casual-or-careful"
+    ]
+  },
+  "le-bouquin": {
+    "headword": "le bouquin",
+    "picture": {
+      "meaning": "📖"
+    },
+    "meaning": "A book. The neutral word is *un livre*.",
+    "register": "casual",
+    "articles": [
+      "casual-or-careful"
+    ]
+  },
+  "la-bagnole": {
+    "headword": "la bagnole",
+    "picture": {
+      "meaning": "🚗"
+    },
+    "meaning": "A car. The neutral word is *une voiture*.",
+    "register": "casual",
+    "articles": [
+      "casual-or-careful"
+    ]
+  },
+  "le-fric": {
+    "headword": "le fric",
+    "picture": {
+      "meaning": "💶"
+    },
+    "meaning": "Money. The neutral word is *l’argent*.",
+    "register": "casual",
+    "articles": [
+      "casual-or-careful"
+    ]
+  },
+  "piger": {
+    "headword": "piger",
+    "picture": {
+      "meaning": "💡"
+    },
+    "meaning": "To understand. The neutral verb is *comprendre*.",
+    "register": "casual",
+    "articles": [
+      "casual-or-careful"
+    ]
+  },
+  "bosser": {
+    "headword": "bosser",
+    "picture": {
+      "meaning": "💼"
+    },
+    "meaning": "To work hard or to work. The neutral verb is *travailler*.",
+    "register": "casual",
+    "articles": [
+      "casual-or-careful"
+    ]
+  },
+  "le-reveillon": {
+    "headword": "le réveillon",
+    "picture": {
+      "meaning": "🎄🎆"
+    },
+    "meaning": "The long dinner on December 24 or December 31. It comes from the idea of staying awake."
+  },
+  "la-greve": {
+    "headword": "la grève",
+    "picture": {
+      "meaning": "🪧"
+    },
+    "meaning": "A strike by workers. *Être en grève* is to be on strike."
+  },
+  "la-veille": {
+    "headword": "la veille",
+    "picture": {
+      "meaning": "📅⬅️"
+    },
+    "meaning": "The day before an event: *la veille de Noël* is Christmas Eve."
+  },
+  "le-stage": {
+    "headword": "le stage",
+    "picture": {
+      "meaning": "🎓💼"
+    },
+    "meaning": "An internship or a short training course.",
+    "mistake": "It is not a stage in a theater. That is *une scène*.",
+    "articles": [
+      "false-friends"
+    ]
+  },
+  "la-retraite": {
+    "headword": "la retraite",
+    "picture": {
+      "meaning": "🏖️👵"
+    },
+    "meaning": "Retirement, or the pension you get."
+  },
+  "l-assurance": {
+    "headword": "l’assurance",
+    "picture": {
+      "meaning": "📄☂️"
+    },
+    "meaning": "Insurance. It can also mean self-confidence."
   }
 }
