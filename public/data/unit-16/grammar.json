@@ -1,0 +1,55 @@
+{
+  "grammar": [
+    {
+      "title": "1. The passive: was seen, is made",
+      "body": [
+        "Use être + the past participle when the thing acted on comes first. The participle matches the subject, as an adjective would.",
+        "The tense is shown by être: est fait, a été fait, sera fait. Say who did it with par."
+      ],
+      "table": {
+        "headers": [
+          "Tense",
+          "Active",
+          "Passive"
+        ],
+        "rows": [
+          [
+            "Present",
+            "On ferme la porte.",
+            "La porte est fermée."
+          ],
+          [
+            "Past",
+            "On a fermé la porte.",
+            "La porte a été fermée."
+          ],
+          [
+            "Imperfect",
+            "On fermait la porte.",
+            "La porte était fermée."
+          ],
+          [
+            "Future",
+            "On fermera la porte.",
+            "La porte sera fermée."
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "fr": "La lettre a été écrite par Marc.",
+          "en": "The letter was written by Marc."
+        },
+        {
+          "fr": "Les écoles sont fermées.",
+          "en": "The schools are closed."
+        },
+        {
+          "fr": "Le voleur sera arrêté.",
+          "en": "The thief will be arrested."
+        }
+      ]
+    }
+  ],
+  "expressions": []
+}
