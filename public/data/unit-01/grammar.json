@@ -209,5 +209,72 @@
       ]
     }
   ],
-  "expressions": []
+  "expressions": [
+    {
+      "title": "Silent final consonants",
+      "body": [
+        "Most consonants at the end of a French word are silent. You do not hear the t in salut, the s in vous or the d in retard.",
+        "The letters c, r, f and l are often pronounced, as in Marc and bonjour. There are exceptions: the r in monsieur is silent."
+      ],
+      "examples": [
+        {
+          "fr": "Salut, Marc !",
+          "en": "Hi, Marc!"
+        },
+        {
+          "fr": "Je suis en retard.",
+          "en": "I’m late."
+        },
+        {
+          "fr": "Bonjour, monsieur !",
+          "en": "Hello, sir!"
+        }
+      ]
+    },
+    {
+      "title": "Liaison: linking words together",
+      "body": [
+        "A silent final consonant can come back when the next word starts with a vowel sound. It joins the next word, and a final s sounds like z.",
+        "Vous êtes sounds like voo-ZET. Un ami sounds like eh(n)-nah-MEE. Comment allez-vous has a clear t in the middle."
+      ],
+      "examples": [
+        {
+          "fr": "Vous êtes en ville ?",
+          "en": "Are you in town?",
+          "audio": "audio/02.01/01.mp3"
+        },
+        {
+          "fr": "C’est un ami.",
+          "en": "He’s a friend."
+        },
+        {
+          "fr": "Comment allez-vous ?",
+          "en": "How are you?",
+          "audio": "audio/03.12/06.mp3"
+        }
+      ]
+    },
+    {
+      "title": "Nasal vowels",
+      "body": [
+        "When a vowel comes before n or m in the same syllable, let the air pass through your nose and do not close your mouth on the n. The guide writes this as (n).",
+        "Listen for three of them: on in bonjour, an or en in enchanté, and in or ien in américain and bien."
+      ],
+      "examples": [
+        {
+          "fr": "Bonjour, madame !",
+          "en": "Hello, ma’am!"
+        },
+        {
+          "fr": "Enchanté, madame !",
+          "en": "Pleased to meet you, ma’am!"
+        },
+        {
+          "fr": "Je vais bien, merci.",
+          "en": "I’m doing well, thank you.",
+          "audio": "audio/03.13/01-answer.mp3"
+        }
+      ]
+    }
+  ]
 }
