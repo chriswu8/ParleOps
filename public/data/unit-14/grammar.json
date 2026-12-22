@@ -310,6 +310,27 @@
           "en": "My daughter lives in this city."
         }
       ]
+    },
+    {
+      "title": "6. Er, ez, et at the end",
+      "body": [
+        "At the end of most words, er and ez both sound like é: parler, parlez and parlé are the same out loud. The ending et is more open, like è.",
+        "Short words keep the r: la mer, hier, l’hiver, cher."
+      ],
+      "examples": [
+        {
+          "fr": "Vous voulez manger chez moi ?",
+          "en": "Do you want to eat at my place?"
+        },
+        {
+          "fr": "Le billet est dans le carnet.",
+          "en": "The ticket is in the notebook."
+        },
+        {
+          "fr": "Hier, la mer était calme.",
+          "en": "Yesterday the sea was calm."
+        }
+      ]
     }
   ],
   "expressions": []
