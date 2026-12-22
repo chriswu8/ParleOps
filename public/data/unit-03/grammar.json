@@ -130,6 +130,29 @@
           "audio": "audio/03.05/09.mp3"
         }
       ]
+    },
+    {
+      "title": "5. Questions with est-ce que",
+      "body": [
+        "Put est-ce que in front of any statement to make a question. Nothing else moves. It becomes est-ce qu’ before a vowel.",
+        "Question words go in front of it: quand est-ce que (when), où est-ce que (where). Qu’est-ce que means “what”."
+      ],
+      "examples": [
+        {
+          "fr": "Est-ce que tu travailles dans une librairie ?",
+          "en": "Do you work in a bookstore?",
+          "audio": "audio/03.08/06-answer.mp3"
+        },
+        {
+          "fr": "Quand est-ce que tu travailles ?",
+          "en": "When do you work?"
+        },
+        {
+          "fr": "Qu’est-ce qu’elle regarde ?",
+          "en": "What is she looking at?",
+          "audio": "audio/03.11/04.mp3"
+        }
+      ]
     }
   ],
   "expressions": []
