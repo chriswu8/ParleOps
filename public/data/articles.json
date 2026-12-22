@@ -2035,6 +2035,72 @@
       ],
       "mistake": "Asking who *il* is in *il faut* or *il* y a. It is no one.",
       "lesson": "unit-16/grammar/il-with-no-one-behind-it"
+    },
+    {
+      "slug": "on",
+      "title": "On: “we”, “people” or “someone”",
+      "summary": "The most useful little subject in spoken French.",
+      "group": "How French sentences work",
+      "body": [
+        {
+          "text": "On takes the same verb form as *il* and *elle*. What it means depends on the moment."
+        },
+        {
+          "table": {
+            "headers": [
+              "Meaning",
+              "Example",
+              "English"
+            ],
+            "rows": [
+              [
+                "we",
+                "On va au cinéma.",
+                "We’re going to the movies."
+              ],
+              [
+                "people",
+                "En France, on mange tard.",
+                "In France, people eat late."
+              ],
+              [
+                "someone",
+                "On a sonné.",
+                "Someone rang the bell."
+              ]
+            ]
+          }
+        },
+        {
+          "text": "In everyday speech, on is far more common than *nous*. *Nous* sounds careful."
+        },
+        {
+          "examples": [
+            {
+              "fr": "On y va ?",
+              "en": "Shall we go?",
+              "literal": "One there goes?"
+            }
+          ]
+        },
+        {
+          "heading": "Instead of “it is done”"
+        },
+        {
+          "text": "French often uses on where English says that something is done."
+        },
+        {
+          "examples": [
+            {
+              "fr": "On parle français ici.",
+              "en": "French is spoken here.",
+              "literal": "One speaks French here."
+            }
+          ]
+        }
+      ],
+      "mistake": "On *sommes*. Even when it means “we”, on takes the *il* form: on *est*, on a, on *va*.",
+      "lesson": "unit-19/grammar/on-and-l-on"
     }
   ]
 }
