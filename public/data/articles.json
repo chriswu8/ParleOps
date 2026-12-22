@@ -1698,6 +1698,70 @@
       ],
       "mistake": "*J’ai allé*. Say *je suis allé*. But with a thing after it, *monter* and *sortir* take *avoir*: *j’ai sorti le chien*.",
       "lesson": "unit-10/grammar/the-past-with-etre"
+    },
+    {
+      "slug": "scene-or-event",
+      "title": "Il pleuvait quand je suis sorti: scene and event",
+      "summary": "Two pasts that work together.",
+      "group": "How French sentences work",
+      "body": [
+        {
+          "text": "French uses one past for the scene and another for what happened in it. Think of a movie: the scene is already on the screen, and then something happens."
+        },
+        {
+          "picture": {
+            "literal": "🌧️🌳",
+            "literalText": "the scene: il pleuvait",
+            "meaning": "🚪🚶",
+            "meaningText": "the event: je suis sorti"
+          }
+        },
+        {
+          "examples": [
+            {
+              "fr": "Il pleuvait quand je suis sorti.",
+              "en": "It was raining when I went out."
+            }
+          ]
+        },
+        {
+          "table": {
+            "headers": [
+              "Scene (imparfait)",
+              "Event (passé composé)"
+            ],
+            "rows": [
+              [
+                "how things were",
+                "what happened"
+              ],
+              [
+                "what was going on",
+                "what came next"
+              ],
+              [
+                "what you used to do",
+                "what you did once"
+              ],
+              [
+                "il faisait froid",
+                "il a neigé"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Words that give you a hint"
+        },
+        {
+          "list": [
+            "Scene: *d’habitude*, *souvent*, *tous les jours*, *quand j’étais petit*.",
+            "Event: *hier*, *tout à coup*, *un jour*, *à six heures*."
+          ]
+        }
+      ],
+      "mistake": "Using the scene past for one finished action: *hier*, *je mangeais une pizza* sounds unfinished, and the listener waits for the rest. Say *hier*, *j’ai mangé une pizza*.",
+      "lesson": "unit-11/grammar/the-scene-and-the-event"
     }
   ]
 }
