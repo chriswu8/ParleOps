@@ -89,7 +89,7 @@
       "number": 13,
       "title": "Entre amis",
       "summary": "Meet new people, invite them over, and say what you want, hope and doubt.",
-      "ready": false
+      "ready": true
     }
   ]
 }
