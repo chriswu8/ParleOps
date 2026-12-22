@@ -1,0 +1,63 @@
+{
+  "grammar": [
+    {
+      "title": "1. The alphabet",
+      "body": [
+        "French uses the same 26 letters as English, but the names are different. Learn them so you can spell your name and your email.",
+        "Watch four pairs. G is zhay and J is zhee, the reverse of English. E is uh and I is ee.",
+        "To say a letter is doubled, use deux: deux L."
+      ],
+      "table": {
+        "headers": [
+          "Letters",
+          "Say them"
+        ],
+        "rows": [
+          [
+            "A, B, C, D",
+            "ah, bay, say, day"
+          ],
+          [
+            "E, F, G, H",
+            "uh, eff, zhay, ahsh"
+          ],
+          [
+            "I, J, K, L",
+            "ee, zhee, kah, ell"
+          ],
+          [
+            "M, N, O, P",
+            "emm, enn, oh, pay"
+          ],
+          [
+            "Q, R, S, T",
+            "kew, ehr, ess, tay"
+          ],
+          [
+            "U, V, W",
+            "ew, vay, doo-bluh-vay"
+          ],
+          [
+            "X, Y, Z",
+            "eeks, ee-grek, zed"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "fr": "M, I, deux L, E, R.",
+          "en": "M, I, double L, E, R."
+        },
+        {
+          "fr": "J comme Jacques, G comme Georges.",
+          "en": "J as in Jacques, G as in Georges."
+        },
+        {
+          "fr": "Mon nom s’écrit avec un Y.",
+          "en": "My name is spelled with a Y."
+        }
+      ]
+    }
+  ],
+  "expressions": []
+}
