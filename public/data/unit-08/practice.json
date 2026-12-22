@@ -97,6 +97,76 @@
           "audio": "audio/07.06/06.mp3"
         }
       ]
+    },
+    {
+      "type": "fill",
+      "title": "Fill in the blank",
+      "instructions": "Type the missing word. Missing accents are accepted, and the correct spelling is shown.",
+      "items": [
+        {
+          "fr": "cet arbre ancien",
+          "en": "this old tree",
+          "prompt": "___ arbre ancien",
+          "answer": "cet",
+          "hint": "this old tree",
+          "audio": "audio/10.04/05.mp3"
+        },
+        {
+          "fr": "ces belles fleurs",
+          "en": "these beautiful flowers",
+          "prompt": "___ belles fleurs",
+          "answer": "ces",
+          "hint": "these beautiful flowers",
+          "audio": "audio/10.04/01.mp3"
+        },
+        {
+          "fr": "Je lis plus que toi.",
+          "en": "I read more than you.",
+          "prompt": "Je lis ___ que toi.",
+          "answer": "plus",
+          "hint": "I read more than you.",
+          "audio": "audio/10.07/10.mp3"
+        },
+        {
+          "fr": "Il n’est pas plus grand que moi.",
+          "en": "He’s not taller than me.",
+          "prompt": "Il n’est pas plus grand ___ moi.",
+          "answer": "que",
+          "hint": "He’s not taller than me.",
+          "audio": "audio/11.08/03.mp3"
+        },
+        {
+          "fr": "Elle écrit mieux que lui.",
+          "en": "She writes better than him.",
+          "prompt": "Elle écrit ___ que lui.",
+          "answer": "mieux",
+          "hint": "She writes better than him.",
+          "audio": "audio/11.08/06.mp3"
+        },
+        {
+          "fr": "Pouvez-vous lire ceci ?",
+          "en": "Can you read this?",
+          "prompt": "___-vous lire ceci ?",
+          "answer": "Pouvez",
+          "hint": "Can you read this? (pouvoir)",
+          "audio": "audio/07.06/01.mp3"
+        },
+        {
+          "fr": "Je le prends.",
+          "en": "I’ll take it.",
+          "prompt": "Je ___ prends.",
+          "answer": "le",
+          "hint": "I’ll take it. (le manteau)"
+        },
+        {
+          "fr": "Je n’achète pas les provisions.",
+          "en": "I’m not buying the groceries.",
+          "prompt": "Je n’___ pas les provisions.",
+          "answer": "achète",
+          "hint": "I’m not buying the groceries. (acheter)",
+          "audio": "audio/05.05/15.mp3"
+        }
+      ]
     }
   ]
 }
