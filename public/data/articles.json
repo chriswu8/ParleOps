@@ -575,6 +575,55 @@
       ],
       "mistake": "*Un verre à eau* is a glass made for water, and it may be empty. *Un verre d’eau* has water in it.",
       "lesson": "unit-05/vocabulary/la-pomme-de-terre"
+    },
+    {
+      "slug": "savoir-or-connaitre",
+      "title": "To know: savoir or connaître?",
+      "summary": "Facts and skills on one side, people and places on the other.",
+      "group": "Meaning behind the words",
+      "body": [
+        {
+          "text": "English has one verb, “to know”. French has two, and they do not swap."
+        },
+        {
+          "table": {
+            "headers": [
+              "savoir",
+              "connaître"
+            ],
+            "rows": [
+              [
+                "a fact: Je sais où il habite.",
+                "a person: Je connais Marc."
+              ],
+              [
+                "a skill: Je sais nager.",
+                "a place: Je connais Montréal."
+              ],
+              [
+                "before que, où, quand, comment",
+                "before a noun or a name"
+              ]
+            ]
+          }
+        },
+        {
+          "examples": [
+            {
+              "fr": "Tu connais Léa ? Oui, mais je ne sais pas où elle travaille.",
+              "en": "Do you know Léa? Yes, but I don’t know where she works."
+            }
+          ]
+        },
+        {
+          "heading": "A quick test"
+        },
+        {
+          "text": "If you can say “I am familiar with”, use *connaître*. If you can say “I know that...” or “I know how to...”, use *savoir*."
+        }
+      ],
+      "mistake": "*Je sais* Marc. You cannot *savoir* a person. And “I can swim” is *je sais nager*, because it is a skill you learned.",
+      "lesson": "unit-09/grammar/savoir-or-connaitre"
     }
   ]
 }
