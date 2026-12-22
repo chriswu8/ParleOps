@@ -2977,6 +2977,54 @@
           ]
         }
       ]
+    },
+    {
+      "title": "Rain and snow in action",
+      "extra": true,
+      "words": [
+        {
+          "forms": [
+            {
+              "fr": "pleuvoir",
+              "ipa": "pløvwaʁ",
+              "say": "pluh-VWAR"
+            }
+          ],
+          "en": "to rain",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Il pleut.",
+              "en": "It’s raining."
+            },
+            {
+              "fr": "Il va pleuvoir demain.",
+              "en": "It’s going to rain tomorrow."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "neiger",
+              "ipa": "nɛʒe",
+              "say": "neh-ZHAY"
+            }
+          ],
+          "en": "to snow",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Il neige beaucoup ici.",
+              "en": "It snows a lot here."
+            },
+            {
+              "fr": "Il va neiger ce soir.",
+              "en": "It’s going to snow tonight."
+            }
+          ]
+        }
+      ]
     }
   ]
 }
