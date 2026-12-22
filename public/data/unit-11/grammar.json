@@ -83,6 +83,29 @@
           "en": "I was ten years old."
         }
       ]
+    },
+    {
+      "title": "3. The scene and the event",
+      "body": [
+        "Stories mix two past tenses. The imperfect paints the background, and the past with avoir or être moves the story forward.",
+        "Il pleuvait quand je suis arrivé: the rain was already falling, and then I arrived."
+      ],
+      "examples": [
+        {
+          "fr": "Quand je suis arrivée à Paris, il faisait beau.",
+          "en": "When I arrived in Paris, the weather was nice.",
+          "audio": "audio/14.05/01.mp3"
+        },
+        {
+          "fr": "Nous nous reposions quand Éric a appelé.",
+          "en": "We were resting when Éric called.",
+          "audio": "audio/14.05/02.mp3"
+        },
+        {
+          "fr": "Un soir, un jeune homme est entré.",
+          "en": "One evening, a young man came in."
+        }
+      ]
     }
   ],
   "expressions": []
