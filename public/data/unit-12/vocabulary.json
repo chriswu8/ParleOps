@@ -1092,6 +1092,336 @@
           ]
         }
       ]
+    },
+    {
+      "title": "Checks and transfers",
+      "extra": true,
+      "words": [
+        {
+          "forms": [
+            {
+              "fr": "le chèque",
+              "ipa": "lə ʃɛk",
+              "say": "luh SHEK",
+              "gender": "m."
+            }
+          ],
+          "en": "the check",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Je ferai un chèque.",
+              "en": "I’ll write a check."
+            },
+            {
+              "fr": "Vous prenez les chèques ?",
+              "en": "Do you take checks?"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le carnet de chèques",
+              "ipa": "lə kaʁnɛ də ʃɛk",
+              "say": "luh kar-neh duh SHEK",
+              "gender": "m."
+            }
+          ],
+          "en": "the checkbook",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "J’ai oublié mon carnet de chèques.",
+              "en": "I forgot my checkbook."
+            },
+            {
+              "fr": "un nouveau carnet de chèques",
+              "en": "a new checkbook"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le chèque sans provision",
+              "ipa": "lə ʃɛk sɑ̃ pʁɔvizjɔ̃",
+              "say": "luh shek sah(n) proh-vee-ZYOH(N)",
+              "gender": "m."
+            }
+          ],
+          "en": "the bad check",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Il a fait un chèque sans provision.",
+              "en": "He wrote a bad check."
+            },
+            {
+              "fr": "Un chèque sans provision coûte cher.",
+              "en": "A bad check is costly."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le chèque de voyage",
+              "ipa": "lə ʃɛk də vwajaʒ",
+              "say": "luh shek duh vwah-YAHZH",
+              "gender": "m."
+            }
+          ],
+          "en": "the traveler’s check",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Mes parents utilisaient des chèques de voyage.",
+              "en": "My parents used traveler’s checks."
+            },
+            {
+              "fr": "un chèque de voyage de cent dollars",
+              "en": "a hundred-dollar traveler’s check"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "endosser un chèque",
+              "ipa": "ɑ̃dɔse ɛ̃ ʃɛk",
+              "say": "ah(n)-doh-say eh(n) SHEK"
+            }
+          ],
+          "en": "to endorse a check",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Vous devez endosser le chèque.",
+              "en": "You have to endorse the check."
+            },
+            {
+              "fr": "J’endosserai le chèque demain.",
+              "en": "I’ll endorse the check tomorrow."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "toucher un chèque",
+              "ipa": "tuʃe ɛ̃ ʃɛk",
+              "say": "too-shay eh(n) SHEK"
+            }
+          ],
+          "en": "to cash a check",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Je voudrais toucher un chèque.",
+              "en": "I’d like to cash a check."
+            },
+            {
+              "fr": "Elle a touché son chèque.",
+              "en": "She cashed her check."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le mandat",
+              "ipa": "lə mɑ̃da",
+              "say": "luh mah(n)-DAH",
+              "gender": "m."
+            }
+          ],
+          "en": "the money order",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "un mandat de cent euros",
+              "en": "a hundred-euro money order"
+            },
+            {
+              "fr": "J’enverrai un mandat.",
+              "en": "I’ll send a money order."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "déposer de l’argent",
+              "ipa": "depoze də laʁʒɑ̃",
+              "say": "day-poh-zay duh lar-ZHAH(N)"
+            }
+          ],
+          "en": "to deposit money",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Je déposerai l’argent lundi.",
+              "en": "I’ll deposit the money on Monday."
+            },
+            {
+              "fr": "Il dépose son salaire.",
+              "en": "He’s depositing his salary."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "verser",
+              "ipa": "vɛʁse",
+              "say": "vehr-SAY"
+            }
+          ],
+          "en": "to pay in, to pour",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Je verserai cent dollars.",
+              "en": "I’ll pay in a hundred dollars."
+            },
+            {
+              "fr": "Elle verse le café.",
+              "en": "She’s pouring the coffee."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le dépôt",
+              "ipa": "lə depo",
+              "say": "luh day-POH",
+              "gender": "m."
+            }
+          ],
+          "en": "the deposit",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "un dépôt en banque",
+              "en": "a bank deposit"
+            },
+            {
+              "fr": "Le dépôt sera visible demain.",
+              "en": "The deposit will show tomorrow."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le dépôt de garantie",
+              "ipa": "lə depo də ɡaʁɑ̃ti",
+              "say": "luh day-poh duh gah-rah(n)-TEE",
+              "gender": "m."
+            }
+          ],
+          "en": "the security deposit",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Il faudra un dépôt de garantie.",
+              "en": "You’ll need a security deposit."
+            },
+            {
+              "fr": "On vous rendra le dépôt de garantie.",
+              "en": "You’ll get the security deposit back."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "retirer de l’argent",
+              "ipa": "ʁətiʁe də laʁʒɑ̃",
+              "say": "ruh-tee-ray duh lar-ZHAH(N)"
+            }
+          ],
+          "en": "to withdraw money",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Je vais retirer de l’argent.",
+              "en": "I’m going to withdraw money."
+            },
+            {
+              "fr": "Tu pourrais retirer cent dollars ?",
+              "en": "Could you withdraw a hundred dollars?"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le retrait",
+              "ipa": "lə ʁətʁɛ",
+              "say": "luh ruh-TREH",
+              "gender": "m."
+            }
+          ],
+          "en": "the withdrawal",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "un retrait de deux cents euros",
+              "en": "a two-hundred-euro withdrawal"
+            },
+            {
+              "fr": "Le retrait est gratuit.",
+              "en": "The withdrawal is free."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "transférer",
+              "ipa": "tʁɑ̃sfeʁe",
+              "say": "trah(n)ss-fay-RAY"
+            }
+          ],
+          "en": "to transfer",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Je transférerai la somme ce soir.",
+              "en": "I’ll transfer the amount tonight."
+            },
+            {
+              "fr": "Il a transféré l’argent.",
+              "en": "He transferred the money."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le transfert de fonds",
+              "ipa": "lə tʁɑ̃sfɛʁ də fɔ̃",
+              "say": "luh trah(n)ss-fehr duh FOH(N)",
+              "gender": "m."
+            }
+          ],
+          "en": "the transfer of funds",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Le transfert de fonds prendra deux jours.",
+              "en": "The transfer will take two days."
+            },
+            {
+              "fr": "un transfert de fonds international",
+              "en": "an international transfer"
+            }
+          ]
+        }
+      ]
     }
   ]
 }
