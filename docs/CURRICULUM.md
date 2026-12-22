@@ -12,12 +12,12 @@ The chapter numbers refer to *Easy French Step-by-Step*.
 | 1 | Meeting people | être, tu and vous, gender, asking questions | Ch. 1, 2 |
 | 2 | Home and things | avoir, il y a, ne... pas, adjectives | Ch. 1, 2 |
 | 3 | Weekly routine | -er verbs, days, est-ce que | Ch. 3 |
-| 4 | Around town | question words, aller, places | To confirm |
-| 5 | Food and drink | some and any, quantities | To confirm |
-| 6 | Time and weather | telling time, near future | To confirm |
-| 7 | Family | possessives | To confirm |
-| 8 | Shopping | comparisons, this and that | To confirm |
-| 9 | Travel | pronouns, prepositions of place | To confirm |
-| 10 | Yesterday | passé composé | To confirm |
-| 11 | Memories | imperfect | To confirm |
-| 12 | Tomorrow | future and conditional | To confirm |
+| 4 | Around town | question words, aller, places | Ch. 3, 6, 11 |
+| 5 | Food and drink | some and any, quantities | Ch. 4, 9 |
+| 6 | Time and weather | telling time, near future | Ch. 4, 6, 7 |
+| 7 | Family | possessives | Ch. 7, 10 |
+| 8 | Shopping | comparisons, this and that | Ch. 5, 7, 9, 10 |
+| 9 | Travel | pronouns, prepositions of place | Ch. 6, 7, 8, 9 |
+| 10 | Yesterday | passé composé | Ch. 13 |
+| 11 | Memories | imperfect | Ch. 12, 14 |
+| 12 | Tomorrow | future and conditional | Ch. 15 |
