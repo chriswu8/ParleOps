@@ -480,6 +480,26 @@
           "en": "Her son gives her a hard time."
         }
       ]
+    },
+    {
+      "title": "On the phone",
+      "body": [
+        "Answer with Allô ? The caller says C’est... or Ici.... To ask someone to wait, say Ne quittez pas."
+      ],
+      "examples": [
+        {
+          "fr": "Allô ? C’est David à l’appareil.",
+          "en": "Hello? This is David speaking."
+        },
+        {
+          "fr": "Ne quittez pas, je vous le passe.",
+          "en": "Hold on, I’ll put him on."
+        },
+        {
+          "fr": "Il y a quelqu’un en ligne.",
+          "en": "There’s someone on the line."
+        }
+      ]
     }
   ]
 }
