@@ -22,6 +22,13 @@ test('every audio path points to a recording name', () => {
 });
 
 for (const { id } of readyUnits) {
+  test(`${id}: every speaker has a male or female voice`, () => {
+    const { speakers, lines } = byName.get(`${id}/dialogue.json`);
+    for (const { speaker } of lines) {
+      assert.ok(['male', 'female'].includes(speakers[speaker]), speaker);
+    }
+  });
+
   test(`${id}: every word has a pronunciation and 2 or 3 examples`, () => {
     for (const { words } of byName.get(`${id}/vocabulary.json`).categories) {
       for (const { forms, en, examples } of words) {
