@@ -1,0 +1,8 @@
+node_modules/
+.DS_Store
+Thumbs.db
+
+# Recordings come from a copyrighted course, so they stay on this machine.
+# Fill this folder with: node tools/sync-audio.mjs "<path to Voice Recordings>"
+public/audio/*
+!public/audio/.gitkeep
