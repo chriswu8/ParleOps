@@ -360,6 +360,66 @@
           "en": "I’m writing to my cousin."
         }
       ]
+    },
+    {
+      "title": "9. Voir and croire",
+      "body": [
+        "Voir (to see) and croire (to believe) change i to y in the nous and vous forms.",
+        "Je crois que means “I think that”. Do not leave out que."
+      ],
+      "table": {
+        "headers": [
+          "Person",
+          "voir",
+          "croire"
+        ],
+        "rows": [
+          [
+            "je",
+            "vois",
+            "crois"
+          ],
+          [
+            "tu",
+            "vois",
+            "crois"
+          ],
+          [
+            "il, elle, on",
+            "voit",
+            "croit"
+          ],
+          [
+            "nous",
+            "voyons",
+            "croyons"
+          ],
+          [
+            "vous",
+            "voyez",
+            "croyez"
+          ],
+          [
+            "ils, elles",
+            "voient",
+            "croient"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "fr": "Je vois mes parents le dimanche.",
+          "en": "I see my parents on Sundays."
+        },
+        {
+          "fr": "Vous croyez cette histoire ?",
+          "en": "Do you believe this story?"
+        },
+        {
+          "fr": "Je crois qu’il est français.",
+          "en": "I think he’s French."
+        }
+      ]
     }
   ],
   "expressions": [
