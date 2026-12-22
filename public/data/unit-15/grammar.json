@@ -273,6 +273,26 @@
           "en": "I don’t know. (casual)"
         }
       ]
+    },
+    {
+      "title": "Sans blague !",
+      "body": [
+        "Literally “without a joke”. Use it when news surprises you. C’est pas vrai ! and Tu plaisantes ? work the same way."
+      ],
+      "examples": [
+        {
+          "fr": "Sans blague, tu déménages ?",
+          "en": "No kidding, you’re moving?"
+        },
+        {
+          "fr": "C’est pas vrai !",
+          "en": "You’re kidding!"
+        },
+        {
+          "fr": "Tu plaisantes ?",
+          "en": "Are you joking?"
+        }
+      ]
     }
   ]
 }
