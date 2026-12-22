@@ -60,6 +60,31 @@
           "en": "They said they would come the next day."
         }
       ]
+    },
+    {
+      "title": "3. Passing on a question",
+      "body": [
+        "A yes or no question becomes si, meaning “whether”. Question words stay the same: où, quand, comment, pourquoi.",
+        "Qu’est-ce que becomes ce que, and qu’est-ce qui becomes ce qui. There is no question mark and the word order is normal."
+      ],
+      "examples": [
+        {
+          "fr": "Il me demande si tu viens.",
+          "en": "He’s asking me if you’re coming."
+        },
+        {
+          "fr": "Je ne sais pas où elle habite.",
+          "en": "I don’t know where she lives."
+        },
+        {
+          "fr": "Dis-moi ce que tu veux.",
+          "en": "Tell me what you want."
+        },
+        {
+          "fr": "Elle voulait savoir ce qui se passait.",
+          "en": "She wanted to know what was going on."
+        }
+      ]
     }
   ],
   "expressions": []
