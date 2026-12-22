@@ -1930,6 +1930,188 @@
           ]
         }
       ]
+    },
+    {
+      "title": "Natural disasters and pollution",
+      "extra": true,
+      "words": [
+        {
+          "forms": [
+            {
+              "fr": "le volcan",
+              "ipa": "lə vɔlkɑ̃",
+              "say": "luh vul-KAH(N)",
+              "gender": "m."
+            }
+          ],
+          "en": "the volcano",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Le volcan dort.",
+              "en": "The volcano is sleeping."
+            },
+            {
+              "fr": "un vieux volcan",
+              "en": "an old volcano"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le tremblement de terre",
+              "ipa": "lə tʁɑ̃bləmɑ̃ də tɛʁ",
+              "say": "luh trah(n)-bluh-mah(n) duh TEHR",
+              "gender": "m."
+            }
+          ],
+          "en": "the earthquake",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "un petit tremblement de terre",
+              "en": "a small earthquake"
+            },
+            {
+              "fr": "Il a peur des tremblements de terre.",
+              "en": "He’s afraid of earthquakes."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "l’ouragan",
+              "ipa": "luʁaɡɑ̃",
+              "say": "loo-rah-GAH(N)",
+              "gender": "m."
+            }
+          ],
+          "en": "the hurricane",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "L’ouragan arrive sur la côte.",
+              "en": "The hurricane is reaching the coast."
+            },
+            {
+              "fr": "un ouragan dangereux",
+              "en": "a dangerous hurricane"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "l’inondation",
+              "ipa": "linɔ̃dasjɔ̃",
+              "say": "lee-noh(n)-dah-SYOH(N)",
+              "gender": "f."
+            }
+          ],
+          "en": "the flood",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Il y a une inondation en ville.",
+              "en": "There’s a flood in town."
+            },
+            {
+              "fr": "L’inondation est grave.",
+              "en": "The flood is serious."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "l’incendie",
+              "ipa": "lɛ̃sɑ̃di",
+              "say": "leh(n)-sah(n)-DEE",
+              "gender": "m."
+            }
+          ],
+          "en": "the fire (accidental)",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "un incendie de forêt",
+              "en": "a forest fire"
+            },
+            {
+              "fr": "L’incendie commence dans la cuisine.",
+              "en": "The fire starts in the kitchen."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la poussière",
+              "ipa": "la pusjɛʁ",
+              "say": "lah poo-SYEHR",
+              "gender": "f."
+            }
+          ],
+          "en": "the dust",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Il y a de la poussière partout.",
+              "en": "There’s dust everywhere."
+            },
+            {
+              "fr": "un nuage de poussière",
+              "en": "a cloud of dust"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la pollution",
+              "ipa": "la pɔlysjɔ̃",
+              "say": "lah poh-lew-SYOH(N)",
+              "gender": "f."
+            }
+          ],
+          "en": "pollution",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "La pollution est mauvaise pour la santé.",
+              "en": "Pollution is bad for your health."
+            },
+            {
+              "fr": "Il y a moins de pollution ici.",
+              "en": "There’s less pollution here."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le réchauffement de la planète",
+              "ipa": "lə ʁeʃofmɑ̃ də la planɛt",
+              "say": "luh ray-shohf-mah(n) duh lah plah-NET",
+              "gender": "m."
+            }
+          ],
+          "en": "global warming",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Le réchauffement de la planète est un problème.",
+              "en": "Global warming is a problem."
+            },
+            {
+              "fr": "Elle étudie le réchauffement de la planète.",
+              "en": "She studies global warming."
+            }
+          ]
+        }
+      ]
     }
   ]
 }
