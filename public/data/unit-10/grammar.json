@@ -165,6 +165,27 @@
           "audio": "audio/13.10/08.mp3"
         }
       ]
+    },
+    {
+      "title": "6. Adverbs in -ment",
+      "body": [
+        "Take the feminine form and add -ment: lente, lentement. If the describing word ends in a vowel, add -ment to it: vrai, vraiment.",
+        "Words in -ent and -ant change to -emment and -amment. Both endings sound like “ah-MAH(N)”: évidemment, constamment."
+      ],
+      "examples": [
+        {
+          "fr": "Elle parle doucement.",
+          "en": "She speaks softly."
+        },
+        {
+          "fr": "Heureusement, il est venu.",
+          "en": "Fortunately, he came."
+        },
+        {
+          "fr": "Il a répondu différemment.",
+          "en": "He answered differently."
+        }
+      ]
     }
   ],
   "expressions": [
