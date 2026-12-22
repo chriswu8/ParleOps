@@ -1,0 +1,213 @@
+{
+  "setting": "The day after David’s party. Rachelle calls Marc, who left early. They are friends, so they say tu.",
+  "speakers": {
+    "Rachelle": "female",
+    "Marc": "male"
+  },
+  "lines": [
+    {
+      "speaker": "Rachelle",
+      "fr": "Allô, Marc ? Tu es parti tôt hier soir !",
+      "en": "Hello, Marc? You left early last night!",
+      "guide": [
+        {
+          "word": "tôt",
+          "ipa": "to",
+          "say": "TOH"
+        },
+        {
+          "word": "hier soir",
+          "ipa": "jɛʁ swaʁ",
+          "say": "yehr SWAR"
+        }
+      ]
+    },
+    {
+      "speaker": "Marc",
+      "fr": "J’avais mal à la tête. Quelqu’un m’a dit que la fête était formidable.",
+      "en": "I had a headache. Someone told me the party was great.",
+      "guide": [
+        {
+          "word": "mal à la tête",
+          "ipa": "mal a la tɛt",
+          "say": "mahl ah lah TET"
+        },
+        {
+          "word": "Quelqu’un",
+          "ipa": "kɛlkɛ̃",
+          "say": "kel-KEH(N)"
+        },
+        {
+          "word": "formidable",
+          "ipa": "fɔʁmidabl",
+          "say": "for-mee-DAHBL"
+        }
+      ]
+    },
+    {
+      "speaker": "Rachelle",
+      "fr": "Qui t’a dit ça ?",
+      "en": "Who told you that?"
+    },
+    {
+      "speaker": "Marc",
+      "fr": "Inès. Elle m’a dit qu’elle avait joué du piano jusqu’à deux heures.",
+      "en": "Inès. She told me she had played the piano until two o’clock.",
+      "guide": [
+        {
+          "word": "avait joué",
+          "ipa": "avɛ ʒwe",
+          "say": "ah-veh ZHWAY"
+        }
+      ]
+    },
+    {
+      "speaker": "Rachelle",
+      "fr": "C’est vrai ! Tout le monde a chanté, même David.",
+      "en": "It’s true! Everyone sang, even David.",
+      "guide": [
+        {
+          "word": "Tout le monde",
+          "ipa": "tulmɔ̃d",
+          "say": "tool-MOH(N)D"
+        },
+        {
+          "word": "chanté",
+          "ipa": "ʃɑ̃te",
+          "say": "shah(n)-TAY"
+        }
+      ]
+    },
+    {
+      "speaker": "Marc",
+      "fr": "David ? Sans blague !",
+      "en": "David? No kidding!",
+      "guide": [
+        {
+          "word": "Sans blague",
+          "ipa": "sɑ̃ blaɡ",
+          "say": "sah(n) BLAHG"
+        }
+      ]
+    },
+    {
+      "speaker": "Rachelle",
+      "fr": "Il a fait le gâteau lui-même, en plus.",
+      "en": "He made the cake himself, too.",
+      "guide": [
+        {
+          "word": "lui-même",
+          "ipa": "lɥimɛm",
+          "say": "lwee-MEM"
+        },
+        {
+          "word": "en plus",
+          "ipa": "ɑ̃ ply",
+          "say": "ah(n) PLEW"
+        }
+      ]
+    },
+    {
+      "speaker": "Marc",
+      "fr": "Et personne n’est tombé malade ?",
+      "en": "And nobody got sick?",
+      "guide": [
+        {
+          "word": "personne",
+          "ipa": "pɛʁsɔn",
+          "say": "pehr-SUN"
+        },
+        {
+          "word": "tombé malade",
+          "ipa": "tɔ̃be malad",
+          "say": "toh(n)-bay mah-LAHD"
+        }
+      ]
+    },
+    {
+      "speaker": "Rachelle",
+      "fr": "Personne ! Il m’a demandé si tu étais fâché.",
+      "en": "Nobody! He asked me if you were upset.",
+      "guide": [
+        {
+          "word": "demandé",
+          "ipa": "dəmɑ̃de",
+          "say": "duh-mah(n)-DAY"
+        },
+        {
+          "word": "fâché",
+          "ipa": "faʃe",
+          "say": "fah-SHAY"
+        }
+      ]
+    },
+    {
+      "speaker": "Marc",
+      "fr": "Mais non ! Dis-lui que je suis désolé.",
+      "en": "Of course not! Tell him I’m sorry.",
+      "guide": [
+        {
+          "word": "Mais non",
+          "ipa": "mɛ nɔ̃",
+          "say": "meh NOH(N)"
+        },
+        {
+          "word": "Dis-lui",
+          "ipa": "dilɥi",
+          "say": "dee-LWEE"
+        },
+        {
+          "word": "désolé",
+          "ipa": "dezɔle",
+          "say": "day-zoh-LAY"
+        }
+      ]
+    },
+    {
+      "speaker": "Rachelle",
+      "fr": "Il voulait savoir ce que tu faisais dimanche.",
+      "en": "He wanted to know what you were doing on Sunday.",
+      "guide": [
+        {
+          "word": "voulait savoir",
+          "ipa": "vulɛ savwaʁ",
+          "say": "voo-leh sah-VWAR"
+        },
+        {
+          "word": "ce que",
+          "ipa": "sə kə",
+          "say": "SUH kuh"
+        }
+      ]
+    },
+    {
+      "speaker": "Marc",
+      "fr": "Rien de spécial. Dis-lui de venir manger chez moi.",
+      "en": "Nothing special. Tell him to come and eat at my place.",
+      "guide": [
+        {
+          "word": "Rien de spécial",
+          "ipa": "ʁiɛ̃ də spesjal",
+          "say": "ree-eh(n) duh spay-SYAHL"
+        },
+        {
+          "word": "chez moi",
+          "ipa": "ʃe mwa",
+          "say": "shay MWAH"
+        }
+      ]
+    },
+    {
+      "speaker": "Rachelle",
+      "fr": "Ça marche !",
+      "en": "Sounds good!",
+      "guide": [
+        {
+          "word": "Ça marche",
+          "ipa": "sa maʁʃ",
+          "say": "sah MARSH"
+        }
+      ]
+    }
+  ]
+}
