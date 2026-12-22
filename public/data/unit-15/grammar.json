@@ -184,6 +184,31 @@
           "en": "You have to do it yourself."
         }
       ]
+    },
+    {
+      "title": "7. Seven small joining words",
+      "body": [
+        "Mais, ou, et, donc, or, ni and car join two equal parts. French children learn the sentence “Mais où est donc Ornicar ?” to remember them.",
+        "Or does not mean “or”. It adds a new fact to a story: “now, as it happens”. Car means “because” in writing."
+      ],
+      "examples": [
+        {
+          "fr": "Je pense, donc je suis.",
+          "en": "I think, therefore I am."
+        },
+        {
+          "fr": "Il ne mange ni viande ni poisson.",
+          "en": "He eats neither meat nor fish."
+        },
+        {
+          "fr": "Je reste, car il pleut.",
+          "en": "I’m staying, because it’s raining."
+        },
+        {
+          "fr": "Il voulait payer. Or, il n’avait pas d’argent.",
+          "en": "He wanted to pay. Now, he had no money."
+        }
+      ]
     }
   ],
   "expressions": []
