@@ -209,6 +209,29 @@
           "en": "twenty-two"
         }
       ]
+    },
+    {
+      "title": "The sound in deux, veux and pleut",
+      "body": [
+        "The letters eu make a sound English does not have. Say “ay”, then round your lips without moving your tongue.",
+        "In heure and neuf, the mouth opens wider and the sound is closer to “uh”."
+      ],
+      "examples": [
+        {
+          "fr": "Que mettez-vous quand il pleut ?",
+          "en": "What do you wear when it rains?",
+          "audio": "audio/07.04/04.mp3"
+        },
+        {
+          "fr": "Il est deux heures.",
+          "en": "It’s two o’clock.",
+          "audio": "audio/04.07/04-answer.mp3"
+        },
+        {
+          "fr": "Tu veux un café ?",
+          "en": "Do you want a coffee?"
+        }
+      ]
     }
   ]
 }
