@@ -290,6 +290,152 @@
           ]
         }
       ]
+    },
+    {
+      "title": "Things and animals",
+      "words": [
+        {
+          "forms": [
+            {
+              "fr": "le livre",
+              "ipa": "lə livʁ",
+              "say": "luh LEEVR",
+              "gender": "m."
+            }
+          ],
+          "en": "the book",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "un livre intéressant",
+              "en": "an interesting book",
+              "audio": "audio/01.05/12.mp3"
+            },
+            {
+              "fr": "Il y a un livre à côté d’un crayon.",
+              "en": "There’s a book next to a pencil.",
+              "audio": "audio/06.07/01.mp3"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "l’ordinateur",
+              "ipa": "lɔʁdinatœʁ",
+              "say": "lor-dee-nah-TUHR",
+              "gender": "m."
+            }
+          ],
+          "en": "the computer",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "un nouvel ordinateur",
+              "en": "a new computer",
+              "audio": "audio/02.13/08.mp3"
+            },
+            {
+              "fr": "Je n’ai pas d’ordinateur.",
+              "en": "I don’t have a computer."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la voiture",
+              "ipa": "la vwatyʁ",
+              "say": "lah vwah-TEWR",
+              "gender": "f."
+            }
+          ],
+          "en": "the car",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Il y a une voiture devant la maison.",
+              "en": "There’s a car in front of the house.",
+              "audio": "audio/02.10/03-question.mp3"
+            },
+            {
+              "fr": "Simon et Annie ont une vieille voiture.",
+              "en": "Simon and Annie have an old car.",
+              "audio": "audio/02.09/06.mp3"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le vélo",
+              "ipa": "lə velo",
+              "say": "luh vay-LOH",
+              "gender": "m."
+            }
+          ],
+          "en": "the bicycle",
+          "inDialogue": true,
+          "examples": [
+            {
+              "fr": "J’ai un vélo rouge.",
+              "en": "I have a red bicycle.",
+              "audio": "audio/02.09/01.mp3"
+            },
+            {
+              "fr": "Le vélo est dans le jardin.",
+              "en": "The bicycle is in the garden."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le chat",
+              "ipa": "lə ʃa",
+              "say": "luh SHAH",
+              "gender": "m."
+            }
+          ],
+          "en": "the cat",
+          "inDialogue": true,
+          "examples": [
+            {
+              "fr": "le chat gris",
+              "en": "the gray cat",
+              "audio": "audio/01.06/03-question.mp3"
+            },
+            {
+              "fr": "As-tu un chat ?",
+              "en": "Do you have a cat?",
+              "audio": "audio/03.09/01.mp3"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le chien",
+              "ipa": "lə ʃjɛ̃",
+              "say": "luh SHYEH(N)",
+              "gender": "m."
+            }
+          ],
+          "en": "the dog",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Les voisins ont un gros chien.",
+              "en": "The neighbors have a big dog.",
+              "audio": "audio/03.08/03-question.mp3"
+            },
+            {
+              "fr": "Le chien a faim.",
+              "en": "The dog is hungry."
+            }
+          ]
+        }
+      ]
     }
   ]
 }
