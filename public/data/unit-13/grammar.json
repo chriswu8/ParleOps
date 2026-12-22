@@ -1,0 +1,72 @@
+{
+  "grammar": [
+    {
+      "title": "1. A new verb form: the subjunctive",
+      "body": [
+        "After some phrases with que, French changes the verb. This form is called the subjunctive. English does it too, but rarely: “I ask that he be here.”",
+        "To build it, take the ils form, drop -ent and add the endings in the table: ils finissent, que je finisse. The nous and vous forms look like the imperfect."
+      ],
+      "table": {
+        "headers": [
+          "Person",
+          "parler",
+          "finir",
+          "prendre"
+        ],
+        "rows": [
+          [
+            "que je",
+            "parle",
+            "finisse",
+            "prenne"
+          ],
+          [
+            "que tu",
+            "parles",
+            "finisses",
+            "prennes"
+          ],
+          [
+            "qu’il, qu’elle",
+            "parle",
+            "finisse",
+            "prenne"
+          ],
+          [
+            "que nous",
+            "parlions",
+            "finissions",
+            "prenions"
+          ],
+          [
+            "que vous",
+            "parliez",
+            "finissiez",
+            "preniez"
+          ],
+          [
+            "qu’ils, qu’elles",
+            "parlent",
+            "finissent",
+            "prennent"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "fr": "Il faut que je finisse ce livre.",
+          "en": "I have to finish this book."
+        },
+        {
+          "fr": "Il faut que nous parlions.",
+          "en": "We have to talk."
+        },
+        {
+          "fr": "Il faut que tu dormes.",
+          "en": "You have to sleep."
+        }
+      ]
+    }
+  ],
+  "expressions": []
+}
