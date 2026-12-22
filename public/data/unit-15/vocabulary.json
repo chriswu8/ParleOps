@@ -479,6 +479,229 @@
           ]
         }
       ]
+    },
+    {
+      "title": "Sorry, thanks, congratulations",
+      "extra": true,
+      "words": [
+        {
+          "forms": [
+            {
+              "fr": "je suis désolé",
+              "ipa": "ʒə sɥi dezɔle",
+              "say": "zhuh swee day-zoh-LAY"
+            },
+            {
+              "fr": "je suis désolée",
+              "ipa": "ʒə sɥi dezɔle",
+              "say": "zhuh swee day-zoh-LAY"
+            }
+          ],
+          "en": "I’m sorry",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Je suis désolé pour hier.",
+              "en": "I’m sorry about yesterday. (a man speaking)",
+              "voice": "male"
+            },
+            {
+              "fr": "Je suis vraiment désolée.",
+              "en": "I’m really sorry. (a woman speaking)",
+              "voice": "female"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "toutes mes excuses",
+              "ipa": "tut mez‿ɛkskyz",
+              "say": "toot may-zeks-KEWZ"
+            }
+          ],
+          "en": "my apologies",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Toutes mes excuses pour ce retard.",
+              "en": "My apologies for this delay."
+            },
+            {
+              "fr": "Je vous présente toutes mes excuses.",
+              "en": "I offer you my apologies."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "ce n’est pas grave",
+              "ipa": "sə nɛ pa ɡʁav",
+              "say": "suh neh pah GRAHV"
+            }
+          ],
+          "en": "it doesn’t matter",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Ce n’est pas grave, ça arrive.",
+              "en": "It doesn’t matter, it happens."
+            },
+            {
+              "fr": "Tu as oublié ? Ce n’est pas grave.",
+              "en": "You forgot? It doesn’t matter."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "ne t’en fais pas",
+              "ipa": "nə tɑ̃ fɛ pa",
+              "say": "nuh tah(n) feh PAH"
+            }
+          ],
+          "en": "don’t worry",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Ne t’en fais pas, tout va bien.",
+              "en": "Don’t worry, everything’s fine."
+            },
+            {
+              "fr": "Ne t’en fais pas pour moi.",
+              "en": "Don’t worry about me."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "merci mille fois",
+              "ipa": "mɛʁsi mil fwa",
+              "say": "mehr-see meel FWAH"
+            }
+          ],
+          "en": "thanks a million",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Merci mille fois pour ton aide.",
+              "en": "Thanks a million for your help."
+            },
+            {
+              "fr": "Merci mille fois !",
+              "en": "Thanks a million!"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "c’est gentil de ta part",
+              "ipa": "sɛ ʒɑ̃ti də ta paʁ",
+              "say": "seh zhah(n)-tee duh tah PAR"
+            }
+          ],
+          "en": "that’s kind of you",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Merci, c’est gentil de ta part.",
+              "en": "Thanks, that’s kind of you."
+            },
+            {
+              "fr": "C’est très gentil de ta part.",
+              "en": "That’s very kind of you."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "je vous en prie",
+              "ipa": "ʒə vuz‿ɑ̃ pʁi",
+              "say": "zhuh voo-zah(n) PREE"
+            }
+          ],
+          "en": "you’re welcome, please do",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Merci ! Je vous en prie.",
+              "en": "Thank you! You’re welcome."
+            },
+            {
+              "fr": "Entrez, je vous en prie.",
+              "en": "Please, come in."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "il n’y a pas de quoi",
+              "ipa": "il ni a pa də kwa",
+              "say": "eel nee ah pah duh KWAH"
+            }
+          ],
+          "en": "don’t mention it",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Merci ! Il n’y a pas de quoi.",
+              "en": "Thanks! Don’t mention it."
+            },
+            {
+              "fr": "Il n’y a pas de quoi, vraiment.",
+              "en": "Really, don’t mention it."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "félicitations",
+              "ipa": "felisitasjɔ̃",
+              "say": "fay-lee-see-tah-SYOH(N)"
+            }
+          ],
+          "en": "congratulations",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Félicitations pour ton examen !",
+              "en": "Congratulations on your exam!"
+            },
+            {
+              "fr": "Toutes nos félicitations !",
+              "en": "All our congratulations!"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "bon courage",
+              "ipa": "bɔ̃ kuʁaʒ",
+              "say": "boh(n) koo-RAHZH"
+            }
+          ],
+          "en": "good luck, hang in there",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Bon courage pour demain !",
+              "en": "Good luck for tomorrow!"
+            },
+            {
+              "fr": "Tu travailles ce soir ? Bon courage !",
+              "en": "You’re working tonight? Hang in there!"
+            }
+          ]
+        }
+      ]
     }
   ]
 }
