@@ -52,6 +52,30 @@
           "audio": "audio/11.13/04-question.mp3"
         }
       ]
+    },
+    {
+      "title": "2. The whole thing or some of it",
+      "body": [
+        "Use le, la or les when you talk about liking something in general: J’adore le poisson. Use du, de la or des when you eat, drink or buy some of it: Je prends du poisson.",
+        "Verbs such as aimer, adorer, détester and préférer go with le, la, les."
+      ],
+      "examples": [
+        {
+          "fr": "Tout le monde adore le fromage suisse.",
+          "en": "Everyone loves Swiss cheese.",
+          "audio": "audio/09.03/03.mp3"
+        },
+        {
+          "fr": "Ce soir, j’achète du poisson et des crevettes.",
+          "en": "This evening, I’m buying fish and shrimp.",
+          "audio": "audio/09.03/05.mp3"
+        },
+        {
+          "fr": "Christophe préfère les haricots verts.",
+          "en": "Christophe prefers green beans.",
+          "audio": "audio/05.06/15.mp3"
+        }
+      ]
     }
   ],
   "expressions": []
