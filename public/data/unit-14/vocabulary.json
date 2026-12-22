@@ -499,6 +499,188 @@
           ]
         }
       ]
+    },
+    {
+      "title": "School supplies",
+      "extra": true,
+      "words": [
+        {
+          "forms": [
+            {
+              "fr": "le crayon à papier",
+              "ipa": "lə kʁɛjɔ̃ a papje",
+              "say": "luh kreh-yoh(n) ah pah-PYAY",
+              "gender": "m."
+            }
+          ],
+          "en": "the pencil",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Je dessine au crayon à papier.",
+              "en": "I draw in pencil."
+            },
+            {
+              "fr": "Tu as un crayon à papier ?",
+              "en": "Do you have a pencil?"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la gomme",
+              "ipa": "la ɡɔm",
+              "say": "lah GUM",
+              "gender": "f."
+            }
+          ],
+          "en": "the eraser",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Prête-moi ta gomme.",
+              "en": "Lend me your eraser."
+            },
+            {
+              "fr": "La gomme est sous la table.",
+              "en": "The eraser is under the table."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la règle",
+              "ipa": "la ʁɛɡl",
+              "say": "lah REGL",
+              "gender": "f."
+            }
+          ],
+          "en": "the ruler, the rule",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "une règle de trente centimètres",
+              "en": "a thirty-centimeter ruler"
+            },
+            {
+              "fr": "Quelle est la règle ?",
+              "en": "What’s the rule?"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la colle",
+              "ipa": "la kɔl",
+              "say": "lah KUL",
+              "gender": "f."
+            }
+          ],
+          "en": "the glue",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "un tube de colle",
+              "en": "a tube of glue"
+            },
+            {
+              "fr": "Cette colle sèche vite.",
+              "en": "This glue dries fast."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la trousse",
+              "ipa": "la tʁus",
+              "say": "lah TROOSS",
+              "gender": "f."
+            }
+          ],
+          "en": "the pencil case",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Mes stylos sont dans ma trousse.",
+              "en": "My pens are in my pencil case."
+            },
+            {
+              "fr": "une trousse rouge",
+              "en": "a red pencil case"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le cartable",
+              "ipa": "lə kaʁtabl",
+              "say": "luh kar-TAHBL",
+              "gender": "m."
+            }
+          ],
+          "en": "the school bag",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Son cartable est lourd.",
+              "en": "His school bag is heavy."
+            },
+            {
+              "fr": "Prépare ton cartable.",
+              "en": "Pack your school bag."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le surligneur",
+              "ipa": "lə syʁliɲœʁ",
+              "say": "luh sewr-lee-NYUHR",
+              "gender": "m."
+            }
+          ],
+          "en": "the highlighter",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "un surligneur jaune",
+              "en": "a yellow highlighter"
+            },
+            {
+              "fr": "Je cherche mon surligneur.",
+              "en": "I’m looking for my highlighter."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la feuille de papier",
+              "ipa": "la fœj də papje",
+              "say": "lah fuh-ee duh pah-PYAY",
+              "gender": "f."
+            }
+          ],
+          "en": "the sheet of paper",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Prenez une feuille de papier.",
+              "en": "Take a sheet of paper."
+            },
+            {
+              "fr": "deux feuilles de papier",
+              "en": "two sheets of paper"
+            }
+          ]
+        }
+      ]
     }
   ]
 }
