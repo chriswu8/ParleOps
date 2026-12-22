@@ -27,6 +27,17 @@ Work from the top. Each item should land as several small commits.
 - [x] Unit 21: Le mot juste
 - [x] Unit 22: Le poste auquel je pense
 
+## Explanations
+
+Follow "Explain a word or expression" in the README. Skip words with nothing to explain.
+
+- [x] Every fixed expression and idiom
+- [x] False friends, compound names and words that trick beginners
+- [ ] A third example for explained words that only have two
+- [ ] A real-life scene for the set phrases that do not have one
+- [ ] The remaining phrases in "More words" groups
+- [ ] Ask a French speaker to check the explanations
+
 ## App
 
 - [ ] Remember which exercises are finished
