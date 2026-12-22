@@ -2438,6 +2438,306 @@
           ]
         }
       ]
+    },
+    {
+      "title": "Useful phrases with avoir",
+      "extra": true,
+      "words": [
+        {
+          "forms": [
+            {
+              "fr": "avoir chaud",
+              "ipa": "avwaʁ ʃo",
+              "say": "ah-vwar SHOH"
+            }
+          ],
+          "en": "to be hot",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "J’ai chaud !",
+              "en": "I’m hot!"
+            },
+            {
+              "fr": "Tu as chaud ?",
+              "en": "Are you hot?"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "avoir froid",
+              "ipa": "avwaʁ fʁwa",
+              "say": "ah-vwar FRWAH"
+            }
+          ],
+          "en": "to be cold",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "J’ai froid.",
+              "en": "I’m cold."
+            },
+            {
+              "fr": "Le chat a froid.",
+              "en": "The cat is cold."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "avoir sommeil",
+              "ipa": "avwaʁ sɔmɛj",
+              "say": "ah-vwar soh-MAY"
+            }
+          ],
+          "en": "to be sleepy",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "J’ai sommeil.",
+              "en": "I’m sleepy."
+            },
+            {
+              "fr": "Les enfants ont sommeil.",
+              "en": "The children are sleepy."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "avoir besoin de",
+              "ipa": "avwaʁ bəzwɛ̃ də",
+              "say": "ah-vwar buh-ZWEH(N) duh"
+            }
+          ],
+          "en": "to need",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "J’ai besoin d’une lampe.",
+              "en": "I need a lamp."
+            },
+            {
+              "fr": "Tu as besoin de dormir.",
+              "en": "You need to sleep."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "avoir envie de",
+              "ipa": "avwaʁ ɑ̃vi də",
+              "say": "ah-vwar ah(n)-VEE duh"
+            }
+          ],
+          "en": "to feel like, to want",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "J’ai envie d’un café.",
+              "en": "I feel like a coffee."
+            },
+            {
+              "fr": "Tu as envie de sortir ?",
+              "en": "Do you feel like going out?"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "avoir peur de",
+              "ipa": "avwaʁ pœʁ də",
+              "say": "ah-vwar PUHR duh"
+            }
+          ],
+          "en": "to be afraid of",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "J’ai peur du chien.",
+              "en": "I’m afraid of the dog."
+            },
+            {
+              "fr": "Il a peur de parler.",
+              "en": "He’s afraid to speak."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "avoir honte de",
+              "ipa": "avwaʁ ɔ̃t də",
+              "say": "ah-vwar OH(N)T duh"
+            }
+          ],
+          "en": "to be ashamed of",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Il a honte de sa chambre.",
+              "en": "He’s ashamed of his room."
+            },
+            {
+              "fr": "Je n’ai pas honte.",
+              "en": "I’m not ashamed."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "avoir mal à",
+              "ipa": "avwaʁ mal a",
+              "say": "ah-vwar MAHL ah"
+            }
+          ],
+          "en": "to have a pain in",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "J’ai mal à la tête.",
+              "en": "I have a headache."
+            },
+            {
+              "fr": "Elle a mal au dos.",
+              "en": "Her back hurts."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "avoir raison",
+              "ipa": "avwaʁ ʁɛzɔ̃",
+              "say": "ah-vwar reh-ZOH(N)"
+            }
+          ],
+          "en": "to be right",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Tu as raison.",
+              "en": "You’re right."
+            },
+            {
+              "fr": "Le professeur a raison.",
+              "en": "The teacher is right."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "avoir tort",
+              "ipa": "avwaʁ tɔʁ",
+              "say": "ah-vwar TOR"
+            }
+          ],
+          "en": "to be wrong",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "J’ai tort ?",
+              "en": "Am I wrong?"
+            },
+            {
+              "fr": "Ils ont tort.",
+              "en": "They’re wrong."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "avoir l’air",
+              "ipa": "avwaʁ lɛʁ",
+              "say": "ah-vwar LEHR"
+            }
+          ],
+          "en": "to seem, to look",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Tu as l’air fatigué.",
+              "en": "You look tired."
+            },
+            {
+              "fr": "Il a l’air content.",
+              "en": "He seems pleased."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "avoir l’habitude de",
+              "ipa": "avwaʁ labityd də",
+              "say": "ah-vwar lah-bee-TEWD duh"
+            }
+          ],
+          "en": "to be used to",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "J’ai l’habitude de manger tard.",
+              "en": "I’m used to eating late."
+            },
+            {
+              "fr": "Elle a l’habitude du froid.",
+              "en": "She’s used to the cold."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "avoir de la chance",
+              "ipa": "avwaʁ də la ʃɑ̃s",
+              "say": "ah-vwar duh lah SHAH(N)SS"
+            }
+          ],
+          "en": "to be lucky",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Tu as de la chance !",
+              "en": "You’re lucky!"
+            },
+            {
+              "fr": "Nous avons de la chance.",
+              "en": "We’re lucky."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "avoir lieu",
+              "ipa": "avwaʁ ljø",
+              "say": "ah-vwar LYUH"
+            }
+          ],
+          "en": "to take place",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "La fête a lieu ici.",
+              "en": "The party takes place here."
+            },
+            {
+              "fr": "Le cours a lieu le lundi.",
+              "en": "The class takes place on Mondays."
+            }
+          ]
+        }
+      ]
     }
   ]
 }
