@@ -1244,6 +1244,87 @@
       ],
       "mistake": "Doubling up with *pas*: *je ne vois pas personne*. *Personne*, *rien* and *jamais* replace *pas*.",
       "lesson": "unit-02/grammar/saying-no-ne-pas"
+    },
+    {
+      "slug": "verbs-with-se",
+      "title": "Se lever, se laver: doing it to yourself",
+      "summary": "What me, te and se do in front of a verb.",
+      "group": "How French sentences work",
+      "body": [
+        {
+          "text": "Some French verbs come with a small word: *me*, *te*, *se*, *nous* or *vous*. It points back to the same person. The action comes home to the one who does it."
+        },
+        {
+          "picture": {
+            "literal": "🧼🚗",
+            "literalText": "laver: wash a thing",
+            "meaning": "🧼🙂",
+            "meaningText": "se laver: wash yourself"
+          }
+        },
+        {
+          "table": {
+            "headers": [
+              "Person",
+              "se laver",
+              "English"
+            ],
+            "rows": [
+              [
+                "je",
+                "je me lave",
+                "I wash"
+              ],
+              [
+                "tu",
+                "tu te laves",
+                "you wash"
+              ],
+              [
+                "il, elle",
+                "elle se lave",
+                "she washes"
+              ],
+              [
+                "nous",
+                "nous nous lavons",
+                "we wash"
+              ],
+              [
+                "vous",
+                "vous vous lavez",
+                "you wash"
+              ],
+              [
+                "ils, elles",
+                "ils se lavent",
+                "they wash"
+              ]
+            ]
+          }
+        },
+        {
+          "text": "English mostly leaves out “myself”. French does not."
+        },
+        {
+          "heading": "Three uses"
+        },
+        {
+          "list": [
+            "To yourself: *je me couche*, “I go to bed”, word for word “I lay myself down”.",
+            "To each other: *ils se parlent*, “they talk to each other”.",
+            "A new meaning: *douter* is “to doubt”, and *se douter de* is “to suspect”."
+          ]
+        },
+        {
+          "heading": "In the past"
+        },
+        {
+          "text": "These verbs use *être*: *je me suis levé*, *elle s’est levée*."
+        }
+      ],
+      "mistake": "*Je lave mes mains*. French says *je me lave les mains*. The *me* already says whose hands they are.",
+      "lesson": "unit-11/grammar/doing-things-to-yourself"
     }
   ]
 }
