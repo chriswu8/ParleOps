@@ -97,6 +97,77 @@
           "audio": "audio/13.06/05.mp3"
         }
       ]
+    },
+    {
+      "type": "fill",
+      "title": "Fill in the blank",
+      "instructions": "Type the missing word. Missing accents are accepted, and the correct spelling is shown.",
+      "items": [
+        {
+          "fr": "J’ai fini mon travail.",
+          "en": "I finished my work.",
+          "prompt": "J’___ fini mon travail.",
+          "answer": "ai",
+          "hint": "I finished my work.",
+          "audio": "audio/13.02/01.mp3"
+        },
+        {
+          "fr": "Nous avons dîné à huit heures.",
+          "en": "We had dinner at eight.",
+          "prompt": "Nous avons ___ à huit heures.",
+          "answer": "dîné",
+          "hint": "We had dinner at eight. (dîner)",
+          "audio": "audio/13.02/02.mp3"
+        },
+        {
+          "fr": "Elle a perdu ses clés.",
+          "en": "She lost her keys.",
+          "prompt": "Elle a ___ ses clés.",
+          "answer": "perdu",
+          "hint": "She lost her keys. (perdre)",
+          "audio": "audio/13.02/03.mp3"
+        },
+        {
+          "fr": "Nous avons fait le ménage.",
+          "en": "We did the housework.",
+          "prompt": "Nous avons ___ le ménage.",
+          "answer": "fait",
+          "hint": "We did the housework. (faire)",
+          "audio": "audio/13.03/01.mp3"
+        },
+        {
+          "fr": "Puis, les voisins sont venus leur dire au revoir.",
+          "en": "Then the neighbors came to say goodbye to them.",
+          "prompt": "Puis, les voisins ___ venus leur dire au revoir.",
+          "answer": "sont",
+          "hint": "Then the neighbors came to say goodbye to them.",
+          "audio": "audio/13.08/06.mp3"
+        },
+        {
+          "fr": "Isabelle a écrit une lettre.",
+          "en": "Isabelle wrote a letter.",
+          "prompt": "Isabelle a ___ une lettre.",
+          "answer": "écrit",
+          "hint": "Isabelle wrote a letter. (écrire)",
+          "audio": "audio/13.03/02.mp3"
+        },
+        {
+          "fr": "Non, je n’ai pas vu mes amis.",
+          "en": "No, I didn’t see my friends.",
+          "prompt": "Non, je n’ai ___ vu mes amis.",
+          "answer": "pas",
+          "hint": "No, I didn’t see my friends.",
+          "audio": "audio/13.05/02-answer.mp3"
+        },
+        {
+          "fr": "Ils se sont connus il y a un an.",
+          "en": "They met a year ago.",
+          "prompt": "Ils se sont connus il y ___ un an.",
+          "answer": "a",
+          "hint": "They met a year ago.",
+          "audio": "audio/13.10/08.mp3"
+        }
+      ]
     }
   ]
 }
