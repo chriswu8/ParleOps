@@ -331,6 +331,168 @@
           ]
         }
       ]
+    },
+    {
+      "title": "Travel verbs",
+      "words": [
+        {
+          "forms": [
+            {
+              "fr": "partir",
+              "ipa": "paʁtiʁ",
+              "say": "par-TEER"
+            }
+          ],
+          "en": "to leave",
+          "inDialogue": true,
+          "examples": [
+            {
+              "fr": "Éliane part pour New York.",
+              "en": "Éliane is leaving for New York.",
+              "audio": "audio/07.01/04.mp3"
+            },
+            {
+              "fr": "Vous ne partez pas bientôt ?",
+              "en": "Aren’t you leaving soon?",
+              "audio": "audio/07.01/03.mp3"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "arriver",
+              "ipa": "aʁive",
+              "say": "ah-ree-VAY"
+            }
+          ],
+          "en": "to arrive",
+          "inDialogue": true,
+          "examples": [
+            {
+              "fr": "Nous arrivons toujours à la maison à six heures du soir.",
+              "en": "We always get home at six in the evening.",
+              "audio": "audio/03.07/03.mp3"
+            },
+            {
+              "fr": "Le train arrive !",
+              "en": "The train is coming!"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "voyager",
+              "ipa": "vwajaʒe",
+              "say": "vwah-yah-ZHAY"
+            }
+          ],
+          "en": "to travel",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "J’espère voyager en été.",
+              "en": "I hope to travel in the summer.",
+              "audio": "audio/05.06/03.mp3"
+            },
+            {
+              "fr": "Robert n’aime pas voyager.",
+              "en": "Robert doesn’t like to travel.",
+              "audio": "audio/03.06/03.mp3"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "rester",
+              "ipa": "ʁɛste",
+              "say": "ress-TAY"
+            }
+          ],
+          "en": "to stay",
+          "inDialogue": true,
+          "examples": [
+            {
+              "fr": "Je reste à la maison.",
+              "en": "I’m staying home."
+            },
+            {
+              "fr": "Nous restons trois jours.",
+              "en": "We’re staying three days."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "visiter",
+              "ipa": "vizite",
+              "say": "vee-zee-TAY"
+            }
+          ],
+          "en": "to visit (a place)",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Les enfants vont visiter le musée la semaine prochaine.",
+              "en": "The children are going to visit the museum next week.",
+              "audio": "audio/06.03/02.mp3"
+            },
+            {
+              "fr": "C’est la première fois que je visite Paris.",
+              "en": "It’s the first time I’ve visited Paris.",
+              "audio": "audio/04.04/04.mp3"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "devoir",
+              "ipa": "dəvwaʁ",
+              "say": "duh-VWAR"
+            }
+          ],
+          "en": "must, to have to",
+          "inDialogue": true,
+          "examples": [
+            {
+              "fr": "Dois-tu partir ?",
+              "en": "Do you have to leave?",
+              "audio": "audio/07.09/04.mp3"
+            },
+            {
+              "fr": "Nous devons faire les devoirs.",
+              "en": "We have to do the homework.",
+              "audio": "audio/07.06/12.mp3"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "savoir",
+              "ipa": "savwaʁ",
+              "say": "sah-VWAR"
+            }
+          ],
+          "en": "to know (a fact)",
+          "inDialogue": true,
+          "examples": [
+            {
+              "fr": "Savez-vous qui arrive ce soir ?",
+              "en": "Do you know who’s arriving this evening?",
+              "audio": "audio/08.01/03.mp3"
+            },
+            {
+              "fr": "Je ne sais pas.",
+              "en": "I don’t know."
+            }
+          ]
+        }
+      ]
     }
   ]
 }
