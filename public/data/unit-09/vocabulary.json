@@ -1,0 +1,194 @@
+{
+  "categories": [
+    {
+      "title": "Travel",
+      "words": [
+        {
+          "forms": [
+            {
+              "fr": "le voyage",
+              "ipa": "lə vwajaʒ",
+              "say": "luh vwah-YAHZH",
+              "gender": "m."
+            }
+          ],
+          "en": "the trip",
+          "inDialogue": true,
+          "examples": [
+            {
+              "fr": "Les Américains sont en voyage. Ils sont dans le train.",
+              "en": "The Americans are on a trip. They’re on the train.",
+              "audio": "audio/02.01/08.mp3"
+            },
+            {
+              "fr": "Bon voyage !",
+              "en": "Have a good trip!"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le train",
+              "ipa": "lə tʁɛ̃",
+              "say": "luh TREH(N)",
+              "gender": "m."
+            }
+          ],
+          "en": "the train",
+          "inDialogue": true,
+          "examples": [
+            {
+              "fr": "le dernier train",
+              "en": "the last train",
+              "audio": "audio/01.06/09-question.mp3"
+            },
+            {
+              "fr": "Le train part à onze heures.",
+              "en": "The train leaves at eleven."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "l’avion",
+              "ipa": "lavjɔ̃",
+              "say": "lah-VYOH(N)",
+              "gender": "m."
+            }
+          ],
+          "en": "the plane",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Cet avion arrive des États-Unis.",
+              "en": "This plane is arriving from the United States.",
+              "audio": "audio/06.12/13.mp3"
+            },
+            {
+              "fr": "Je préfère l’avion.",
+              "en": "I prefer the plane."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le billet",
+              "ipa": "lə bijɛ",
+              "say": "luh bee-YEH",
+              "gender": "m."
+            }
+          ],
+          "en": "the ticket",
+          "inDialogue": true,
+          "examples": [
+            {
+              "fr": "un billet d’avion",
+              "en": "a plane ticket",
+              "audio": "audio/04.11/06-question.mp3"
+            },
+            {
+              "fr": "Voici votre billet.",
+              "en": "Here’s your ticket."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la valise",
+              "ipa": "la valiz",
+              "say": "lah vah-LEEZ",
+              "gender": "f."
+            }
+          ],
+          "en": "the suitcase",
+          "inDialogue": true,
+          "examples": [
+            {
+              "fr": "Avant de faire un voyage, quand faites-vous les valises ?",
+              "en": "Before a trip, when do you pack your bags?",
+              "audio": "audio/06.13/07.mp3"
+            },
+            {
+              "fr": "Ma valise est lourde.",
+              "en": "My suitcase is heavy."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le passeport",
+              "ipa": "lə paspɔʁ",
+              "say": "luh pahss-POR",
+              "gender": "m."
+            }
+          ],
+          "en": "the passport",
+          "inDialogue": true,
+          "examples": [
+            {
+              "fr": "Je renouvelle le passeport.",
+              "en": "I’m renewing the passport.",
+              "audio": "audio/05.07/13.mp3"
+            },
+            {
+              "fr": "Où est mon passeport ?",
+              "en": "Where is my passport?"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "l’hôtel",
+              "ipa": "lotɛl",
+              "say": "loh-TEL",
+              "gender": "m.",
+              "audio": "audio/01.01/05.mp3"
+            }
+          ],
+          "en": "the hotel",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Je descends à un hôtel qui a une bonne réputation.",
+              "en": "I’m staying at a hotel with a good reputation.",
+              "audio": "audio/08.09/06.mp3"
+            },
+            {
+              "fr": "L’hôtel est près de la gare.",
+              "en": "The hotel is near the station."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "les vacances",
+              "ipa": "le vakɑ̃s",
+              "say": "lay vah-KAH(N)SS",
+              "gender": "f."
+            }
+          ],
+          "en": "the vacation",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "J’aime mieux passer les vacances au Mexique.",
+              "en": "I prefer to spend my vacation in Mexico.",
+              "audio": "audio/06.12/04.mp3"
+            },
+            {
+              "fr": "Nous sommes en vacances.",
+              "en": "We’re on vacation."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
