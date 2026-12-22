@@ -3470,6 +3470,118 @@
           ]
         }
       ]
+    },
+    {
+      "title": "Verbs that double a letter",
+      "extra": true,
+      "words": [
+        {
+          "forms": [
+            {
+              "fr": "épeler",
+              "ipa": "eple",
+              "say": "ay-PLAY"
+            }
+          ],
+          "en": "to spell",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Épelez votre nom, s’il vous plaît.",
+              "en": "Spell your name, please."
+            },
+            {
+              "fr": "J’épelle le mot.",
+              "en": "I’m spelling the word."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "renouveler",
+              "ipa": "ʁənuvle",
+              "say": "ruh-noov-LAY"
+            }
+          ],
+          "en": "to renew",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Je renouvelle mon passeport.",
+              "en": "I’m renewing my passport."
+            },
+            {
+              "fr": "Nous renouvelons la carte.",
+              "en": "We’re renewing the card."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "projeter",
+              "ipa": "pʁɔʒte",
+              "say": "pruzh-TAY"
+            }
+          ],
+          "en": "to plan",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Je projette un voyage.",
+              "en": "I’m planning a trip."
+            },
+            {
+              "fr": "Nous projetons des vacances.",
+              "en": "We’re planning a vacation.",
+              "audio": "audio/05.07/06.mp3"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "rejeter",
+              "ipa": "ʁəʒte",
+              "say": "ruhzh-TAY"
+            }
+          ],
+          "en": "to reject",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Il rejette mon idée.",
+              "en": "He’s rejecting my idea."
+            },
+            {
+              "fr": "Nous rejetons cette offre.",
+              "en": "We reject this offer."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "feuilleter",
+              "ipa": "fœjte",
+              "say": "fuh-ee-TAY"
+            }
+          ],
+          "en": "to leaf through",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Elle feuillette un magazine.",
+              "en": "She’s leafing through a magazine."
+            },
+            {
+              "fr": "Nous feuilletons le catalogue.",
+              "en": "We’re leafing through the catalog."
+            }
+          ]
+        }
+      ]
     }
   ]
 }
