@@ -240,6 +240,76 @@
           "en": "On Monday morning he takes a bath."
         }
       ]
+    },
+    {
+      "title": "5. Consonant groups",
+      "body": [
+        "One s between vowels sounds like z. Two sound like s. That is the difference between poison and poisson.",
+        "Ille is usually ee-yuh, as in fille. Three common words keep the l: ville, mille, tranquille.",
+        "In words that start with psy or pneu, say both consonants."
+      ],
+      "table": {
+        "headers": [
+          "Letters",
+          "Sound",
+          "Example"
+        ],
+        "rows": [
+          [
+            "ch",
+            "sh",
+            "le chat"
+          ],
+          [
+            "gn",
+            "ny",
+            "la montagne"
+          ],
+          [
+            "ph",
+            "f",
+            "la photo"
+          ],
+          [
+            "qu",
+            "k",
+            "quatre"
+          ],
+          [
+            "th",
+            "t",
+            "le thé"
+          ],
+          [
+            "tion",
+            "syoh(n)",
+            "la nation"
+          ],
+          [
+            "ss, sc before e or i",
+            "s",
+            "le poisson, la science"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "fr": "La photographe cherche son chien.",
+          "en": "The photographer is looking for her dog."
+        },
+        {
+          "fr": "Attention à la station !",
+          "en": "Watch out at the station!"
+        },
+        {
+          "fr": "Le psychologue a un pneu crevé.",
+          "en": "The psychologist has a flat tire."
+        },
+        {
+          "fr": "Ma fille habite dans cette ville.",
+          "en": "My daughter lives in this city."
+        }
+      ]
     }
   ],
   "expressions": []
