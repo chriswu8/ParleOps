@@ -1,0 +1,128 @@
+{
+  "categories": [
+    {
+      "title": "In a story",
+      "words": [
+        {
+          "forms": [
+            {
+              "fr": "le conte",
+              "ipa": "lə kɔ̃t",
+              "say": "luh KOH(N)T",
+              "gender": "m."
+            }
+          ],
+          "en": "the tale",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "un conte pour enfants",
+              "en": "a children’s tale"
+            },
+            {
+              "fr": "Mamie connaît cent contes.",
+              "en": "Grandma knows a hundred tales."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le héros",
+              "ipa": "lə eʁo",
+              "say": "luh ay-ROH",
+              "gender": "m."
+            },
+            {
+              "fr": "l’héroïne",
+              "ipa": "leʁɔin",
+              "say": "lay-roh-EEN"
+            }
+          ],
+          "en": "the hero, the heroine",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Le héros gagne toujours.",
+              "en": "The hero always wins."
+            },
+            {
+              "fr": "L’héroïne a douze ans.",
+              "en": "The heroine is twelve."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le bûcheron",
+              "ipa": "lə byʃʁɔ̃",
+              "say": "luh bewsh-ROH(N)",
+              "gender": "m."
+            },
+            {
+              "fr": "la bûcheronne",
+              "ipa": "la byʃʁɔn",
+              "say": "lah bewsh-RUN",
+              "gender": "f."
+            }
+          ],
+          "en": "the woodcutter",
+          "inDialogue": true,
+          "examples": [
+            {
+              "fr": "la hache du bûcheron",
+              "en": "the woodcutter’s axe"
+            },
+            {
+              "fr": "Le bûcheron coupe un arbre.",
+              "en": "The woodcutter is cutting down a tree."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "frapper",
+              "ipa": "fʁape",
+              "say": "frah-PAY"
+            }
+          ],
+          "en": "to knock, to hit",
+          "inDialogue": true,
+          "examples": [
+            {
+              "fr": "On frappe à la porte.",
+              "en": "Someone’s knocking at the door."
+            },
+            {
+              "fr": "Frappez avant d’entrer.",
+              "en": "Knock before entering."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "briller",
+              "ipa": "bʁije",
+              "say": "bree-YAY"
+            }
+          ],
+          "en": "to shine",
+          "inDialogue": true,
+          "examples": [
+            {
+              "fr": "Les étoiles brillent.",
+              "en": "The stars are shining."
+            },
+            {
+              "fr": "Ses yeux brillent de joie.",
+              "en": "Her eyes are shining with joy."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
