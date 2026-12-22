@@ -302,6 +302,23 @@
           "en": "The kitchen is big."
         }
       ]
+    },
+    {
+      "title": "Il y a in fast speech",
+      "body": [
+        "In everyday speech, il y a often shrinks to “yah”, and the ne of ne... pas disappears. You will hear “y a pas de café” for il n’y a pas de café.",
+        "Learn to recognize it, and keep the full form when you write."
+      ],
+      "examples": [
+        {
+          "fr": "Il y a un café à côté.",
+          "en": "There’s a café next door."
+        },
+        {
+          "fr": "Il n’y a pas de café ici.",
+          "en": "There’s no café here."
+        }
+      ]
     }
   ]
 }
