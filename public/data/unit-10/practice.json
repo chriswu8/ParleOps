@@ -1,0 +1,102 @@
+{
+  "exercises": [
+    {
+      "type": "listen",
+      "title": "Listen and identify",
+      "instructions": "Play each sentence, then choose what you heard or what it means.",
+      "items": [
+        {
+          "fr": "J’ai fini mon travail.",
+          "en": "I finished my work.",
+          "answer": "J’ai fini",
+          "choices": [
+            "Je finis",
+            "J’ai fini",
+            "Il a fini"
+          ],
+          "audio": "audio/13.02/01.mp3"
+        },
+        {
+          "fr": "Tu as vendu la voiture.",
+          "en": "You sold the car.",
+          "answer": "vendu",
+          "choices": [
+            "vendu",
+            "venu",
+            "perdu"
+          ],
+          "audio": "audio/13.02/08.mp3"
+        },
+        {
+          "fr": "Tu as bu un thé.",
+          "en": "You drank a tea.",
+          "answer": "bu",
+          "choices": [
+            "vu",
+            "bu",
+            "lu"
+          ],
+          "audio": "audio/13.03/05.mp3"
+        },
+        {
+          "fr": "J’ai mis une cravate.",
+          "en": "I put on a tie.",
+          "answer": "mis",
+          "choices": [
+            "mis",
+            "pris",
+            "dit"
+          ],
+          "audio": "audio/13.03/06.mp3"
+        },
+        {
+          "fr": "Elle a perdu ses clés.",
+          "en": "She lost her keys.",
+          "answer": "Elle a perdu",
+          "choices": [
+            "Elle perd",
+            "Elle a perdu",
+            "Il a perdu"
+          ],
+          "audio": "audio/13.02/03.mp3"
+        },
+        {
+          "fr": "Mon frère a attendu au café.",
+          "en": "My brother waited at the café.",
+          "answer": "My brother waited at the café.",
+          "choices": [
+            "My brother works at the café.",
+            "My brother waited at the café.",
+            "My brother is waiting at the café."
+          ],
+          "choiceLang": "en",
+          "audio": "audio/13.02/04.mp3"
+        },
+        {
+          "fr": "Non, je n’ai pas fait la lessive.",
+          "en": "No, I didn’t do the laundry.",
+          "answer": "I didn’t do the laundry.",
+          "choices": [
+            "I did the laundry.",
+            "I don’t like doing the laundry.",
+            "I didn’t do the laundry."
+          ],
+          "choiceLang": "en",
+          "audio": "audio/13.05/04-answer.mp3"
+        },
+        {
+          "fr": "Avez-vous déjà été en France ?",
+          "en": "Have you ever been to France?",
+          "answer": "Have you ever been to France?",
+          "choices": [
+            "Are you going to France?",
+            "Have you ever been to France?",
+            "Do you live in France?"
+          ],
+          "choiceLang": "en",
+          "audio": "audio/13.06/05.mp3"
+        }
+      ]
+    }
+  ]
+}
