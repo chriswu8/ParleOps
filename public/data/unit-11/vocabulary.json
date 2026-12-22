@@ -847,6 +847,298 @@
           ]
         }
       ]
+    },
+    {
+      "title": "Animals of the woods and water",
+      "extra": true,
+      "words": [
+        {
+          "forms": [
+            {
+              "fr": "le loup",
+              "ipa": "lə lu",
+              "say": "luh LOO",
+              "gender": "m."
+            }
+          ],
+          "en": "the wolf",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "J’ai peur du loup !",
+              "en": "I’m afraid of the wolf!"
+            },
+            {
+              "fr": "On entendait les loups.",
+              "en": "You could hear the wolves."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le renard",
+              "ipa": "lə ʁənaʁ",
+              "say": "luh ruh-NAR",
+              "gender": "m."
+            }
+          ],
+          "en": "the fox",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Le renard mangeait les poules.",
+              "en": "The fox ate the hens."
+            },
+            {
+              "fr": "un renard roux",
+              "en": "a red fox"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "l’ours",
+              "ipa": "luʁs",
+              "say": "LOORS",
+              "gender": "m."
+            }
+          ],
+          "en": "the bear",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "L’ours dort en hiver.",
+              "en": "The bear sleeps in winter."
+            },
+            {
+              "fr": "un ours noir",
+              "en": "a black bear"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le cerf",
+              "ipa": "lə sɛʁ",
+              "say": "luh SEHR",
+              "gender": "m."
+            }
+          ],
+          "en": "the deer",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Un cerf traversait la route.",
+              "en": "A deer was crossing the road."
+            },
+            {
+              "fr": "un jeune cerf",
+              "en": "a young deer"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "l’écureuil",
+              "ipa": "lekyʁœj",
+              "say": "lay-kew-RUH-ee",
+              "gender": "m."
+            }
+          ],
+          "en": "the squirrel",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "L’écureuil cachait des noix.",
+              "en": "The squirrel was hiding nuts."
+            },
+            {
+              "fr": "un écureuil gris",
+              "en": "a gray squirrel"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la souris",
+              "ipa": "la suʁi",
+              "say": "lah soo-REE",
+              "gender": "f."
+            }
+          ],
+          "en": "the mouse",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "une petite souris",
+              "en": "a little mouse"
+            },
+            {
+              "fr": "Il y avait des souris dans la cave.",
+              "en": "There were mice in the cellar."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le rat",
+              "ipa": "lə ʁa",
+              "say": "luh RAH",
+              "gender": "m."
+            }
+          ],
+          "en": "the rat",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Le rat est intelligent.",
+              "en": "The rat is intelligent."
+            },
+            {
+              "fr": "Le chat chassait les rats.",
+              "en": "The cat hunted rats."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la grenouille",
+              "ipa": "la ɡʁənuj",
+              "say": "lah gruh-NOO-ee",
+              "gender": "f."
+            }
+          ],
+          "en": "the frog",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Les grenouilles chantaient la nuit.",
+              "en": "The frogs sang at night."
+            },
+            {
+              "fr": "une grenouille verte",
+              "en": "a green frog"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le crapaud",
+              "ipa": "lə kʁapo",
+              "say": "luh krah-POH",
+              "gender": "m."
+            }
+          ],
+          "en": "the toad",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "un gros crapaud",
+              "en": "a big toad"
+            },
+            {
+              "fr": "Le crapaud vivait sous la pierre.",
+              "en": "The toad lived under the stone."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le serpent",
+              "ipa": "lə sɛʁpɑ̃",
+              "say": "luh sehr-PAH(N)",
+              "gender": "m."
+            }
+          ],
+          "en": "the snake",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "J’ai vu un serpent.",
+              "en": "I saw a snake."
+            },
+            {
+              "fr": "Le serpent dormait au soleil.",
+              "en": "The snake was sleeping in the sun."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la tortue",
+              "ipa": "la tɔʁty",
+              "say": "lah tor-TEW",
+              "gender": "f."
+            }
+          ],
+          "en": "the turtle",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "La tortue est lente.",
+              "en": "The turtle is slow."
+            },
+            {
+              "fr": "J’avais une tortue.",
+              "en": "I had a turtle."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le dauphin",
+              "ipa": "lə dofɛ̃",
+              "say": "luh doh-FEH(N)",
+              "gender": "m."
+            }
+          ],
+          "en": "the dolphin",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Les dauphins suivaient le bateau.",
+              "en": "The dolphins followed the boat."
+            },
+            {
+              "fr": "un dauphin joyeux",
+              "en": "a cheerful dolphin"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le requin",
+              "ipa": "lə ʁəkɛ̃",
+              "say": "luh ruh-KEH(N)",
+              "gender": "m."
+            }
+          ],
+          "en": "the shark",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "un film sur les requins",
+              "en": "a movie about sharks"
+            },
+            {
+              "fr": "Le requin nage vite.",
+              "en": "The shark swims fast."
+            }
+          ]
+        }
+      ]
     }
   ]
 }
