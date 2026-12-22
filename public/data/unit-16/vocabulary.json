@@ -814,6 +814,160 @@
           ]
         }
       ]
+    },
+    {
+      "title": "Idioms about weather",
+      "extra": true,
+      "words": [
+        {
+          "forms": [
+            {
+              "fr": "un coup de foudre",
+              "ipa": "ɛ̃ ku də fudʁ",
+              "say": "eh(n) koo duh FOODR",
+              "gender": "m."
+            }
+          ],
+          "en": "love at first sight",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "C’était un vrai coup de foudre.",
+              "en": "It was real love at first sight."
+            },
+            {
+              "fr": "Elle a eu le coup de foudre pour lui.",
+              "en": "She fell for him at first sight."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "il pleut des cordes",
+              "ipa": "il plø de kɔʁd",
+              "say": "eel pluh day KORD"
+            }
+          ],
+          "en": "it’s pouring",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Prends ton parapluie, il pleut des cordes !",
+              "en": "Take your umbrella, it’s pouring!"
+            },
+            {
+              "fr": "Hier, il pleuvait des cordes.",
+              "en": "It was pouring yesterday."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "il fait un froid de canard",
+              "ipa": "il fɛt ɛ̃ fʁwa də kanaʁ",
+              "say": "eel fet eh(n) frwah duh kah-NAR"
+            }
+          ],
+          "en": "it’s freezing cold",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Il fait un froid de canard ce matin.",
+              "en": "It’s freezing this morning."
+            },
+            {
+              "fr": "Il faisait un froid de canard à Québec.",
+              "en": "It was freezing in Québec City."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "être dans les nuages",
+              "ipa": "ɛtʁ dɑ̃ le nɥaʒ",
+              "say": "etr dah(n) lay NWAHZH"
+            }
+          ],
+          "en": "to have your head in the clouds",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Il est toujours dans les nuages.",
+              "en": "He always has his head in the clouds."
+            },
+            {
+              "fr": "Tu es dans les nuages ?",
+              "en": "Are you daydreaming?"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "faire la pluie et le beau temps",
+              "ipa": "fɛʁ la plɥi e lə bo tɑ̃",
+              "say": "fehr lah plwee ay luh boh TAH(N)"
+            }
+          ],
+          "en": "to call the shots",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Le patron fait la pluie et le beau temps.",
+              "en": "The boss calls the shots."
+            },
+            {
+              "fr": "Ici, c’est elle qui fait la pluie et le beau temps.",
+              "en": "Here, she’s the one who calls the shots."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "parler de la pluie et du beau temps",
+              "ipa": "paʁle də la plɥi e dy bo tɑ̃",
+              "say": "par-lay duh lah plwee ay dew boh TAH(N)"
+            }
+          ],
+          "en": "to make small talk",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "On a parlé de la pluie et du beau temps.",
+              "en": "We made small talk."
+            },
+            {
+              "fr": "Ils parlent de la pluie et du beau temps.",
+              "en": "They’re making small talk."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "avoir le vent en poupe",
+              "ipa": "avwaʁ lə vɑ̃ ɑ̃ pup",
+              "say": "ah-vwar luh vah(n) ah(n) POOP"
+            }
+          ],
+          "en": "to be on a roll",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Ce chanteur a le vent en poupe.",
+              "en": "This singer is on a roll."
+            },
+            {
+              "fr": "Leur café a le vent en poupe.",
+              "en": "Their café is doing really well."
+            }
+          ]
+        }
+      ]
     }
   ]
 }
