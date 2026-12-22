@@ -302,6 +302,142 @@
           ]
         }
       ]
+    },
+    {
+      "title": "Wishes and choices",
+      "words": [
+        {
+          "forms": [
+            {
+              "fr": "j’aimerais",
+              "ipa": "ʒɛməʁɛ",
+              "say": "zheh-muh-REH"
+            }
+          ],
+          "en": "I would like",
+          "inDialogue": true,
+          "examples": [
+            {
+              "fr": "J’aimerais sortir.",
+              "en": "I would like to go out.",
+              "audio": "audio/15.04/01.mp3"
+            },
+            {
+              "fr": "J’aimerais voyager.",
+              "en": "I would like to travel."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "espérer",
+              "ipa": "ɛspeʁe",
+              "say": "ess-pay-RAY"
+            }
+          ],
+          "en": "to hope",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Nous espérons réussir.",
+              "en": "We hope to succeed.",
+              "audio": "audio/05.06/01.mp3"
+            },
+            {
+              "fr": "J’espère que oui.",
+              "en": "I hope so."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "choisir",
+              "ipa": "ʃwaziʁ",
+              "say": "shwah-ZEER"
+            }
+          ],
+          "en": "to choose",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Nous choisissons.",
+              "en": "We’re choosing.",
+              "audio": "audio/04.09/01.mp3"
+            },
+            {
+              "fr": "Il faut choisir.",
+              "en": "You have to choose."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "continuer",
+              "ipa": "kɔ̃tinɥe",
+              "say": "koh(n)-tee-NWAY"
+            }
+          ],
+          "en": "to continue",
+          "inDialogue": true,
+          "examples": [
+            {
+              "fr": "Mireille continue à bien manger.",
+              "en": "Mireille continues to eat well.",
+              "audio": "audio/07.08/05.mp3"
+            },
+            {
+              "fr": "Je veux continuer.",
+              "en": "I want to continue."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "fêter",
+              "ipa": "fɛte",
+              "say": "feh-TAY"
+            }
+          ],
+          "en": "to celebrate",
+          "inDialogue": true,
+          "examples": [
+            {
+              "fr": "On va fêter ça !",
+              "en": "We’re going to celebrate!"
+            },
+            {
+              "fr": "Nous fêtons son anniversaire.",
+              "en": "We’re celebrating her birthday."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "il faut",
+              "ipa": "il fo",
+              "say": "eel FOH"
+            }
+          ],
+          "en": "you have to, it is necessary to",
+          "inDialogue": true,
+          "examples": [
+            {
+              "fr": "Il faut boire assez d’eau.",
+              "en": "You have to drink enough water.",
+              "audio": "audio/11.10/02-question.mp3"
+            },
+            {
+              "fr": "Il faut partir.",
+              "en": "We have to leave."
+            }
+          ]
+        }
+      ]
     }
   ]
 }
