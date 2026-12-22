@@ -117,6 +117,9 @@
           "fr": "J’habite à côté du parc.",
           "en": "I live next to the park."
         }
+      ],
+      "articles": [
+        "au-aux-du-des"
       ]
     },
     {
@@ -189,6 +192,9 @@
           "en": "Which restaurant do you like?",
           "audio": "audio/03.12/01.mp3"
         }
+      ],
+      "articles": [
+        "asking-questions"
       ]
     },
     {
@@ -252,6 +258,9 @@
           "fr": "Il va au travail en autobus.",
           "en": "He goes to work by bus."
         }
+      ],
+      "articles": [
+        "chez"
       ]
     },
     {
@@ -348,6 +357,9 @@
           "fr": "De rien !",
           "en": "You’re welcome! (informal)"
         }
+      ],
+      "articles": [
+        "tu-or-vous"
       ]
     }
   ]
