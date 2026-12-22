@@ -66,6 +66,29 @@
           "audio": "audio/02.10/06-question.mp3"
         }
       ]
+    },
+    {
+      "title": "2. Il y a: there is, there are",
+      "body": [
+        "Use il y a to say what exists or what you can see. It never changes, for one thing or for many.",
+        "To ask a question, just let your voice rise: Il y a un café ici ?"
+      ],
+      "examples": [
+        {
+          "fr": "Il y a une voiture devant la maison.",
+          "en": "There’s a car in front of the house.",
+          "audio": "audio/02.10/03-question.mp3"
+        },
+        {
+          "fr": "Il y a trop de touristes en ville.",
+          "en": "There are too many tourists in town.",
+          "audio": "audio/02.09/08.mp3"
+        },
+        {
+          "fr": "Il y a un café ici ?",
+          "en": "Is there a café here?"
+        }
+      ]
     }
   ],
   "expressions": []
