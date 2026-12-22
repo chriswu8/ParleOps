@@ -434,6 +434,103 @@
           ]
         }
       ]
+    },
+    {
+      "title": "Seasons",
+      "words": [
+        {
+          "forms": [
+            {
+              "fr": "le printemps",
+              "ipa": "lə pʁɛ̃tɑ̃",
+              "say": "luh preh(n)-TAH(N)",
+              "gender": "m."
+            }
+          ],
+          "en": "spring",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Je préfère le printemps.",
+              "en": "I prefer spring.",
+              "audio": "audio/03.01/05.mp3"
+            },
+            {
+              "fr": "Au printemps, il pleut souvent.",
+              "en": "In spring, it often rains."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "l’été",
+              "ipa": "lete",
+              "say": "lay-TAY",
+              "gender": "m."
+            }
+          ],
+          "en": "summer",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Nous aimons aller à la plage en été.",
+              "en": "We like going to the beach in summer.",
+              "audio": "audio/06.04/06.mp3"
+            },
+            {
+              "fr": "Tu vas en Suisse cet été ?",
+              "en": "Are you going to Switzerland this summer?",
+              "audio": "audio/06.01/01.mp3"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "l’automne",
+              "ipa": "lotɔn",
+              "say": "loh-TUN",
+              "gender": "m."
+            }
+          ],
+          "en": "fall",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "J’adore l’automne.",
+              "en": "I love fall."
+            },
+            {
+              "fr": "En automne, il fait frais.",
+              "en": "In fall, it’s cool."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "l’hiver",
+              "ipa": "livɛʁ",
+              "say": "lee-VEHR",
+              "gender": "m."
+            }
+          ],
+          "en": "winter",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Jacqueline ne conduit pas en hiver.",
+              "en": "Jacqueline doesn’t drive in winter.",
+              "audio": "audio/08.06/10.mp3"
+            },
+            {
+              "fr": "L’hiver est froid ici.",
+              "en": "Winter is cold here."
+            }
+          ]
+        }
+      ]
     }
   ]
 }
