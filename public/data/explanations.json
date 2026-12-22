@@ -6317,5 +6317,399 @@
     "articles": [
       "faire-makes-and-does"
     ]
+  },
+  "il-fait-mauvais": {
+    "headword": "il fait mauvais",
+    "literal": "it makes bad",
+    "words": [
+      {
+        "word": "il",
+        "en": "it"
+      },
+      {
+        "word": "fait",
+        "en": "makes"
+      },
+      {
+        "word": "mauvais",
+        "en": "bad"
+      }
+    ],
+    "picture": {
+      "literal": "🌧️",
+      "meaning": "😕"
+    },
+    "meaning": "The weather is bad.",
+    "example": {
+      "fr": "Il fait mauvais depuis trois jours.",
+      "en": "The weather has been bad for three days."
+    },
+    "mistake": "*Il est mauvais* would mean “he is bad” or “it tastes bad”.",
+    "articles": [
+      "faire-makes-and-does"
+    ]
+  },
+  "il-fait-froid": {
+    "headword": "il fait froid",
+    "literal": "it makes cold",
+    "words": [
+      {
+        "word": "il",
+        "en": "it"
+      },
+      {
+        "word": "fait",
+        "en": "makes"
+      },
+      {
+        "word": "froid",
+        "en": "cold"
+      }
+    ],
+    "picture": {
+      "literal": "❄️",
+      "meaning": "🧣"
+    },
+    "meaning": "It is cold outside or in a room.",
+    "example": {
+      "fr": "Il fait froid dans cette chambre.",
+      "en": "It’s cold in this bedroom."
+    },
+    "mistake": "For how you feel, say *j’ai froid*. *Il est froid* is about a thing or an unfriendly person.",
+    "articles": [
+      "faire-makes-and-does"
+    ]
+  },
+  "il-fait-chaud": {
+    "headword": "il fait chaud",
+    "literal": "it makes hot",
+    "words": [
+      {
+        "word": "il",
+        "en": "it"
+      },
+      {
+        "word": "fait",
+        "en": "makes"
+      },
+      {
+        "word": "chaud",
+        "en": "hot"
+      }
+    ],
+    "picture": {
+      "literal": "☀️🌡️",
+      "meaning": "🥵"
+    },
+    "meaning": "It is hot outside or in a room.",
+    "example": {
+      "fr": "Il fait trop chaud pour courir.",
+      "en": "It’s too hot to run."
+    },
+    "mistake": "For how you feel, say *j’ai chaud*.",
+    "articles": [
+      "faire-makes-and-does"
+    ]
+  },
+  "rendre-visite-a": {
+    "headword": "rendre visite à",
+    "literal": "to give back a visit to",
+    "words": [
+      {
+        "word": "rendre",
+        "en": "to give back"
+      },
+      {
+        "word": "visite",
+        "en": "visit"
+      },
+      {
+        "word": "à",
+        "en": "to, at"
+      }
+    ],
+    "picture": {
+      "literal": "🚪",
+      "meaning": "👵"
+    },
+    "meaning": "To visit a person.",
+    "example": {
+      "fr": "Le dimanche, on rend visite à ma grand-mère.",
+      "en": "On Sundays we visit my grandmother."
+    },
+    "mistake": "*Visiter* is for places: *je visite un musée*. For friends, people often just say *aller voir*."
+  },
+  "aimer-mieux": {
+    "headword": "aimer mieux",
+    "literal": "to like better",
+    "words": [
+      {
+        "word": "aimer",
+        "en": "to like, to love"
+      },
+      {
+        "word": "mieux",
+        "en": "better"
+      }
+    ],
+    "picture": {
+      "literal": "❤️",
+      "meaning": "⚖️"
+    },
+    "meaning": "To prefer. It works just like “like better”.",
+    "example": {
+      "fr": "J’aime mieux le thé que le café.",
+      "en": "I like tea better than coffee."
+    },
+    "mistake": "*Préférer* means the same: *je préfère le thé*."
+  },
+  "mettre-la-table": {
+    "headword": "mettre la table",
+    "literal": "to put the table",
+    "words": [
+      {
+        "word": "mettre",
+        "en": "to put"
+      },
+      {
+        "word": "la",
+        "en": "the"
+      },
+      {
+        "word": "table",
+        "en": "table"
+      }
+    ],
+    "picture": {
+      "literal": "🍽️🍴",
+      "meaning": "👨‍👩‍👧"
+    },
+    "meaning": "To set the table with plates and glasses.",
+    "example": {
+      "fr": "Les enfants mettent la table.",
+      "en": "The children are setting the table."
+    },
+    "mistake": "*La table* in this sense is what goes on it. *Débarrasser la table* is to clear it."
+  },
+  "venir-chercher": {
+    "headword": "venir chercher",
+    "literal": "to come to look for",
+    "words": [
+      {
+        "word": "venir",
+        "en": "to come"
+      },
+      {
+        "word": "chercher",
+        "en": "to look for"
+      }
+    ],
+    "picture": {
+      "literal": "🚗",
+      "meaning": "👋"
+    },
+    "meaning": "To come and pick someone or something up. You are not really searching.",
+    "scene": {
+      "situation": "Two friends plan their evening.",
+      "lines": [
+        {
+          "speaker": "A",
+          "fr": "Je viens te chercher à huit heures ?",
+          "en": "Shall I pick you up at eight?",
+          "voice": "female"
+        },
+        {
+          "speaker": "B",
+          "fr": "Parfait, je t’attends en bas.",
+          "en": "Perfect, I’ll wait downstairs.",
+          "voice": "male"
+        }
+      ],
+      "why": "She knows where he lives. She comes to collect him."
+    },
+    "example": {
+      "fr": "Mon père vient me chercher à l’école.",
+      "en": "My father picks me up from school."
+    },
+    "mistake": "Use *aller chercher* when you go away from here to get something: *je vais chercher du pain*."
+  },
+  "perdre-du-temps": {
+    "headword": "perdre du temps",
+    "literal": "to lose some time",
+    "words": [
+      {
+        "word": "perdre",
+        "en": "to lose"
+      },
+      {
+        "word": "du",
+        "en": "some (de + le)"
+      },
+      {
+        "word": "temps",
+        "en": "time"
+      }
+    ],
+    "picture": {
+      "literal": "⏳🗑️",
+      "meaning": "😤"
+    },
+    "meaning": "To waste time. French “loses” it.",
+    "example": {
+      "fr": "Ne perds pas de temps, le train part.",
+      "en": "Don’t waste time, the train is leaving."
+    },
+    "mistake": "*Gaspiller* is to waste things like food or money."
+  },
+  "se-rendre-compte-de": {
+    "headword": "se rendre compte de",
+    "literal": "to give oneself an account of",
+    "words": [
+      {
+        "word": "se",
+        "en": "oneself"
+      },
+      {
+        "word": "rendre",
+        "en": "to give back"
+      },
+      {
+        "word": "compte",
+        "en": "account"
+      },
+      {
+        "word": "de",
+        "en": "of"
+      }
+    ],
+    "picture": {
+      "literal": "💡",
+      "meaning": "😮"
+    },
+    "meaning": "To realize something, to become aware of it.",
+    "scene": {
+      "situation": "A man is at the checkout.",
+      "lines": [
+        {
+          "speaker": "A",
+          "fr": "Vous payez par carte ?",
+          "en": "Are you paying by card?",
+          "voice": "female"
+        },
+        {
+          "speaker": "B",
+          "fr": "Oui... Oh, je me rends compte que j’ai oublié mon portefeuille !",
+          "en": "Yes... Oh, I realize I’ve forgotten my wallet!",
+          "voice": "male"
+        }
+      ],
+      "why": "He becomes aware of it at that moment."
+    },
+    "example": {
+      "fr": "Elle ne se rend pas compte du danger.",
+      "en": "She doesn’t realize the danger."
+    },
+    "mistake": "*Réaliser* mainly means to make something real, like a dream or a film. *Compte* does not change: *elle s’est rendu compte*.",
+    "articles": [
+      "verbs-with-se"
+    ]
+  },
+  "s-entendre-avec": {
+    "headword": "s’entendre avec",
+    "literal": "to hear each other with",
+    "words": [
+      {
+        "word": "s’",
+        "en": "oneself"
+      },
+      {
+        "word": "entendre",
+        "en": "to hear"
+      },
+      {
+        "word": "avec",
+        "en": "with"
+      }
+    ],
+    "picture": {
+      "literal": "👂🤝",
+      "meaning": "😊"
+    },
+    "meaning": "To get along with someone. *Entendre* is to hear, so picture people who hear and understand each other.",
+    "example": {
+      "fr": "Mes enfants s’entendent bien.",
+      "en": "My children get along well."
+    },
+    "mistake": "Add *bien* or *mal*. For two people, use the plural: *ils s’entendent bien*.",
+    "articles": [
+      "verbs-with-se"
+    ]
+  },
+  "se-mettre-a": {
+    "headword": "se mettre à",
+    "literal": "to put oneself to",
+    "words": [
+      {
+        "word": "se",
+        "en": "oneself"
+      },
+      {
+        "word": "mettre",
+        "en": "to put"
+      },
+      {
+        "word": "à",
+        "en": "to, at"
+      }
+    ],
+    "picture": {
+      "literal": "▶️",
+      "meaning": "✍️"
+    },
+    "meaning": "To start doing something.",
+    "example": {
+      "fr": "Il s’est mis à pleuvoir.",
+      "en": "It started to rain."
+    },
+    "mistake": "*Commencer à* means the same. After *se mettre à*, the verb stays in its basic form.",
+    "articles": [
+      "verbs-with-se"
+    ]
+  },
+  "se-faire-des-amis": {
+    "headword": "se faire des amis",
+    "literal": "to make oneself friends",
+    "words": [
+      {
+        "word": "se",
+        "en": "oneself"
+      },
+      {
+        "word": "faire",
+        "en": "to make, to do"
+      },
+      {
+        "word": "des",
+        "en": "some"
+      },
+      {
+        "word": "amis",
+        "en": "friends"
+      }
+    ],
+    "picture": {
+      "literal": "👋",
+      "meaning": "👫"
+    },
+    "meaning": "To make friends.",
+    "example": {
+      "fr": "On se fait vite des amis au club.",
+      "en": "You make friends quickly at the club."
+    },
+    "mistake": "Keep the *se*. In the past: *je me suis fait des amis*.",
+    "articles": [
+      "verbs-with-se",
+      "faire-makes-and-does"
+    ]
   }
 }
