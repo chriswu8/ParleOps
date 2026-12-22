@@ -3303,6 +3303,580 @@
           ]
         }
       ]
+    },
+    {
+      "title": "Books and writing",
+      "extra": true,
+      "words": [
+        {
+          "forms": [
+            {
+              "fr": "le roman",
+              "ipa": "lə ʁɔmɑ̃",
+              "say": "luh roh-MAH(N)",
+              "gender": "m."
+            }
+          ],
+          "en": "the novel",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "J’ai fini le roman.",
+              "en": "I finished the novel."
+            },
+            {
+              "fr": "un roman québécois",
+              "en": "a novel from Québec"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le roman policier",
+              "ipa": "lə ʁɔmɑ̃ pɔlisje",
+              "say": "luh roh-mah(n) poh-lee-SYAY",
+              "gender": "m."
+            }
+          ],
+          "en": "the detective novel",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Elle a lu un roman policier.",
+              "en": "She read a detective novel."
+            },
+            {
+              "fr": "J’adore les romans policiers.",
+              "en": "I love detective novels."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le roman d’amour",
+              "ipa": "lə ʁɔmɑ̃ damuʁ",
+              "say": "luh roh-mah(n) dah-MOOR",
+              "gender": "m."
+            }
+          ],
+          "en": "the romance novel",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Elle a lu un roman d’amour.",
+              "en": "She read a romance novel."
+            },
+            {
+              "fr": "un vieux roman d’amour",
+              "en": "an old romance novel"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le roman d’aventures",
+              "ipa": "lə ʁɔmɑ̃ davɑ̃tyʁ",
+              "say": "luh roh-mah(n) dah-vah(n)-TEWR",
+              "gender": "m."
+            }
+          ],
+          "en": "the adventure novel",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "J’ai adoré ce roman d’aventures.",
+              "en": "I loved this adventure novel."
+            },
+            {
+              "fr": "un long roman d’aventures",
+              "en": "a long adventure novel"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le roman illustré",
+              "ipa": "lə ʁɔmɑ̃ ilystʁe",
+              "say": "luh roh-mah(n) ee-lewss-TRAY",
+              "gender": "m."
+            }
+          ],
+          "en": "the graphic novel",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Il a dessiné un roman illustré.",
+              "en": "He drew a graphic novel."
+            },
+            {
+              "fr": "un roman illustré pour adultes",
+              "en": "a graphic novel for adults"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la bande dessinée",
+              "ipa": "la bɑ̃d dɛsine",
+              "say": "lah bah(n)d deh-see-NAY",
+              "gender": "f."
+            }
+          ],
+          "en": "the comic book",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "J’ai lu une bande dessinée belge.",
+              "en": "I read a Belgian comic book."
+            },
+            {
+              "fr": "La bande dessinée est drôle.",
+              "en": "The comic book is funny."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le conte de fées",
+              "ipa": "lə kɔ̃t də fe",
+              "say": "luh koh(n)t duh FAY",
+              "gender": "m."
+            }
+          ],
+          "en": "the fairy tale",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Elle a raconté un conte de fées.",
+              "en": "She told a fairy tale."
+            },
+            {
+              "fr": "C’est comme un conte de fées.",
+              "en": "It’s like a fairy tale."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le poème",
+              "ipa": "lə pɔɛm",
+              "say": "luh poh-EM",
+              "gender": "m."
+            }
+          ],
+          "en": "the poem",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Il a écrit un poème.",
+              "en": "He wrote a poem."
+            },
+            {
+              "fr": "un poème de Prévert",
+              "en": "a poem by Prévert"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la poésie",
+              "ipa": "la pɔezi",
+              "say": "lah poh-ay-ZEE",
+              "gender": "f."
+            }
+          ],
+          "en": "poetry",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "J’ai toujours aimé la poésie.",
+              "en": "I’ve always liked poetry."
+            },
+            {
+              "fr": "un livre de poésie",
+              "en": "a poetry book"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la biographie",
+              "ipa": "la bjɔɡʁafi",
+              "say": "lah byoh-grah-FEE",
+              "gender": "f."
+            }
+          ],
+          "en": "the biography",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "J’ai lu sa biographie.",
+              "en": "I read her biography."
+            },
+            {
+              "fr": "une biographie de Camus",
+              "en": "a biography of Camus"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "l’essai",
+              "ipa": "lesɛ",
+              "say": "lay-SEH",
+              "gender": "m."
+            }
+          ],
+          "en": "the essay, nonfiction",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "un essai sur la liberté",
+              "en": "an essay on freedom"
+            },
+            {
+              "fr": "Elle a écrit un essai.",
+              "en": "She wrote an essay."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la littérature",
+              "ipa": "la liteʁatyʁ",
+              "say": "lah lee-tay-rah-TEWR",
+              "gender": "f."
+            }
+          ],
+          "en": "literature",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Il a étudié la littérature.",
+              "en": "He studied literature."
+            },
+            {
+              "fr": "la littérature française",
+              "en": "French literature"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le chapitre",
+              "ipa": "lə ʃapitʁ",
+              "say": "luh shah-PEETR",
+              "gender": "m."
+            }
+          ],
+          "en": "the chapter",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "J’ai lu le premier chapitre.",
+              "en": "I read the first chapter."
+            },
+            {
+              "fr": "un long chapitre",
+              "en": "a long chapter"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le paragraphe",
+              "ipa": "lə paʁaɡʁaf",
+              "say": "luh pah-rah-GRAHF",
+              "gender": "m."
+            }
+          ],
+          "en": "the paragraph",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Tu as lu ce paragraphe ?",
+              "en": "Did you read this paragraph?"
+            },
+            {
+              "fr": "le dernier paragraphe",
+              "en": "the last paragraph"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "les paroles",
+              "ipa": "le paʁɔl",
+              "say": "lay pah-RUL",
+              "gender": "f."
+            }
+          ],
+          "en": "the lyrics, the words",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "J’ai appris les paroles.",
+              "en": "I learned the lyrics."
+            },
+            {
+              "fr": "Les paroles sont belles.",
+              "en": "The lyrics are beautiful."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le dictionnaire",
+              "ipa": "lə diksjɔnɛʁ",
+              "say": "luh deek-syoh-NEHR",
+              "gender": "m."
+            }
+          ],
+          "en": "the dictionary",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "J’ai cherché dans le dictionnaire.",
+              "en": "I looked in the dictionary."
+            },
+            {
+              "fr": "un dictionnaire bilingue",
+              "en": "a bilingual dictionary"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "l’encyclopédie",
+              "ipa": "lɑ̃siklɔpedi",
+              "say": "lah(n)-see-kloh-pay-DEE",
+              "gender": "f."
+            }
+          ],
+          "en": "the encyclopedia",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "une vieille encyclopédie",
+              "en": "an old encyclopedia"
+            },
+            {
+              "fr": "Il a consulté l’encyclopédie.",
+              "en": "He consulted the encyclopedia."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le manuel",
+              "ipa": "lə manɥɛl",
+              "say": "luh mah-NWEL",
+              "gender": "m."
+            }
+          ],
+          "en": "the textbook",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "J’ai perdu mon manuel.",
+              "en": "I lost my textbook."
+            },
+            {
+              "fr": "un manuel de français",
+              "en": "a French textbook"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le lecteur",
+              "ipa": "lə lɛktœʁ",
+              "say": "luh lek-TUHR",
+              "gender": "m."
+            },
+            {
+              "fr": "la lectrice",
+              "ipa": "la lɛktʁis",
+              "say": "lah lek-TREESS",
+              "gender": "f."
+            }
+          ],
+          "en": "the reader",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Le lecteur a tout compris.",
+              "en": "The reader understood everything."
+            },
+            {
+              "fr": "une grande lectrice",
+              "en": "a great reader"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le critique",
+              "ipa": "lə kʁitik",
+              "say": "luh kree-TEEK",
+              "gender": "m."
+            },
+            {
+              "fr": "la critique",
+              "ipa": "la kʁitik",
+              "say": "lah kree-TEEK",
+              "gender": "f."
+            }
+          ],
+          "en": "the critic",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Le critique a détesté le film.",
+              "en": "The critic hated the movie."
+            },
+            {
+              "fr": "La critique a adoré la pièce.",
+              "en": "The critic loved the play."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "l’éditeur",
+              "ipa": "leditœʁ",
+              "say": "lay-dee-TUHR",
+              "gender": "m."
+            }
+          ],
+          "en": "the publisher",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "L’éditeur a accepté le roman.",
+              "en": "The publisher accepted the novel."
+            },
+            {
+              "fr": "un petit éditeur",
+              "en": "a small publisher"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "l’édition",
+              "ipa": "ledisjɔ̃",
+              "say": "lay-dee-SYOH(N)",
+              "gender": "f."
+            }
+          ],
+          "en": "publishing, the edition",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Elle a travaillé dans l’édition.",
+              "en": "She worked in publishing."
+            },
+            {
+              "fr": "la première édition",
+              "en": "the first edition"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le rédacteur",
+              "ipa": "lə ʁedaktœʁ",
+              "say": "luh ray-dahk-TUHR",
+              "gender": "m."
+            },
+            {
+              "fr": "la rédactrice",
+              "ipa": "la ʁedaktʁis",
+              "say": "lah ray-dahk-TREESS",
+              "gender": "f."
+            }
+          ],
+          "en": "the editor",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Le rédacteur a corrigé l’article.",
+              "en": "The editor corrected the article."
+            },
+            {
+              "fr": "La rédactrice a répondu.",
+              "en": "The editor replied."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la traduction",
+              "ipa": "la tʁadyksjɔ̃",
+              "say": "lah trah-dewk-SYOH(N)",
+              "gender": "f."
+            }
+          ],
+          "en": "the translation",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "J’ai lu la traduction.",
+              "en": "I read the translation."
+            },
+            {
+              "fr": "une bonne traduction",
+              "en": "a good translation"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "les écrits",
+              "ipa": "lez‿ekʁi",
+              "say": "lay-zay-KREE",
+              "gender": "m."
+            }
+          ],
+          "en": "the writings",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "les écrits de Voltaire",
+              "en": "the writings of Voltaire"
+            },
+            {
+              "fr": "Ses écrits sont célèbres.",
+              "en": "His writings are famous."
+            }
+          ]
+        }
+      ]
     }
   ]
 }
