@@ -205,6 +205,30 @@
           "en": "Let’s go!"
         }
       ]
+    },
+    {
+      "title": "5. Savoir or connaître?",
+      "body": [
+        "Both mean “to know”. Use savoir for facts and skills: Je sais nager (I can swim). Use connaître for people and places you are familiar with.",
+        "Connaître always needs a noun or a name after it."
+      ],
+      "examples": [
+        {
+          "fr": "Savez-vous qui arrive ce soir ?",
+          "en": "Do you know who’s arriving this evening?",
+          "audio": "audio/08.01/03.mp3"
+        },
+        {
+          "fr": "Françoise connaît bien la ville de Dakar.",
+          "en": "Françoise knows the city of Dakar well.",
+          "audio": "audio/08.01/01.mp3"
+        },
+        {
+          "fr": "Connais-tu Adélaïde ?",
+          "en": "Do you know Adélaïde?",
+          "audio": "audio/08.01/07.mp3"
+        }
+      ]
     }
   ],
   "expressions": []
