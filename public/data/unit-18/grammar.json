@@ -90,6 +90,61 @@
           "en": "Have them come in."
         }
       ]
+    },
+    {
+      "title": "5. S’en aller, s’en sortir, s’en faire",
+      "body": [
+        "These verbs always keep en. It has no meaning of its own there. S’en aller is an everyday way to say “leave”.",
+        "In a command, en goes last: Va-t’en ! Allez-vous-en ! Allons-nous-en !"
+      ],
+      "table": {
+        "headers": [
+          "Verb",
+          "Meaning",
+          "With je"
+        ],
+        "rows": [
+          [
+            "s’en aller",
+            "to leave",
+            "je m’en vais"
+          ],
+          [
+            "s’en sortir",
+            "to manage",
+            "je m’en sors"
+          ],
+          [
+            "s’en faire",
+            "to worry",
+            "je m’en fais"
+          ],
+          [
+            "s’en vouloir",
+            "to blame yourself",
+            "je m’en veux"
+          ],
+          [
+            "s’en passer",
+            "to do without it",
+            "je m’en passe"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "fr": "On s’en va à midi.",
+          "en": "We’re leaving at noon."
+        },
+        {
+          "fr": "Ne t’en fais pas pour moi.",
+          "en": "Don’t worry about me."
+        },
+        {
+          "fr": "Je m’en souviens très bien.",
+          "en": "I remember it very well."
+        }
+      ]
     }
   ],
   "expressions": []
