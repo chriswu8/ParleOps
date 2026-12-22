@@ -1,0 +1,72 @@
+{
+  "grammar": [
+    {
+      "title": "1. The verb avoir (to have)",
+      "body": [
+        "Avoir is the second verb to learn by heart. French uses it for things you own, and also for hunger, thirst and age.",
+        "Je shortens to j’ before a vowel: j’ai, not je ai."
+      ],
+      "table": {
+        "headers": [
+          "Person",
+          "French",
+          "Sounds like"
+        ],
+        "rows": [
+          [
+            "I have",
+            "j’ai",
+            "ZHAY"
+          ],
+          [
+            "you have (informal)",
+            "tu as",
+            "tew AH"
+          ],
+          [
+            "he has, she has",
+            "il a, elle a",
+            "ee-LAH, eh-LAH"
+          ],
+          [
+            "we have (everyday)",
+            "on a",
+            "oh(n)-NAH"
+          ],
+          [
+            "we have",
+            "nous avons",
+            "noo-zah-VOH(N)"
+          ],
+          [
+            "you have (polite or plural)",
+            "vous avez",
+            "voo-zah-VAY"
+          ],
+          [
+            "they have",
+            "ils ont, elles ont",
+            "eel-ZOH(N), el-ZOH(N)"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "fr": "J’ai un vélo rouge.",
+          "en": "I have a red bicycle.",
+          "audio": "audio/02.09/01.mp3"
+        },
+        {
+          "fr": "Tu as un chien ?",
+          "en": "Do you have a dog?"
+        },
+        {
+          "fr": "Mes parents ont un nouvel appartement.",
+          "en": "My parents have a new apartment.",
+          "audio": "audio/02.10/06-question.mp3"
+        }
+      ]
+    }
+  ],
+  "expressions": []
+}
