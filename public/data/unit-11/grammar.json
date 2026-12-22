@@ -106,6 +106,62 @@
           "en": "One evening, a young man came in."
         }
       ]
+    },
+    {
+      "title": "4. Doing things to yourself",
+      "body": [
+        "Many daily routine verbs need an extra word that points back to the person: je me lève, literally “I get myself up”.",
+        "The extra word changes with the person: me, te, se, nous, vous, se. In the negative, ne goes before it: Je ne me lève pas tôt."
+      ],
+      "table": {
+        "headers": [
+          "Person",
+          "se lever (to get up)"
+        ],
+        "rows": [
+          [
+            "je",
+            "me lève"
+          ],
+          [
+            "tu",
+            "te lèves"
+          ],
+          [
+            "il, elle, on",
+            "se lève"
+          ],
+          [
+            "nous",
+            "nous levons"
+          ],
+          [
+            "vous",
+            "vous levez"
+          ],
+          [
+            "ils, elles",
+            "se lèvent"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "fr": "Je me douche à sept heures.",
+          "en": "I shower at seven.",
+          "audio": "audio/12.02/01.mp3"
+        },
+        {
+          "fr": "Tu te promènes le soir.",
+          "en": "You take a walk in the evening.",
+          "audio": "audio/12.02/07.mp3"
+        },
+        {
+          "fr": "Les enfants s’amusent après les cours.",
+          "en": "The children have fun after class.",
+          "audio": "audio/12.01/08.mp3"
+        }
+      ]
     }
   ],
   "expressions": []
