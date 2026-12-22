@@ -1,0 +1,311 @@
+{
+  "setting": "David, an American teacher, meets Rachelle at a café in Montréal. They have never met, so they use the polite vous. Marc is a friend of Rachelle, so she says tu to him.",
+  "lines": [
+    {
+      "speaker": "Rachelle",
+      "fr": "Bonjour, monsieur !",
+      "en": "Hello, sir!",
+      "guide": [
+        {
+          "word": "Bonjour",
+          "ipa": "bɔ̃ʒuʁ",
+          "say": "boh(n)-ZHOOR"
+        },
+        {
+          "word": "monsieur",
+          "ipa": "məsjø",
+          "say": "muh-SYUH"
+        }
+      ]
+    },
+    {
+      "speaker": "David",
+      "fr": "Bonjour, madame !",
+      "en": "Hello, ma’am!",
+      "guide": [
+        {
+          "word": "madame",
+          "ipa": "madam",
+          "say": "mah-DAHM"
+        }
+      ]
+    },
+    {
+      "speaker": "Rachelle",
+      "fr": "Comment allez-vous ?",
+      "en": "How are you?",
+      "guide": [
+        {
+          "word": "Comment allez-vous",
+          "ipa": "kɔmɑ̃t‿alevu",
+          "say": "koh-mah(n)-tah-lay-VOO"
+        }
+      ],
+      "audio": "audio/03.12/06.mp3"
+    },
+    {
+      "speaker": "David",
+      "fr": "Je vais bien, merci.",
+      "en": "I’m doing well, thank you.",
+      "guide": [
+        {
+          "word": "vais",
+          "ipa": "vɛ",
+          "say": "veh"
+        },
+        {
+          "word": "bien",
+          "ipa": "bjɛ̃",
+          "say": "BYEH(N)"
+        },
+        {
+          "word": "merci",
+          "ipa": "mɛʁsi",
+          "say": "mehr-SEE"
+        }
+      ],
+      "audio": "audio/03.13/01-answer.mp3"
+    },
+    {
+      "speaker": "David",
+      "fr": "Et vous ?",
+      "en": "And you?",
+      "guide": [
+        {
+          "word": "Et",
+          "ipa": "e",
+          "say": "ay"
+        }
+      ]
+    },
+    {
+      "speaker": "Rachelle",
+      "fr": "Très bien, merci.",
+      "en": "Very well, thank you.",
+      "guide": [
+        {
+          "word": "Très",
+          "ipa": "tʁɛ",
+          "say": "treh"
+        }
+      ]
+    },
+    {
+      "speaker": "Rachelle",
+      "fr": "Je m’appelle Rachelle.",
+      "en": "My name is Rachelle.",
+      "guide": [
+        {
+          "word": "m’appelle",
+          "ipa": "mapɛl",
+          "say": "mah-PELL"
+        }
+      ],
+      "audio": "audio/05.07/02.mp3"
+    },
+    {
+      "speaker": "David",
+      "fr": "Enchanté ! Je m’appelle David.",
+      "en": "Pleased to meet you! My name is David.",
+      "guide": [
+        {
+          "word": "Enchanté",
+          "ipa": "ɑ̃ʃɑ̃te",
+          "say": "ah(n)-shah(n)-TAY"
+        },
+        {
+          "word": "David",
+          "ipa": "david",
+          "say": "dah-VEED"
+        }
+      ]
+    },
+    {
+      "speaker": "Rachelle",
+      "fr": "Vous êtes du Canada ?",
+      "en": "Are you from Canada?",
+      "guide": [
+        {
+          "word": "Vous êtes",
+          "ipa": "vuz‿ɛt",
+          "say": "voo-ZET"
+        }
+      ],
+      "audio": "audio/02.03/08.mp3"
+    },
+    {
+      "speaker": "David",
+      "fr": "Non, je suis américain. Je suis de Boston.",
+      "en": "No, I’m American. I’m from Boston.",
+      "guide": [
+        {
+          "word": "suis",
+          "ipa": "sɥi",
+          "say": "SWEE"
+        },
+        {
+          "word": "américain",
+          "ipa": "ameʁikɛ̃",
+          "say": "ah-may-ree-KEH(N)"
+        }
+      ]
+    },
+    {
+      "speaker": "David",
+      "fr": "D’où êtes-vous ?",
+      "en": "Where are you from?",
+      "guide": [
+        {
+          "word": "D’où êtes-vous",
+          "ipa": "du ɛtvu",
+          "say": "doo et-VOO"
+        }
+      ],
+      "audio": "audio/03.13/03-question.mp3"
+    },
+    {
+      "speaker": "Rachelle",
+      "fr": "Je suis de Québec.",
+      "en": "I’m from Québec City.",
+      "guide": [
+        {
+          "word": "Québec",
+          "ipa": "kebɛk",
+          "say": "kay-BEK"
+        }
+      ],
+      "audio": "audio/03.13/03-answer.mp3"
+    },
+    {
+      "speaker": "Rachelle",
+      "fr": "Êtes-vous professeur ?",
+      "en": "Are you a teacher?",
+      "guide": [
+        {
+          "word": "professeur",
+          "ipa": "pʁɔfɛsœʁ",
+          "say": "proh-feh-SUHR"
+        }
+      ],
+      "audio": "audio/03.10/02.mp3"
+    },
+    {
+      "speaker": "David",
+      "fr": "Oui, je suis professeur d’anglais. Et vous ?",
+      "en": "Yes, I’m an English teacher. And you?",
+      "guide": [
+        {
+          "word": "Oui",
+          "ipa": "wi",
+          "say": "WEE"
+        },
+        {
+          "word": "d’anglais",
+          "ipa": "dɑ̃ɡlɛ",
+          "say": "dah(n)-GLEH"
+        }
+      ]
+    },
+    {
+      "speaker": "Rachelle",
+      "fr": "Je suis étudiante.",
+      "en": "I’m a student.",
+      "guide": [
+        {
+          "word": "étudiante",
+          "ipa": "etydjɑ̃t",
+          "say": "ay-tew-DYAH(N)T"
+        }
+      ],
+      "audio": "audio/03.08/01-question.mp3"
+    },
+    {
+      "speaker": "Rachelle",
+      "fr": "Ah, voilà Marc ! C’est un ami.",
+      "en": "Ah, there’s Marc! He’s a friend.",
+      "guide": [
+        {
+          "word": "voilà",
+          "ipa": "vwala",
+          "say": "vwah-LAH"
+        },
+        {
+          "word": "C’est un ami",
+          "ipa": "sɛt‿ɛ̃n‿ami",
+          "say": "seh-teh(n)-nah-MEE"
+        }
+      ]
+    },
+    {
+      "speaker": "Marc",
+      "fr": "Salut, Rachelle ! Désolé, je suis en retard.",
+      "en": "Hi, Rachelle! Sorry, I’m late.",
+      "guide": [
+        {
+          "word": "Salut",
+          "ipa": "saly",
+          "say": "sah-LEW"
+        },
+        {
+          "word": "Désolé",
+          "ipa": "dezɔle",
+          "say": "day-zoh-LAY"
+        },
+        {
+          "word": "en retard",
+          "ipa": "ɑ̃ ʁətaʁ",
+          "say": "ah(n) ruh-TAR"
+        }
+      ]
+    },
+    {
+      "speaker": "Rachelle",
+      "fr": "Comment vas-tu ?",
+      "en": "How are you?",
+      "guide": [
+        {
+          "word": "vas-tu",
+          "ipa": "vaty",
+          "say": "vah-TEW"
+        }
+      ],
+      "audio": "audio/03.12/04.mp3"
+    },
+    {
+      "speaker": "Marc",
+      "fr": "Ça va bien, merci.",
+      "en": "I’m doing well, thanks.",
+      "guide": [
+        {
+          "word": "Ça va",
+          "ipa": "sa va",
+          "say": "sah VAH"
+        }
+      ]
+    },
+    {
+      "speaker": "David",
+      "fr": "Au revoir, Rachelle ! Au revoir, Marc !",
+      "en": "Goodbye, Rachelle! Goodbye, Marc!",
+      "guide": [
+        {
+          "word": "Au revoir",
+          "ipa": "o ʁəvwaʁ",
+          "say": "oh ruh-VWAR"
+        }
+      ]
+    },
+    {
+      "speaker": "Rachelle",
+      "fr": "À bientôt !",
+      "en": "See you soon!",
+      "guide": [
+        {
+          "word": "À bientôt",
+          "ipa": "a bjɛ̃to",
+          "say": "ah byeh(n)-TOH"
+        }
+      ]
+    }
+  ]
+}
