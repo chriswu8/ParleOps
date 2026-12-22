@@ -452,6 +452,129 @@
       ],
       "mistake": "*Je suis plein* after a meal. *Plein* can suggest “drunk”, or “pregnant” for an animal. Say *j’ai trop mangé* or *je n’ai plus faim*.",
       "lesson": "unit-10/grammar/false-friends-at-the-table"
+    },
+    {
+      "slug": "words-built-from-words",
+      "title": "Potatoes are “apples of earth”",
+      "summary": "How to take a long French word apart.",
+      "group": "Meaning behind the words",
+      "body": [
+        {
+          "text": "French often builds a name out of small words. If you know the parts, you can guess the whole, or at least remember it."
+        },
+        {
+          "picture": {
+            "literal": "🍎🌍",
+            "literalText": "apple of earth",
+            "meaning": "🥔",
+            "meaningText": "potato"
+          }
+        },
+        {
+          "heading": "A thing + de + a thing"
+        },
+        {
+          "text": "*De* tells you the kind."
+        },
+        {
+          "table": {
+            "headers": [
+              "French",
+              "Word for word",
+              "Real meaning"
+            ],
+            "rows": [
+              [
+                "la pomme de terre",
+                "apple of earth",
+                "potato"
+              ],
+              [
+                "la salle de bains",
+                "room of baths",
+                "bathroom"
+              ],
+              [
+                "le mot de passe",
+                "word of pass",
+                "password"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "A thing + à + a use"
+        },
+        {
+          "text": "*À* tells you what it is for."
+        },
+        {
+          "table": {
+            "headers": [
+              "French",
+              "Word for word",
+              "Real meaning"
+            ],
+            "rows": [
+              [
+                "la brosse à dents",
+                "brush for teeth",
+                "toothbrush"
+              ],
+              [
+                "la machine à laver",
+                "machine to wash",
+                "washing machine"
+              ],
+              [
+                "la salle à manger",
+                "room to eat",
+                "dining room"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "What it does + a thing"
+        },
+        {
+          "table": {
+            "headers": [
+              "French",
+              "Word for word",
+              "Real meaning"
+            ],
+            "rows": [
+              [
+                "le lave-vaisselle",
+                "washes-dishes",
+                "dishwasher"
+              ],
+              [
+                "le grille-pain",
+                "toasts-bread",
+                "toaster"
+              ],
+              [
+                "l’ouvre-boîtes",
+                "opens-cans",
+                "can opener"
+              ]
+            ]
+          }
+        },
+        {
+          "examples": [
+            {
+              "fr": "Je voudrais un verre d’eau.",
+              "en": "I’d like a glass of water.",
+              "literal": "I would want a glass of water."
+            }
+          ]
+        }
+      ],
+      "mistake": "*Un verre à eau* is a glass made for water, and it may be empty. *Un verre d’eau* has water in it.",
+      "lesson": "unit-05/vocabulary/la-pomme-de-terre"
     }
   ]
 }
