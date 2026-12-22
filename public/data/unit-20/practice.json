@@ -1,0 +1,74 @@
+{
+  "exercises": [
+    {
+      "type": "listen",
+      "title": "Listen and identify",
+      "instructions": "Play each sentence, then choose what you heard or what it means.",
+      "items": [
+        {
+          "fr": "Il parla longtemps.",
+          "en": "He spoke for a long time.",
+          "choices": [
+            "parla",
+            "parlait",
+            "parlera"
+          ],
+          "answer": "parla"
+        },
+        {
+          "fr": "Ils arrivèrent à minuit.",
+          "en": "They arrived at midnight.",
+          "choices": [
+            "They arrive.",
+            "They arrived.",
+            "They will arrive."
+          ],
+          "choiceLang": "en",
+          "answer": "They arrived."
+        },
+        {
+          "fr": "Il fut roi.",
+          "en": "He was king.",
+          "choices": [
+            "fit",
+            "fut",
+            "fou"
+          ],
+          "answer": "fut"
+        },
+        {
+          "fr": "Elle vint le lendemain.",
+          "en": "She came the next day.",
+          "choices": [
+            "She saw.",
+            "She came.",
+            "She sold."
+          ],
+          "choiceLang": "en",
+          "answer": "She came."
+        },
+        {
+          "fr": "Peut-être viendra-t-il.",
+          "en": "Perhaps he will come.",
+          "choices": [
+            "He came.",
+            "He might come.",
+            "He won’t come."
+          ],
+          "choiceLang": "en",
+          "answer": "He might come."
+        },
+        {
+          "fr": "Il chante en travaillant.",
+          "en": "He sings while working.",
+          "choices": [
+            "travaillant",
+            "travaillait",
+            "travaillons"
+          ],
+          "answer": "travaillant"
+        }
+      ]
+    }
+  ]
+}
