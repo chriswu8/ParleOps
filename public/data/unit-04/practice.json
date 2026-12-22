@@ -162,6 +162,57 @@
           "audio": "audio/07.09/02.mp3"
         }
       ]
+    },
+    {
+      "type": "repeat",
+      "title": "Repeat after me",
+      "instructions": "You hear each sentence twice, with a pause in between for you to speak. Try 0.75x first.",
+      "items": [
+        {
+          "fr": "Où est la librairie ?",
+          "en": "Where is the bookstore?",
+          "tip": "Round your lips tightly for où.",
+          "audio": "audio/03.12/08.mp3"
+        },
+        {
+          "fr": "Il faut tourner à gauche au coin.",
+          "en": "You have to turn left at the corner.",
+          "tip": "Gauche rhymes with “gohsh”. Coin is KWEH(N).",
+          "audio": "audio/10.11/02.mp3"
+        },
+        {
+          "fr": "Tournez à droite.",
+          "en": "Turn right.",
+          "tip": "Sound the t at the end of droite."
+        },
+        {
+          "fr": "Allez tout droit.",
+          "en": "Go straight ahead.",
+          "tip": "Droit has no t at the end."
+        },
+        {
+          "fr": "Je vais à la banque.",
+          "en": "I’m going to the bank.",
+          "tip": "Banque has a nasal vowel, then a clear k.",
+          "audio": "audio/09.09/01-question.mp3"
+        },
+        {
+          "fr": "Nous allons à pied au supermarché ?",
+          "en": "Are we walking to the supermarket?",
+          "tip": "Link nous and allons with a z, and let your voice rise.",
+          "audio": "audio/06.09/04.mp3"
+        },
+        {
+          "fr": "Pardon, madame. Où est le métro ?",
+          "en": "Excuse me, ma’am. Where is the subway?",
+          "tip": "Pause after madame, then ask."
+        },
+        {
+          "fr": "Je vous en prie, monsieur.",
+          "en": "You’re welcome, sir.",
+          "tip": "Link vous and en: voo-zah(n)."
+        }
+      ]
     }
   ]
 }
