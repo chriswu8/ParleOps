@@ -1,0 +1,74 @@
+{
+  "exercises": [
+    {
+      "type": "listen",
+      "title": "Listen and identify",
+      "instructions": "Play each sentence, then choose what you heard or what it means.",
+      "items": [
+        {
+          "fr": "Je ne suis pas d’accord.",
+          "en": "I don’t agree.",
+          "choices": [
+            "The speaker agrees.",
+            "The speaker disagrees.",
+            "The speaker isn’t sure."
+          ],
+          "choiceLang": "en",
+          "answer": "The speaker disagrees."
+        },
+        {
+          "fr": "Il fait froid, pourtant il sort.",
+          "en": "It’s cold, and yet he’s going out.",
+          "choices": [
+            "pourtant",
+            "pour tant",
+            "partant"
+          ],
+          "answer": "pourtant"
+        },
+        {
+          "fr": "C’est Marc qui a téléphoné.",
+          "en": "It was Marc who called.",
+          "choices": [
+            "qui",
+            "que",
+            "quand"
+          ],
+          "answer": "qui"
+        },
+        {
+          "fr": "Au fait, tu viens ?",
+          "en": "By the way, are you coming?",
+          "choices": [
+            "Au fait",
+            "En fait",
+            "En effet"
+          ],
+          "answer": "Au fait"
+        },
+        {
+          "fr": "J’ai beau chercher, je ne trouve rien.",
+          "en": "However hard I look, I find nothing.",
+          "choices": [
+            "The search isn’t working.",
+            "I found something nice.",
+            "I’m not looking."
+          ],
+          "choiceLang": "en",
+          "answer": "The search isn’t working."
+        },
+        {
+          "fr": "Il viendra sans doute.",
+          "en": "He’ll probably come.",
+          "choices": [
+            "He’ll certainly come.",
+            "He’ll probably come.",
+            "He won’t come."
+          ],
+          "choiceLang": "en",
+          "answer": "He’ll probably come."
+        }
+      ]
+    }
+  ]
+}
