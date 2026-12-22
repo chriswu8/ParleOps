@@ -624,6 +624,140 @@
           ]
         }
       ]
+    },
+    {
+      "title": "Bigger numbers",
+      "extra": true,
+      "words": [
+        {
+          "forms": [
+            {
+              "fr": "soixante-dix",
+              "ipa": "swasɑ̃tdis",
+              "say": "swah-sah(n)t-DEESS"
+            }
+          ],
+          "en": "seventy",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Il a soixante-dix ans.",
+              "en": "He’s seventy years old."
+            },
+            {
+              "fr": "soixante-dix minutes",
+              "en": "seventy minutes"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "quatre-vingts",
+              "ipa": "katʁəvɛ̃",
+              "say": "kah-truh-VEH(N)"
+            }
+          ],
+          "en": "eighty",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "quatre-vingts personnes",
+              "en": "eighty people"
+            },
+            {
+              "fr": "Elle a quatre-vingts ans.",
+              "en": "She’s eighty years old."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "quatre-vingt-dix",
+              "ipa": "katʁəvɛ̃dis",
+              "say": "kah-truh-veh(n)-DEESS"
+            }
+          ],
+          "en": "ninety",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "quatre-vingt-dix minutes",
+              "en": "ninety minutes"
+            },
+            {
+              "fr": "Il a quatre-vingt-dix ans.",
+              "en": "He’s ninety years old."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "mille",
+              "ipa": "mil",
+              "say": "MEEL"
+            }
+          ],
+          "en": "a thousand",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "mille étoiles",
+              "en": "a thousand stars"
+            },
+            {
+              "fr": "en deux mille dix",
+              "en": "in 2010"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "un million",
+              "ipa": "ɛ̃ miljɔ̃",
+              "say": "eh(n) mee-LYOH(N)",
+              "gender": "m."
+            }
+          ],
+          "en": "a million",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "un million d’euros",
+              "en": "a million euros"
+            },
+            {
+              "fr": "deux millions de personnes",
+              "en": "two million people"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "un milliard",
+              "ipa": "ɛ̃ miljaʁ",
+              "say": "eh(n) mee-LYAR",
+              "gender": "m."
+            }
+          ],
+          "en": "a billion",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "un milliard de dollars",
+              "en": "a billion dollars"
+            },
+            {
+              "fr": "huit milliards de personnes",
+              "en": "eight billion people"
+            }
+          ]
+        }
+      ]
     }
   ]
 }
