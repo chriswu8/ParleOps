@@ -349,6 +349,75 @@
           "en": "There are seven days in a week."
         }
       ]
+    },
+    {
+      "title": "8. Near twins: which one?",
+      "body": [
+        "These pairs have one word in English, or look too much alike. Learn each one with its example.",
+        "Vite is an adverb: il court vite. Rapide is an adjective: un train rapide. Neuf means brand new, nouveau means new to you."
+      ],
+      "table": {
+        "headers": [
+          "One",
+          "The other"
+        ],
+        "rows": [
+          [
+            "visiter (a place)",
+            "rendre visite à (a person)"
+          ],
+          [
+            "une fois (one time)",
+            "le temps (time in general)"
+          ],
+          [
+            "vite (quickly)",
+            "rapide (quick)"
+          ],
+          [
+            "neuf (brand new)",
+            "nouveau (another one)"
+          ],
+          [
+            "très (very)",
+            "trop (too much)"
+          ],
+          [
+            "un peu de (a little)",
+            "peu de (not much)"
+          ],
+          [
+            "apprendre à (learn to)",
+            "enseigner (teach)"
+          ],
+          [
+            "rester (stay)",
+            "se reposer (rest)"
+          ],
+          [
+            "jouer à (a sport)",
+            "jouer de (an instrument)"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "fr": "J’ai visité Lyon et rendu visite à ma tante.",
+          "en": "I visited Lyon and called on my aunt."
+        },
+        {
+          "fr": "Tu manges trop vite.",
+          "en": "You eat too fast."
+        },
+        {
+          "fr": "Il y a tellement de monde !",
+          "en": "There are so many people!"
+        },
+        {
+          "fr": "Un peu de sel, mais peu de sucre.",
+          "en": "A little salt, but not much sugar."
+        }
+      ]
     }
   ],
   "expressions": []
