@@ -555,6 +555,298 @@
           ]
         }
       ]
+    },
+    {
+      "title": "Farm animals",
+      "extra": true,
+      "words": [
+        {
+          "forms": [
+            {
+              "fr": "le cochon",
+              "ipa": "lə kɔʃɔ̃",
+              "say": "luh koh-SHOH(N)",
+              "gender": "m."
+            }
+          ],
+          "en": "the pig",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Le cochon était rose.",
+              "en": "The pig was pink."
+            },
+            {
+              "fr": "Il élevait des cochons.",
+              "en": "He raised pigs."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le mouton",
+              "ipa": "lə mutɔ̃",
+              "say": "luh moo-TOH(N)",
+              "gender": "m."
+            }
+          ],
+          "en": "the sheep, mutton",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Il y avait vingt moutons.",
+              "en": "There were twenty sheep."
+            },
+            {
+              "fr": "Le mouton mange de l’herbe.",
+              "en": "The sheep is eating grass."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "l’agneau",
+              "ipa": "laɲo",
+              "say": "lah-NYOH",
+              "gender": "m."
+            }
+          ],
+          "en": "the lamb",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "un petit agneau blanc",
+              "en": "a little white lamb"
+            },
+            {
+              "fr": "L’agneau suivait sa mère.",
+              "en": "The lamb followed its mother."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la chèvre",
+              "ipa": "la ʃɛvʁ",
+              "say": "lah SHEVR",
+              "gender": "f."
+            }
+          ],
+          "en": "the goat",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "La chèvre mangeait tout !",
+              "en": "The goat ate everything!"
+            },
+            {
+              "fr": "du fromage de chèvre",
+              "en": "goat cheese"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "l’âne",
+              "ipa": "lan",
+              "say": "LAHN",
+              "gender": "m."
+            }
+          ],
+          "en": "the donkey",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "L’âne ne voulait pas avancer.",
+              "en": "The donkey didn’t want to move."
+            },
+            {
+              "fr": "un âne gris",
+              "en": "a gray donkey"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le taureau",
+              "ipa": "lə toʁo",
+              "say": "luh toh-ROH",
+              "gender": "m."
+            }
+          ],
+          "en": "the bull",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "J’avais peur du taureau.",
+              "en": "I was afraid of the bull."
+            },
+            {
+              "fr": "Le taureau est fort.",
+              "en": "The bull is strong."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la poule",
+              "ipa": "la pul",
+              "say": "lah POOL",
+              "gender": "f."
+            }
+          ],
+          "en": "the hen",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "La poule avait dix œufs.",
+              "en": "The hen had ten eggs."
+            },
+            {
+              "fr": "une poule rousse",
+              "en": "a red hen"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le coq",
+              "ipa": "lə kɔk",
+              "say": "luh KUK",
+              "gender": "m."
+            }
+          ],
+          "en": "the rooster",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Le coq chantait à cinq heures.",
+              "en": "The rooster crowed at five."
+            },
+            {
+              "fr": "Le coq est fier.",
+              "en": "The rooster is proud."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le canard",
+              "ipa": "lə kanaʁ",
+              "say": "luh kah-NAR",
+              "gender": "m."
+            }
+          ],
+          "en": "the duck",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "un canard sur le lac",
+              "en": "a duck on the lake"
+            },
+            {
+              "fr": "Les canards nageaient.",
+              "en": "The ducks were swimming."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "l’oie",
+              "ipa": "lwa",
+              "say": "LWAH",
+              "gender": "f."
+            }
+          ],
+          "en": "the goose",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "L’oie était méchante.",
+              "en": "The goose was mean."
+            },
+            {
+              "fr": "une oie blanche",
+              "en": "a white goose"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le dindon",
+              "ipa": "lə dɛ̃dɔ̃",
+              "say": "luh deh(n)-DOH(N)",
+              "gender": "m."
+            }
+          ],
+          "en": "the turkey",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Le dindon faisait du bruit.",
+              "en": "The turkey was making noise."
+            },
+            {
+              "fr": "un gros dindon",
+              "en": "a big turkey"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la volaille",
+              "ipa": "la vɔlaj",
+              "say": "lah voh-LAH-ee",
+              "gender": "f."
+            }
+          ],
+          "en": "poultry",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "un marchand de volaille",
+              "en": "a poultry seller"
+            },
+            {
+              "fr": "Elle élevait de la volaille.",
+              "en": "She raised poultry."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le lapin",
+              "ipa": "lə lapɛ̃",
+              "say": "luh lah-PEH(N)",
+              "gender": "m."
+            }
+          ],
+          "en": "the rabbit",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Le lapin aimait les carottes.",
+              "en": "The rabbit liked carrots."
+            },
+            {
+              "fr": "un lapin brun",
+              "en": "a brown rabbit"
+            }
+          ]
+        }
+      ]
     }
   ]
 }
