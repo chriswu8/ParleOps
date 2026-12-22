@@ -225,6 +225,27 @@
           "en": "While waiting for the bus, I read."
         }
       ]
+    },
+    {
+      "title": "8. Main parts and joined parts",
+      "body": [
+        "A main clause can stand alone: Je reste. A joined clause cannot: parce qu’il pleut. It starts with a word like que, si, quand, parce que or qui.",
+        "The joined part can come first. Put a comma after it."
+      ],
+      "examples": [
+        {
+          "fr": "Je reste parce qu’il pleut.",
+          "en": "I’m staying because it’s raining."
+        },
+        {
+          "fr": "Quand il pleut, je reste.",
+          "en": "When it rains, I stay."
+        },
+        {
+          "fr": "Je sais que tu es là.",
+          "en": "I know that you’re there."
+        }
+      ]
     }
   ],
   "expressions": []
