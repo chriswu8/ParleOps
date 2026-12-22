@@ -1716,6 +1716,181 @@
           ]
         }
       ]
+    },
+    {
+      "title": "Some, each, several",
+      "extra": true,
+      "words": [
+        {
+          "forms": [
+            {
+              "fr": "chaque",
+              "ipa": "ʃak",
+              "say": "SHAHK"
+            }
+          ],
+          "en": "each, every",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Chaque jour sera différent.",
+              "en": "Each day will be different."
+            },
+            {
+              "fr": "Chaque étudiant aura un livre.",
+              "en": "Each student will have a book."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "chacun",
+              "ipa": "ʃakɛ̃",
+              "say": "shah-KEH(N)"
+            },
+            {
+              "fr": "chacune",
+              "ipa": "ʃakyn",
+              "say": "shah-KEWN"
+            }
+          ],
+          "en": "each one",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Chacun paiera sa part.",
+              "en": "Each one will pay their share."
+            },
+            {
+              "fr": "Chacune a sa clé.",
+              "en": "Each of them has her key."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "plusieurs",
+              "ipa": "plyzjœʁ",
+              "say": "plew-ZYUHR"
+            }
+          ],
+          "en": "several",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "J’ai plusieurs idées.",
+              "en": "I have several ideas."
+            },
+            {
+              "fr": "Plusieurs viendront.",
+              "en": "Several will come."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "quelques",
+              "ipa": "kɛlkə",
+              "say": "kel-KUH"
+            }
+          ],
+          "en": "a few",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "dans quelques jours",
+              "en": "in a few days"
+            },
+            {
+              "fr": "Il reste quelques places.",
+              "en": "There are a few seats left."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "certains",
+              "ipa": "sɛʁtɛ̃",
+              "say": "sehr-TEH(N)"
+            },
+            {
+              "fr": "certaines",
+              "ipa": "sɛʁtɛn",
+              "say": "sehr-TEN"
+            }
+          ],
+          "en": "some, certain",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Certains amis partiront.",
+              "en": "Some friends will leave."
+            },
+            {
+              "fr": "Certaines villes sont chères.",
+              "en": "Some cities are expensive."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le même",
+              "ipa": "lə mɛm",
+              "say": "luh MEM",
+              "gender": "m."
+            },
+            {
+              "fr": "la même",
+              "ipa": "la mɛm",
+              "say": "lah MEM",
+              "gender": "f."
+            }
+          ],
+          "en": "the same",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "On aura le même professeur.",
+              "en": "We’ll have the same teacher."
+            },
+            {
+              "fr": "C’est la même chose.",
+              "en": "It’s the same thing."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "tout",
+              "ipa": "tu",
+              "say": "TOO"
+            },
+            {
+              "fr": "toute",
+              "ipa": "tut",
+              "say": "TOOT"
+            }
+          ],
+          "en": "all, every, the whole",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Il travaillera tout l’été.",
+              "en": "He’ll work all summer."
+            },
+            {
+              "fr": "toute la journée",
+              "en": "all day"
+            }
+          ]
+        }
+      ]
     }
   ]
 }
