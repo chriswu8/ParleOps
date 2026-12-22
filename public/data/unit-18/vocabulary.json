@@ -951,6 +951,212 @@
           ]
         }
       ]
+    },
+    {
+      "title": "Gardening and photography",
+      "extra": true,
+      "words": [
+        {
+          "forms": [
+            {
+              "fr": "la graine",
+              "ipa": "la ɡʁɛn",
+              "say": "lah GREN",
+              "gender": "f."
+            }
+          ],
+          "en": "the seed",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "planter des graines",
+              "en": "to plant seeds"
+            },
+            {
+              "fr": "un paquet de graines",
+              "en": "a packet of seeds"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "arroser",
+              "ipa": "aʁoze",
+              "say": "ah-roh-ZAY"
+            }
+          ],
+          "en": "to water",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Arrose les plantes.",
+              "en": "Water the plants."
+            },
+            {
+              "fr": "J’arrose le jardin le soir.",
+              "en": "I water the garden in the evening."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la mauvaise herbe",
+              "ipa": "la movɛz ɛʁb",
+              "say": "lah moh-vez EHRB",
+              "gender": "f."
+            }
+          ],
+          "en": "the weed",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "arracher les mauvaises herbes",
+              "en": "to pull up the weeds"
+            },
+            {
+              "fr": "Cette mauvaise herbe pousse partout.",
+              "en": "This weed grows everywhere."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le potager",
+              "ipa": "lə pɔtaʒe",
+              "say": "luh poh-tah-ZHAY",
+              "gender": "m."
+            }
+          ],
+          "en": "the vegetable garden",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "des tomates du potager",
+              "en": "tomatoes from the garden"
+            },
+            {
+              "fr": "Mon père a un petit potager.",
+              "en": "My father has a small vegetable garden."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "cueillir",
+              "ipa": "kœjiʁ",
+              "say": "kuh-YEER"
+            }
+          ],
+          "en": "to pick",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "On cueille des fraises.",
+              "en": "We’re picking strawberries."
+            },
+            {
+              "fr": "Elle a cueilli des fleurs.",
+              "en": "She picked some flowers."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "l’appareil photo",
+              "ipa": "lapaʁɛj fɔto",
+              "say": "lah-pah-ray foh-TOH",
+              "gender": "m."
+            }
+          ],
+          "en": "the camera",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "J’ai un nouvel appareil photo.",
+              "en": "I have a new camera."
+            },
+            {
+              "fr": "L’appareil photo est dans le sac.",
+              "en": "The camera is in the bag."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la prise de vue",
+              "ipa": "la pʁiz də vy",
+              "say": "lah preez duh VEW",
+              "gender": "f."
+            }
+          ],
+          "en": "the shot",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "une belle prise de vue",
+              "en": "a beautiful shot"
+            },
+            {
+              "fr": "La prise de vue est floue.",
+              "en": "The shot is blurry."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "flou",
+              "ipa": "flu",
+              "say": "FLOO"
+            },
+            {
+              "fr": "floue",
+              "ipa": "flu",
+              "say": "FLOO"
+            }
+          ],
+          "en": "blurry",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "La photo est floue.",
+              "en": "The photo is blurry."
+            },
+            {
+              "fr": "un souvenir flou",
+              "en": "a hazy memory"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le premier plan",
+              "ipa": "lə pʁəmje plɑ̃",
+              "say": "luh pruh-myay PLAH(N)",
+              "gender": "m."
+            }
+          ],
+          "en": "the foreground",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "au premier plan",
+              "en": "in the foreground"
+            },
+            {
+              "fr": "Qui est au premier plan ?",
+              "en": "Who is in the foreground?"
+            }
+          ]
+        }
+      ]
     }
   ]
 }
