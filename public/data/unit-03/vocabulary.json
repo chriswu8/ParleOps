@@ -2630,6 +2630,75 @@
           ]
         }
       ]
+    },
+    {
+      "title": "Linking words",
+      "extra": true,
+      "words": [
+        {
+          "forms": [
+            {
+              "fr": "parce que",
+              "ipa": "paʁskə",
+              "say": "pars-KUH"
+            }
+          ],
+          "en": "because",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Je mange parce que j’ai faim.",
+              "en": "I’m eating because I’m hungry."
+            },
+            {
+              "fr": "Il reste parce qu’il pleut.",
+              "en": "He’s staying because it’s raining."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "puisque",
+              "ipa": "pɥiskə",
+              "say": "pweess-KUH"
+            }
+          ],
+          "en": "since (giving a reason)",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Puisque tu es là, mange avec nous.",
+              "en": "Since you’re here, eat with us."
+            },
+            {
+              "fr": "Puisqu’il pleut, je reste.",
+              "en": "Since it’s raining, I’m staying."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "pendant que",
+              "ipa": "pɑ̃dɑ̃ kə",
+              "say": "pah(n)-DAH(N) kuh"
+            }
+          ],
+          "en": "while",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Je chante pendant que je travaille.",
+              "en": "I sing while I work."
+            },
+            {
+              "fr": "Il dort pendant qu’elle étudie.",
+              "en": "He sleeps while she studies."
+            }
+          ]
+        }
+      ]
     }
   ]
 }
