@@ -19,6 +19,47 @@
           "en": "He answers that he doesn’t know."
         }
       ]
+    },
+    {
+      "title": "2. Saying what someone said",
+      "body": [
+        "When the first verb is in the past, the second one moves back a step. English does the same: “I am tired” becomes “she said she was tired”.",
+        "Time words change too: demain becomes le lendemain, hier becomes la veille and aujourd’hui becomes ce jour-là."
+      ],
+      "table": {
+        "headers": [
+          "The person said",
+          "You report"
+        ],
+        "rows": [
+          [
+            "Je suis prêt. (present)",
+            "Il a dit qu’il était prêt. (imperfect)"
+          ],
+          [
+            "J’ai mangé. (past)",
+            "Il a dit qu’il avait mangé. (pluperfect)"
+          ],
+          [
+            "Je viendrai. (future)",
+            "Il a dit qu’il viendrait. (conditional)"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "fr": "Elle a dit qu’elle était fatiguée.",
+          "en": "She said she was tired."
+        },
+        {
+          "fr": "Il a dit qu’il avait fini.",
+          "en": "He said he had finished."
+        },
+        {
+          "fr": "Ils ont dit qu’ils viendraient le lendemain.",
+          "en": "They said they would come the next day."
+        }
+      ]
     }
   ],
   "expressions": []
