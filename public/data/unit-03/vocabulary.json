@@ -1,0 +1,174 @@
+{
+  "categories": [
+    {
+      "title": "Days of the week",
+      "words": [
+        {
+          "forms": [
+            {
+              "fr": "lundi",
+              "ipa": "lɛ̃di",
+              "say": "leh(n)-DEE",
+              "gender": "m."
+            }
+          ],
+          "en": "Monday",
+          "inDialogue": true,
+          "examples": [
+            {
+              "fr": "Nous sommes lundi. Nous sommes en mars.",
+              "en": "It’s Monday. It’s March.",
+              "audio": "audio/03.01/04.mp3"
+            },
+            {
+              "fr": "Le lundi, je travaille.",
+              "en": "On Mondays, I work."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "mardi",
+              "ipa": "maʁdi",
+              "say": "mar-DEE",
+              "gender": "m."
+            }
+          ],
+          "en": "Tuesday",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Le mardi soir, je jette toujours les vieux journaux.",
+              "en": "On Tuesday evenings, I always throw out the old newspapers.",
+              "audio": "audio/05.09/09.mp3"
+            },
+            {
+              "fr": "Mardi, je suis à Québec.",
+              "en": "On Tuesday, I’m in Québec City."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "mercredi",
+              "ipa": "mɛʁkʁədi",
+              "say": "mehr-kruh-DEE",
+              "gender": "m."
+            }
+          ],
+          "en": "Wednesday",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Le mercredi, j’étudie le français.",
+              "en": "On Wednesdays, I study French."
+            },
+            {
+              "fr": "Demain, c’est mercredi.",
+              "en": "Tomorrow is Wednesday."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "jeudi",
+              "ipa": "ʒødi",
+              "say": "zhuh-DEE",
+              "gender": "m."
+            }
+          ],
+          "en": "Thursday",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Aujourd’hui, c’est jeudi.",
+              "en": "Today is Thursday."
+            },
+            {
+              "fr": "Elle travaille le jeudi.",
+              "en": "She works on Thursdays."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "vendredi",
+              "ipa": "vɑ̃dʁədi",
+              "say": "vah(n)-druh-DEE",
+              "gender": "m."
+            }
+          ],
+          "en": "Friday",
+          "inDialogue": true,
+          "examples": [
+            {
+              "fr": "Nous sortons vendredi.",
+              "en": "We’re going out on Friday.",
+              "audio": "audio/07.01/06.mp3"
+            },
+            {
+              "fr": "Tu ne danses pas le vendredi soir ?",
+              "en": "Don’t you dance on Friday evenings?",
+              "audio": "audio/03.05/08.mp3"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "samedi",
+              "ipa": "samdi",
+              "say": "sahm-DEE",
+              "gender": "m."
+            }
+          ],
+          "en": "Saturday",
+          "inDialogue": true,
+          "examples": [
+            {
+              "fr": "Qui arrive samedi ?",
+              "en": "Who is arriving on Saturday?",
+              "audio": "audio/03.11/01.mp3"
+            },
+            {
+              "fr": "On n’aime pas travailler le samedi.",
+              "en": "We don’t like working on Saturdays.",
+              "audio": "audio/03.05/03.mp3"
+            },
+            {
+              "fr": "Le samedi, je joue au tennis.",
+              "en": "On Saturdays, I play tennis."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "dimanche",
+              "ipa": "dimɑ̃ʃ",
+              "say": "dee-MAH(N)SH",
+              "gender": "m."
+            }
+          ],
+          "en": "Sunday",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "samedi et dimanche",
+              "en": "Saturday and Sunday",
+              "audio": "audio/03.01/02.mp3"
+            },
+            {
+              "fr": "Le dimanche, nous sommes à la maison.",
+              "en": "On Sundays, we’re at home."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
