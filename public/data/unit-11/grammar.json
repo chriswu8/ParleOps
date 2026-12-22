@@ -260,6 +260,32 @@
           "en": "They’re all here."
         }
       ]
+    },
+    {
+      "title": "Reacting to a story",
+      "body": [
+        "Show that you are listening with C’est vrai ?, Ah bon ? or Et alors ? Ah bon ? means “Really?”, not “Oh good”.",
+        "Quel or quelle makes an exclamation: Quelle belle histoire !"
+      ],
+      "examples": [
+        {
+          "fr": "Ah bon ?",
+          "en": "Really?"
+        },
+        {
+          "fr": "Et alors ?",
+          "en": "And then?"
+        },
+        {
+          "fr": "Quelle belle histoire !",
+          "en": "What a beautiful story!"
+        },
+        {
+          "fr": "Quel beau tableau ! Il doit être très vieux.",
+          "en": "What a beautiful painting! It must be very old.",
+          "audio": "audio/07.06/05.mp3"
+        }
+      ]
     }
   ]
 }
