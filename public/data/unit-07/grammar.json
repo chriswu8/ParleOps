@@ -1,0 +1,80 @@
+{
+  "grammar": [
+    {
+      "title": "1. My, your, his, her",
+      "body": [
+        "The word for “my” agrees with the thing or person you name, not with you. A man and a woman both say ma mère and mon père.",
+        "This means son, sa and ses can each mean “his” or “her”. The sentence usually makes it clear."
+      ],
+      "table": {
+        "headers": [
+          "",
+          "Masculine",
+          "Feminine",
+          "Plural"
+        ],
+        "rows": [
+          [
+            "my",
+            "mon",
+            "ma",
+            "mes"
+          ],
+          [
+            "your (informal)",
+            "ton",
+            "ta",
+            "tes"
+          ],
+          [
+            "his, her",
+            "son",
+            "sa",
+            "ses"
+          ],
+          [
+            "our",
+            "notre",
+            "notre",
+            "nos"
+          ],
+          [
+            "your (polite or plural)",
+            "votre",
+            "votre",
+            "vos"
+          ],
+          [
+            "their",
+            "leur",
+            "leur",
+            "leurs"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "fr": "ma maison",
+          "en": "my house",
+          "audio": "audio/10.01/01.mp3"
+        },
+        {
+          "fr": "ses amis",
+          "en": "his friends, her friends",
+          "audio": "audio/10.01/09.mp3"
+        },
+        {
+          "fr": "notre appartement",
+          "en": "our apartment",
+          "audio": "audio/10.01/07.mp3"
+        },
+        {
+          "fr": "leur chien",
+          "en": "their dog",
+          "audio": "audio/10.01/04.mp3"
+        }
+      ]
+    }
+  ],
+  "expressions": []
+}
