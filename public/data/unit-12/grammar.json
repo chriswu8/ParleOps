@@ -217,6 +217,27 @@
           "en": "When the weather is nice, we’ll go out."
         }
       ]
+    },
+    {
+      "title": "7. Had done: the past before the past",
+      "body": [
+        "Use the imperfect of avoir or être + the past form: j’avais fini, elle était partie. It tells what had happened before something else."
+      ],
+      "examples": [
+        {
+          "fr": "Il avait déjà mangé.",
+          "en": "He had already eaten."
+        },
+        {
+          "fr": "Quand je suis arrivée, elle était partie.",
+          "en": "When I arrived, she had left. (a woman speaking)",
+          "voice": "female"
+        },
+        {
+          "fr": "Nous n’avions pas compris.",
+          "en": "We hadn’t understood."
+        }
+      ]
     }
   ],
   "expressions": [
