@@ -253,6 +253,27 @@
           "en": "He goes to work by bus."
         }
       ]
+    },
+    {
+      "title": "9. Who and what in questions",
+      "body": [
+        "Qui asks about a person. For a thing, use qu’est-ce que before a person and a verb, and qu’est-ce qui when “what” does the action.",
+        "After a preposition, “what” becomes quoi. The preposition always comes first in French: À qui parles-tu ?"
+      ],
+      "examples": [
+        {
+          "fr": "Qui est-ce que tu attends ?",
+          "en": "Who are you waiting for?"
+        },
+        {
+          "fr": "Qu’est-ce qui se passe ?",
+          "en": "What’s happening?"
+        },
+        {
+          "fr": "De quoi parlez-vous ?",
+          "en": "What are you talking about?"
+        }
+      ]
     }
   ],
   "expressions": [
