@@ -1662,6 +1662,138 @@
           ]
         }
       ]
+    },
+    {
+      "title": "Ordinal numbers",
+      "extra": true,
+      "words": [
+        {
+          "forms": [
+            {
+              "fr": "deuxième",
+              "ipa": "døzjɛm",
+              "say": "duh-ZYEM"
+            }
+          ],
+          "en": "second",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "la deuxième rue à droite",
+              "en": "the second street on the right"
+            },
+            {
+              "fr": "au deuxième étage",
+              "en": "on the third floor"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "troisième",
+              "ipa": "tʁwazjɛm",
+              "say": "trwah-ZYEM"
+            }
+          ],
+          "en": "third",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "C’est la troisième porte.",
+              "en": "It’s the third door."
+            },
+            {
+              "fr": "le troisième jour",
+              "en": "the third day"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "quatrième",
+              "ipa": "katʁijɛm",
+              "say": "kah-tree-YEM"
+            }
+          ],
+          "en": "fourth",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "le quatrième étage",
+              "en": "the fifth floor"
+            },
+            {
+              "fr": "C’est ma quatrième visite.",
+              "en": "It’s my fourth visit."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "cinquième",
+              "ipa": "sɛ̃kjɛm",
+              "say": "seh(n)-KYEM"
+            }
+          ],
+          "en": "fifth",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "la cinquième avenue",
+              "en": "Fifth Avenue"
+            },
+            {
+              "fr": "le cinquième mois",
+              "en": "the fifth month"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "neuvième",
+              "ipa": "nœvjɛm",
+              "say": "nuh-VYEM"
+            }
+          ],
+          "en": "ninth",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "le neuvième cours",
+              "en": "the ninth class"
+            },
+            {
+              "fr": "la neuvième rue",
+              "en": "the ninth street"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "dixième",
+              "ipa": "dizjɛm",
+              "say": "dee-ZYEM"
+            }
+          ],
+          "en": "tenth",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "la dixième page",
+              "en": "the tenth page"
+            },
+            {
+              "fr": "C’est le dixième jour.",
+              "en": "It’s the tenth day."
+            }
+          ]
+        }
+      ]
     }
   ]
 }
