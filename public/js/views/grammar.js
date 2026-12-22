@@ -1,5 +1,5 @@
 import { h } from '../dom.js';
-import { exampleLine } from '../read-aloud.js';
+import { exampleLine } from '../example-line.js';
 
 function renderTable({ headers, rows }) {
   return h(

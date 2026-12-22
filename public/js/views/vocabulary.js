@@ -1,5 +1,6 @@
 import { h } from '../dom.js';
-import { exampleLine, readAloud } from '../read-aloud.js';
+import { exampleLine } from '../example-line.js';
+import { readAloud } from '../read-aloud.js';
 
 function wordForm(form, inDialogue) {
   return h(

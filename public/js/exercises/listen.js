@@ -1,6 +1,7 @@
 // Listen and identify: hear a sentence, then pick what was said.
 import { h } from '../dom.js';
-import { exampleLine, playButton } from '../read-aloud.js';
+import { exampleLine } from '../example-line.js';
+import { playButton } from '../read-aloud.js';
 
 export function renderListen(item) {
   const result = h('ul', { class: 'examples', hidden: true }, exampleLine(item));

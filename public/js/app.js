@@ -1,6 +1,8 @@
 import { renderAudioControls } from './audio-controls.js';
 import { loadSection, loadUnits } from './data.js';
 import { h } from './dom.js';
+import { closeTip } from './expression-tip.js';
+import { prepareExpressions } from './french-sentence.js';
 import { stop } from './player.js';
 import { renderDialogue } from './views/dialogue.js';
 import { renderGrammar } from './views/grammar.js';
@@ -18,6 +20,7 @@ const SECTIONS = {
 
 const view = document.querySelector('#view');
 const back = document.querySelector('#back');
+const expressionsReady = prepareExpressions();
 let navigation = 0;
 
 // Routes look like #/unit-01/dialogue.
@@ -31,7 +34,7 @@ async function buildPage(hash) {
   if (!unit?.ready || !section) {
     return { title: 'Not found', content: [h('p', {}, 'That page does not exist yet.')] };
   }
-  const data = await loadSection(unitId, sectionId);
+  const [data] = await Promise.all([loadSection(unitId, sectionId), expressionsReady]);
   return {
     title: `${section.title}, Unit ${unit.number} | ParleOps`,
     content: [renderUnitHeader(unit, SECTIONS, sectionId), ...section.render(data)],
@@ -40,6 +43,7 @@ async function buildPage(hash) {
 
 async function navigate() {
   stop();
+  closeTip();
   navigation += 1;
   const mine = navigation;
   let page;

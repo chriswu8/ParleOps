@@ -1,4 +1,5 @@
 import { french, h } from '../dom.js';
+import { frenchSentence } from '../french-sentence.js';
 import { playButton, readAloud } from '../read-aloud.js';
 
 function guideEntry({ word, ipa, say }) {
@@ -31,7 +32,7 @@ function renderLine(line) {
       'div',
       { class: 'line-body' },
       h('span', { class: 'speaker' }, line.speaker),
-      h('p', { lang: 'fr', class: 'fr' }, line.fr),
+      h('p', { lang: 'fr', class: 'fr' }, frenchSentence(line.fr)),
       line.guide ? h('p', { class: 'guide' }, line.guide.map(guideEntry)) : null,
       translation,
     ),

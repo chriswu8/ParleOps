@@ -1,6 +1,6 @@
 // Fill in the blank. The blank is written as ___ in the prompt.
 import { h } from '../dom.js';
-import { exampleLine } from '../read-aloud.js';
+import { exampleLine } from '../example-line.js';
 import { checkAnswer } from './check-answer.js';
 
 export function renderFill(item) {

@@ -1,5 +1,6 @@
 // Repeat after me: play the sentence, leave a gap to speak, play it again.
 import { h } from '../dom.js';
+import { frenchSentence } from '../french-sentence.js';
 import { playButton, readAloud } from '../read-aloud.js';
 
 // Longer sentences need a longer pause to repeat.
@@ -17,7 +18,7 @@ export function renderRepeat(item) {
       h(
         'div',
         {},
-        h('p', { lang: 'fr', class: 'fr' }, item.fr),
+        h('p', { lang: 'fr', class: 'fr' }, frenchSentence(item.fr)),
         h('p', { class: 'en' }, item.en),
         h('p', { class: 'tip' }, item.tip),
       ),
