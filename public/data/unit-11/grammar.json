@@ -254,6 +254,27 @@
           "en": "He fell while running."
         }
       ]
+    },
+    {
+      "title": "9. Only, no longer, neither",
+      "body": [
+        "Ne... que means “only”: je n’ai qu’un frère. Ne... plus means “no longer”, ne... pas encore “not yet”, and ne... aucun “not any”.",
+        "Ne... ni... ni means “neither... nor”, and drops un, du and des."
+      ],
+      "examples": [
+        {
+          "fr": "Il n’y avait qu’une école.",
+          "en": "There was only one school."
+        },
+        {
+          "fr": "Je n’ai aucune idée.",
+          "en": "I have no idea."
+        },
+        {
+          "fr": "Elle ne mangeait ni viande ni poisson.",
+          "en": "She ate neither meat nor fish."
+        }
+      ]
     }
   ],
   "expressions": [
