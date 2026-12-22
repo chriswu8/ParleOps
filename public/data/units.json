@@ -12,7 +12,7 @@
       "number": 2,
       "title": "Autour de moi",
       "summary": "Describe your home and things, say what you have and do not have.",
-      "ready": false
+      "ready": true
     },
     {
       "id": "unit-03",
