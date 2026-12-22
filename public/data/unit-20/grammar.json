@@ -249,6 +249,90 @@
           "en": "Didn’t you understand?"
         }
       ]
+    },
+    {
+      "title": "8. All the tenses side by side",
+      "body": [
+        "Here is parler with il in every tense of the course, and what each one is for."
+      ],
+      "table": {
+        "headers": [
+          "Tense",
+          "parler",
+          "Use"
+        ],
+        "rows": [
+          [
+            "Present",
+            "il parle",
+            "now, habits"
+          ],
+          [
+            "Passé composé",
+            "il a parlé",
+            "finished event"
+          ],
+          [
+            "Imperfect",
+            "il parlait",
+            "scene, habit in the past"
+          ],
+          [
+            "Pluperfect",
+            "il avait parlé",
+            "before another past event"
+          ],
+          [
+            "Passé simple",
+            "il parla",
+            "finished event in books"
+          ],
+          [
+            "Future",
+            "il parlera",
+            "later"
+          ],
+          [
+            "Future perfect",
+            "il aura parlé",
+            "done before a later moment"
+          ],
+          [
+            "Conditional",
+            "il parlerait",
+            "would"
+          ],
+          [
+            "Past conditional",
+            "il aurait parlé",
+            "would have"
+          ],
+          [
+            "Subjunctive",
+            "qu’il parle",
+            "after il faut que, vouloir que"
+          ],
+          [
+            "Past subjunctive",
+            "qu’il ait parlé",
+            "same, already over"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "fr": "Il parle, il parlait, il a parlé.",
+          "en": "He speaks, he used to speak, he spoke."
+        },
+        {
+          "fr": "Il avait parlé avant moi.",
+          "en": "He had spoken before me."
+        },
+        {
+          "fr": "Il parlera demain.",
+          "en": "He will speak tomorrow."
+        }
+      ]
     }
   ],
   "expressions": []
