@@ -143,6 +143,69 @@
           "en": "That’s my sister."
         }
       ]
+    },
+    {
+      "title": "5. Venir, and what just happened",
+      "body": [
+        "Venir de with a place says where you come from: Je viens de Lyon.",
+        "Venir de with a second verb says what you have just done: Je viens de déjeuner means “I have just had lunch”."
+      ],
+      "table": {
+        "headers": [
+          "Person",
+          "French",
+          "Sounds like"
+        ],
+        "rows": [
+          [
+            "je",
+            "viens",
+            "VYEH(N)"
+          ],
+          [
+            "tu",
+            "viens",
+            "VYEH(N)"
+          ],
+          [
+            "il, elle, on",
+            "vient",
+            "VYEH(N)"
+          ],
+          [
+            "nous",
+            "venons",
+            "vuh-NOH(N)"
+          ],
+          [
+            "vous",
+            "venez",
+            "vuh-NAY"
+          ],
+          [
+            "ils, elles",
+            "viennent",
+            "VYEN"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "fr": "Il revient à deux heures.",
+          "en": "He’s coming back at two.",
+          "audio": "audio/07.02/01.mp3"
+        },
+        {
+          "fr": "Je viens de déjeuner.",
+          "en": "I have just had lunch.",
+          "audio": "audio/07.02/04.mp3"
+        },
+        {
+          "fr": "Ils arrivent du Canada.",
+          "en": "They’re arriving from Canada.",
+          "audio": "audio/06.12/09.mp3"
+        }
+      ]
     }
   ],
   "expressions": []
