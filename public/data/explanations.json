@@ -12685,5 +12685,250 @@
     },
     "meaning": "Money. The same word is the metal silver, which coins were once made of.",
     "mistake": "It is singular and uses *du*: *j’ai de l’argent*."
+  },
+  "les-impots": {
+    "headword": "les impôts",
+    "literal": "imposed things",
+    "picture": {
+      "meaning": "🧾"
+    },
+    "meaning": "Taxes on what you earn. *Une taxe* is usually added to a price."
+  },
+  "plaire-a": {
+    "headword": "plaire à",
+    "literal": "to please to",
+    "words": [
+      {
+        "word": "plaire",
+        "en": "to please"
+      },
+      {
+        "word": "à",
+        "en": "to"
+      }
+    ],
+    "picture": {
+      "meaning": "😊"
+    },
+    "meaning": "To be liked by someone. It works backward from English: *ce film me plaît* is “I like this movie”, word for word “this movie pleases me”.",
+    "articles": [
+      "verbs-with-a-and-de"
+    ]
+  },
+  "penser-a": {
+    "headword": "penser à",
+    "literal": "to think at",
+    "words": [
+      {
+        "word": "penser",
+        "en": "to think"
+      },
+      {
+        "word": "à",
+        "en": "to, at"
+      }
+    ],
+    "picture": {
+      "meaning": "💭"
+    },
+    "meaning": "To have someone or something in mind: *je pense à toi*.",
+    "mistake": "*Penser de* asks for an opinion: *que penses-tu de ce film ?*",
+    "articles": [
+      "verbs-with-a-and-de"
+    ]
+  },
+  "penser-de": {
+    "headword": "penser de",
+    "literal": "to think of",
+    "words": [
+      {
+        "word": "penser",
+        "en": "to think"
+      },
+      {
+        "word": "de",
+        "en": "of"
+      }
+    ],
+    "picture": {
+      "meaning": "💬"
+    },
+    "meaning": "To have an opinion about something. You will mostly meet it in questions.",
+    "mistake": "For “I’m thinking of you”, use *à*: *je pense à toi*.",
+    "articles": [
+      "verbs-with-a-and-de"
+    ]
+  },
+  "le-lave-vaisselle": {
+    "headword": "le lave-vaisselle",
+    "literal": "washes-dishes",
+    "words": [
+      {
+        "word": "lave",
+        "en": "washes"
+      },
+      {
+        "word": "vaisselle",
+        "en": "dishes"
+      }
+    ],
+    "picture": {
+      "meaning": "🍽️💦"
+    },
+    "meaning": "A dishwasher. It is a verb + a noun: it washes dishes.",
+    "articles": [
+      "words-built-from-words"
+    ]
+  },
+  "le-grille-pain": {
+    "headword": "le grille-pain",
+    "literal": "toasts-bread",
+    "words": [
+      {
+        "word": "grille",
+        "en": "toasts"
+      },
+      {
+        "word": "pain",
+        "en": "bread"
+      }
+    ],
+    "picture": {
+      "meaning": "🍞🔥"
+    },
+    "meaning": "A toaster. It is a verb + a noun: it toasts bread.",
+    "articles": [
+      "words-built-from-words"
+    ]
+  },
+  "le-micro-ondes": {
+    "headword": "le micro-ondes",
+    "literal": "micro-waves",
+    "words": [
+      {
+        "word": "micro",
+        "en": "very small"
+      },
+      {
+        "word": "ondes",
+        "en": "waves"
+      }
+    ],
+    "picture": {
+      "meaning": "📡🍲"
+    },
+    "meaning": "A microwave oven. *Une onde* is a wave of light or sound.",
+    "articles": [
+      "words-built-from-words"
+    ]
+  },
+  "l-ouvre-boites": {
+    "headword": "l’ouvre-boîtes",
+    "literal": "opens-cans",
+    "words": [
+      {
+        "word": "ouvre",
+        "en": "opens"
+      },
+      {
+        "word": "boîtes",
+        "en": "cans, boxes"
+      }
+    ],
+    "picture": {
+      "meaning": "🥫"
+    },
+    "meaning": "A can opener.",
+    "articles": [
+      "words-built-from-words"
+    ]
+  },
+  "le-seche-linge": {
+    "headword": "le sèche-linge",
+    "literal": "dries-laundry",
+    "words": [
+      {
+        "word": "sèche",
+        "en": "dries"
+      },
+      {
+        "word": "linge",
+        "en": "laundry"
+      }
+    ],
+    "picture": {
+      "meaning": "👕💨"
+    },
+    "meaning": "A clothes dryer.",
+    "articles": [
+      "words-built-from-words"
+    ]
+  },
+  "le-chauffe-eau": {
+    "headword": "le chauffe-eau",
+    "literal": "heats-water",
+    "words": [
+      {
+        "word": "chauffe",
+        "en": "heats"
+      },
+      {
+        "word": "eau",
+        "en": "water"
+      }
+    ],
+    "picture": {
+      "meaning": "🔥💧"
+    },
+    "meaning": "A water heater.",
+    "articles": [
+      "words-built-from-words"
+    ]
+  },
+  "la-garde-robe": {
+    "headword": "la garde-robe",
+    "literal": "keeps-dress",
+    "words": [
+      {
+        "word": "garde",
+        "en": "keeps"
+      },
+      {
+        "word": "robe",
+        "en": "dress"
+      }
+    ],
+    "picture": {
+      "meaning": "👗🚪"
+    },
+    "meaning": "A wardrobe, or all the clothes you own.",
+    "articles": [
+      "words-built-from-words"
+    ]
+  },
+  "la-machine-a-laver": {
+    "headword": "la machine à laver",
+    "literal": "machine to wash",
+    "words": [
+      {
+        "word": "machine",
+        "en": "machine"
+      },
+      {
+        "word": "à",
+        "en": "for"
+      },
+      {
+        "word": "laver",
+        "en": "to wash"
+      }
+    ],
+    "picture": {
+      "meaning": "🧺"
+    },
+    "meaning": "A washing machine.",
+    "articles": [
+      "words-built-from-words"
+    ]
   }
 }
