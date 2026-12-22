@@ -183,6 +183,59 @@
           "en": "The party is on July first."
         }
       ]
+    },
+    {
+      "title": "7. Seventy to a billion",
+      "body": [
+        "After 69, French adds: 70 is soixante-dix (sixty-ten), 80 is quatre-vingts (four twenties), 90 is quatre-vingt-dix. In Belgium and Switzerland you will hear septante and nonante.",
+        "Mille never takes an -s. Million and milliard need de before a noun: un million de dollars."
+      ],
+      "table": {
+        "headers": [
+          "Number",
+          "French"
+        ],
+        "rows": [
+          [
+            "71",
+            "soixante et onze"
+          ],
+          [
+            "80",
+            "quatre-vingts"
+          ],
+          [
+            "81",
+            "quatre-vingt-un"
+          ],
+          [
+            "91",
+            "quatre-vingt-onze"
+          ],
+          [
+            "100",
+            "cent"
+          ],
+          [
+            "1 000",
+            "mille"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "fr": "soixante-quinze minutes",
+          "en": "seventy-five minutes"
+        },
+        {
+          "fr": "Elle a quatre-vingt-deux ans.",
+          "en": "She’s eighty-two years old."
+        },
+        {
+          "fr": "trois mille étudiants",
+          "en": "three thousand students"
+        }
+      ]
     }
   ],
   "expressions": [
