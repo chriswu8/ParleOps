@@ -228,6 +228,59 @@
           "audio": "audio/04.09/05.mp3"
         }
       ]
+    },
+    {
+      "title": "8. Verbs like attendre",
+      "body": [
+        "For verbs in -re, drop -re and add the endings in the table. There is no ending after il or elle. You hear the d only in the plural.",
+        "Attendre needs no word for “for”: j’attends Marc. Répondre does need à: je réponds à Marc."
+      ],
+      "table": {
+        "headers": [
+          "Person",
+          "attendre"
+        ],
+        "rows": [
+          [
+            "je",
+            "attends"
+          ],
+          [
+            "tu",
+            "attends"
+          ],
+          [
+            "il, elle, on",
+            "attend"
+          ],
+          [
+            "nous",
+            "attendons"
+          ],
+          [
+            "vous",
+            "attendez"
+          ],
+          [
+            "ils, elles",
+            "attendent"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "fr": "J’attends mes amis.",
+          "en": "I’m waiting for my friends."
+        },
+        {
+          "fr": "Il répond au téléphone.",
+          "en": "He’s answering the phone."
+        },
+        {
+          "fr": "Ils vendent leur maison.",
+          "en": "They’re selling their house."
+        }
+      ]
     }
   ],
   "expressions": [
