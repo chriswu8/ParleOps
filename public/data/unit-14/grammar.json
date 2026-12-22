@@ -57,6 +57,71 @@
           "en": "My name is spelled with a Y."
         }
       ]
+    },
+    {
+      "title": "2. Accent marks change the sound",
+      "body": [
+        "É is a tight “ay”. È and ê are an open “eh”. This is the difference you hear most.",
+        "À and ù sound the same as a and u. The accent only separates words, like ou (or) and où (where). Ç keeps the c soft before a, o and u.",
+        "Two dots mean you say both vowels: Noël is noh-EL."
+      ],
+      "table": {
+        "headers": [
+          "Mark",
+          "Sound",
+          "Example"
+        ],
+        "rows": [
+          [
+            "é",
+            "ay",
+            "le café, l’été"
+          ],
+          [
+            "è, ê",
+            "eh",
+            "la mère, la tête"
+          ],
+          [
+            "à, ù",
+            "no change",
+            "là, où"
+          ],
+          [
+            "ô",
+            "oh",
+            "l’hôtel"
+          ],
+          [
+            "ç",
+            "s",
+            "le garçon"
+          ],
+          [
+            "ë, ï",
+            "say both vowels",
+            "Noël, le maïs"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "fr": "Le café est près de l’école.",
+          "en": "The café is near the school."
+        },
+        {
+          "fr": "Ma mère a perdu la clé.",
+          "en": "My mother lost the key."
+        },
+        {
+          "fr": "Ce garçon est français.",
+          "en": "This boy is French."
+        },
+        {
+          "fr": "Joyeux Noël, Loïc !",
+          "en": "Merry Christmas, Loïc!"
+        }
+      ]
     }
   ],
   "expressions": []
