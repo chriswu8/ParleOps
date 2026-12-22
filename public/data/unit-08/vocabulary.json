@@ -1917,6 +1917,665 @@
           ]
         }
       ]
+    },
+    {
+      "title": "Verbs like commencer and manger",
+      "extra": true,
+      "words": [
+        {
+          "forms": [
+            {
+              "fr": "commencer",
+              "ipa": "kɔmɑ̃se",
+              "say": "koh-mah(n)-SAY"
+            }
+          ],
+          "en": "to begin",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Nous commençons demain.",
+              "en": "We begin tomorrow."
+            },
+            {
+              "fr": "Les soldes commencent lundi.",
+              "en": "The sales start on Monday."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "annoncer",
+              "ipa": "anɔ̃se",
+              "say": "ah-noh(n)-SAY"
+            }
+          ],
+          "en": "to announce",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Le magasin annonce des soldes.",
+              "en": "The store is announcing a sale."
+            },
+            {
+              "fr": "Nous annonçons la nouvelle.",
+              "en": "We’re announcing the news."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "avancer",
+              "ipa": "avɑ̃se",
+              "say": "ah-vah(n)-SAY"
+            }
+          ],
+          "en": "to move forward",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Avancez, s’il vous plaît.",
+              "en": "Move forward, please."
+            },
+            {
+              "fr": "Nous avançons lentement.",
+              "en": "We’re moving forward slowly."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "lancer",
+              "ipa": "lɑ̃se",
+              "say": "lah(n)-SAY"
+            }
+          ],
+          "en": "to throw, to launch",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Il lance la balle.",
+              "en": "He throws the ball."
+            },
+            {
+              "fr": "Nous lançons un projet.",
+              "en": "We’re launching a project."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "placer",
+              "ipa": "plase",
+              "say": "plah-SAY"
+            }
+          ],
+          "en": "to place",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Je place le sac ici.",
+              "en": "I’m placing the bag here."
+            },
+            {
+              "fr": "Nous plaçons les chaises.",
+              "en": "We’re arranging the chairs."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "remplacer",
+              "ipa": "ʁɑ̃plase",
+              "say": "rah(n)-plah-SAY"
+            }
+          ],
+          "en": "to replace",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Je remplace mes vieilles chaussures.",
+              "en": "I’m replacing my old shoes."
+            },
+            {
+              "fr": "Nous remplaçons la lampe.",
+              "en": "We’re replacing the lamp."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "prononcer",
+              "ipa": "pʁɔnɔ̃se",
+              "say": "proh-noh(n)-SAY"
+            }
+          ],
+          "en": "to pronounce",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Tu prononces bien !",
+              "en": "You pronounce it well!"
+            },
+            {
+              "fr": "Comment prononcez-vous ce mot ?",
+              "en": "How do you pronounce this word?"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "menacer",
+              "ipa": "mənase",
+              "say": "muh-nah-SAY"
+            }
+          ],
+          "en": "to threaten",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "L’orage menace.",
+              "en": "A storm is threatening."
+            },
+            {
+              "fr": "Il menace de partir.",
+              "en": "He’s threatening to leave."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "forcer",
+              "ipa": "fɔʁse",
+              "say": "for-SAY"
+            }
+          ],
+          "en": "to force",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Ne force pas la porte.",
+              "en": "Don’t force the door."
+            },
+            {
+              "fr": "On me force à choisir.",
+              "en": "I’m being forced to choose."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "divorcer",
+              "ipa": "divɔʁse",
+              "say": "dee-vor-SAY"
+            }
+          ],
+          "en": "to get divorced",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Ils divorcent.",
+              "en": "They’re getting divorced."
+            },
+            {
+              "fr": "Mes voisins divorcent.",
+              "en": "My neighbors are getting divorced."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "dénoncer",
+              "ipa": "denɔ̃se",
+              "say": "day-noh(n)-SAY"
+            }
+          ],
+          "en": "to denounce, to report",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Il dénonce le vol.",
+              "en": "He’s reporting the theft."
+            },
+            {
+              "fr": "Le journal dénonce le problème.",
+              "en": "The newspaper exposes the problem."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "percer",
+              "ipa": "pɛʁse",
+              "say": "pehr-SAY"
+            }
+          ],
+          "en": "to pierce",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "L’aiguille perce le tissu.",
+              "en": "The needle pierces the fabric."
+            },
+            {
+              "fr": "Le soleil perce les nuages.",
+              "en": "The sun breaks through the clouds."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "tracer",
+              "ipa": "tʁase",
+              "say": "trah-SAY"
+            }
+          ],
+          "en": "to draw, to trace",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Je trace une ligne.",
+              "en": "I’m drawing a line."
+            },
+            {
+              "fr": "Nous traçons un plan.",
+              "en": "We’re drawing a map."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "changer",
+              "ipa": "ʃɑ̃ʒe",
+              "say": "shah(n)-ZHAY"
+            }
+          ],
+          "en": "to change",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Je veux changer de taille.",
+              "en": "I want to change sizes."
+            },
+            {
+              "fr": "Nous changeons d’avis.",
+              "en": "We’re changing our minds."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "échanger",
+              "ipa": "eʃɑ̃ʒe",
+              "say": "ay-shah(n)-ZHAY"
+            }
+          ],
+          "en": "to exchange",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Je voudrais échanger ce pull.",
+              "en": "I’d like to exchange this sweater."
+            },
+            {
+              "fr": "Nous échangeons nos numéros.",
+              "en": "We’re exchanging numbers."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "partager",
+              "ipa": "paʁtaʒe",
+              "say": "par-tah-ZHAY"
+            }
+          ],
+          "en": "to share",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Nous partageons un café.",
+              "en": "We’re sharing a coffee."
+            },
+            {
+              "fr": "Elle partage son repas.",
+              "en": "She shares her meal."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "ranger",
+              "ipa": "ʁɑ̃ʒe",
+              "say": "rah(n)-ZHAY"
+            }
+          ],
+          "en": "to tidy, to put away",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Je range mes vêtements.",
+              "en": "I’m putting away my clothes."
+            },
+            {
+              "fr": "Range ta chambre !",
+              "en": "Tidy your room!",
+              "audio": "audio/11.13/06-question.mp3"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "corriger",
+              "ipa": "kɔʁiʒe",
+              "say": "koh-ree-ZHAY"
+            }
+          ],
+          "en": "to correct",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Le professeur corrige mes phrases.",
+              "en": "The teacher corrects my sentences."
+            },
+            {
+              "fr": "Nous corrigeons l’erreur.",
+              "en": "We’re correcting the mistake."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "nager",
+              "ipa": "naʒe",
+              "say": "nah-ZHAY"
+            }
+          ],
+          "en": "to swim",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Je nage le samedi.",
+              "en": "I swim on Saturdays."
+            },
+            {
+              "fr": "Nous nageons dans le lac.",
+              "en": "We swim in the lake."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "bouger",
+              "ipa": "buʒe",
+              "say": "boo-ZHAY"
+            }
+          ],
+          "en": "to move",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Ne bouge pas !",
+              "en": "Don’t move!"
+            },
+            {
+              "fr": "Il bouge beaucoup.",
+              "en": "He moves a lot."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "mélanger",
+              "ipa": "melɑ̃ʒe",
+              "say": "may-lah(n)-ZHAY"
+            }
+          ],
+          "en": "to mix",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Je mélange les couleurs.",
+              "en": "I’m mixing the colors."
+            },
+            {
+              "fr": "Mélangez bien !",
+              "en": "Mix well!"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "arranger",
+              "ipa": "aʁɑ̃ʒe",
+              "say": "ah-rah(n)-ZHAY"
+            }
+          ],
+          "en": "to arrange, to fix",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Il arrange les fleurs.",
+              "en": "He’s arranging the flowers."
+            },
+            {
+              "fr": "Ça m’arrange.",
+              "en": "That works for me."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "diriger",
+              "ipa": "diʁiʒe",
+              "say": "dee-ree-ZHAY"
+            }
+          ],
+          "en": "to direct, to manage",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Elle dirige le magasin.",
+              "en": "She manages the store."
+            },
+            {
+              "fr": "Il dirige un film.",
+              "en": "He’s directing a movie."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "engager",
+              "ipa": "ɑ̃ɡaʒe",
+              "say": "ah(n)-gah-ZHAY"
+            }
+          ],
+          "en": "to hire",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Le magasin engage un vendeur.",
+              "en": "The store is hiring a salesman."
+            },
+            {
+              "fr": "Nous engageons deux personnes.",
+              "en": "We’re hiring two people."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "exiger",
+              "ipa": "ɛɡziʒe",
+              "say": "eg-zee-ZHAY"
+            }
+          ],
+          "en": "to demand",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Le client exige un rabais.",
+              "en": "The customer demands a discount."
+            },
+            {
+              "fr": "J’exige une réponse.",
+              "en": "I demand an answer."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "interroger",
+              "ipa": "ɛ̃tɛʁɔʒe",
+              "say": "eh(n)-teh-roh-ZHAY"
+            }
+          ],
+          "en": "to question",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "La police interroge le voisin.",
+              "en": "The police are questioning the neighbor."
+            },
+            {
+              "fr": "Le professeur interroge les élèves.",
+              "en": "The teacher quizzes the pupils."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "juger",
+              "ipa": "ʒyʒe",
+              "say": "zhew-ZHAY"
+            }
+          ],
+          "en": "to judge",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Ne juge pas trop vite.",
+              "en": "Don’t judge too quickly."
+            },
+            {
+              "fr": "Nous jugeons le concours.",
+              "en": "We’re judging the contest."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "loger",
+              "ipa": "lɔʒe",
+              "say": "loh-ZHAY"
+            }
+          ],
+          "en": "to stay, to house",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Je loge chez Marc.",
+              "en": "I’m staying at Marc’s."
+            },
+            {
+              "fr": "Nous logeons à l’hôtel.",
+              "en": "We’re staying at the hotel."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "obliger",
+              "ipa": "ɔbliʒe",
+              "say": "oh-blee-ZHAY"
+            }
+          ],
+          "en": "to force, to oblige",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Rien ne t’oblige à acheter.",
+              "en": "Nothing forces you to buy."
+            },
+            {
+              "fr": "Je suis obligé de partir.",
+              "en": "I have to leave. (a man speaking)",
+              "voice": "male"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "dégager",
+              "ipa": "deɡaʒe",
+              "say": "day-gah-ZHAY"
+            }
+          ],
+          "en": "to clear",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Dégagez la porte !",
+              "en": "Clear the doorway!"
+            },
+            {
+              "fr": "Il dégage la table.",
+              "en": "He’s clearing the table."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "songer à",
+              "ipa": "sɔ̃ʒe a",
+              "say": "soh(n)-ZHAY ah"
+            }
+          ],
+          "en": "to think about",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Je songe à partir.",
+              "en": "I’m thinking about leaving."
+            },
+            {
+              "fr": "Nous songeons à l’avenir.",
+              "en": "We’re thinking about the future."
+            }
+          ]
+        }
+      ]
     }
   ]
 }
