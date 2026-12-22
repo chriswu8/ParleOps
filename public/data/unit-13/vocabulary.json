@@ -1234,6 +1234,254 @@
           ]
         }
       ]
+    },
+    {
+      "title": "Parts of the home",
+      "extra": true,
+      "words": [
+        {
+          "forms": [
+            {
+              "fr": "le sous-sol",
+              "ipa": "lə susɔl",
+              "say": "luh soo-SUL",
+              "gender": "m."
+            }
+          ],
+          "en": "the basement",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Les boîtes sont au sous-sol.",
+              "en": "The boxes are in the basement."
+            },
+            {
+              "fr": "Le sous-sol est froid.",
+              "en": "The basement is cold."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la cave",
+              "ipa": "la kav",
+              "say": "lah KAHV",
+              "gender": "f."
+            }
+          ],
+          "en": "the cellar",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "du vin dans la cave",
+              "en": "wine in the cellar"
+            },
+            {
+              "fr": "La cave est humide.",
+              "en": "The cellar is damp."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le grenier",
+              "ipa": "lə ɡʁənje",
+              "say": "luh gruh-NYAY",
+              "gender": "m."
+            }
+          ],
+          "en": "the attic",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Le grenier est plein de livres.",
+              "en": "The attic is full of books."
+            },
+            {
+              "fr": "Il y a une chambre au grenier.",
+              "en": "There’s a bedroom in the attic."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la garde-robe",
+              "ipa": "la ɡaʁdʁɔb",
+              "say": "lah gar-DRUB",
+              "gender": "f."
+            }
+          ],
+          "en": "the wardrobe",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "une grande garde-robe",
+              "en": "a big wardrobe"
+            },
+            {
+              "fr": "Mets ton manteau dans la garde-robe.",
+              "en": "Put your coat in the wardrobe."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la baignoire",
+              "ipa": "la bɛɲwaʁ",
+              "say": "lah beh-NYWAR",
+              "gender": "f."
+            }
+          ],
+          "en": "the bathtub",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "une vieille baignoire",
+              "en": "an old bathtub"
+            },
+            {
+              "fr": "La baignoire est grande.",
+              "en": "The bathtub is big."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le lavabo",
+              "ipa": "lə lavabo",
+              "say": "luh lah-vah-BOH",
+              "gender": "m."
+            }
+          ],
+          "en": "the bathroom sink",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Le lavabo est petit.",
+              "en": "The bathroom sink is small."
+            },
+            {
+              "fr": "un lavabo blanc",
+              "en": "a white washbasin"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "les W.-C.",
+              "ipa": "le vese",
+              "say": "lay vay-SAY",
+              "gender": "m."
+            }
+          ],
+          "en": "the toilet",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Où sont les W.-C. ?",
+              "en": "Where is the toilet?"
+            },
+            {
+              "fr": "Les W.-C. sont au fond du couloir.",
+              "en": "The toilet is at the end of the hallway."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le carrelage",
+              "ipa": "lə kaʁlaʒ",
+              "say": "luh kar-LAHZH",
+              "gender": "m."
+            }
+          ],
+          "en": "the tile floor",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Le carrelage est froid.",
+              "en": "The tile is cold."
+            },
+            {
+              "fr": "un carrelage blanc",
+              "en": "white tile"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le parquet",
+              "ipa": "lə paʁkɛ",
+              "say": "luh par-KEH",
+              "gender": "m."
+            }
+          ],
+          "en": "the wood floor",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "un parquet en chêne",
+              "en": "an oak floor"
+            },
+            {
+              "fr": "Le parquet est magnifique.",
+              "en": "The wood floor is magnificent."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "les persiennes",
+              "ipa": "le pɛʁsjɛn",
+              "say": "lay pehr-SYEN",
+              "gender": "f."
+            }
+          ],
+          "en": "the shutters, the blinds",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Ferme les persiennes.",
+              "en": "Close the shutters."
+            },
+            {
+              "fr": "des persiennes bleues",
+              "en": "blue shutters"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le store",
+              "ipa": "lə stɔʁ",
+              "say": "luh STOR",
+              "gender": "m."
+            }
+          ],
+          "en": "the window shade",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Le store est baissé.",
+              "en": "The shade is down."
+            },
+            {
+              "fr": "Il faut un store ici.",
+              "en": "We need a shade here."
+            }
+          ]
+        }
+      ]
     }
   ]
 }
