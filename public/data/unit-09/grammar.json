@@ -281,6 +281,66 @@
           "en": "She’s translating the menu."
         }
       ]
+    },
+    {
+      "title": "7. Suivre and vivre",
+      "body": [
+        "Both lose the v sound in the singular. Suivre un cours means “to take a class”.",
+        "Je suis can mean “I am” or “I follow”. The rest of the sentence tells you which."
+      ],
+      "table": {
+        "headers": [
+          "Person",
+          "suivre",
+          "vivre"
+        ],
+        "rows": [
+          [
+            "je",
+            "suis",
+            "vis"
+          ],
+          [
+            "tu",
+            "suis",
+            "vis"
+          ],
+          [
+            "il, elle, on",
+            "suit",
+            "vit"
+          ],
+          [
+            "nous",
+            "suivons",
+            "vivons"
+          ],
+          [
+            "vous",
+            "suivez",
+            "vivez"
+          ],
+          [
+            "ils, elles",
+            "suivent",
+            "vivent"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "fr": "Suivez ce taxi !",
+          "en": "Follow that taxi!"
+        },
+        {
+          "fr": "Ils vivent au bord de la mer.",
+          "en": "They live by the sea."
+        },
+        {
+          "fr": "Je suis un cours d’italien.",
+          "en": "I’m taking an Italian class."
+        }
+      ]
     }
   ],
   "expressions": [
