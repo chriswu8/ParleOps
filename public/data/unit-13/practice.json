@@ -166,6 +166,59 @@
           "audio": "audio/08.12/02.mp3"
         }
       ]
+    },
+    {
+      "type": "repeat",
+      "title": "Repeat after me",
+      "instructions": "You hear each sentence twice, with a pause in between for you to speak. Try 0.75x first.",
+      "items": [
+        {
+          "fr": "Il faut que tu sois à l’heure.",
+          "en": "You have to be on time.",
+          "tip": "Sois is SWAH. The s at the end is silent.",
+          "audio": "audio/16.02/01.mp3"
+        },
+        {
+          "fr": "Je ne sais pas ce qu’elle veut.",
+          "en": "I don’t know what she wants.",
+          "tip": "Say ce qu’elle as one sound: skel.",
+          "audio": "audio/08.12/02.mp3"
+        },
+        {
+          "fr": "Le patron veut que tu reviennes.",
+          "en": "The boss wants you to come back.",
+          "tip": "Reviennes ends in a clear n: ruh-VYEN.",
+          "audio": "audio/16.06/08.mp3"
+        },
+        {
+          "fr": "Crains-tu le froid ?",
+          "en": "Do you fear the cold?",
+          "tip": "Crains is KREH(N), through the nose.",
+          "audio": "audio/08.07/12.mp3"
+        },
+        {
+          "fr": "Nous avons peur que le train soit en retard.",
+          "en": "We’re afraid the train will be late.",
+          "tip": "Link nous and avons with a z.",
+          "audio": "audio/16.06/04.mp3"
+        },
+        {
+          "fr": "Voici la librairie anglaise dont Liliane parle.",
+          "en": "Here is the English bookstore Liliane is talking about.",
+          "tip": "Dont is DOH(N). The t is silent.",
+          "audio": "audio/08.11/01.mp3"
+        },
+        {
+          "fr": "Êtes-vous libre samedi ?",
+          "en": "Are you free on Saturday?",
+          "tip": "Your voice goes up at the end."
+        },
+        {
+          "fr": "Volontiers !",
+          "en": "Gladly!",
+          "tip": "Three beats: voh-loh(n)-TYAY."
+        }
+      ]
     }
   ]
 }
