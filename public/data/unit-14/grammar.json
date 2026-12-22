@@ -439,6 +439,31 @@
           "en": "Can you repeat that more slowly?"
         }
       ]
+    },
+    {
+      "title": "Pairs people mix up",
+      "body": [
+        "One small change gives you another word. Listen to each pair and say both.",
+        "Dessert has an s sound, désert has a z. Cheveux ends in uh, chevaux in oh. Jeune is zhuhn, jaune is zhohn."
+      ],
+      "examples": [
+        {
+          "fr": "Pas de dessert dans le désert.",
+          "en": "No dessert in the desert."
+        },
+        {
+          "fr": "Elle a de beaux cheveux et deux chevaux.",
+          "en": "She has beautiful hair and two horses."
+        },
+        {
+          "fr": "La jeune fille a un gâteau et un cadeau.",
+          "en": "The girl has a cake and a present."
+        },
+        {
+          "fr": "Je vais au garage et je fais un tour.",
+          "en": "I’m going to the garage and I’m taking a drive."
+        }
+      ]
     }
   ]
 }
