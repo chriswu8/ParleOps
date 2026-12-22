@@ -319,6 +319,30 @@
           "en": "There’s no café here."
         }
       ]
+    },
+    {
+      "title": "The sound in chat and chien",
+      "body": [
+        "French ch is always soft, like “sh” in “shoe”. It is never the “ch” of “chair”.",
+        "J, and g before e or i, is the same sound with your voice switched on, like the s in “measure”: jardin, rouge."
+      ],
+      "examples": [
+        {
+          "fr": "As-tu un chat ?",
+          "en": "Do you have a cat?",
+          "audio": "audio/03.09/01.mp3"
+        },
+        {
+          "fr": "Les voisins ont un gros chien.",
+          "en": "The neighbors have a big dog.",
+          "audio": "audio/03.08/03-question.mp3"
+        },
+        {
+          "fr": "Je suis dans le jardin.",
+          "en": "I am in the garden.",
+          "audio": "audio/02.03/01.mp3"
+        }
+      ]
     }
   ]
 }
