@@ -27,6 +27,15 @@ node tools/sync-audio.mjs "C:\path\to\Voice Recordings"
 
 Without them, the app reads everything with the browser's French voice.
 
+## Voices
+
+Each dialogue lists its `speakers` as `male` or `female`. The recordings all sound
+like women, so men's lines use the browser's male French voice instead.
+Microsoft Edge comes with male and female French voices. If a browser only has a
+female one, the app lowers its pitch for men.
+
+An example can also set `"voice": "male"` when the sentence is said by a man.
+
 ## Layout
 
 | Path | Contents |
@@ -34,6 +43,7 @@ Without them, the app reads everything with the browser's French voice.
 | `public/data/units.json` | The list of units |
 | `public/data/unit-01/` | One JSON file for each section of the unit |
 | `public/js/player.js` | Plays a recording, or falls back to text to speech |
+| `public/js/voices.js` | Picks a French voice by gender and accent |
 | `public/js/views/` | One file for each page |
 | `public/js/exercises/` | One file for each type of exercise |
 | `tools/` | Development server and audio scripts |
