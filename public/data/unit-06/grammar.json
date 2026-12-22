@@ -75,6 +75,29 @@
           "en": "I’m cold."
         }
       ]
+    },
+    {
+      "title": "4. Going to do something",
+      "body": [
+        "For the near future, use aller and a second verb in its basic form, just like “going to” in English: Je vais travailler.",
+        "In the negative, ne... pas goes around aller: Je ne vais pas travailler."
+      ],
+      "examples": [
+        {
+          "fr": "Je vais arriver cet après-midi.",
+          "en": "I’m going to arrive this afternoon.",
+          "audio": "audio/06.03/01.mp3"
+        },
+        {
+          "fr": "Vas-tu travailler ce week-end ?",
+          "en": "Are you going to work this weekend?",
+          "audio": "audio/06.03/04.mp3"
+        },
+        {
+          "fr": "Je ne vais pas travailler demain.",
+          "en": "I’m not going to work tomorrow."
+        }
+      ]
     }
   ],
   "expressions": []
