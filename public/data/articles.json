@@ -863,6 +863,91 @@
       ],
       "mistake": "Thinking that the group follows the person. *Une personne* is feminine even when that person is a man.",
       "lesson": "unit-01/grammar/masculine-and-feminine-nouns"
+    },
+    {
+      "slug": "au-aux-du-des",
+      "title": "Au, aux, du, des: two words in one",
+      "summary": "How à and de join with le and les.",
+      "group": "How French sentences work",
+      "body": [
+        {
+          "text": "When *à* or *de* meets *le* or *les*, the two words become one. It is not a choice. French always does it."
+        },
+        {
+          "table": {
+            "headers": [
+              "Two words",
+              "One word",
+              "Example"
+            ],
+            "rows": [
+              [
+                "à + le",
+                "au",
+                "au café"
+              ],
+              [
+                "à + les",
+                "aux",
+                "aux anges"
+              ],
+              [
+                "de + le",
+                "du",
+                "du café"
+              ],
+              [
+                "de + les",
+                "des",
+                "des enfants"
+              ],
+              [
+                "à + la, à + l’",
+                "no change",
+                "à la gare, à l’école"
+              ],
+              [
+                "de + la, de + l’",
+                "no change",
+                "de la gare, de l’école"
+              ]
+            ]
+          }
+        },
+        {
+          "examples": [
+            {
+              "fr": "Elle est aux anges.",
+              "en": "She’s over the moon.",
+              "literal": "She is at the angels."
+            },
+            {
+              "fr": "C’est la fin des haricots.",
+              "en": "It’s all over.",
+              "literal": "It is the end of the beans."
+            }
+          ]
+        },
+        {
+          "text": "English does the same kind of thing with “do not” and “don’t”, but there you can choose."
+        },
+        {
+          "heading": "Not when le is “him” or “it”"
+        },
+        {
+          "text": "If *le* or *les* stands before a verb, nothing joins."
+        },
+        {
+          "examples": [
+            {
+              "fr": "J’ai oublié de le faire.",
+              "en": "I forgot to do it."
+            }
+          ]
+        }
+      ],
+      "mistake": "*Je vais à le marché*. Say *je vais au marché*.",
+      "lesson": "unit-04/grammar/going-to-a-place-a-au-aux"
     }
   ]
 }
