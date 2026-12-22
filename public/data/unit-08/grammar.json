@@ -57,6 +57,30 @@
           "audio": "audio/10.04/01.mp3"
         }
       ]
+    },
+    {
+      "title": "2. Comparing: plus, moins, aussi",
+      "body": [
+        "Put plus (more), moins (less) or aussi (as) before the describing word, and que before the second thing: plus grand que (taller than).",
+        "After que, use moi, toi, lui, elle, nous, vous, eux or elles: Il est plus grand que moi."
+      ],
+      "examples": [
+        {
+          "fr": "Ta maison est plus petite que mon appartement.",
+          "en": "Your house is smaller than my apartment.",
+          "audio": "audio/10.07/04.mp3"
+        },
+        {
+          "fr": "Les rues sont moins larges que les avenues.",
+          "en": "The streets are less wide than the avenues.",
+          "audio": "audio/10.07/07.mp3"
+        },
+        {
+          "fr": "Il n’est pas plus grand que moi.",
+          "en": "He’s not taller than me.",
+          "audio": "audio/11.08/03.mp3"
+        }
+      ]
     }
   ],
   "expressions": []
