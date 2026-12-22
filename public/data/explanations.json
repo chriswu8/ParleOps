@@ -10962,5 +10962,236 @@
     },
     "meaning": "People in general.",
     "mistake": "It is always plural: *les gens sont*. For a number, use *personnes*: *trois personnes*, not *trois gens*."
+  },
+  "les-cheveux": {
+    "headword": "les cheveux",
+    "picture": {
+      "meaning": "💇"
+    },
+    "meaning": "The hair on your head. French counts every hair, so the word is plural.",
+    "mistake": "Say *ses cheveux sont longs*, with “are”. Hair on the body is *les poils*."
+  },
+  "le-centre-ville": {
+    "headword": "le centre-ville",
+    "literal": "center town",
+    "words": [
+      {
+        "word": "centre",
+        "en": "center"
+      },
+      {
+        "word": "ville",
+        "en": "town"
+      }
+    ],
+    "picture": {
+      "meaning": "🏙️"
+    },
+    "meaning": "Downtown, the middle of a town.",
+    "articles": [
+      "words-built-from-words"
+    ]
+  },
+  "le-rez-de-chaussee": {
+    "headword": "le rez-de-chaussée",
+    "literal": "level of the road",
+    "words": [
+      {
+        "word": "rez",
+        "en": "level with"
+      },
+      {
+        "word": "de",
+        "en": "of"
+      },
+      {
+        "word": "chaussée",
+        "en": "road"
+      }
+    ],
+    "picture": {
+      "meaning": "🏢⬇️"
+    },
+    "meaning": "The floor at street level.",
+    "mistake": "*Le premier étage* is one floor up, so it is the second floor in the United States and Canada.",
+    "articles": [
+      "france-and-quebec",
+      "words-built-from-words"
+    ]
+  },
+  "a-droite": {
+    "headword": "à droite",
+    "literal": "at right",
+    "words": [
+      {
+        "word": "à",
+        "en": "to, at"
+      },
+      {
+        "word": "droite",
+        "en": "right"
+      }
+    ],
+    "picture": {
+      "meaning": "👉"
+    },
+    "meaning": "To the right.",
+    "mistake": "You hear the final t: DRWAHT. In *tout droit* (straight ahead) you do not: DRWAH."
+  },
+  "tout-droit": {
+    "headword": "tout droit",
+    "literal": "all straight",
+    "words": [
+      {
+        "word": "tout",
+        "en": "all"
+      },
+      {
+        "word": "droit",
+        "en": "right, straight, law"
+      }
+    ],
+    "picture": {
+      "meaning": "⬆️"
+    },
+    "meaning": "Straight ahead.",
+    "mistake": "*Droit* has a silent t. With the t, *à droite* means “to the right”, and you would turn."
+  },
+  "a-cote-de": {
+    "headword": "à côté de",
+    "literal": "at side of",
+    "words": [
+      {
+        "word": "à",
+        "en": "to, at"
+      },
+      {
+        "word": "côté",
+        "en": "side"
+      },
+      {
+        "word": "de",
+        "en": "of"
+      }
+    ],
+    "picture": {
+      "meaning": "🏠🏡"
+    },
+    "meaning": "Next to.",
+    "mistake": "Do not mix it up with *la côte* (the coast) or *une côte* (a rib)."
+  },
+  "a-pied": {
+    "headword": "à pied",
+    "literal": "at foot",
+    "words": [
+      {
+        "word": "à",
+        "en": "to, at"
+      },
+      {
+        "word": "pied",
+        "en": "foot"
+      }
+    ],
+    "picture": {
+      "meaning": "🚶"
+    },
+    "meaning": "On foot.",
+    "mistake": "*Pied* is singular in French, and it uses *à*, not *sur*."
+  },
+  "en-train": {
+    "headword": "en train",
+    "literal": "in train",
+    "words": [
+      {
+        "word": "en",
+        "en": "in"
+      },
+      {
+        "word": "train",
+        "en": "train"
+      }
+    ],
+    "picture": {
+      "meaning": "🚆"
+    },
+    "meaning": "By train. *En* is for vehicles you get inside.",
+    "mistake": "It is not the same as *en train de*, which means “in the middle of doing”."
+  },
+  "a-velo": {
+    "headword": "à vélo",
+    "literal": "at bike",
+    "words": [
+      {
+        "word": "à",
+        "en": "to, at"
+      },
+      {
+        "word": "vélo",
+        "en": "bike"
+      }
+    ],
+    "picture": {
+      "meaning": "🚲"
+    },
+    "meaning": "By bike. *À* is for things you sit on top of."
+  },
+  "a-cheval": {
+    "headword": "à cheval",
+    "literal": "at horse",
+    "words": [
+      {
+        "word": "à",
+        "en": "to, at"
+      },
+      {
+        "word": "cheval",
+        "en": "horse"
+      }
+    ],
+    "picture": {
+      "meaning": "🐎"
+    },
+    "meaning": "On horseback."
+  },
+  "par-terre": {
+    "headword": "par terre",
+    "literal": "by earth",
+    "words": [
+      {
+        "word": "par",
+        "en": "through, by"
+      },
+      {
+        "word": "terre",
+        "en": "earth"
+      }
+    ],
+    "picture": {
+      "meaning": "⬇️"
+    },
+    "meaning": "On the ground or on the floor."
+  },
+  "le-grand-magasin": {
+    "headword": "le grand magasin",
+    "literal": "big store",
+    "words": [
+      {
+        "word": "grand",
+        "en": "big"
+      },
+      {
+        "word": "magasin",
+        "en": "store"
+      }
+    ],
+    "picture": {
+      "meaning": "🏬"
+    },
+    "meaning": "A department store.",
+    "mistake": "*Un magasin* is a store, not a magazine. A magazine is *un magazine*.",
+    "articles": [
+      "words-built-from-words"
+    ]
   }
 }
