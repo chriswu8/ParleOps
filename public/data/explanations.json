@@ -12930,5 +12930,259 @@
     "articles": [
       "words-built-from-words"
     ]
+  },
+  "le-fer-a-repasser": {
+    "headword": "le fer à repasser",
+    "literal": "iron to iron again",
+    "words": [
+      {
+        "word": "fer",
+        "en": "iron"
+      },
+      {
+        "word": "à",
+        "en": "for"
+      },
+      {
+        "word": "repasser",
+        "en": "to iron, to pass again"
+      }
+    ],
+    "picture": {
+      "meaning": "👔"
+    },
+    "meaning": "An iron for clothes. *Fer* is the metal.",
+    "mistake": "*Repasser* means to iron, and also to pass by again.",
+    "articles": [
+      "words-built-from-words"
+    ]
+  },
+  "le-sous-sol": {
+    "headword": "le sous-sol",
+    "literal": "under-ground",
+    "words": [
+      {
+        "word": "sous",
+        "en": "under"
+      },
+      {
+        "word": "sol",
+        "en": "ground"
+      }
+    ],
+    "picture": {
+      "meaning": "🏠⬇️"
+    },
+    "meaning": "A basement. A cave is *une grotte*, but *une cave* is a cellar.",
+    "articles": [
+      "words-built-from-words"
+    ]
+  },
+  "la-cave": {
+    "headword": "la cave",
+    "picture": {
+      "meaning": "🍷⬇️"
+    },
+    "meaning": "A cellar, often for wine.",
+    "mistake": "It is not a cave in a mountain. That is *une grotte*.",
+    "articles": [
+      "false-friends"
+    ]
+  },
+  "la-lampe-de-poche": {
+    "headword": "la lampe de poche",
+    "literal": "lamp of pocket",
+    "words": [
+      {
+        "word": "lampe",
+        "en": "lamp"
+      },
+      {
+        "word": "de",
+        "en": "of"
+      },
+      {
+        "word": "poche",
+        "en": "pocket"
+      }
+    ],
+    "picture": {
+      "meaning": "🔦"
+    },
+    "meaning": "A flashlight, small enough for a pocket.",
+    "articles": [
+      "words-built-from-words"
+    ]
+  },
+  "la-prise-de-courant": {
+    "headword": "la prise de courant",
+    "literal": "catch of current",
+    "words": [
+      {
+        "word": "prise",
+        "en": "catch, taking"
+      },
+      {
+        "word": "de",
+        "en": "of"
+      },
+      {
+        "word": "courant",
+        "en": "current"
+      }
+    ],
+    "picture": {
+      "meaning": "🔌"
+    },
+    "meaning": "An electrical outlet.",
+    "articles": [
+      "words-built-from-words"
+    ]
+  },
+  "la-cle-anglaise": {
+    "headword": "la clé anglaise",
+    "literal": "English key",
+    "words": [
+      {
+        "word": "clé",
+        "en": "key"
+      },
+      {
+        "word": "anglaise",
+        "en": "English"
+      }
+    ],
+    "picture": {
+      "meaning": "🔧"
+    },
+    "meaning": "An adjustable wrench.",
+    "articles": [
+      "words-built-from-words"
+    ]
+  },
+  "etre-libre": {
+    "headword": "être libre",
+    "words": [
+      {
+        "word": "être",
+        "en": "to be"
+      },
+      {
+        "word": "libre",
+        "en": "free"
+      }
+    ],
+    "picture": {
+      "meaning": "🆓"
+    },
+    "meaning": "To have free time, or to be open, for a seat.",
+    "mistake": "*Libre* means free to move or available. Free of charge is *gratuit*."
+  },
+  "a-moins-que": {
+    "headword": "à moins que",
+    "literal": "at less that",
+    "words": [
+      {
+        "word": "à",
+        "en": "to, at"
+      },
+      {
+        "word": "moins",
+        "en": "less, minus"
+      },
+      {
+        "word": "que",
+        "en": "that"
+      }
+    ],
+    "picture": {
+      "meaning": "🚧"
+    },
+    "meaning": "Unless. The next verb is in the subjunctive.",
+    "articles": [
+      "subjunctive"
+    ]
+  },
+  "se-plaindre-de": {
+    "headword": "se plaindre de",
+    "literal": "to pity oneself of",
+    "words": [
+      {
+        "word": "se",
+        "en": "oneself"
+      },
+      {
+        "word": "plaindre",
+        "en": "to pity"
+      },
+      {
+        "word": "de",
+        "en": "of"
+      }
+    ],
+    "picture": {
+      "meaning": "😩"
+    },
+    "meaning": "To complain about something. Without *se*, *plaindre* means to feel sorry for someone.",
+    "articles": [
+      "verbs-with-se"
+    ]
+  },
+  "le-mot-de-passe": {
+    "headword": "le mot de passe",
+    "literal": "word of pass",
+    "words": [
+      {
+        "word": "mot",
+        "en": "word"
+      },
+      {
+        "word": "de",
+        "en": "of"
+      },
+      {
+        "word": "passe",
+        "en": "passing"
+      }
+    ],
+    "picture": {
+      "meaning": "🔑"
+    },
+    "meaning": "A password.",
+    "articles": [
+      "words-built-from-words"
+    ]
+  },
+  "les-guillemets": {
+    "headword": "les guillemets",
+    "picture": {
+      "meaning": "« »"
+    },
+    "meaning": "French quotation marks, with a space inside: « *Bonjour* »."
+  },
+  "le-trait-d-union": {
+    "headword": "le trait d’union",
+    "literal": "line of union",
+    "words": [
+      {
+        "word": "trait",
+        "en": "line"
+      },
+      {
+        "word": "d’",
+        "en": "of"
+      },
+      {
+        "word": "union",
+        "en": "union"
+      }
+    ],
+    "picture": {
+      "meaning": "➖"
+    },
+    "meaning": "A hyphen. It joins two words.",
+    "articles": [
+      "words-built-from-words"
+    ]
   }
 }
