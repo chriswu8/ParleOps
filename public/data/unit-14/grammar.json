@@ -239,6 +239,9 @@
           "fr": "Lundi matin, il prend un bain.",
           "en": "On Monday morning he takes a bath."
         }
+      ],
+      "articles": [
+        "nasal-vowels"
       ]
     },
     {
@@ -330,6 +333,9 @@
           "fr": "Hier, la mer était calme.",
           "en": "Yesterday the sea was calm."
         }
+      ],
+      "articles": [
+        "silent-letters"
       ]
     },
     {
@@ -479,6 +485,9 @@
           "fr": "Son fils lui donne du fil à retordre.",
           "en": "Her son gives her a hard time."
         }
+      ],
+      "articles": [
+        "learn-an-idiom"
       ]
     },
     {
