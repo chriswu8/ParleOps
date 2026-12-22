@@ -1,0 +1,250 @@
+{
+  "setting": "Winter is coming, and David needs a coat. Rachelle goes to the store with him.",
+  "speakers": {
+    "David": "male",
+    "Rachelle": "female",
+    "La vendeuse": "female"
+  },
+  "lines": [
+    {
+      "speaker": "La vendeuse",
+      "fr": "Bonjour ! Je peux vous aider ?",
+      "en": "Hello! Can I help you?",
+      "guide": [
+        {
+          "word": "Je peux",
+          "ipa": "ʒə pø",
+          "say": "zhuh PUH"
+        },
+        {
+          "word": "aider",
+          "ipa": "ede",
+          "say": "ay-DAY"
+        }
+      ]
+    },
+    {
+      "speaker": "David",
+      "fr": "Oui, je cherche un manteau pour l’hiver.",
+      "en": "Yes, I’m looking for a winter coat.",
+      "guide": [
+        {
+          "word": "manteau",
+          "ipa": "mɑ̃to",
+          "say": "mah(n)-TOH"
+        },
+        {
+          "word": "l’hiver",
+          "ipa": "livɛʁ",
+          "say": "lee-VEHR"
+        }
+      ]
+    },
+    {
+      "speaker": "La vendeuse",
+      "fr": "Quelle est votre taille ?",
+      "en": "What is your size?",
+      "guide": [
+        {
+          "word": "taille",
+          "ipa": "taj",
+          "say": "TAH-ee"
+        }
+      ]
+    },
+    {
+      "speaker": "David",
+      "fr": "Je ne sais pas. Moyenne, peut-être ?",
+      "en": "I don’t know. Medium, maybe?",
+      "guide": [
+        {
+          "word": "sais",
+          "ipa": "sɛ",
+          "say": "SEH"
+        },
+        {
+          "word": "Moyenne",
+          "ipa": "mwajɛn",
+          "say": "mwah-YEN"
+        },
+        {
+          "word": "peut-être",
+          "ipa": "pøtɛtʁ",
+          "say": "puh-TETR"
+        }
+      ]
+    },
+    {
+      "speaker": "Rachelle",
+      "fr": "Regarde ce manteau noir. Il est beau !",
+      "en": "Look at this black coat. It’s nice!",
+      "guide": [
+        {
+          "word": "ce manteau",
+          "ipa": "sə mɑ̃to",
+          "say": "suh mah(n)-TOH"
+        },
+        {
+          "word": "noir",
+          "ipa": "nwaʁ",
+          "say": "NWAR"
+        }
+      ]
+    },
+    {
+      "speaker": "David",
+      "fr": "Oui, mais cette veste bleue est moins chère.",
+      "en": "Yes, but this blue jacket is cheaper.",
+      "guide": [
+        {
+          "word": "cette veste",
+          "ipa": "sɛt vɛst",
+          "say": "set VEST"
+        },
+        {
+          "word": "moins chère",
+          "ipa": "mwɛ̃ ʃɛʁ",
+          "say": "mweh(n) SHEHR"
+        }
+      ]
+    },
+    {
+      "speaker": "Rachelle",
+      "fr": "Le manteau est plus chaud que la veste. Il fait froid ici !",
+      "en": "The coat is warmer than the jacket. It’s cold here!",
+      "guide": [
+        {
+          "word": "plus chaud",
+          "ipa": "ply ʃo",
+          "say": "plew SHOH"
+        }
+      ]
+    },
+    {
+      "speaker": "David",
+      "fr": "Tu as raison. Je peux essayer le manteau ?",
+      "en": "You’re right. Can I try on the coat?",
+      "guide": [
+        {
+          "word": "raison",
+          "ipa": "ʁɛzɔ̃",
+          "say": "reh-ZOH(N)"
+        },
+        {
+          "word": "essayer",
+          "ipa": "esɛje",
+          "say": "ay-seh-YAY"
+        }
+      ]
+    },
+    {
+      "speaker": "La vendeuse",
+      "fr": "Bien sûr. Les cabines sont au fond.",
+      "en": "Of course. The fitting rooms are at the back.",
+      "guide": [
+        {
+          "word": "cabines",
+          "ipa": "kabin",
+          "say": "kah-BEEN"
+        },
+        {
+          "word": "au fond",
+          "ipa": "o fɔ̃",
+          "say": "oh FOH(N)"
+        }
+      ]
+    },
+    {
+      "speaker": "Rachelle",
+      "fr": "Il te va très bien !",
+      "en": "It looks great on you!",
+      "guide": [
+        {
+          "word": "te va",
+          "ipa": "tə va",
+          "say": "tuh VAH"
+        }
+      ]
+    },
+    {
+      "speaker": "David",
+      "fr": "Il coûte combien ?",
+      "en": "How much does it cost?",
+      "guide": [
+        {
+          "word": "coûte",
+          "ipa": "kut",
+          "say": "KOOT"
+        },
+        {
+          "word": "combien",
+          "ipa": "kɔ̃bjɛ̃",
+          "say": "koh(n)-BYEH(N)"
+        }
+      ]
+    },
+    {
+      "speaker": "La vendeuse",
+      "fr": "Cent cinquante dollars. Il est en solde.",
+      "en": "A hundred and fifty dollars. It’s on sale.",
+      "guide": [
+        {
+          "word": "Cent cinquante",
+          "ipa": "sɑ̃ sɛ̃kɑ̃t",
+          "say": "sah(n) seh(n)-KAH(N)T"
+        },
+        {
+          "word": "en solde",
+          "ipa": "ɑ̃ sɔld",
+          "say": "ah(n) SULD"
+        }
+      ]
+    },
+    {
+      "speaker": "David",
+      "fr": "Je le prends. Je peux payer par carte ?",
+      "en": "I’ll take it. Can I pay by card?",
+      "guide": [
+        {
+          "word": "le prends",
+          "ipa": "lə pʁɑ̃",
+          "say": "luh PRAH(N)"
+        },
+        {
+          "word": "payer",
+          "ipa": "pɛje",
+          "say": "peh-YAY"
+        }
+      ]
+    },
+    {
+      "speaker": "La vendeuse",
+      "fr": "Oui, monsieur. Voulez-vous un sac ?",
+      "en": "Yes, sir. Would you like a bag?",
+      "guide": [
+        {
+          "word": "sac",
+          "ipa": "sak",
+          "say": "SAHK"
+        }
+      ]
+    },
+    {
+      "speaker": "David",
+      "fr": "Non merci. Je vais mettre le manteau maintenant !",
+      "en": "No thanks. I’m going to put the coat on now!",
+      "guide": [
+        {
+          "word": "mettre",
+          "ipa": "mɛtʁ",
+          "say": "METR"
+        },
+        {
+          "word": "maintenant",
+          "ipa": "mɛ̃tnɑ̃",
+          "say": "meh(n)t-NAH(N)"
+        }
+      ]
+    }
+  ]
+}
