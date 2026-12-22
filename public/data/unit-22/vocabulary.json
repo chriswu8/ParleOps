@@ -287,6 +287,257 @@
           ]
         }
       ]
+    },
+    {
+      "title": "The working world",
+      "extra": true,
+      "words": [
+        {
+          "forms": [
+            {
+              "fr": "l’entreprise",
+              "ipa": "lɑ̃tʁəpʁiz",
+              "say": "lah(n)-truh-PREEZ",
+              "gender": "f."
+            }
+          ],
+          "en": "the company",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "une petite entreprise",
+              "en": "a small company"
+            },
+            {
+              "fr": "Elle dirige une entreprise.",
+              "en": "She runs a company."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la réunion",
+              "ipa": "la ʁeynjɔ̃",
+              "say": "lah ray-ew-NYOH(N)",
+              "gender": "f."
+            }
+          ],
+          "en": "the meeting",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "La réunion est à dix heures.",
+              "en": "The meeting is at ten."
+            },
+            {
+              "fr": "Je suis en réunion.",
+              "en": "I’m in a meeting."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le collègue",
+              "ipa": "lə kɔlɛɡ",
+              "say": "luh koh-LEG",
+              "gender": "m."
+            },
+            {
+              "fr": "la collègue",
+              "ipa": "la kɔlɛɡ",
+              "say": "lah koh-LEG",
+              "gender": "f."
+            }
+          ],
+          "en": "the colleague",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "mes collègues de bureau",
+              "en": "my office colleagues"
+            },
+            {
+              "fr": "Ma collègue est en vacances.",
+              "en": "My colleague is on vacation."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le stage",
+              "ipa": "lə staʒ",
+              "say": "luh STAHZH",
+              "gender": "m."
+            }
+          ],
+          "en": "the internship",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "un stage de trois mois",
+              "en": "a three-month internship"
+            },
+            {
+              "fr": "Il cherche un stage.",
+              "en": "He’s looking for an internship."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la retraite",
+              "ipa": "la ʁətʁɛt",
+              "say": "lah ruh-TRET",
+              "gender": "f."
+            }
+          ],
+          "en": "retirement",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "partir à la retraite",
+              "en": "to retire"
+            },
+            {
+              "fr": "Mon père est à la retraite.",
+              "en": "My father is retired."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "démissionner",
+              "ipa": "demisjɔne",
+              "say": "day-mee-syoh-NAY"
+            }
+          ],
+          "en": "to resign",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Elle a démissionné.",
+              "en": "She resigned."
+            },
+            {
+              "fr": "Je vais démissionner.",
+              "en": "I’m going to resign."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "licencier",
+              "ipa": "lisɑ̃sje",
+              "say": "lee-sah(n)-SYAY"
+            }
+          ],
+          "en": "to lay off",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Il a été licencié.",
+              "en": "He was laid off."
+            },
+            {
+              "fr": "L’usine licencie dix personnes.",
+              "en": "The factory is laying off ten people."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "à temps partiel",
+              "ipa": "a tɑ̃ paʁsjɛl",
+              "say": "ah tah(n) par-SYEL"
+            }
+          ],
+          "en": "part-time",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Je travaille à temps partiel.",
+              "en": "I work part-time."
+            },
+            {
+              "fr": "un emploi à temps partiel",
+              "en": "a part-time job"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "les heures supplémentaires",
+              "ipa": "lez‿œʁ syplemɑ̃tɛʁ",
+              "say": "lay-zuhr sew-play-mah(n)-TEHR",
+              "gender": "f."
+            }
+          ],
+          "en": "overtime",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "faire des heures supplémentaires",
+              "en": "to work overtime"
+            },
+            {
+              "fr": "Mes heures supplémentaires sont payées.",
+              "en": "My overtime is paid."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le CV",
+              "ipa": "lə seve",
+              "say": "luh say-VAY",
+              "gender": "m."
+            }
+          ],
+          "en": "the résumé",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "envoyer un CV",
+              "en": "to send a résumé"
+            },
+            {
+              "fr": "Ton CV est trop long.",
+              "en": "Your résumé is too long."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la date limite",
+              "ipa": "la dat limit",
+              "say": "lah daht lee-MEET",
+              "gender": "f."
+            }
+          ],
+          "en": "the deadline",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "La date limite est vendredi.",
+              "en": "The deadline is Friday."
+            },
+            {
+              "fr": "avant la date limite",
+              "en": "before the deadline"
+            }
+          ]
+        }
+      ]
     }
   ]
 }
