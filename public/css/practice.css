@@ -1,0 +1,93 @@
+.drills {
+  counter-reset: drill;
+}
+
+.drill {
+  counter-increment: drill;
+  position: relative;
+  padding: 1rem 0 1rem 2rem;
+  border-bottom: 1px solid var(--line);
+}
+
+.drill::before {
+  content: counter(drill);
+  position: absolute;
+  left: 0;
+  top: 1.45rem;
+  font-weight: 700;
+  color: var(--muted);
+}
+
+.drill p {
+  margin: 0;
+}
+
+.drill .examples {
+  margin-left: 0;
+}
+
+.choices {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin: 0.75rem 0;
+}
+
+.choice {
+  min-height: 2.5rem;
+  padding: 0.3rem 0.9rem;
+  border: 1px solid var(--line);
+  border-radius: 0.5rem;
+  background: var(--surface);
+}
+
+.choice:hover:enabled {
+  background: var(--tint);
+}
+
+.choice:disabled {
+  cursor: default;
+  color: var(--muted);
+}
+
+.choice.is-correct {
+  border-color: var(--good);
+  color: var(--good);
+  font-weight: 600;
+}
+
+.choice.is-wrong {
+  border-color: var(--bad);
+  color: var(--bad);
+  text-decoration: line-through;
+}
+
+.feedback:not(:empty) {
+  padding: 0.4rem 0;
+  font-weight: 600;
+}
+
+.fill input {
+  margin: 0 0.3rem;
+  padding: 0.2rem 0.4rem;
+  border: 0;
+  border-bottom: 2px solid var(--accent);
+  background: var(--tint);
+  max-width: 100%;
+}
+
+.fill-actions {
+  display: flex;
+  gap: 0.5rem;
+  margin-top: 0.6rem;
+}
+
+.repeat-line {
+  display: flex;
+  gap: 0.9rem;
+  margin-bottom: 0.75rem;
+}
+
+.tip {
+  font-size: 0.9rem;
+}
