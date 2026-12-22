@@ -680,6 +680,60 @@
       ],
       "mistake": "*Je quitte* alone. *Quitter* needs a place or a person after it. With nothing after, say *je pars*.",
       "lesson": "unit-09/grammar/four-ways-to-say-leave"
+    },
+    {
+      "slug": "chez",
+      "title": "Chez: the word English does not have",
+      "summary": "One small word for “at someone’s place”.",
+      "group": "Meaning behind the words",
+      "body": [
+        {
+          "text": "*Chez* means at, or to, the place where a person lives or works. After *chez* you put a person, never a building."
+        },
+        {
+          "examples": [
+            {
+              "fr": "Je suis chez moi.",
+              "en": "I’m at home.",
+              "literal": "I am at the place of me."
+            },
+            {
+              "fr": "On va chez Marc.",
+              "en": "We’re going to Marc’s place."
+            },
+            {
+              "fr": "Elle est chez le dentiste.",
+              "en": "She’s at the dentist’s."
+            }
+          ]
+        },
+        {
+          "table": {
+            "headers": [
+              "Person: chez",
+              "Place: à"
+            ],
+            "rows": [
+              [
+                "chez le boulanger",
+                "à la boulangerie"
+              ],
+              [
+                "chez le coiffeur",
+                "au salon de coiffure"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "A wider meaning"
+        },
+        {
+          "text": "*Chez* can also mean “in” a person or a group: *chez les enfants* means “among children”."
+        }
+      ],
+      "mistake": "*À chez moi*. *Chez* already contains “at” and “to”, so never add *à*.",
+      "lesson": "unit-04/grammar/chez-en-and-a-for-getting-around"
     }
   ]
 }
