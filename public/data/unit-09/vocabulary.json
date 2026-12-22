@@ -2573,6 +2573,477 @@
           ]
         }
       ]
+    },
+    {
+      "title": "At the hotel",
+      "extra": true,
+      "words": [
+        {
+          "forms": [
+            {
+              "fr": "l’auberge de jeunesse",
+              "ipa": "lobɛʁʒ də ʒœnɛs",
+              "say": "loh-behrzh duh zhuh-NESS",
+              "gender": "f."
+            }
+          ],
+          "en": "the youth hostel",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "L’auberge de jeunesse est bon marché.",
+              "en": "The youth hostel is inexpensive."
+            },
+            {
+              "fr": "On dort à l’auberge de jeunesse.",
+              "en": "We’re sleeping at the youth hostel."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le réceptionniste",
+              "ipa": "lə ʁesɛpsjɔnist",
+              "say": "luh ray-sep-syoh-NEEST",
+              "gender": "m."
+            },
+            {
+              "fr": "la réceptionniste",
+              "ipa": "la ʁesɛpsjɔnist",
+              "say": "lah ray-sep-syoh-NEEST",
+              "gender": "f."
+            }
+          ],
+          "en": "the desk clerk",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Le réceptionniste parle anglais.",
+              "en": "The desk clerk speaks English."
+            },
+            {
+              "fr": "Demandez à la réceptionniste.",
+              "en": "Ask the desk clerk."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le chasseur",
+              "ipa": "lə ʃasœʁ",
+              "say": "luh shah-SUHR",
+              "gender": "m."
+            }
+          ],
+          "en": "the bellhop, the hunter",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Le chasseur porte nos valises.",
+              "en": "The bellhop is carrying our suitcases."
+            },
+            {
+              "fr": "un pourboire pour le chasseur",
+              "en": "a tip for the bellhop"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la femme de chambre",
+              "ipa": "la fam də ʃɑ̃bʁ",
+              "say": "lah fahm duh SHAH(N)BR",
+              "gender": "f."
+            }
+          ],
+          "en": "the housekeeper",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "La femme de chambre change les draps.",
+              "en": "The housekeeper is changing the sheets."
+            },
+            {
+              "fr": "Merci à la femme de chambre.",
+              "en": "Thanks to the housekeeper."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "une chambre à deux lits",
+              "ipa": "yn ʃɑ̃bʁ a dø li",
+              "say": "ewn shah(n)br ah duh LEE",
+              "gender": "f."
+            }
+          ],
+          "en": "a room with two beds",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Je voudrais une chambre à deux lits.",
+              "en": "I’d like a room with two beds."
+            },
+            {
+              "fr": "Il reste une chambre à deux lits.",
+              "en": "There’s one room with two beds left."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le grand lit",
+              "ipa": "lə ɡʁɑ̃ li",
+              "say": "luh grah(n) LEE",
+              "gender": "m."
+            }
+          ],
+          "en": "the double bed",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "une chambre avec un grand lit",
+              "en": "a room with a double bed"
+            },
+            {
+              "fr": "Le grand lit est confortable.",
+              "en": "The double bed is comfortable."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "donner sur",
+              "ipa": "dɔne syʁ",
+              "say": "doh-nay SEWR"
+            }
+          ],
+          "en": "to look out on",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "La chambre donne sur la mer.",
+              "en": "The room looks out on the sea."
+            },
+            {
+              "fr": "Ma fenêtre donne sur la rue.",
+              "en": "My window looks out on the street."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "avec douche",
+              "ipa": "avɛk duʃ",
+              "say": "ah-vek DOOSH"
+            }
+          ],
+          "en": "with a shower",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "une chambre avec douche",
+              "en": "a room with a shower"
+            },
+            {
+              "fr": "C’est avec douche ou avec baignoire ?",
+              "en": "Is it with a shower or with a bathtub?"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la clé de la chambre",
+              "ipa": "la kle də la ʃɑ̃bʁ",
+              "say": "lah klay duh lah SHAH(N)BR",
+              "gender": "f."
+            }
+          ],
+          "en": "the room key",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Voici la clé de la chambre.",
+              "en": "Here is the room key."
+            },
+            {
+              "fr": "J’ai laissé la clé de la chambre.",
+              "en": "I left the room key."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le couloir",
+              "ipa": "lə kulwaʁ",
+              "say": "luh koo-LWAR",
+              "gender": "m."
+            }
+          ],
+          "en": "the hallway",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "C’est au bout du couloir.",
+              "en": "It’s at the end of the hallway."
+            },
+            {
+              "fr": "Le couloir est long.",
+              "en": "The hallway is long."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "l’oreiller",
+              "ipa": "lɔʁɛje",
+              "say": "loh-reh-YAY",
+              "gender": "m."
+            }
+          ],
+          "en": "the pillow",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Je voudrais un autre oreiller.",
+              "en": "I’d like another pillow."
+            },
+            {
+              "fr": "L’oreiller est trop dur.",
+              "en": "The pillow is too hard."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le cintre",
+              "ipa": "lə sɛ̃tʁ",
+              "say": "luh SEH(N)TR",
+              "gender": "m."
+            }
+          ],
+          "en": "the coat hanger",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Il n’y a pas assez de cintres.",
+              "en": "There aren’t enough hangers."
+            },
+            {
+              "fr": "Mets ta veste sur un cintre.",
+              "en": "Put your jacket on a hanger."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la lumière",
+              "ipa": "la lymjɛʁ",
+              "say": "lah lew-MYEHR",
+              "gender": "f."
+            }
+          ],
+          "en": "the light",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "La lumière ne marche pas.",
+              "en": "The light doesn’t work."
+            },
+            {
+              "fr": "une lumière pour lire",
+              "en": "a reading light"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le coffre-fort",
+              "ipa": "lə kɔfʁfɔʁ",
+              "say": "luh kufr-FOR",
+              "gender": "m."
+            }
+          ],
+          "en": "the safe",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Mon passeport est dans le coffre-fort.",
+              "en": "My passport is in the safe."
+            },
+            {
+              "fr": "Il y a un coffre-fort dans la chambre.",
+              "en": "There’s a safe in the room."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "l’annuaire",
+              "ipa": "lanɥɛʁ",
+              "say": "lah-NWEHR",
+              "gender": "m."
+            }
+          ],
+          "en": "the phone book",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "un vieil annuaire",
+              "en": "an old phone book"
+            },
+            {
+              "fr": "Je cherche dans l’annuaire.",
+              "en": "I’m looking in the phone book."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la note",
+              "ipa": "la nɔt",
+              "say": "lah NUT",
+              "gender": "f."
+            }
+          ],
+          "en": "the bill (hotel), the grade",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Je voudrais payer la note.",
+              "en": "I’d like to pay the bill."
+            },
+            {
+              "fr": "La note est sur la table.",
+              "en": "The bill is on the table."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le petit déjeuner compris",
+              "ipa": "lə pəti deʒœne kɔ̃pʁi",
+              "say": "luh puh-tee day-zhuh-nay koh(n)-PREE",
+              "gender": "m."
+            }
+          ],
+          "en": "breakfast included",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "C’est cent euros, le petit déjeuner compris.",
+              "en": "It’s a hundred euros, breakfast included."
+            },
+            {
+              "fr": "Le petit déjeuner est compris ?",
+              "en": "Is breakfast included?"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "tout compris",
+              "ipa": "tu kɔ̃pʁi",
+              "say": "too koh(n)-PREE"
+            }
+          ],
+          "en": "everything included",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "C’est le prix tout compris ?",
+              "en": "Is that the price with everything included?"
+            },
+            {
+              "fr": "deux cents dollars, tout compris",
+              "en": "two hundred dollars, all included"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la demi-pension",
+              "ipa": "la dəmipɑ̃sjɔ̃",
+              "say": "lah duh-mee-pah(n)-SYOH(N)",
+              "gender": "f."
+            }
+          ],
+          "en": "half board (breakfast and one meal)",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "un hôtel en demi-pension",
+              "en": "a hotel with half board"
+            },
+            {
+              "fr": "On prend la demi-pension.",
+              "en": "We’re taking half board."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la pension complète",
+              "ipa": "la pɑ̃sjɔ̃ kɔ̃plɛt",
+              "say": "lah pah(n)-syoh(n) koh(n)-PLET",
+              "gender": "f."
+            }
+          ],
+          "en": "full board (all meals)",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "une semaine en pension complète",
+              "en": "a week with full board"
+            },
+            {
+              "fr": "La pension complète est chère.",
+              "en": "Full board is expensive."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le loyer",
+              "ipa": "lə lwaje",
+              "say": "luh lwah-YAY",
+              "gender": "m."
+            }
+          ],
+          "en": "the rent",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Le loyer est élevé.",
+              "en": "The rent is high."
+            },
+            {
+              "fr": "Je paie le loyer le premier.",
+              "en": "I pay the rent on the first."
+            }
+          ]
+        }
+      ]
     }
   ]
 }
