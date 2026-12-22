@@ -142,6 +142,30 @@
           "en": "He left without saying goodbye."
         }
       ]
+    },
+    {
+      "title": "5. Should have, could have",
+      "body": [
+        "Use the conditional of avoir + dû, pu or voulu + a verb to talk about regrets and missed chances."
+      ],
+      "examples": [
+        {
+          "fr": "J’aurais dû t’appeler.",
+          "en": "I should have called you."
+        },
+        {
+          "fr": "On aurait pu gagner.",
+          "en": "We could have won."
+        },
+        {
+          "fr": "J’aurais voulu te voir.",
+          "en": "I would have liked to see you."
+        },
+        {
+          "fr": "Tu n’aurais pas dû !",
+          "en": "You shouldn’t have!"
+        }
+      ]
     }
   ],
   "expressions": []
