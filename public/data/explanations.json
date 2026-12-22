@@ -14421,5 +14421,106 @@
       "meaning": "👕"
     },
     "meaning": "To try, or to try on clothes."
+  },
+  "porter": {
+    "headword": "porter",
+    "picture": {
+      "meaning": "🎒👕"
+    },
+    "meaning": "To carry something, or to wear clothes."
+  },
+  "partager": {
+    "headword": "partager",
+    "picture": {
+      "meaning": "🍕"
+    },
+    "meaning": "To share."
+  },
+  "emmener": {
+    "headword": "emmener",
+    "picture": {
+      "meaning": "🚗👧➡️"
+    },
+    "meaning": "To take a person somewhere with you.",
+    "mistake": "For things, use *emporter*. *Amener* is to bring a person here."
+  },
+  "amener": {
+    "headword": "amener",
+    "picture": {
+      "meaning": "👧➡️🏠"
+    },
+    "meaning": "To bring a person here or to a place.",
+    "mistake": "For things, use *apporter*."
+  },
+  "apporter": {
+    "headword": "apporter",
+    "picture": {
+      "meaning": "🎁➡️🏠"
+    },
+    "meaning": "To bring a thing.",
+    "mistake": "For a person, use *amener*."
+  },
+  "visiter": {
+    "headword": "visiter",
+    "picture": {
+      "meaning": "🏛️"
+    },
+    "meaning": "To visit a place, a museum or an apartment.",
+    "mistake": "For a person, say *rendre visite à* or *aller voir*."
+  },
+  "le-voyage": {
+    "headword": "le voyage",
+    "picture": {
+      "meaning": "✈️"
+    },
+    "meaning": "A trip of any kind. It does not have to be by sea, as “voyage” does in English.",
+    "articles": [
+      "false-friends"
+    ]
+  },
+  "savoir": {
+    "headword": "savoir",
+    "picture": {
+      "meaning": "🧠"
+    },
+    "meaning": "To know a fact, or how to do something: *je sais nager* is “I can swim”.",
+    "mistake": "For people and places, use *connaître*: *je connais* Marc.",
+    "articles": [
+      "savoir-or-connaitre"
+    ]
+  },
+  "connaitre": {
+    "headword": "connaître",
+    "picture": {
+      "meaning": "🤝"
+    },
+    "meaning": "To know a person or a place, or to have heard of something.",
+    "mistake": "It is always followed by a noun. For “I know that...”, use *je sais que*.",
+    "articles": [
+      "savoir-or-connaitre"
+    ]
+  },
+  "devoir": {
+    "headword": "devoir",
+    "picture": {
+      "meaning": "❗💶"
+    },
+    "meaning": "To have to. With an amount of money, it means to owe: *je te dois dix euros*."
+  },
+  "pouvoir": {
+    "headword": "pouvoir",
+    "picture": {
+      "meaning": "💪"
+    },
+    "meaning": "Can, to be able or allowed.",
+    "mistake": "For a skill you learned, use *savoir*: *je sais conduire*."
+  },
+  "vouloir": {
+    "headword": "vouloir",
+    "picture": {
+      "meaning": "🙋"
+    },
+    "meaning": "To want.",
+    "mistake": "*Je veux* sounds blunt when you ask for something. In a shop, say *je voudrais*."
   }
 }
