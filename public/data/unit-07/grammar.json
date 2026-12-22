@@ -208,5 +208,28 @@
       ]
     }
   ],
-  "expressions": []
+  "expressions": [
+    {
+      "title": "Fils, fille and famille",
+      "body": [
+        "Fils (son) sounds like FEESS. The l is silent and the s is sounded, which is rare.",
+        "Fille (daughter) ends in a y sound: FEE-yuh. Famille and gentille end the same way."
+      ],
+      "examples": [
+        {
+          "fr": "Leur fils a dix ans.",
+          "en": "Their son is ten."
+        },
+        {
+          "fr": "Ma fille est jeune.",
+          "en": "My daughter is young."
+        },
+        {
+          "fr": "Où est votre famille ?",
+          "en": "Where is your family?",
+          "audio": "audio/03.13/02-question.mp3"
+        }
+      ]
+    }
+  ]
 }
