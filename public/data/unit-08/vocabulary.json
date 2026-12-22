@@ -377,6 +377,144 @@
           ]
         }
       ]
+    },
+    {
+      "title": "Shopping verbs",
+      "words": [
+        {
+          "forms": [
+            {
+              "fr": "acheter",
+              "ipa": "aʃte",
+              "say": "ahsh-TAY"
+            }
+          ],
+          "en": "to buy",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Qu’achètes-tu ?",
+              "en": "What are you buying?",
+              "audio": "audio/05.05/08.mp3"
+            },
+            {
+              "fr": "Papa achète une voiture qui a cinq ans.",
+              "en": "Dad is buying a five-year-old car.",
+              "audio": "audio/08.08/02.mp3"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "payer",
+              "ipa": "pɛje",
+              "say": "peh-YAY"
+            }
+          ],
+          "en": "to pay",
+          "inDialogue": true,
+          "examples": [
+            {
+              "fr": "Tu paies le déjeuner.",
+              "en": "You’re paying for lunch.",
+              "audio": "audio/05.08/09.mp3"
+            },
+            {
+              "fr": "Je paie par carte.",
+              "en": "I’m paying by card."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "essayer",
+              "ipa": "esɛje",
+              "say": "ay-seh-YAY"
+            }
+          ],
+          "en": "to try, to try on",
+          "inDialogue": true,
+          "examples": [
+            {
+              "fr": "Je peux essayer cette chemise ?",
+              "en": "Can I try on this shirt?"
+            },
+            {
+              "fr": "Elle essaie d’être patiente.",
+              "en": "She’s trying to be patient.",
+              "audio": "audio/05.08/04.mp3"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "porter",
+              "ipa": "pɔʁte",
+              "say": "por-TAY"
+            }
+          ],
+          "en": "to wear, to carry",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Je porte un manteau en hiver.",
+              "en": "I wear a coat in winter."
+            },
+            {
+              "fr": "Elle porte des lunettes.",
+              "en": "She wears glasses."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "mettre",
+              "ipa": "mɛtʁ",
+              "say": "METR"
+            }
+          ],
+          "en": "to put, to put on",
+          "inDialogue": true,
+          "examples": [
+            {
+              "fr": "Que mettez-vous quand il pleut ?",
+              "en": "What do you put on when it rains?",
+              "audio": "audio/07.04/04.mp3"
+            },
+            {
+              "fr": "Je mets mon chapeau.",
+              "en": "I’m putting on my hat."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "pouvoir",
+              "ipa": "puvwaʁ",
+              "say": "poo-VWAR"
+            }
+          ],
+          "en": "can, to be able to",
+          "inDialogue": true,
+          "examples": [
+            {
+              "fr": "Pouvez-vous lire ceci ?",
+              "en": "Can you read this?",
+              "audio": "audio/07.06/01.mp3"
+            },
+            {
+              "fr": "Nous ne pouvons pas venir ce soir.",
+              "en": "We can’t come this evening.",
+              "audio": "audio/07.06/06.mp3"
+            }
+          ]
+        }
+      ]
     }
   ]
 }
