@@ -232,6 +232,27 @@
           "en": "Do you want a coffee?"
         }
       ]
+    },
+    {
+      "title": "Suggesting something",
+      "body": [
+        "On + verb, said with a rising voice, is the easy way to say “Shall we?”: On va au cinéma ? Tu veux... ? also works well with friends.",
+        "To accept, say D’accord, Bonne idée or Avec plaisir. To refuse kindly, start with Désolé or Désolée."
+      ],
+      "examples": [
+        {
+          "fr": "On va au cinéma ce soir ?",
+          "en": "Shall we go to the movies tonight?"
+        },
+        {
+          "fr": "Bonne idée !",
+          "en": "Good idea!"
+        },
+        {
+          "fr": "Avec plaisir !",
+          "en": "With pleasure!"
+        }
+      ]
     }
   ]
 }
