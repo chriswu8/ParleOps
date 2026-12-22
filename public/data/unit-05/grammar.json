@@ -193,5 +193,23 @@
       ]
     }
   ],
-  "expressions": []
+  "expressions": [
+    {
+      "title": "Poisson or poison?",
+      "body": [
+        "The double s in poisson sounds like s: pwah-SOH(N). A single s between vowels sounds like z, so poison is pwah-ZOH(N), and it means just what it does in English.",
+        "The same rule separates dessert (day-SEHR) from désert (day-ZEHR), a desert."
+      ],
+      "examples": [
+        {
+          "fr": "J’adore le poisson.",
+          "en": "I love fish."
+        },
+        {
+          "fr": "Et comme dessert ?",
+          "en": "And for dessert?"
+        }
+      ]
+    }
+  ]
 }
