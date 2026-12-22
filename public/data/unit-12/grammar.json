@@ -222,6 +222,24 @@
           "audio": "audio/15.03/03-answer.mp3"
         }
       ]
+    },
+    {
+      "title": "Je serai or je serais?",
+      "body": [
+        "Traditionally, -ai (I will) is a closed “ay” and -ais (I would) is an open “eh”. Many speakers say both the same way.",
+        "Listen to the rest of the sentence, and above all to what follows si."
+      ],
+      "examples": [
+        {
+          "fr": "Je serai ici demain.",
+          "en": "I will be here tomorrow."
+        },
+        {
+          "fr": "Je serais content de venir.",
+          "en": "I would be happy to come. (a man speaking)",
+          "voice": "male"
+        }
+      ]
     }
   ]
 }
