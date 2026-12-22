@@ -832,6 +832,232 @@
           ]
         }
       ]
+    },
+    {
+      "title": "Team and ball sports",
+      "extra": true,
+      "words": [
+        {
+          "forms": [
+            {
+              "fr": "le foot",
+              "ipa": "lə fut",
+              "say": "luh FOOT",
+              "gender": "m."
+            }
+          ],
+          "en": "soccer",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "J’ai regardé le foot.",
+              "en": "I watched soccer."
+            },
+            {
+              "fr": "Les enfants jouent au foot.",
+              "en": "The children are playing soccer."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le football américain",
+              "ipa": "lə futbol ameʁikɛ̃",
+              "say": "luh foot-bohl ah-may-ree-KEH(N)",
+              "gender": "m."
+            }
+          ],
+          "en": "American football",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "David aime le football américain.",
+              "en": "David likes American football."
+            },
+            {
+              "fr": "un match de football américain",
+              "en": "a football game"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le hockey",
+              "ipa": "lə ɔkɛ",
+              "say": "luh oh-KEH",
+              "gender": "m."
+            }
+          ],
+          "en": "hockey",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "On a vu un match de hockey.",
+              "en": "We saw a hockey game."
+            },
+            {
+              "fr": "Elle joue au hockey.",
+              "en": "She plays hockey."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le base-ball",
+              "ipa": "lə bɛzbol",
+              "say": "luh bez-BOHL",
+              "gender": "m."
+            }
+          ],
+          "en": "baseball",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Il a joué au base-ball.",
+              "en": "He played baseball."
+            },
+            {
+              "fr": "Je ne comprends pas le base-ball.",
+              "en": "I don’t understand baseball."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le basket",
+              "ipa": "lə baskɛt",
+              "say": "luh bahss-KET",
+              "gender": "m."
+            }
+          ],
+          "en": "basketball",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Ils ont joué au basket.",
+              "en": "They played basketball."
+            },
+            {
+              "fr": "un joueur de basket",
+              "en": "a basketball player"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le volley",
+              "ipa": "lə vɔlɛ",
+              "say": "luh voh-LEH",
+              "gender": "m."
+            }
+          ],
+          "en": "volleyball",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "On a fait du volley sur la plage.",
+              "en": "We played volleyball on the beach."
+            },
+            {
+              "fr": "J’aime le volley.",
+              "en": "I like volleyball."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le rugby",
+              "ipa": "lə ʁyɡbi",
+              "say": "luh rewg-BEE",
+              "gender": "m."
+            }
+          ],
+          "en": "rugby",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Le rugby est populaire à Toulouse.",
+              "en": "Rugby is popular in Toulouse."
+            },
+            {
+              "fr": "Il a joué au rugby.",
+              "en": "He played rugby."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le tennis",
+              "ipa": "lə tenis",
+              "say": "luh tay-NEESS",
+              "gender": "m."
+            }
+          ],
+          "en": "tennis",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "un match de tennis",
+              "en": "a tennis match"
+            },
+            {
+              "fr": "Le tennis est mon sport préféré.",
+              "en": "Tennis is my favorite sport."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le ping-pong",
+              "ipa": "lə piŋpɔ̃ɡ",
+              "say": "luh peeng-POH(N)G",
+              "gender": "m."
+            }
+          ],
+          "en": "table tennis",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "On a joué au ping-pong.",
+              "en": "We played table tennis."
+            },
+            {
+              "fr": "une table de ping-pong",
+              "en": "a ping-pong table"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le golf",
+              "ipa": "lə ɡɔlf",
+              "say": "luh GULF",
+              "gender": "m."
+            }
+          ],
+          "en": "golf",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Mon père a joué au golf.",
+              "en": "My father played golf."
+            },
+            {
+              "fr": "un club de golf",
+              "en": "a golf club"
+            }
+          ]
+        }
+      ]
     }
   ]
 }
