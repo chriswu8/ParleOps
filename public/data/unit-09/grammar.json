@@ -254,6 +254,23 @@
           "audio": "audio/06.03/03.mp3"
         }
       ]
+    },
+    {
+      "title": "Gn as in montagne",
+      "body": [
+        "The letters gn sound like the “ny” in “canyon”: moh(n)-TAH-nyuh. You also hear it in Espagne and champagne.",
+        "Do not pronounce a hard g."
+      ],
+      "examples": [
+        {
+          "fr": "La montagne est belle en hiver.",
+          "en": "The mountain is beautiful in winter."
+        },
+        {
+          "fr": "Je vais en Espagne.",
+          "en": "I’m going to Spain."
+        }
+      ]
     }
   ]
 }
