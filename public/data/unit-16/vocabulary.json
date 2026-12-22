@@ -1,0 +1,123 @@
+{
+  "categories": [
+    {
+      "title": "In the news",
+      "words": [
+        {
+          "forms": [
+            {
+              "fr": "les nouvelles",
+              "ipa": "le nuvɛl",
+              "say": "lay noo-VEL",
+              "gender": "f."
+            }
+          ],
+          "en": "the news",
+          "inDialogue": true,
+          "examples": [
+            {
+              "fr": "J’écoute les nouvelles le matin.",
+              "en": "I listen to the news in the morning."
+            },
+            {
+              "fr": "As-tu des nouvelles de Marc ?",
+              "en": "Have you heard from Marc?"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le courant",
+              "ipa": "lə kuʁɑ̃",
+              "say": "luh koo-RAH(N)",
+              "gender": "m."
+            }
+          ],
+          "en": "the power, the current",
+          "inDialogue": true,
+          "examples": [
+            {
+              "fr": "Il n’y a plus de courant.",
+              "en": "There’s no power."
+            },
+            {
+              "fr": "Le courant est coupé.",
+              "en": "The power is off."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le témoin",
+              "ipa": "lə temwɛ̃",
+              "say": "luh tay-MWEH(N)",
+              "gender": "m."
+            }
+          ],
+          "en": "the witness",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Un témoin a tout vu.",
+              "en": "A witness saw everything."
+            },
+            {
+              "fr": "La police cherche des témoins.",
+              "en": "The police are looking for witnesses."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "les dégâts",
+              "ipa": "le deɡa",
+              "say": "lay day-GAH",
+              "gender": "m."
+            }
+          ],
+          "en": "the damage",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "La pluie a fait des dégâts.",
+              "en": "The rain did some damage."
+            },
+            {
+              "fr": "Il n’y a pas de dégâts.",
+              "en": "There is no damage."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "blessé",
+              "ipa": "blɛse",
+              "say": "bleh-SAY"
+            },
+            {
+              "fr": "blessée",
+              "ipa": "blɛse",
+              "say": "bleh-SAY"
+            }
+          ],
+          "en": "injured",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Deux personnes sont blessées.",
+              "en": "Two people are injured."
+            },
+            {
+              "fr": "Il est légèrement blessé.",
+              "en": "He’s slightly injured."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
