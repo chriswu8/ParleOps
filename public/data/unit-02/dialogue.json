@@ -1,5 +1,9 @@
 {
   "setting": "Marc visits Rachelle in her new apartment in Montréal. They are friends, so they say tu.",
+  "speakers": {
+    "Rachelle": "female",
+    "Marc": "male"
+  },
   "lines": [
     {
       "speaker": "Rachelle",
