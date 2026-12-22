@@ -2671,6 +2671,222 @@
           ]
         }
       ]
+    },
+    {
+      "title": "Verbs like venir and mettre",
+      "extra": true,
+      "words": [
+        {
+          "forms": [
+            {
+              "fr": "devenir",
+              "ipa": "dəvniʁ",
+              "say": "duhv-NEER"
+            }
+          ],
+          "en": "to become",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Il devient célèbre.",
+              "en": "He’s becoming famous."
+            },
+            {
+              "fr": "Elle veut devenir médecin.",
+              "en": "She wants to become a doctor."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "revenir",
+              "ipa": "ʁəvniʁ",
+              "say": "ruhv-NEER"
+            }
+          ],
+          "en": "to come back",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Je reviens tout de suite.",
+              "en": "I’ll be right back."
+            },
+            {
+              "fr": "Mes parents reviennent dimanche.",
+              "en": "My parents are coming back on Sunday."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "tenir",
+              "ipa": "təniʁ",
+              "say": "tuh-NEER"
+            }
+          ],
+          "en": "to hold, to keep",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Il tient la main de son fils.",
+              "en": "He’s holding his son’s hand."
+            },
+            {
+              "fr": "Je tiens à toi.",
+              "en": "I care about you."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "obtenir",
+              "ipa": "ɔbtniʁ",
+              "say": "ubt-NEER"
+            }
+          ],
+          "en": "to obtain, to get",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Elle obtient un bon emploi.",
+              "en": "She’s getting a good job."
+            },
+            {
+              "fr": "J’obtiens une réponse.",
+              "en": "I’m getting an answer."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "intervenir",
+              "ipa": "ɛ̃tɛʁvəniʁ",
+              "say": "eh(n)-tehr-vuh-NEER"
+            }
+          ],
+          "en": "to intervene",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Le père intervient.",
+              "en": "The father steps in."
+            },
+            {
+              "fr": "Elle intervient toujours.",
+              "en": "She always steps in."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "parvenir à",
+              "ipa": "paʁvəniʁ a",
+              "say": "par-vuh-NEER ah"
+            }
+          ],
+          "en": "to manage to",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Je parviens à comprendre.",
+              "en": "I manage to understand."
+            },
+            {
+              "fr": "Il parvient à finir.",
+              "en": "He manages to finish."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "permettre de",
+              "ipa": "pɛʁmɛtʁ də",
+              "say": "pehr-METR duh"
+            }
+          ],
+          "en": "to allow to",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Ma mère me permet de sortir.",
+              "en": "My mother lets me go out."
+            },
+            {
+              "fr": "Permettez-moi de vous aider.",
+              "en": "Allow me to help you."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "promettre de",
+              "ipa": "pʁɔmɛtʁ də",
+              "say": "proh-METR duh"
+            }
+          ],
+          "en": "to promise to",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Je promets de venir.",
+              "en": "I promise to come."
+            },
+            {
+              "fr": "Il promet d’écrire.",
+              "en": "He promises to write."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "battre",
+              "ipa": "batʁ",
+              "say": "BAHTR"
+            }
+          ],
+          "en": "to beat, to hit",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Ma sœur me bat au tennis.",
+              "en": "My sister beats me at tennis."
+            },
+            {
+              "fr": "Mon cœur bat vite.",
+              "en": "My heart is beating fast."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "combattre",
+              "ipa": "kɔ̃batʁ",
+              "say": "koh(n)-BAHTR"
+            }
+          ],
+          "en": "to fight",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Les pompiers combattent l’incendie.",
+              "en": "The firefighters are fighting the fire."
+            },
+            {
+              "fr": "Il combat la maladie.",
+              "en": "He’s fighting the illness."
+            }
+          ]
+        }
+      ]
     }
   ]
 }
