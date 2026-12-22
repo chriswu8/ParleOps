@@ -275,6 +275,28 @@
           "audio": "audio/10.01/04.mp3"
         }
       ]
+    },
+    {
+      "title": "Talking about age politely",
+      "body": [
+        "Ask a child or a friend Tu as quel âge ? With an adult you do not know well, it is better not to ask.",
+        "Remember that age uses avoir. After a number, link ans: trah(n)-TAH(N) for trente ans."
+      ],
+      "examples": [
+        {
+          "fr": "Tu as quel âge ?",
+          "en": "How old are you?"
+        },
+        {
+          "fr": "Mon frère a trente ans.",
+          "en": "My brother is thirty."
+        },
+        {
+          "fr": "J’ai dix-neuf ans.",
+          "en": "I’m nineteen years old.",
+          "audio": "audio/02.12/01-answer.mp3"
+        }
+      ]
     }
   ]
 }
