@@ -82,6 +82,9 @@
           "fr": "Aujourd’hui, je ne travaille pas.",
           "en": "Today I’m not working."
         }
+      ],
+      "articles": [
+        "one-present"
       ]
     },
     {
@@ -152,6 +155,9 @@
           "en": "What is she looking at?",
           "audio": "audio/03.11/04.mp3"
         }
+      ],
+      "articles": [
+        "asking-questions"
       ]
     },
     {
@@ -174,6 +180,9 @@
           "en": "Raoul plays the guitar, doesn’t he?",
           "audio": "audio/03.08/07-answer.mp3"
         }
+      ],
+      "articles": [
+        "the-little-apostrophe"
       ]
     },
     {
@@ -280,6 +289,9 @@
           "fr": "Ils vendent leur maison.",
           "en": "They’re selling their house."
         }
+      ],
+      "articles": [
+        "verbs-with-a-and-de"
       ]
     },
     {
@@ -326,6 +338,9 @@
           "en": "They are often at the café.",
           "audio": "audio/02.07/06.mp3"
         }
+      ],
+      "articles": [
+        "silent-letters"
       ]
     },
     {
@@ -348,6 +363,9 @@
           "fr": "Ils aiment la musique.",
           "en": "They like music."
         }
+      ],
+      "articles": [
+        "linking-words"
       ]
     },
     {
@@ -366,6 +384,9 @@
           "fr": "Est-ce qu’il joue bien ?",
           "en": "Does he play well?"
         }
+      ],
+      "articles": [
+        "asking-questions"
       ]
     },
     {
@@ -433,6 +454,9 @@
           "fr": "Bon week-end !",
           "en": "Have a good weekend!"
         }
+      ],
+      "articles": [
+        "tu-or-vous"
       ]
     },
     {
@@ -455,6 +479,9 @@
           "fr": "A-t-il un chien ?",
           "en": "Does he have a dog?"
         }
+      ],
+      "articles": [
+        "asking-questions"
       ]
     },
     {
