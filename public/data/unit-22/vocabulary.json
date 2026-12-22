@@ -769,6 +769,253 @@
           ]
         }
       ]
+    },
+    {
+      "title": "Road signs and farming",
+      "extra": true,
+      "words": [
+        {
+          "forms": [
+            {
+              "fr": "le panneau",
+              "ipa": "lə pano",
+              "say": "luh pah-NOH",
+              "gender": "m."
+            }
+          ],
+          "en": "the sign",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "un panneau de signalisation",
+              "en": "a road sign"
+            },
+            {
+              "fr": "Lis le panneau !",
+              "en": "Read the sign!"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le feu rouge",
+              "ipa": "lə fø ʁuʒ",
+              "say": "luh fuh ROOZH",
+              "gender": "m."
+            }
+          ],
+          "en": "the red light",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "S’arrêter au feu rouge.",
+              "en": "Stop at the red light."
+            },
+            {
+              "fr": "Il a brûlé un feu rouge.",
+              "en": "He ran a red light."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le sens interdit",
+              "ipa": "lə sɑ̃s ɛ̃tɛʁdi",
+              "say": "luh sah(n)ss eh(n)-tehr-DEE",
+              "gender": "m."
+            }
+          ],
+          "en": "the no-entry street",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "C’est un sens interdit !",
+              "en": "It’s no entry!"
+            },
+            {
+              "fr": "un panneau de sens interdit",
+              "en": "a no-entry sign"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le passage piéton",
+              "ipa": "lə pasaʒ pjetɔ̃",
+              "say": "luh pah-sahzh pyay-TOH(N)",
+              "gender": "m."
+            }
+          ],
+          "en": "the crosswalk",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Traversez au passage piéton.",
+              "en": "Cross at the crosswalk."
+            },
+            {
+              "fr": "un nouveau passage piéton",
+              "en": "a new crosswalk"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la limitation de vitesse",
+              "ipa": "la limitasjɔ̃ də vitɛs",
+              "say": "lah lee-mee-tah-syoh(n) duh vee-TESS",
+              "gender": "f."
+            }
+          ],
+          "en": "the speed limit",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "respecter la limitation de vitesse",
+              "en": "to obey the speed limit"
+            },
+            {
+              "fr": "La limitation de vitesse est de cinquante.",
+              "en": "The speed limit is fifty."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le rond-point",
+              "ipa": "lə ʁɔ̃pwɛ̃",
+              "say": "luh roh(n)-PWEH(N)",
+              "gender": "m."
+            }
+          ],
+          "en": "the traffic circle",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Au rond-point, tournez à droite.",
+              "en": "At the traffic circle, turn right."
+            },
+            {
+              "fr": "un grand rond-point",
+              "en": "a big traffic circle"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le champ",
+              "ipa": "lə ʃɑ̃",
+              "say": "luh SHAH(N)",
+              "gender": "m."
+            }
+          ],
+          "en": "the field",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "un champ de blé",
+              "en": "a wheat field"
+            },
+            {
+              "fr": "Les vaches sont dans le champ.",
+              "en": "The cows are in the field."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le blé",
+              "ipa": "lə ble",
+              "say": "luh BLAY",
+              "gender": "m."
+            }
+          ],
+          "en": "the wheat",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Le blé est mûr.",
+              "en": "The wheat is ripe."
+            },
+            {
+              "fr": "la farine de blé",
+              "en": "wheat flour"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la récolte",
+              "ipa": "la ʁekɔlt",
+              "say": "lah ray-KULT",
+              "gender": "f."
+            }
+          ],
+          "en": "the harvest",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "une bonne récolte",
+              "en": "a good harvest"
+            },
+            {
+              "fr": "la récolte des pommes",
+              "en": "the apple harvest"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le tracteur",
+              "ipa": "lə tʁaktœʁ",
+              "say": "luh trahk-TUHR",
+              "gender": "m."
+            }
+          ],
+          "en": "the tractor",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "conduire un tracteur",
+              "en": "to drive a tractor"
+            },
+            {
+              "fr": "un vieux tracteur rouge",
+              "en": "an old red tractor"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "semer",
+              "ipa": "səme",
+              "say": "suh-MAY"
+            }
+          ],
+          "en": "to sow",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "On sème au printemps.",
+              "en": "We sow in the spring."
+            },
+            {
+              "fr": "semer des graines",
+              "en": "to sow seeds"
+            }
+          ]
+        }
+      ]
     }
   ]
 }
