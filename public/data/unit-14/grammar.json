@@ -419,5 +419,26 @@
       ]
     }
   ],
-  "expressions": []
+  "expressions": [
+    {
+      "title": "Spelling an email address",
+      "body": [
+        "Say point for a dot, arobase for the at sign, tiret for a hyphen and tiret du bas for an underscore. Tout attaché means there are no spaces."
+      ],
+      "examples": [
+        {
+          "fr": "Mon adresse, c’est marc, tiret, roy, arobase, courriel, point, ca.",
+          "en": "My address is marc, hyphen, roy, at, courriel, dot, ca."
+        },
+        {
+          "fr": "Ça s’écrit comme ça se prononce.",
+          "en": "It’s spelled the way it sounds."
+        },
+        {
+          "fr": "Vous pouvez répéter plus lentement ?",
+          "en": "Can you repeat that more slowly?"
+        }
+      ]
+    }
+  ]
 }
