@@ -2351,6 +2351,79 @@
       ],
       "mistake": "Linking *les* and *haricots*. Say lay ah-ree-KOH.",
       "lesson": "unit-01/grammar/liaison-linking-words-together"
+    },
+    {
+      "slug": "nasal-vowels",
+      "title": "Vin, vent, vont: vowels through the nose",
+      "summary": "What to do with the n you do not say.",
+      "group": "Sound and spelling",
+      "body": [
+        {
+          "text": "When a vowel comes before *n* or m at the end of a syllable, you do not say the *n*. The air goes through your nose while you say the vowel. In this app, (n) marks that sound."
+        },
+        {
+          "table": {
+            "headers": [
+              "Sound",
+              "Spellings",
+              "Example"
+            ],
+            "rows": [
+              [
+                "AH(N)",
+                "an, en, am, em",
+                "vent (wind)"
+              ],
+              [
+                "OH(N)",
+                "on, om",
+                "vont (they go)"
+              ],
+              [
+                "A(N), like “an” with no n",
+                "in, ain, ein, im",
+                "vin (wine)"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "How to find it"
+        },
+        {
+          "text": "Say “song” in English and stop before your tongue moves for the “ng”. You are close to the sound in *bon*."
+        },
+        {
+          "heading": "When it is not nasal"
+        },
+        {
+          "text": "If a vowel follows the *n*, or if the *n* is double, the *n* is a *normal n*."
+        },
+        {
+          "table": {
+            "headers": [
+              "Nasal",
+              "Not nasal"
+            ],
+            "rows": [
+              [
+                "bon: BOH(N)",
+                "bonne: BUHN"
+              ],
+              [
+                "un: UH(N)",
+                "une: EWN"
+              ],
+              [
+                "plein: PLA(N)",
+                "pleine: PLEN"
+              ]
+            ]
+          }
+        }
+      ],
+      "mistake": "Saying the *n* at the end. *Bon* is not “bone”. Your tongue should not touch the top of your mouth.",
+      "lesson": "unit-01/grammar/nasal-vowels"
     }
   ]
 }
