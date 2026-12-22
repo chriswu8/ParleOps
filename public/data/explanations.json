@@ -14877,5 +14877,108 @@
       "meaning": "✈️🦹"
     },
     "meaning": "A flight, or a theft. *Voler* means both to fly and to steal."
+  },
+  "le-droit": {
+    "headword": "le droit",
+    "picture": {
+      "meaning": "⚖️"
+    },
+    "meaning": "A right, or the law as a subject. As an adjective, straight."
+  },
+  "le-juge": {
+    "headword": "le juge",
+    "picture": {
+      "meaning": "👩‍⚖️"
+    },
+    "meaning": "A judge."
+  },
+  "la-regle": {
+    "headword": "la règle",
+    "picture": {
+      "meaning": "📏📜"
+    },
+    "meaning": "A ruler for drawing lines, or a rule."
+  },
+  "le-point": {
+    "headword": "le point",
+    "picture": {
+      "meaning": "⏺️"
+    },
+    "meaning": "A dot, a period, or a point."
+  },
+  "jamais": {
+    "headword": "jamais",
+    "picture": {
+      "meaning": "🚫"
+    },
+    "meaning": "Never, with *ne*: *je ne fume jamais*. Without *ne*, in a question, it can mean “ever”.",
+    "articles": [
+      "ne-pas"
+    ]
+  },
+  "plus": {
+    "headword": "plus",
+    "picture": {
+      "meaning": "➕➖"
+    },
+    "meaning": "More, or no more with *ne*: *j’en veux plus* is “I want more”, and *je n’en veux plus* is “I want no more”.",
+    "mistake": "Say the s for “more” at the end of a sentence (PLOOSS). Keep it silent for “no more” (PLOO).",
+    "articles": [
+      "ne-pas"
+    ]
+  },
+  "encore": {
+    "headword": "encore",
+    "picture": {
+      "meaning": "🔁"
+    },
+    "meaning": "Still, or again, or more. *Pas encore* means “not yet”."
+  },
+  "le-meme": {
+    "headword": "le même",
+    "picture": {
+      "meaning": "🟰"
+    },
+    "meaning": "Before a noun, same: *le même jour*. Elsewhere, even: *même lui*."
+  },
+  "si": {
+    "headword": "si",
+    "picture": {
+      "meaning": "❓"
+    },
+    "meaning": "If. It is also “yes” when someone says something negative: *Tu ne viens pas ?* *Si !*"
+  },
+  "le-truc": {
+    "headword": "le truc",
+    "picture": {
+      "meaning": "📦❓"
+    },
+    "meaning": "A thing whose name you do not know or do not need. A truck is *un camion*.",
+    "register": "casual",
+    "articles": [
+      "casual-or-careful"
+    ]
+  },
+  "le-mec": {
+    "headword": "le mec",
+    "picture": {
+      "meaning": "👨"
+    },
+    "meaning": "A guy. Use it only with friends.",
+    "register": "casual",
+    "articles": [
+      "casual-or-careful"
+    ]
+  },
+  "le-boulot": {
+    "headword": "le boulot",
+    "picture": {
+      "meaning": "💼"
+    },
+    "meaning": "Work or a job. The neutral word is *le travail*.",
+    "register": "casual",
+    "articles": [
+      "casual-or-careful"
+    ]
   }
 }
