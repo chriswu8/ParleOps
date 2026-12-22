@@ -1,0 +1,204 @@
+{
+  "categories": [
+    {
+      "title": "Greetings and courtesy",
+      "words": [
+        {
+          "forms": [
+            {
+              "fr": "bonjour",
+              "ipa": "bɔ̃ʒuʁ",
+              "say": "boh(n)-ZHOOR"
+            }
+          ],
+          "en": "hello, good morning",
+          "inDialogue": true,
+          "examples": [
+            {
+              "fr": "Bonjour, madame !",
+              "en": "Hello, ma’am!"
+            },
+            {
+              "fr": "Bonjour, je m’appelle Nadia.",
+              "en": "Hello, my name is Nadia."
+            },
+            {
+              "fr": "Bonjour, comment allez-vous ?",
+              "en": "Hello, how are you?"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "bonsoir",
+              "ipa": "bɔ̃swaʁ",
+              "say": "boh(n)-SWAR"
+            }
+          ],
+          "en": "good evening",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Bonsoir, monsieur !",
+              "en": "Good evening, sir!"
+            },
+            {
+              "fr": "Bonsoir, Marc ! Ça va ?",
+              "en": "Good evening, Marc! How’s it going?"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "salut",
+              "ipa": "saly",
+              "say": "sah-LEW"
+            }
+          ],
+          "en": "hi, bye (informal)",
+          "inDialogue": true,
+          "examples": [
+            {
+              "fr": "Salut, Marc !",
+              "en": "Hi, Marc!"
+            },
+            {
+              "fr": "Salut ! Comment vas-tu ?",
+              "en": "Hi! How are you?"
+            },
+            {
+              "fr": "Salut, à bientôt !",
+              "en": "Bye, see you soon!"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "merci",
+              "ipa": "mɛʁsi",
+              "say": "mehr-SEE"
+            }
+          ],
+          "en": "thank you",
+          "inDialogue": true,
+          "examples": [
+            {
+              "fr": "Merci beaucoup !",
+              "en": "Thank you very much!"
+            },
+            {
+              "fr": "Je vais bien, merci.",
+              "en": "I’m doing well, thank you.",
+              "audio": "audio/03.13/01-answer.mp3"
+            },
+            {
+              "fr": "Merci, madame.",
+              "en": "Thank you, ma’am."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "enchanté",
+              "ipa": "ɑ̃ʃɑ̃te",
+              "say": "ah(n)-shah(n)-TAY",
+              "gender": "m."
+            },
+            {
+              "fr": "enchantée",
+              "ipa": "ɑ̃ʃɑ̃te",
+              "say": "ah(n)-shah(n)-TAY",
+              "gender": "f."
+            }
+          ],
+          "en": "pleased to meet you",
+          "inDialogue": true,
+          "examples": [
+            {
+              "fr": "Enchanté, madame !",
+              "en": "Pleased to meet you, ma’am! (a man speaking)"
+            },
+            {
+              "fr": "Enchantée ! Je suis Nadia.",
+              "en": "Pleased to meet you! I’m Nadia. (a woman speaking)"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "désolé",
+              "ipa": "dezɔle",
+              "say": "day-zoh-LAY",
+              "gender": "m."
+            },
+            {
+              "fr": "désolée",
+              "ipa": "dezɔle",
+              "say": "day-zoh-LAY",
+              "gender": "f."
+            }
+          ],
+          "en": "sorry",
+          "inDialogue": true,
+          "examples": [
+            {
+              "fr": "Désolé, je suis en retard.",
+              "en": "Sorry, I’m late. (a man speaking)"
+            },
+            {
+              "fr": "Je suis désolée, madame.",
+              "en": "I’m sorry, ma’am. (a woman speaking)"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "au revoir",
+              "ipa": "o ʁəvwaʁ",
+              "say": "oh ruh-VWAR"
+            }
+          ],
+          "en": "goodbye",
+          "inDialogue": true,
+          "examples": [
+            {
+              "fr": "Au revoir, monsieur !",
+              "en": "Goodbye, sir!"
+            },
+            {
+              "fr": "Merci et au revoir !",
+              "en": "Thank you and goodbye!"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "à bientôt",
+              "ipa": "a bjɛ̃to",
+              "say": "ah byeh(n)-TOH"
+            }
+          ],
+          "en": "see you soon",
+          "inDialogue": true,
+          "examples": [
+            {
+              "fr": "À bientôt, Rachelle !",
+              "en": "See you soon, Rachelle!"
+            },
+            {
+              "fr": "Au revoir, à bientôt !",
+              "en": "Goodbye, see you soon!"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
