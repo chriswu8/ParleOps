@@ -82,6 +82,71 @@
           "en": "the book I’m talking about"
         }
       ]
+    },
+    {
+      "title": "3. All the linking pronouns together",
+      "body": [
+        "Ask what comes after the gap. A verb takes qui. A person takes que. A verb with de takes dont. A place or time takes où."
+      ],
+      "table": {
+        "headers": [
+          "Word",
+          "Use",
+          "Example"
+        ],
+        "rows": [
+          [
+            "qui",
+            "does the action",
+            "la femme qui chante"
+          ],
+          [
+            "que",
+            "receives the action",
+            "le livre que je lis"
+          ],
+          [
+            "dont",
+            "replaces de",
+            "l’outil dont j’ai besoin"
+          ],
+          [
+            "où",
+            "place or time",
+            "le jour où il est né"
+          ],
+          [
+            "lequel",
+            "after a preposition",
+            "la chaise sur laquelle"
+          ],
+          [
+            "auquel, duquel",
+            "with à, with près de",
+            "le parc près duquel"
+          ],
+          [
+            "ce qui, ce que, ce dont",
+            "“what”",
+            "ce que je veux"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "fr": "C’est elle qui m’a aidé.",
+          "en": "She’s the one who helped me. (a man speaking)",
+          "voice": "male"
+        },
+        {
+          "fr": "Le film que j’ai vu était long.",
+          "en": "The film I saw was long."
+        },
+        {
+          "fr": "Voilà ce dont je rêve.",
+          "en": "That’s what I dream of."
+        }
+      ]
     }
   ],
   "expressions": []
