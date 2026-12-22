@@ -1,0 +1,63 @@
+{
+  "grammar": [
+    {
+      "title": "1. This and these",
+      "body": [
+        "Ce, cet, cette and ces all mean “this” or “that”. Use ce for masculine, cette for feminine and ces for plural.",
+        "Before a masculine word that starts with a vowel sound, use cet. It sounds just like cette."
+      ],
+      "table": {
+        "headers": [
+          "",
+          "Word",
+          "Example"
+        ],
+        "rows": [
+          [
+            "Masculine",
+            "ce",
+            "ce manteau"
+          ],
+          [
+            "Masculine before a vowel",
+            "cet",
+            "cet arbre"
+          ],
+          [
+            "Feminine",
+            "cette",
+            "cette veste"
+          ],
+          [
+            "Plural",
+            "ces",
+            "ces chaussures"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "fr": "ce gentil chat",
+          "en": "this nice cat",
+          "audio": "audio/10.04/03.mp3"
+        },
+        {
+          "fr": "cet arbre ancien",
+          "en": "this old tree",
+          "audio": "audio/10.04/05.mp3"
+        },
+        {
+          "fr": "cette grosse valise",
+          "en": "this big suitcase",
+          "audio": "audio/10.04/06.mp3"
+        },
+        {
+          "fr": "ces belles fleurs",
+          "en": "these beautiful flowers",
+          "audio": "audio/10.04/01.mp3"
+        }
+      ]
+    }
+  ],
+  "expressions": []
+}
