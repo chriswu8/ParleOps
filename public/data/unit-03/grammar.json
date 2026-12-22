@@ -281,6 +281,28 @@
           "en": "They’re selling their house."
         }
       ]
+    },
+    {
+      "title": "9. Two verbs together",
+      "body": [
+        "After verbs such as aimer, adorer, détester, préférer and vouloir, the second verb stays in its full form.",
+        "For a “no”, put ne... pas around the first verb."
+      ],
+      "examples": [
+        {
+          "fr": "J’aime danser.",
+          "en": "I like dancing.",
+          "audio": "audio/07.09/01.mp3"
+        },
+        {
+          "fr": "Elle déteste attendre.",
+          "en": "She hates waiting."
+        },
+        {
+          "fr": "Je n’aime pas travailler le dimanche.",
+          "en": "I don’t like working on Sundays."
+        }
+      ]
     }
   ],
   "expressions": [
