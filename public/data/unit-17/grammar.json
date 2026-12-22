@@ -245,5 +245,26 @@
       ]
     }
   ],
-  "expressions": []
+  "expressions": [
+    {
+      "title": "Holiday wishes",
+      "body": [
+        "Use joyeux or joyeuse with holidays and bon or bonne with almost everything else. For New Year, people wish each other good health too."
+      ],
+      "examples": [
+        {
+          "fr": "Joyeuses fêtes !",
+          "en": "Happy holidays!"
+        },
+        {
+          "fr": "Meilleurs vœux !",
+          "en": "Best wishes!"
+        },
+        {
+          "fr": "Bonne année, bonne santé !",
+          "en": "Happy new year, good health!"
+        }
+      ]
+    }
+  ]
 }
