@@ -683,6 +683,215 @@
           ]
         }
       ]
+    },
+    {
+      "title": "Verbs and small words",
+      "words": [
+        {
+          "forms": [
+            {
+              "fr": "être",
+              "ipa": "ɛtʁ",
+              "say": "ETR"
+            }
+          ],
+          "en": "to be",
+          "inDialogue": true,
+          "examples": [
+            {
+              "fr": "Je suis de Québec.",
+              "en": "I’m from Québec City.",
+              "audio": "audio/03.13/03-answer.mp3"
+            },
+            {
+              "fr": "Nous sommes très sympathiques !",
+              "en": "We are very nice!",
+              "audio": "audio/02.01/04.mp3"
+            },
+            {
+              "fr": "Il est ici aujourd’hui ?",
+              "en": "Is he here today?",
+              "audio": "audio/02.07/02.mp3"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "je m’appelle",
+              "ipa": "ʒə mapɛl",
+              "say": "zhuh mah-PELL"
+            }
+          ],
+          "en": "my name is (I call myself)",
+          "inDialogue": true,
+          "examples": [
+            {
+              "fr": "Je m’appelle Rachelle.",
+              "en": "My name is Rachelle.",
+              "audio": "audio/05.07/02.mp3"
+            },
+            {
+              "fr": "Bonsoir, je m’appelle David.",
+              "en": "Good evening, my name is David."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "oui",
+              "ipa": "wi",
+              "say": "WEE"
+            }
+          ],
+          "en": "yes",
+          "inDialogue": true,
+          "examples": [
+            {
+              "fr": "Oui, je suis de Montréal.",
+              "en": "Yes, I’m from Montréal."
+            },
+            {
+              "fr": "Oui, merci !",
+              "en": "Yes, thank you!"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "non",
+              "ipa": "nɔ̃",
+              "say": "NOH(N)"
+            }
+          ],
+          "en": "no",
+          "inDialogue": true,
+          "examples": [
+            {
+              "fr": "Non, je suis canadien.",
+              "en": "No, I’m Canadian. (a man speaking)"
+            },
+            {
+              "fr": "Non, merci.",
+              "en": "No, thank you."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "et",
+              "ipa": "e",
+              "say": "ay"
+            }
+          ],
+          "en": "and",
+          "inDialogue": true,
+          "examples": [
+            {
+              "fr": "Et vous ?",
+              "en": "And you? (polite)"
+            },
+            {
+              "fr": "Et toi, ça va ?",
+              "en": "And you, how’s it going? (informal)"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "de",
+              "ipa": "də",
+              "say": "duh"
+            }
+          ],
+          "en": "from, of",
+          "inDialogue": true,
+          "examples": [
+            {
+              "fr": "Je suis de Lyon.",
+              "en": "I’m from Lyon."
+            },
+            {
+              "fr": "Loïc est de Bretagne. Il est breton.",
+              "en": "Loïc is from Brittany. He is Breton.",
+              "audio": "audio/02.04/03.mp3"
+            },
+            {
+              "fr": "Vous êtes du Canada ?",
+              "en": "Are you from Canada? (de + le becomes du)",
+              "audio": "audio/02.03/08.mp3"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "voilà",
+              "ipa": "vwala",
+              "say": "vwah-LAH"
+            }
+          ],
+          "en": "there is, here you go",
+          "inDialogue": true,
+          "examples": [
+            {
+              "fr": "Voilà Marc !",
+              "en": "There’s Marc!"
+            },
+            {
+              "fr": "Voilà, madame.",
+              "en": "Here you go, ma’am."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "très",
+              "ipa": "tʁɛ",
+              "say": "TREH"
+            }
+          ],
+          "en": "very",
+          "inDialogue": true,
+          "examples": [
+            {
+              "fr": "Très bien, merci.",
+              "en": "Very well, thank you."
+            },
+            {
+              "fr": "Elle est très sympathique.",
+              "en": "She is very nice."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "en retard",
+              "ipa": "ɑ̃ ʁətaʁ",
+              "say": "ah(n) ruh-TAR"
+            }
+          ],
+          "en": "late",
+          "inDialogue": true,
+          "examples": [
+            {
+              "fr": "Je suis en retard.",
+              "en": "I’m late."
+            },
+            {
+              "fr": "Aujourd’hui, nous sommes un peu en retard.",
+              "en": "Today we are a little late.",
+              "audio": "audio/02.07/04.mp3"
+            }
+          ]
+        }
+      ]
     }
   ]
 }
