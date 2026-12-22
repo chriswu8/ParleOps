@@ -5944,5 +5944,378 @@
     "articles": [
       "faire-makes-and-does"
     ]
+  },
+  "faire-le-menage": {
+    "headword": "faire le ménage",
+    "literal": "to make the housework",
+    "words": [
+      {
+        "word": "faire",
+        "en": "to make, to do"
+      },
+      {
+        "word": "le",
+        "en": "the"
+      },
+      {
+        "word": "ménage",
+        "en": "housework"
+      }
+    ],
+    "picture": {
+      "literal": "🧹",
+      "meaning": "🏠✨"
+    },
+    "meaning": "To clean the house.",
+    "example": {
+      "fr": "On fait le ménage avant leur arrivée.",
+      "en": "We’re cleaning before they arrive."
+    },
+    "articles": [
+      "faire-makes-and-does"
+    ]
+  },
+  "faire-la-lessive": {
+    "headword": "faire la lessive",
+    "literal": "to make the laundry",
+    "words": [
+      {
+        "word": "faire",
+        "en": "to make, to do"
+      },
+      {
+        "word": "la",
+        "en": "the"
+      },
+      {
+        "word": "lessive",
+        "en": "laundry"
+      }
+    ],
+    "picture": {
+      "literal": "🧺",
+      "meaning": "👕✨"
+    },
+    "meaning": "To wash clothes.",
+    "example": {
+      "fr": "J’ai trois lessives à faire !",
+      "en": "I have three loads of laundry to do!"
+    },
+    "mistake": "*La lessive* is also the washing powder itself.",
+    "articles": [
+      "faire-makes-and-does"
+    ]
+  },
+  "faire-le-lit": {
+    "headword": "faire le lit",
+    "words": [
+      {
+        "word": "faire",
+        "en": "to make, to do"
+      },
+      {
+        "word": "le",
+        "en": "the"
+      },
+      {
+        "word": "lit",
+        "en": "bed"
+      }
+    ],
+    "picture": {
+      "literal": "🛏️",
+      "meaning": "✨"
+    },
+    "meaning": "To make the bed. For once, both languages use “make”.",
+    "example": {
+      "fr": "Tu as fait ton lit ?",
+      "en": "Did you make your bed?"
+    },
+    "articles": [
+      "faire-makes-and-does"
+    ]
+  },
+  "faire-les-valises": {
+    "headword": "faire les valises",
+    "literal": "to make the suitcases",
+    "words": [
+      {
+        "word": "faire",
+        "en": "to make, to do"
+      },
+      {
+        "word": "les",
+        "en": "the"
+      },
+      {
+        "word": "valises",
+        "en": "suitcases"
+      }
+    ],
+    "picture": {
+      "literal": "🧳",
+      "meaning": "👚👖"
+    },
+    "meaning": "To pack. You “make” the suitcase by filling it.",
+    "example": {
+      "fr": "Je fais ma valise ce soir.",
+      "en": "I’m packing tonight."
+    },
+    "mistake": "To unpack is *défaire sa valise*, “to unmake” it.",
+    "articles": [
+      "faire-makes-and-does"
+    ]
+  },
+  "faire-sa-toilette": {
+    "headword": "faire sa toilette",
+    "literal": "to make one’s wash",
+    "words": [
+      {
+        "word": "faire",
+        "en": "to make, to do"
+      },
+      {
+        "word": "sa",
+        "en": "one’s (his, her)"
+      },
+      {
+        "word": "toilette",
+        "en": "washing and dressing"
+      }
+    ],
+    "picture": {
+      "literal": "🧼🪞",
+      "meaning": "✨"
+    },
+    "meaning": "To wash and get yourself ready.",
+    "example": {
+      "fr": "Il fait sa toilette avant de s’habiller.",
+      "en": "He washes before getting dressed."
+    },
+    "mistake": "It is not about going to the toilet. That is *aller aux toilettes*, always plural.",
+    "articles": [
+      "faire-makes-and-does"
+    ]
+  },
+  "faire-le-plein": {
+    "headword": "faire le plein",
+    "literal": "to make the full",
+    "words": [
+      {
+        "word": "faire",
+        "en": "to make, to do"
+      },
+      {
+        "word": "le",
+        "en": "the"
+      },
+      {
+        "word": "plein",
+        "en": "full"
+      }
+    ],
+    "picture": {
+      "literal": "⛽",
+      "meaning": "🚗"
+    },
+    "meaning": "To fill up the gas tank.",
+    "example": {
+      "fr": "Il faut faire le plein avant l’autoroute.",
+      "en": "We need to fill up before the highway."
+    },
+    "mistake": "You can add *d’essence* (of gas), but nobody needs it.",
+    "articles": [
+      "faire-makes-and-does"
+    ]
+  },
+  "faire-des-economies": {
+    "headword": "faire des économies",
+    "literal": "to make savings",
+    "words": [
+      {
+        "word": "faire",
+        "en": "to make, to do"
+      },
+      {
+        "word": "des",
+        "en": "some"
+      },
+      {
+        "word": "économies",
+        "en": "savings"
+      }
+    ],
+    "picture": {
+      "literal": "🪙",
+      "meaning": "🐷"
+    },
+    "meaning": "To save money.",
+    "example": {
+      "fr": "Je fais des économies pour un voyage.",
+      "en": "I’m saving up for a trip."
+    },
+    "mistake": "*Sauver* means to rescue. Never say *sauver de l’argent* for “save money”.",
+    "articles": [
+      "faire-makes-and-does"
+    ]
+  },
+  "faire-une-promenade": {
+    "headword": "faire une promenade",
+    "literal": "to make a walk",
+    "words": [
+      {
+        "word": "faire",
+        "en": "to make, to do"
+      },
+      {
+        "word": "une",
+        "en": "a"
+      },
+      {
+        "word": "promenade",
+        "en": "walk"
+      }
+    ],
+    "picture": {
+      "literal": "🚶",
+      "meaning": "🌳"
+    },
+    "meaning": "To go for a walk.",
+    "example": {
+      "fr": "On fait une promenade après le dîner ?",
+      "en": "Shall we go for a walk after dinner?"
+    },
+    "mistake": "It is a walk for pleasure. For walking to work, say *aller à pied*.",
+    "articles": [
+      "faire-makes-and-does"
+    ]
+  },
+  "faire-un-voyage": {
+    "headword": "faire un voyage",
+    "literal": "to make a trip",
+    "words": [
+      {
+        "word": "faire",
+        "en": "to make, to do"
+      },
+      {
+        "word": "un",
+        "en": "a"
+      },
+      {
+        "word": "voyage",
+        "en": "trip"
+      }
+    ],
+    "picture": {
+      "literal": "✈️",
+      "meaning": "🗺️"
+    },
+    "meaning": "To take a trip. French “makes” a trip.",
+    "example": {
+      "fr": "Nous avons fait un beau voyage au Maroc.",
+      "en": "We had a lovely trip to Morocco."
+    },
+    "mistake": "Do not say *prendre un voyage*.",
+    "articles": [
+      "faire-makes-and-does"
+    ]
+  },
+  "faire-la-sieste": {
+    "headword": "faire la sieste",
+    "literal": "to make the nap",
+    "words": [
+      {
+        "word": "faire",
+        "en": "to make, to do"
+      },
+      {
+        "word": "la",
+        "en": "the"
+      },
+      {
+        "word": "sieste",
+        "en": "nap"
+      }
+    ],
+    "picture": {
+      "literal": "🛋️",
+      "meaning": "😴"
+    },
+    "meaning": "To take a nap.",
+    "example": {
+      "fr": "Après le repas, il fait la sieste.",
+      "en": "After the meal he takes a nap."
+    },
+    "mistake": "Do not say *prendre une sieste*. It comes from English.",
+    "articles": [
+      "faire-makes-and-does"
+    ]
+  },
+  "faire-de-la-monnaie": {
+    "headword": "faire de la monnaie",
+    "literal": "to make some change",
+    "words": [
+      {
+        "word": "faire",
+        "en": "to make, to do"
+      },
+      {
+        "word": "de",
+        "en": "some"
+      },
+      {
+        "word": "la",
+        "en": "the"
+      },
+      {
+        "word": "monnaie",
+        "en": "change"
+      }
+    ],
+    "picture": {
+      "literal": "💶",
+      "meaning": "🪙🪙"
+    },
+    "meaning": "To get or give coins for a bill.",
+    "example": {
+      "fr": "Vous pouvez me faire de la monnaie ?",
+      "en": "Can you give me change?"
+    },
+    "mistake": "*Monnaie* is change or currency. Money in general is *l’argent*.",
+    "articles": [
+      "faire-makes-and-does"
+    ]
+  },
+  "il-fait-beau": {
+    "headword": "il fait beau",
+    "literal": "it makes beautiful",
+    "words": [
+      {
+        "word": "il",
+        "en": "it"
+      },
+      {
+        "word": "fait",
+        "en": "makes"
+      },
+      {
+        "word": "beau",
+        "en": "beautiful, nice"
+      }
+    ],
+    "picture": {
+      "literal": "☀️",
+      "meaning": "😎"
+    },
+    "meaning": "The weather is nice. For the weather, French says what the sky “makes”.",
+    "example": {
+      "fr": "S’il fait beau, on mangera dehors.",
+      "en": "If it’s nice out, we’ll eat outside."
+    },
+    "mistake": "*Il est beau* means “he is handsome”.",
+    "articles": [
+      "faire-makes-and-does"
+    ]
   }
 }
