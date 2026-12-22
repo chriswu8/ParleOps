@@ -72,6 +72,26 @@
           "en": "Even though it’s late, I’m working."
         }
       ]
+    },
+    {
+      "title": "3. Avoir beau: trying in vain",
+      "body": [
+        "Avoir beau + the basic verb means “no matter how much”. It always comes first, and the second part says it changes nothing."
+      ],
+      "examples": [
+        {
+          "fr": "J’ai beau chercher, je ne trouve rien.",
+          "en": "However hard I look, I find nothing."
+        },
+        {
+          "fr": "Il a beau pleuvoir, on sortira.",
+          "en": "It can rain all it wants, we’re going out."
+        },
+        {
+          "fr": "Tu as beau dire, il a raison.",
+          "en": "Say what you like, he’s right."
+        }
+      ]
     }
   ],
   "expressions": []
