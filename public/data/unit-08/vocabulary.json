@@ -515,6 +515,114 @@
           ]
         }
       ]
+    },
+    {
+      "title": "Comparing and pointing",
+      "words": [
+        {
+          "forms": [
+            {
+              "fr": "plus",
+              "ipa": "ply",
+              "say": "PLEW"
+            }
+          ],
+          "en": "more",
+          "inDialogue": true,
+          "examples": [
+            {
+              "fr": "Je pense que Monique est plus âgée que Martine.",
+              "en": "I think Monique is older than Martine.",
+              "audio": "audio/10.07/12.mp3"
+            },
+            {
+              "fr": "C’est plus cher.",
+              "en": "It’s more expensive."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "moins",
+              "ipa": "mwɛ̃",
+              "say": "MWEH(N)"
+            }
+          ],
+          "en": "less",
+          "inDialogue": true,
+          "examples": [
+            {
+              "fr": "Les rues sont moins larges que les avenues.",
+              "en": "The streets are less wide than the avenues.",
+              "audio": "audio/10.07/07.mp3"
+            },
+            {
+              "fr": "C’est moins cher.",
+              "en": "It’s less expensive."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "ce",
+              "ipa": "sə",
+              "say": "SUH",
+              "gender": "m."
+            },
+            {
+              "fr": "cette",
+              "ipa": "sɛt",
+              "say": "SET",
+              "gender": "f."
+            }
+          ],
+          "en": "this, that",
+          "inDialogue": true,
+          "examples": [
+            {
+              "fr": "ce nouvel appartement",
+              "en": "this new apartment",
+              "audio": "audio/10.04/02.mp3"
+            },
+            {
+              "fr": "cette grosse valise",
+              "en": "this big suitcase",
+              "audio": "audio/10.04/06.mp3"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "noir",
+              "ipa": "nwaʁ",
+              "say": "NWAR",
+              "gender": "m."
+            },
+            {
+              "fr": "noire",
+              "ipa": "nwaʁ",
+              "say": "NWAR",
+              "gender": "f."
+            }
+          ],
+          "en": "black",
+          "inDialogue": true,
+          "examples": [
+            {
+              "fr": "Il porte un chapeau noir.",
+              "en": "He’s wearing a black hat."
+            },
+            {
+              "fr": "J’ai mis ma veste noire.",
+              "en": "I put on my black jacket.",
+              "audio": "audio/13.09/08-question.mp3"
+            }
+          ]
+        }
+      ]
     }
   ]
 }
