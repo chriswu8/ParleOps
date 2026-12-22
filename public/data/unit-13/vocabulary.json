@@ -783,6 +783,232 @@
           ]
         }
       ]
+    },
+    {
+      "title": "In the kitchen",
+      "extra": true,
+      "words": [
+        {
+          "forms": [
+            {
+              "fr": "l’évier",
+              "ipa": "levje",
+              "say": "lay-VYAY",
+              "gender": "m."
+            }
+          ],
+          "en": "the kitchen sink",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "La vaisselle est dans l’évier.",
+              "en": "The dishes are in the sink."
+            },
+            {
+              "fr": "L’évier est bouché.",
+              "en": "The sink is clogged."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la vaisselle",
+              "ipa": "la vɛsɛl",
+              "say": "lah veh-SEL",
+              "gender": "f."
+            }
+          ],
+          "en": "the dishes",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "une belle vaisselle",
+              "en": "beautiful dishes"
+            },
+            {
+              "fr": "La vaisselle est propre.",
+              "en": "The dishes are clean."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le lave-vaisselle",
+              "ipa": "lə lavvɛsɛl",
+              "say": "luh lahv-veh-SEL",
+              "gender": "m."
+            }
+          ],
+          "en": "the dishwasher",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Le lave-vaisselle est plein.",
+              "en": "The dishwasher is full."
+            },
+            {
+              "fr": "un petit lave-vaisselle",
+              "en": "a small dishwasher"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "les couverts",
+              "ipa": "le kuvɛʁ",
+              "say": "lay koo-VEHR",
+              "gender": "m."
+            }
+          ],
+          "en": "the silverware",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Mets les couverts sur la table.",
+              "en": "Put the silverware on the table."
+            },
+            {
+              "fr": "les couverts en argent",
+              "en": "the silver cutlery"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la bouilloire",
+              "ipa": "la bujwaʁ",
+              "say": "lah boo-YWAR",
+              "gender": "f."
+            }
+          ],
+          "en": "the kettle",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "La bouilloire est chaude.",
+              "en": "The kettle is hot."
+            },
+            {
+              "fr": "une bouilloire électrique",
+              "en": "an electric kettle"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la cafetière",
+              "ipa": "la kaftjɛʁ",
+              "say": "lah kahf-TYEHR",
+              "gender": "f."
+            }
+          ],
+          "en": "the coffee maker",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "une cafetière italienne",
+              "en": "an Italian coffee maker"
+            },
+            {
+              "fr": "Où est la cafetière ?",
+              "en": "Where is the coffee maker?"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le grille-pain",
+              "ipa": "lə ɡʁijpɛ̃",
+              "say": "luh gree-yuh-PEH(N)",
+              "gender": "m."
+            }
+          ],
+          "en": "the toaster",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Le grille-pain ne marche pas.",
+              "en": "The toaster doesn’t work."
+            },
+            {
+              "fr": "un grille-pain rouge",
+              "en": "a red toaster"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le micro-ondes",
+              "ipa": "lə mikʁoɔ̃d",
+              "say": "luh mee-kroh-OH(N)D",
+              "gender": "m."
+            }
+          ],
+          "en": "the microwave",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Mets-le au micro-ondes.",
+              "en": "Put it in the microwave."
+            },
+            {
+              "fr": "Je n’ai pas de micro-ondes.",
+              "en": "I don’t have a microwave."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le mixer",
+              "ipa": "lə miksœʁ",
+              "say": "luh meek-SUHR",
+              "gender": "m."
+            }
+          ],
+          "en": "the blender",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Le mixer est bruyant.",
+              "en": "The blender is noisy."
+            },
+            {
+              "fr": "une soupe au mixer",
+              "en": "a blended soup"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "l’ouvre-boîtes",
+              "ipa": "luvʁbwat",
+              "say": "loovr-BWAHT",
+              "gender": "m."
+            }
+          ],
+          "en": "the can opener",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Il nous faut un ouvre-boîtes.",
+              "en": "We need a can opener."
+            },
+            {
+              "fr": "un vieil ouvre-boîtes",
+              "en": "an old can opener"
+            }
+          ]
+        }
+      ]
     }
   ]
 }
