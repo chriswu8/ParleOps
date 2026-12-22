@@ -3877,6 +3877,302 @@
           ]
         }
       ]
+    },
+    {
+      "title": "News and mail",
+      "extra": true,
+      "words": [
+        {
+          "forms": [
+            {
+              "fr": "le journal",
+              "ipa": "lə ʒuʁnal",
+              "say": "luh zhoor-NAHL",
+              "gender": "m."
+            }
+          ],
+          "en": "the newspaper, the diary",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "J’ai lu le journal ce matin.",
+              "en": "I read the newspaper this morning."
+            },
+            {
+              "fr": "un journal du soir",
+              "en": "an evening newspaper"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "l’article",
+              "ipa": "laʁtikl",
+              "say": "lar-TEEKL",
+              "gender": "m."
+            }
+          ],
+          "en": "the article",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Tu as lu l’article ?",
+              "en": "Did you read the article?"
+            },
+            {
+              "fr": "un article intéressant",
+              "en": "an interesting article"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le magazine",
+              "ipa": "lə maɡazin",
+              "say": "luh mah-gah-ZEEN",
+              "gender": "m."
+            }
+          ],
+          "en": "the magazine",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "J’ai acheté un magazine.",
+              "en": "I bought a magazine."
+            },
+            {
+              "fr": "un magazine de sport",
+              "en": "a sports magazine"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la revue",
+              "ipa": "la ʁəvy",
+              "say": "lah ruh-VEW",
+              "gender": "f."
+            }
+          ],
+          "en": "the journal, the review",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "une revue scientifique",
+              "en": "a scientific journal"
+            },
+            {
+              "fr": "J’ai lu ça dans une revue.",
+              "en": "I read that in a journal."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le compte rendu",
+              "ipa": "lə kɔ̃t ʁɑ̃dy",
+              "say": "luh koh(n)t rah(n)-DEW",
+              "gender": "m."
+            }
+          ],
+          "en": "the report, the review",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Il a écrit un compte rendu du film.",
+              "en": "He wrote a review of the movie."
+            },
+            {
+              "fr": "un compte rendu détaillé",
+              "en": "a detailed report"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la publicité",
+              "ipa": "la pyblisite",
+              "say": "lah pew-blee-see-TAY",
+              "gender": "f.",
+              "audio": "audio/01.01/08.mp3"
+            }
+          ],
+          "en": "advertising, the ad",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "J’ai vu une publicité amusante.",
+              "en": "I saw a funny ad."
+            },
+            {
+              "fr": "Il y a trop de publicité.",
+              "en": "There’s too much advertising."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "les petites annonces",
+              "ipa": "le pətit anɔ̃s",
+              "say": "lay puh-teet ah-NOH(N)SS",
+              "gender": "f."
+            }
+          ],
+          "en": "the classified ads",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "J’ai trouvé un vélo dans les petites annonces.",
+              "en": "I found a bike in the classified ads."
+            },
+            {
+              "fr": "Elle a lu les petites annonces.",
+              "en": "She read the classified ads."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le kiosque",
+              "ipa": "lə kjɔsk",
+              "say": "luh KYUSK",
+              "gender": "m."
+            }
+          ],
+          "en": "the newsstand",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "J’ai acheté le journal au kiosque.",
+              "en": "I bought the newspaper at the newsstand."
+            },
+            {
+              "fr": "Le kiosque est fermé.",
+              "en": "The newsstand is closed."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "hebdomadaire",
+              "ipa": "ɛbdɔmadɛʁ",
+              "say": "eb-doh-mah-DEHR"
+            }
+          ],
+          "en": "weekly",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "un magazine hebdomadaire",
+              "en": "a weekly magazine"
+            },
+            {
+              "fr": "une réunion hebdomadaire",
+              "en": "a weekly meeting"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "mensuel",
+              "ipa": "mɑ̃sɥɛl",
+              "say": "mah(n)-SWEL"
+            },
+            {
+              "fr": "mensuelle",
+              "ipa": "mɑ̃sɥɛl",
+              "say": "mah(n)-SWEL"
+            }
+          ],
+          "en": "monthly",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "un journal mensuel",
+              "en": "a monthly paper"
+            },
+            {
+              "fr": "une revue mensuelle",
+              "en": "a monthly review"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "l’enveloppe",
+              "ipa": "lɑ̃vlɔp",
+              "say": "lah(n)v-LUP",
+              "gender": "f."
+            }
+          ],
+          "en": "the envelope",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "J’ai ouvert l’enveloppe.",
+              "en": "I opened the envelope."
+            },
+            {
+              "fr": "une grande enveloppe",
+              "en": "a big envelope"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le timbre",
+              "ipa": "lə tɛ̃bʁ",
+              "say": "luh TEH(N)BR",
+              "gender": "m."
+            }
+          ],
+          "en": "the stamp",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Tu as acheté des timbres ?",
+              "en": "Did you buy stamps?"
+            },
+            {
+              "fr": "un timbre canadien",
+              "en": "a Canadian stamp"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le bloc-notes",
+              "ipa": "lə blɔknɔt",
+              "say": "luh bluk-NUT",
+              "gender": "m."
+            }
+          ],
+          "en": "the notepad",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "J’ai noté l’adresse dans mon bloc-notes.",
+              "en": "I wrote the address in my notepad."
+            },
+            {
+              "fr": "un petit bloc-notes",
+              "en": "a small notepad"
+            }
+          ]
+        }
+      ]
     }
   ]
 }
