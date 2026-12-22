@@ -1705,6 +1705,258 @@
           ]
         }
       ]
+    },
+    {
+      "title": "Describing a home",
+      "extra": true,
+      "words": [
+        {
+          "forms": [
+            {
+              "fr": "ancien",
+              "ipa": "ɑ̃sjɛ̃",
+              "say": "ah(n)-SYEH(N)"
+            },
+            {
+              "fr": "ancienne",
+              "ipa": "ɑ̃sjɛn",
+              "say": "ah(n)-SYEN"
+            }
+          ],
+          "en": "old, former",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "un appartement ancien",
+              "en": "an old apartment"
+            },
+            {
+              "fr": "une maison ancienne",
+              "en": "an old house"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "confortable",
+              "ipa": "kɔ̃fɔʁtabl",
+              "say": "koh(n)-for-TAHBL"
+            }
+          ],
+          "en": "comfortable",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "La chaise est confortable.",
+              "en": "The chair is comfortable."
+            },
+            {
+              "fr": "Mon lit est confortable.",
+              "en": "My bed is comfortable."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "long",
+              "ipa": "lɔ̃",
+              "say": "LOH(N)"
+            },
+            {
+              "fr": "longue",
+              "ipa": "lɔ̃ɡ",
+              "say": "LOH(N)G"
+            }
+          ],
+          "en": "long",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Le couloir est long.",
+              "en": "The hallway is long."
+            },
+            {
+              "fr": "une longue table",
+              "en": "a long table"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "propre",
+              "ipa": "pʁɔpʁ",
+              "say": "PRUPR"
+            }
+          ],
+          "en": "clean",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "La cuisine est propre.",
+              "en": "The kitchen is clean."
+            },
+            {
+              "fr": "une chambre propre",
+              "en": "a clean bedroom"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "simple",
+              "ipa": "sɛ̃pl",
+              "say": "SEH(N)PL"
+            }
+          ],
+          "en": "simple",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "C’est très simple.",
+              "en": "It’s very simple."
+            },
+            {
+              "fr": "une maison simple",
+              "en": "a simple house"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "fin",
+              "ipa": "fɛ̃",
+              "say": "FEH(N)"
+            },
+            {
+              "fr": "fine",
+              "ipa": "fin",
+              "say": "FEEN"
+            }
+          ],
+          "en": "fine, delicate",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "un tissu fin",
+              "en": "a delicate fabric"
+            },
+            {
+              "fr": "une ligne fine",
+              "en": "a fine line"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "spacieux",
+              "ipa": "spasjø",
+              "say": "spah-SYUH"
+            },
+            {
+              "fr": "spacieuse",
+              "ipa": "spasjøz",
+              "say": "spah-SYUHZ"
+            }
+          ],
+          "en": "spacious",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Le salon est spacieux.",
+              "en": "The living room is spacious."
+            },
+            {
+              "fr": "une cuisine spacieuse",
+              "en": "a spacious kitchen"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "privé",
+              "ipa": "pʁive",
+              "say": "pree-VAY"
+            },
+            {
+              "fr": "privée",
+              "ipa": "pʁive",
+              "say": "pree-VAY"
+            }
+          ],
+          "en": "private",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "un jardin privé",
+              "en": "a private garden"
+            },
+            {
+              "fr": "une salle de bains privée",
+              "en": "a private bathroom",
+              "audio": "audio/02.13/09.mp3"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "intérieur",
+              "ipa": "ɛ̃teʁjœʁ",
+              "say": "eh(n)-tay-RYUHR"
+            },
+            {
+              "fr": "intérieure",
+              "ipa": "ɛ̃teʁjœʁ",
+              "say": "eh(n)-tay-RYUHR"
+            }
+          ],
+          "en": "inside, interior",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "un escalier intérieur",
+              "en": "an inside staircase"
+            },
+            {
+              "fr": "une cour intérieure",
+              "en": "an inner courtyard"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "extérieur",
+              "ipa": "ɛksteʁjœʁ",
+              "say": "eks-tay-RYUHR"
+            },
+            {
+              "fr": "extérieure",
+              "ipa": "ɛksteʁjœʁ",
+              "say": "eks-tay-RYUHR"
+            }
+          ],
+          "en": "outside, exterior",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "un mur extérieur",
+              "en": "an outside wall"
+            },
+            {
+              "fr": "la porte extérieure",
+              "en": "the outside door"
+            }
+          ]
+        }
+      ]
     }
   ]
 }
