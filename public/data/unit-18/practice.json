@@ -68,6 +68,55 @@
           "answer": "emmène"
         }
       ]
+    },
+    {
+      "type": "fill",
+      "title": "Fill in the blank",
+      "instructions": "Type the missing word. Missing accents are accepted, and the correct spelling is shown.",
+      "items": [
+        {
+          "fr": "Je fais réparer ma voiture.",
+          "en": "I’m having my car repaired.",
+          "prompt": "Je ___ réparer ma voiture.",
+          "answer": "fais",
+          "hint": "I’m having my car repaired. (faire)"
+        },
+        {
+          "fr": "Il se fait couper les cheveux.",
+          "en": "He’s getting his hair cut.",
+          "prompt": "Il se ___ couper les cheveux.",
+          "answer": "fait",
+          "hint": "He’s getting his hair cut. (faire)"
+        },
+        {
+          "fr": "Je m’en vais.",
+          "en": "I’m leaving.",
+          "prompt": "Je m’___ vais.",
+          "answer": "en",
+          "hint": "I’m leaving. (y or en)"
+        },
+        {
+          "fr": "Le prix ? J’y pense.",
+          "en": "The price? I’m thinking about it.",
+          "prompt": "Le prix ? J’___ pense.",
+          "answer": "y",
+          "hint": "The price? I’m thinking about it. (y or en)"
+        },
+        {
+          "fr": "J’ai du mal à marcher.",
+          "en": "I have trouble walking.",
+          "prompt": "J’ai ___ mal à marcher.",
+          "answer": "du",
+          "hint": "I have trouble walking."
+        },
+        {
+          "fr": "Laisse-moi parler.",
+          "en": "Let me speak.",
+          "prompt": "Laisse-___ parler.",
+          "answer": "moi",
+          "hint": "Let me speak."
+        }
+      ]
     }
   ]
 }
