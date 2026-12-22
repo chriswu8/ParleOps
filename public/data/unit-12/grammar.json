@@ -300,6 +300,27 @@
           "en": "He’ll talk to them about it."
         }
       ]
+    },
+    {
+      "title": "10. Each, some, several, all",
+      "body": [
+        "Chaque + singular noun means “each”. Quelques means “a few”, plusieurs “several” and certains “some”. Alone, chaque becomes chacun or chacune.",
+        "Tout matches its noun: tout le monde, toute la vie, tous les jours, toutes les villes. Le même means “the same”."
+      ],
+      "examples": [
+        {
+          "fr": "Chaque semaine, je lui écrirai.",
+          "en": "Every week, I’ll write to her."
+        },
+        {
+          "fr": "Tout le monde sera là.",
+          "en": "Everyone will be there."
+        },
+        {
+          "fr": "On prendra le même train.",
+          "en": "We’ll take the same train."
+        }
+      ]
     }
   ],
   "expressions": [
