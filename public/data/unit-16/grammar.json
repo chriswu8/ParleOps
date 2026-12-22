@@ -268,6 +268,22 @@
           "en": "Train strike on Monday."
         }
       ]
+    },
+    {
+      "title": "À quelque chose malheur est bon",
+      "body": [
+        "A proverb: “misfortune is good for something”. Use it when something good comes out of a problem."
+      ],
+      "examples": [
+        {
+          "fr": "J’ai raté le train et je t’ai rencontré. À quelque chose malheur est bon !",
+          "en": "I missed the train and I met you. Every cloud has a silver lining!"
+        },
+        {
+          "fr": "Tout est bien qui finit bien.",
+          "en": "All’s well that ends well."
+        }
+      ]
     }
   ]
 }
