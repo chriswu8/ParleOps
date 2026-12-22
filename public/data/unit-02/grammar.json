@@ -89,6 +89,34 @@
           "en": "Is there a café here?"
         }
       ]
+    },
+    {
+      "title": "3. Saying no: ne... pas",
+      "body": [
+        "Put ne before the verb and pas after it. Ne becomes n’ before a vowel.",
+        "After ne... pas, the words un, une and des change to de, or d’ before a vowel. This does not happen with être: Ce n’est pas un chat."
+      ],
+      "examples": [
+        {
+          "fr": "Elles n’ont pas de jardin.",
+          "en": "They don’t have a garden.",
+          "audio": "audio/02.09/04.mp3"
+        },
+        {
+          "fr": "Je n’ai pas d’amis ici.",
+          "en": "I don’t have friends here.",
+          "audio": "audio/02.09/05.mp3"
+        },
+        {
+          "fr": "Il n’y a pas de voiture devant la maison.",
+          "en": "There’s no car in front of the house.",
+          "audio": "audio/02.10/03-answer.mp3"
+        },
+        {
+          "fr": "Ce n’est pas un chat.",
+          "en": "That’s not a cat."
+        }
+      ]
     }
   ],
   "expressions": []
