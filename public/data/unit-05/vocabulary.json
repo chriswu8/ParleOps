@@ -1,0 +1,194 @@
+{
+  "categories": [
+    {
+      "title": "Food",
+      "words": [
+        {
+          "forms": [
+            {
+              "fr": "le pain",
+              "ipa": "lə pɛ̃",
+              "say": "luh PEH(N)",
+              "gender": "m."
+            }
+          ],
+          "en": "the bread",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Tu oublies d’acheter le pain.",
+              "en": "You forget to buy the bread.",
+              "audio": "audio/07.09/15.mp3"
+            },
+            {
+              "fr": "Je mange du pain le matin.",
+              "en": "I eat bread in the morning."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le fromage",
+              "ipa": "lə fʁɔmaʒ",
+              "say": "luh froh-MAHZH",
+              "gender": "m."
+            }
+          ],
+          "en": "the cheese",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Tout le monde adore le fromage suisse.",
+              "en": "Everyone loves Swiss cheese.",
+              "audio": "audio/09.03/03.mp3"
+            },
+            {
+              "fr": "La France produit beaucoup de fromage.",
+              "en": "France produces a lot of cheese.",
+              "audio": "audio/08.07/14.mp3"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la viande",
+              "ipa": "la vjɑ̃d",
+              "say": "lah VYAH(N)D",
+              "gender": "f."
+            }
+          ],
+          "en": "the meat",
+          "inDialogue": true,
+          "examples": [
+            {
+              "fr": "Je ne mange pas de viande.",
+              "en": "I don’t eat meat."
+            },
+            {
+              "fr": "Ne mangez pas trop de viande.",
+              "en": "Don’t eat too much meat.",
+              "audio": "audio/11.10/07-answer.mp3"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le poulet",
+              "ipa": "lə pulɛ",
+              "say": "luh poo-LEH",
+              "gender": "m."
+            }
+          ],
+          "en": "the chicken",
+          "inDialogue": true,
+          "examples": [
+            {
+              "fr": "Le poulet est très bon.",
+              "en": "The chicken is very good."
+            },
+            {
+              "fr": "Nous mangeons du poulet.",
+              "en": "We’re eating chicken."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le poisson",
+              "ipa": "lə pwasɔ̃",
+              "say": "luh pwah-SOH(N)",
+              "gender": "m."
+            }
+          ],
+          "en": "the fish",
+          "inDialogue": true,
+          "examples": [
+            {
+              "fr": "Ce soir, j’achète du poisson et des crevettes.",
+              "en": "This evening, I’m buying fish and shrimp.",
+              "audio": "audio/09.03/05.mp3"
+            },
+            {
+              "fr": "J’adore le poisson.",
+              "en": "I love fish."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "les légumes",
+              "ipa": "le leɡym",
+              "say": "lay lay-GEWM",
+              "gender": "m."
+            }
+          ],
+          "en": "the vegetables",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "assez de légumes",
+              "en": "enough vegetables",
+              "audio": "audio/09.04/05.mp3"
+            },
+            {
+              "fr": "Il n’aime pas les légumes.",
+              "en": "He doesn’t like vegetables."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la pomme",
+              "ipa": "la pɔm",
+              "say": "lah PUM",
+              "gender": "f."
+            }
+          ],
+          "en": "the apple",
+          "inDialogue": true,
+          "examples": [
+            {
+              "fr": "Je mange une pomme.",
+              "en": "I’m eating an apple."
+            },
+            {
+              "fr": "deux kilos de pommes",
+              "en": "two kilos of apples"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le gâteau",
+              "ipa": "lə ɡato",
+              "say": "luh gah-TOH",
+              "gender": "m.",
+              "audio": "audio/01.01/14.mp3"
+            }
+          ],
+          "en": "the cake",
+          "inDialogue": true,
+          "examples": [
+            {
+              "fr": "J’ai acheté un gâteau.",
+              "en": "I bought a cake.",
+              "audio": "audio/13.02/07.mp3"
+            },
+            {
+              "fr": "des gâteaux",
+              "en": "some cakes",
+              "audio": "audio/01.03/19.mp3"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
