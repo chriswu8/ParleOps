@@ -97,6 +97,75 @@
           "audio": "audio/08.06/06.mp3"
         }
       ]
+    },
+    {
+      "type": "fill",
+      "title": "Fill in the blank",
+      "instructions": "Type the missing word. Missing accents are accepted, and the correct spelling is shown.",
+      "items": [
+        {
+          "fr": "Il est une heure et demie.",
+          "en": "It’s half past one.",
+          "prompt": "Il est une heure et ___.",
+          "answer": "demie",
+          "hint": "It’s half past one.",
+          "audio": "audio/04.07/04-question.mp3"
+        },
+        {
+          "fr": "Il est cinq heures et quart.",
+          "en": "It’s quarter past five.",
+          "prompt": "Il est cinq heures et ___.",
+          "answer": "quart",
+          "hint": "It’s quarter past five.",
+          "audio": "audio/04.07/01-question.mp3"
+        },
+        {
+          "fr": "Il est six heures moins le quart.",
+          "en": "It’s quarter to six.",
+          "prompt": "Il est six heures ___ le quart.",
+          "answer": "moins",
+          "hint": "It’s quarter to six.",
+          "audio": "audio/04.07/01-answer.mp3"
+        },
+        {
+          "fr": "Quelle heure est-il ?",
+          "en": "What time is it?",
+          "prompt": "Quelle ___ est-il ?",
+          "answer": "heure",
+          "hint": "What time is it?"
+        },
+        {
+          "fr": "Il fait froid en hiver.",
+          "en": "It’s cold in winter.",
+          "prompt": "Il ___ froid en hiver.",
+          "answer": "fait",
+          "hint": "It’s cold in winter."
+        },
+        {
+          "fr": "Je vais arriver cet après-midi.",
+          "en": "I’m going to arrive this afternoon.",
+          "prompt": "Je ___ arriver cet après-midi.",
+          "answer": "vais",
+          "hint": "I’m going to arrive this afternoon.",
+          "audio": "audio/06.03/01.mp3"
+        },
+        {
+          "fr": "Ils veulent acheter une maison.",
+          "en": "They want to buy a house.",
+          "prompt": "Ils ___ acheter une maison.",
+          "answer": "veulent",
+          "hint": "They want to buy a house. (vouloir)",
+          "audio": "audio/07.06/10.mp3"
+        },
+        {
+          "fr": "Que mettez-vous quand il pleut ?",
+          "en": "What do you wear when it rains?",
+          "prompt": "Que mettez-vous quand il ___ ?",
+          "answer": "pleut",
+          "hint": "What do you wear when it rains?",
+          "audio": "audio/07.04/04.mp3"
+        }
+      ]
     }
   ]
 }
