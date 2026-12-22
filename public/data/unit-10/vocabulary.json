@@ -5224,6 +5224,381 @@
           ]
         }
       ]
+    },
+    {
+      "title": "Adverbs in -ment",
+      "extra": true,
+      "words": [
+        {
+          "forms": [
+            {
+              "fr": "vraiment",
+              "ipa": "vʁɛmɑ̃",
+              "say": "vreh-MAH(N)",
+              "audio": "audio/10.09/02.mp3"
+            }
+          ],
+          "en": "really",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Tu as vraiment tout mangé ?",
+              "en": "Did you really eat everything?"
+            },
+            {
+              "fr": "C’était vraiment bon.",
+              "en": "It was really good."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "heureusement",
+              "ipa": "øʁøzmɑ̃",
+              "say": "uh-ruhz-MAH(N)"
+            }
+          ],
+          "en": "fortunately",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Heureusement, il n’a pas plu.",
+              "en": "Fortunately, it didn’t rain."
+            },
+            {
+              "fr": "Heureusement que tu es là !",
+              "en": "Good thing you’re here!"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "absolument",
+              "ipa": "absɔlymɑ̃",
+              "say": "ahb-soh-lew-MAH(N)"
+            }
+          ],
+          "en": "absolutely",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Absolument !",
+              "en": "Absolutely!"
+            },
+            {
+              "fr": "Il a absolument voulu venir.",
+              "en": "He really insisted on coming."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "lentement",
+              "ipa": "lɑ̃tmɑ̃",
+              "say": "lah(n)t-MAH(N)",
+              "audio": "audio/10.09/11.mp3"
+            }
+          ],
+          "en": "slowly",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Elle a parlé lentement.",
+              "en": "She spoke slowly."
+            },
+            {
+              "fr": "Marchez lentement.",
+              "en": "Walk slowly."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "doucement",
+              "ipa": "dusmɑ̃",
+              "say": "dooss-MAH(N)",
+              "audio": "audio/10.09/15.mp3"
+            }
+          ],
+          "en": "gently, softly",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Il a fermé la porte doucement.",
+              "en": "He closed the door gently."
+            },
+            {
+              "fr": "Doucement !",
+              "en": "Easy does it!",
+              "audio": "audio/10.09/15.mp3"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "franchement",
+              "ipa": "fʁɑ̃ʃmɑ̃",
+              "say": "frah(n)sh-MAH(N)",
+              "audio": "audio/10.09/07.mp3"
+            }
+          ],
+          "en": "frankly",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Franchement, j’ai détesté le film.",
+              "en": "Frankly, I hated the movie."
+            },
+            {
+              "fr": "Il a parlé franchement.",
+              "en": "He spoke frankly."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "activement",
+              "ipa": "aktivmɑ̃",
+              "say": "ahk-teev-MAH(N)"
+            }
+          ],
+          "en": "actively",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Elle a participé activement.",
+              "en": "She took an active part."
+            },
+            {
+              "fr": "Il cherche activement un emploi.",
+              "en": "He’s actively looking for a job."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "évidemment",
+              "ipa": "evidamɑ̃",
+              "say": "ay-vee-dah-MAH(N)",
+              "audio": "audio/10.09/05.mp3"
+            }
+          ],
+          "en": "obviously",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Évidemment, j’ai oublié.",
+              "en": "Of course, I forgot."
+            },
+            {
+              "fr": "Évidemment !",
+              "en": "Obviously!",
+              "audio": "audio/10.09/05.mp3"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "constamment",
+              "ipa": "kɔ̃stamɑ̃",
+              "say": "koh(n)ss-tah-MAH(N)",
+              "audio": "audio/10.09/14.mp3"
+            }
+          ],
+          "en": "constantly",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Il a plu constamment.",
+              "en": "It rained constantly."
+            },
+            {
+              "fr": "Il parle constamment.",
+              "en": "He talks constantly."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "différemment",
+              "ipa": "difeʁamɑ̃",
+              "say": "dee-fay-rah-MAH(N)",
+              "audio": "audio/10.09/08.mp3"
+            }
+          ],
+          "en": "differently",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "J’ai fait différemment.",
+              "en": "I did it differently."
+            },
+            {
+              "fr": "Elle pense différemment.",
+              "en": "She thinks differently."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "gentiment",
+              "ipa": "ʒɑ̃timɑ̃",
+              "say": "zhah(n)-tee-MAH(N)",
+              "audio": "audio/10.09/04.mp3"
+            }
+          ],
+          "en": "kindly, nicely",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Il a répondu gentiment.",
+              "en": "He answered kindly."
+            },
+            {
+              "fr": "Demande gentiment.",
+              "en": "Ask nicely."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "brièvement",
+              "ipa": "bʁijɛvmɑ̃",
+              "say": "bree-yev-MAH(N)",
+              "audio": "audio/10.09/09.mp3"
+            }
+          ],
+          "en": "briefly",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Il a expliqué brièvement.",
+              "en": "He explained briefly."
+            },
+            {
+              "fr": "On s’est vus brièvement.",
+              "en": "We saw each other briefly."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "faussement",
+              "ipa": "fosmɑ̃",
+              "say": "fohss-MAH(N)",
+              "audio": "audio/10.09/03.mp3"
+            }
+          ],
+          "en": "falsely",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "un air faussement triste",
+              "en": "a falsely sad look"
+            },
+            {
+              "fr": "On l’a faussement accusé.",
+              "en": "He was falsely accused."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "admirablement",
+              "ipa": "admiʁabləmɑ̃",
+              "say": "ahd-mee-rah-bluh-MAH(N)"
+            }
+          ],
+          "en": "admirably",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Elle a admirablement chanté.",
+              "en": "She sang admirably."
+            },
+            {
+              "fr": "C’est admirablement écrit.",
+              "en": "It’s admirably written."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "mieux",
+              "ipa": "mjø",
+              "say": "MYUH"
+            }
+          ],
+          "en": "better",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Ça va mieux ?",
+              "en": "Are you feeling better?"
+            },
+            {
+              "fr": "Elle a mieux dormi hier.",
+              "en": "She slept better last night."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "mal",
+              "ipa": "mal",
+              "say": "MAHL"
+            }
+          ],
+          "en": "badly",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "J’ai mal dormi.",
+              "en": "I slept badly."
+            },
+            {
+              "fr": "Il a mal compris.",
+              "en": "He misunderstood."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "presque",
+              "ipa": "pʁɛskə",
+              "say": "press-KUH"
+            }
+          ],
+          "en": "almost",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "J’ai presque fini.",
+              "en": "I’m almost done."
+            },
+            {
+              "fr": "Il est presque midi.",
+              "en": "It’s almost noon."
+            }
+          ]
+        }
+      ]
     }
   ]
 }
