@@ -1,0 +1,68 @@
+{
+  "grammar": [
+    {
+      "title": "1. The past with avoir",
+      "body": [
+        "To say what you did, use avoir in the present plus a past form: J’ai mangé means “I ate” or “I have eaten”.",
+        "For -er verbs, the past form ends in -é: parler, parlé. Most -ir verbs end in -i (fini), and most -re verbs end in -u (perdu)."
+      ],
+      "table": {
+        "headers": [
+          "Person",
+          "manger",
+          "finir"
+        ],
+        "rows": [
+          [
+            "je",
+            "ai mangé",
+            "ai fini"
+          ],
+          [
+            "tu",
+            "as mangé",
+            "as fini"
+          ],
+          [
+            "il, elle, on",
+            "a mangé",
+            "a fini"
+          ],
+          [
+            "nous",
+            "avons mangé",
+            "avons fini"
+          ],
+          [
+            "vous",
+            "avez mangé",
+            "avez fini"
+          ],
+          [
+            "ils, elles",
+            "ont mangé",
+            "ont fini"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "fr": "J’ai fini mon travail.",
+          "en": "I finished my work.",
+          "audio": "audio/13.02/01.mp3"
+        },
+        {
+          "fr": "Nous avons dîné à huit heures.",
+          "en": "We had dinner at eight.",
+          "audio": "audio/13.02/02.mp3"
+        },
+        {
+          "fr": "Elle a perdu ses clés.",
+          "en": "She lost her keys.",
+          "audio": "audio/13.02/03.mp3"
+        }
+      ]
+    }
+  ],
+  "expressions": []
+}
