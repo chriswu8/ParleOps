@@ -275,6 +275,27 @@
           "en": "She ate neither meat nor fish."
         }
       ]
+    },
+    {
+      "title": "10. S’asseoir, and body parts",
+      "body": [
+        "S’asseoir (to sit down) is irregular: je m’assieds, il s’assied, nous nous asseyons. You will also hear je m’assois.",
+        "With body parts, French says “the”, not “my”: je me lave les mains."
+      ],
+      "examples": [
+        {
+          "fr": "Assieds-toi !",
+          "en": "Sit down!"
+        },
+        {
+          "fr": "Il se brossait les dents.",
+          "en": "He was brushing his teeth."
+        },
+        {
+          "fr": "Asseyez-vous, je vous en prie.",
+          "en": "Please have a seat."
+        }
+      ]
     }
   ],
   "expressions": [
