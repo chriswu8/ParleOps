@@ -94,6 +94,74 @@
           "audio": "audio/07.09/02.mp3"
         }
       ]
+    },
+    {
+      "type": "fill",
+      "title": "Fill in the blank",
+      "instructions": "Type the missing word. Missing accents are accepted, and the correct spelling is shown.",
+      "items": [
+        {
+          "fr": "Je vais à la banque.",
+          "en": "I’m going to the bank.",
+          "prompt": "Je ___ à la banque.",
+          "answer": "vais",
+          "hint": "I’m going to the bank.",
+          "audio": "audio/09.09/01-question.mp3"
+        },
+        {
+          "fr": "Comment vont les enfants ?",
+          "en": "How are the children?",
+          "prompt": "Comment ___ les enfants ?",
+          "answer": "vont",
+          "hint": "How are the children?",
+          "audio": "audio/06.01/06.mp3"
+        },
+        {
+          "fr": "Je vais au parc.",
+          "en": "I’m going to the park.",
+          "prompt": "Je vais ___ parc.",
+          "answer": "au",
+          "hint": "I’m going to the park."
+        },
+        {
+          "fr": "J’habite à côté du parc.",
+          "en": "I live next to the park.",
+          "prompt": "J’habite à côté ___ parc.",
+          "answer": "du",
+          "hint": "I live next to the park."
+        },
+        {
+          "fr": "Où est la librairie ?",
+          "en": "Where is the bookstore?",
+          "prompt": "___ est la librairie ?",
+          "answer": "Où",
+          "hint": "Where is the bookstore?",
+          "audio": "audio/03.12/08.mp3"
+        },
+        {
+          "fr": "Il faut tourner à gauche au coin.",
+          "en": "You have to turn left at the corner.",
+          "prompt": "Il faut tourner à ___ au coin.",
+          "answer": "gauche",
+          "hint": "You have to turn left at the corner.",
+          "audio": "audio/10.11/02.mp3"
+        },
+        {
+          "fr": "Allez tout droit.",
+          "en": "Go straight ahead.",
+          "prompt": "Allez tout ___.",
+          "answer": "droit",
+          "hint": "Go straight ahead."
+        },
+        {
+          "fr": "Nous préférons aller à pied.",
+          "en": "We prefer to go on foot.",
+          "prompt": "Nous préférons aller à ___.",
+          "answer": "pied",
+          "hint": "We prefer to go on foot.",
+          "audio": "audio/07.09/02.mp3"
+        }
+      ]
     }
   ]
 }
