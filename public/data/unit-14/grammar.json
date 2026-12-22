@@ -181,6 +181,65 @@
           "en": "The king drinks milk."
         }
       ]
+    },
+    {
+      "title": "4. Spellings of the nasal vowels",
+      "body": [
+        "French has three common nasal vowels, but many ways to write them. M replaces n before p and b.",
+        "If a vowel or a second n or m follows, the sound is not nasal: bon is nasal, bonne is not."
+      ],
+      "table": {
+        "headers": [
+          "Sound",
+          "Letters",
+          "Example"
+        ],
+        "rows": [
+          [
+            "ah(n)",
+            "an, am, en, em",
+            "blanc, la chambre, le vent, le temps"
+          ],
+          [
+            "eh(n)",
+            "in, im, ain, aim, ein, yn, un",
+            "le vin, simple, le pain, plein, lundi"
+          ],
+          [
+            "oh(n)",
+            "on, om",
+            "le pont, le nom"
+          ],
+          [
+            "yeh(n)",
+            "ien",
+            "bien, le chien"
+          ],
+          [
+            "weh(n)",
+            "oin",
+            "loin, le point"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "fr": "Mon oncle a faim.",
+          "en": "My uncle is hungry."
+        },
+        {
+          "fr": "Cent enfants chantent ensemble.",
+          "en": "A hundred children are singing together."
+        },
+        {
+          "fr": "Les musiciens viennent de loin.",
+          "en": "The musicians come from far away."
+        },
+        {
+          "fr": "Lundi matin, il prend un bain.",
+          "en": "On Monday morning he takes a bath."
+        }
+      ]
     }
   ],
   "expressions": []
