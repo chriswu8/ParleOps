@@ -577,6 +577,243 @@
           ]
         }
       ]
+    },
+    {
+      "title": "Government and history",
+      "extra": true,
+      "words": [
+        {
+          "forms": [
+            {
+              "fr": "le gouvernement",
+              "ipa": "lə ɡuvɛʁnəmɑ̃",
+              "say": "luh goo-vehr-nuh-MAH(N)",
+              "gender": "m."
+            }
+          ],
+          "en": "the government",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Le gouvernement a changé.",
+              "en": "The government has changed."
+            },
+            {
+              "fr": "un nouveau gouvernement",
+              "en": "a new government"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "l’élection",
+              "ipa": "lelɛksjɔ̃",
+              "say": "lay-lek-SYOH(N)",
+              "gender": "f."
+            }
+          ],
+          "en": "the election",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "les élections de mai",
+              "en": "the May elections"
+            },
+            {
+              "fr": "gagner une élection",
+              "en": "to win an election"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "voter",
+              "ipa": "vɔte",
+              "say": "voh-TAY"
+            }
+          ],
+          "en": "to vote",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "J’ai voté ce matin.",
+              "en": "I voted this morning."
+            },
+            {
+              "fr": "Pour qui votez-vous ?",
+              "en": "Who are you voting for?"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le citoyen",
+              "ipa": "lə sitwajɛ̃",
+              "say": "luh see-twah-YEH(N)",
+              "gender": "m."
+            },
+            {
+              "fr": "la citoyenne",
+              "ipa": "la sitwajɛn",
+              "say": "lah see-twah-YEN",
+              "gender": "f."
+            }
+          ],
+          "en": "the citizen",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "un citoyen canadien",
+              "en": "a Canadian citizen"
+            },
+            {
+              "fr": "Chaque citoyenne peut voter.",
+              "en": "Every citizen can vote."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la grève",
+              "ipa": "la ɡʁɛv",
+              "say": "lah GREV",
+              "gender": "f."
+            }
+          ],
+          "en": "the strike",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Les trains sont en grève.",
+              "en": "The trains are on strike."
+            },
+            {
+              "fr": "faire grève",
+              "en": "to go on strike"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la paix",
+              "ipa": "la pɛ",
+              "say": "lah PEH",
+              "gender": "f."
+            }
+          ],
+          "en": "the peace",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Fichez-moi la paix !",
+              "en": "Leave me in peace!"
+            },
+            {
+              "fr": "un traité de paix",
+              "en": "a peace treaty"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le roi",
+              "ipa": "lə ʁwa",
+              "say": "luh RWAH",
+              "gender": "m."
+            },
+            {
+              "fr": "la reine",
+              "ipa": "la ʁɛn",
+              "say": "lah REN",
+              "gender": "f."
+            }
+          ],
+          "en": "the king, the queen",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "le roi de France",
+              "en": "the king of France"
+            },
+            {
+              "fr": "La reine habite ce château.",
+              "en": "The queen lives in this castle."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le siècle",
+              "ipa": "lə sjɛkl",
+              "say": "luh SYEKL",
+              "gender": "m."
+            }
+          ],
+          "en": "the century",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "au dix-huitième siècle",
+              "en": "in the eighteenth century"
+            },
+            {
+              "fr": "une maison du siècle dernier",
+              "en": "a house from the last century"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le Moyen Âge",
+              "ipa": "lə mwajɛn‿aʒ",
+              "say": "luh mwah-yeh-NAHZH",
+              "gender": "m."
+            }
+          ],
+          "en": "the Middle Ages",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "une ville du Moyen Âge",
+              "en": "a medieval town"
+            },
+            {
+              "fr": "la vie au Moyen Âge",
+              "en": "life in the Middle Ages"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la révolution",
+              "ipa": "la ʁevɔlysjɔ̃",
+              "say": "lah ray-voh-lew-SYOH(N)",
+              "gender": "f."
+            }
+          ],
+          "en": "the revolution",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "la Révolution française",
+              "en": "the French Revolution"
+            },
+            {
+              "fr": "une petite révolution",
+              "en": "a small revolution"
+            }
+          ]
+        }
+      ]
     }
   ]
 }
