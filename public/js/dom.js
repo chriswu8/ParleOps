@@ -7,10 +7,17 @@ export function h(tag, props = {}, ...children) {
     else if (key === 'class') node.className = value;
     else node.setAttribute(key, value === true ? '' : value);
   }
-  node.append(...children.flat().filter((child) => child !== null && child !== undefined));
+  node.append(...children.flat(Infinity).filter((child) => child !== null && child !== undefined));
   return node;
 }
 
 export function french(text, className) {
   return h('span', { lang: 'fr', class: className }, text);
+}
+
+// Explanations mark French words with asterisks: "Say *aux*, not *à les*."
+export function withFrench(text) {
+  return text
+    .split('*')
+    .map((part, index) => (index % 2 === 1 ? h('i', { lang: 'fr', class: 'mark-fr' }, part) : part));
 }
