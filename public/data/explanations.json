@@ -14522,5 +14522,128 @@
     },
     "meaning": "To want.",
     "mistake": "*Je veux* sounds blunt when you ask for something. In a shop, say *je voudrais*."
+  },
+  "je-voudrais": {
+    "headword": "je voudrais",
+    "literal": "I would want",
+    "words": [
+      {
+        "word": "je",
+        "en": "I"
+      },
+      {
+        "word": "voudrais",
+        "en": "would like"
+      }
+    ],
+    "picture": {
+      "meaning": "🙏"
+    },
+    "meaning": "I would like. It is the polite way to ask."
+  },
+  "connu": {
+    "headword": "connu",
+    "picture": {
+      "meaning": "🌟"
+    },
+    "meaning": "The past form of *connaître*. As an adjective, it means well known."
+  },
+  "plu": {
+    "headword": "plu",
+    "picture": {
+      "meaning": "🎁🌧️"
+    },
+    "meaning": "The past form of two verbs: *il a plu* is “it rained”, and *ça m’a plu* is “I liked it”."
+  },
+  "sentir": {
+    "headword": "sentir",
+    "picture": {
+      "meaning": "👃"
+    },
+    "meaning": "To smell or to feel.",
+    "mistake": "For how you feel yourself, use *se sentir*: *je me sens bien*."
+  },
+  "decu": {
+    "headword": "déçu",
+    "picture": {
+      "meaning": "😞"
+    },
+    "meaning": "Disappointed.",
+    "mistake": "It is not “deceived”, which is *trompé*.",
+    "articles": [
+      "false-friends"
+    ]
+  },
+  "la-deception": {
+    "headword": "la déception",
+    "picture": {
+      "meaning": "😞"
+    },
+    "meaning": "Disappointment.",
+    "mistake": "It is not “deception”, which is *une tromperie*.",
+    "articles": [
+      "false-friends"
+    ]
+  },
+  "decevoir": {
+    "headword": "décevoir",
+    "picture": {
+      "meaning": "😞"
+    },
+    "meaning": "To disappoint.",
+    "mistake": "It is not “to deceive”, which is *tromper*.",
+    "articles": [
+      "false-friends"
+    ]
+  },
+  "le-journal": {
+    "headword": "le journal",
+    "picture": {
+      "meaning": "📰"
+    },
+    "meaning": "A newspaper, the news on TV, or a diary."
+  },
+  "la-lecture": {
+    "headword": "la lecture",
+    "picture": {
+      "meaning": "📖"
+    },
+    "meaning": "Reading.",
+    "mistake": "A lecture at a university is *une conférence* or *un cours*.",
+    "articles": [
+      "false-friends"
+    ]
+  },
+  "le-roman": {
+    "headword": "le roman",
+    "picture": {
+      "meaning": "📖"
+    },
+    "meaning": "A novel.",
+    "mistake": "It looks like “Roman”, which is *romain*.",
+    "articles": [
+      "false-friends"
+    ]
+  },
+  "l-editeur": {
+    "headword": "l’éditeur",
+    "picture": {
+      "meaning": "📚🏢"
+    },
+    "meaning": "A publisher.",
+    "mistake": "The person who corrects a text is *un correcteur* or *un rédacteur*.",
+    "articles": [
+      "false-friends"
+    ]
+  },
+  "le-manuel": {
+    "headword": "le manuel",
+    "picture": {
+      "meaning": "📘"
+    },
+    "meaning": "A textbook or a manual.",
+    "articles": [
+      "false-friends"
+    ]
   }
 }
