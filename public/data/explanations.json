@@ -12182,5 +12182,280 @@
     "articles": [
       "words-built-from-words"
     ]
+  },
+  "le-coffre-fort": {
+    "headword": "le coffre-fort",
+    "literal": "strong chest",
+    "words": [
+      {
+        "word": "coffre",
+        "en": "chest, box"
+      },
+      {
+        "word": "fort",
+        "en": "strong"
+      }
+    ],
+    "picture": {
+      "meaning": "🔐"
+    },
+    "meaning": "A safe.",
+    "articles": [
+      "words-built-from-words"
+    ]
+  },
+  "la-demi-pension": {
+    "headword": "la demi-pension",
+    "words": [
+      {
+        "word": "demi",
+        "en": "half"
+      },
+      {
+        "word": "pension",
+        "en": "meals at a hotel, board"
+      }
+    ],
+    "picture": {
+      "meaning": "🍽️"
+    },
+    "meaning": "A hotel price that includes breakfast and one other meal.",
+    "mistake": "*Une pension* can also be the money a retired person receives, but *la retraite* is more common for that.",
+    "articles": [
+      "words-built-from-words"
+    ]
+  },
+  "arriver-a": {
+    "headword": "arriver à",
+    "literal": "to arrive at",
+    "words": [
+      {
+        "word": "arriver",
+        "en": "to arrive"
+      },
+      {
+        "word": "à",
+        "en": "to, at"
+      }
+    ],
+    "picture": {
+      "meaning": "🏁"
+    },
+    "meaning": "With a verb after it, it means to manage to do something: *j’arrive à dormir*.",
+    "mistake": "With a place, it keeps its normal sense: *j’arrive à* Paris.",
+    "articles": [
+      "verbs-with-a-and-de"
+    ]
+  },
+  "tenir-a": {
+    "headword": "tenir à",
+    "literal": "to hold to",
+    "words": [
+      {
+        "word": "tenir",
+        "en": "to hold"
+      },
+      {
+        "word": "à",
+        "en": "to, at"
+      }
+    ],
+    "picture": {
+      "meaning": "🤲❤️"
+    },
+    "meaning": "To care a lot about something, or to insist on doing it.",
+    "articles": [
+      "verbs-with-a-and-de"
+    ]
+  },
+  "demander-de": {
+    "headword": "demander de",
+    "literal": "to ask of",
+    "words": [
+      {
+        "word": "demander",
+        "en": "to ask"
+      },
+      {
+        "word": "de",
+        "en": "of"
+      }
+    ],
+    "picture": {
+      "meaning": "🙋"
+    },
+    "meaning": "To ask someone to do something.",
+    "mistake": "It is softer than it looks. *Demander* is “to ask”. To demand is *exiger*.",
+    "articles": [
+      "verbs-with-a-and-de"
+    ]
+  },
+  "se-souvenir-de": {
+    "headword": "se souvenir de",
+    "literal": "to remind oneself of",
+    "words": [
+      {
+        "word": "se",
+        "en": "oneself"
+      },
+      {
+        "word": "souvenir",
+        "en": "to remember"
+      },
+      {
+        "word": "de",
+        "en": "of"
+      }
+    ],
+    "picture": {
+      "meaning": "🧠"
+    },
+    "meaning": "To remember.",
+    "mistake": "*Se rappeler* means the same but takes no *de*: *je me rappelle ce jour*.",
+    "articles": [
+      "verbs-with-se"
+    ]
+  },
+  "se-passer-de": {
+    "headword": "se passer de",
+    "literal": "to pass oneself of",
+    "words": [
+      {
+        "word": "se",
+        "en": "oneself"
+      },
+      {
+        "word": "passer",
+        "en": "to pass, to spend"
+      },
+      {
+        "word": "de",
+        "en": "of"
+      }
+    ],
+    "picture": {
+      "meaning": "🙅"
+    },
+    "meaning": "To do without something: *je me passe de sucre*.",
+    "mistake": "*Se passer* alone means “to happen”: *qu’est-ce qui se passe ?*",
+    "articles": [
+      "verbs-with-se"
+    ]
+  },
+  "se-tromper-de": {
+    "headword": "se tromper de",
+    "literal": "to deceive oneself of",
+    "words": [
+      {
+        "word": "se",
+        "en": "oneself"
+      },
+      {
+        "word": "tromper",
+        "en": "to deceive"
+      },
+      {
+        "word": "de",
+        "en": "of"
+      }
+    ],
+    "picture": {
+      "meaning": "🔀"
+    },
+    "meaning": "To get the wrong one: *je me suis trompé de bus*, “I took the wrong bus”.",
+    "articles": [
+      "verbs-with-se"
+    ]
+  },
+  "se-marier-avec": {
+    "headword": "se marier avec",
+    "literal": "to marry oneself with",
+    "words": [
+      {
+        "word": "se",
+        "en": "oneself"
+      },
+      {
+        "word": "marier",
+        "en": "to marry"
+      },
+      {
+        "word": "avec",
+        "en": "with"
+      }
+    ],
+    "picture": {
+      "meaning": "💍"
+    },
+    "meaning": "To marry someone.",
+    "mistake": "*Épouser* takes no *avec*: *il épouse* Léa.",
+    "articles": [
+      "verbs-with-se"
+    ]
+  },
+  "se-lever": {
+    "headword": "se lever",
+    "literal": "to raise oneself",
+    "words": [
+      {
+        "word": "se",
+        "en": "oneself"
+      },
+      {
+        "word": "lever",
+        "en": "to raise, rising"
+      }
+    ],
+    "picture": {
+      "meaning": "🛏️⬆️"
+    },
+    "meaning": "To get up. You raise yourself out of bed. The small word *me*, *te* or *se* says that you do it to yourself.",
+    "mistake": "*Se réveiller* is to wake up. *Se lever* is to leave the bed.",
+    "articles": [
+      "verbs-with-se"
+    ]
+  },
+  "se-laver": {
+    "headword": "se laver",
+    "literal": "to wash oneself",
+    "words": [
+      {
+        "word": "se",
+        "en": "oneself"
+      },
+      {
+        "word": "laver",
+        "en": "to wash"
+      }
+    ],
+    "picture": {
+      "meaning": "🧼"
+    },
+    "meaning": "To wash. Without *se*, you wash something else: *je lave la voiture*.",
+    "articles": [
+      "verbs-with-se"
+    ]
+  },
+  "se-coucher": {
+    "headword": "se coucher",
+    "literal": "to lay oneself down",
+    "words": [
+      {
+        "word": "se",
+        "en": "oneself"
+      },
+      {
+        "word": "coucher",
+        "en": "to lay down, going to bed"
+      }
+    ],
+    "picture": {
+      "meaning": "🛏️⬇️"
+    },
+    "meaning": "To go to bed.",
+    "mistake": "*Se coucher* is to go to bed. *S’endormir* is to fall asleep.",
+    "articles": [
+      "verbs-with-se"
+    ]
   }
 }
