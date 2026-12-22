@@ -26,6 +26,7 @@ export function renderAudioControls(container) {
     toggleGroup('Speed', 'rate', [
       [1, '1.0x'],
       [0.75, '0.75x'],
+      [0.5, '0.5x'],
     ]),
     toggleGroup('Text to speech accent', 'lang', [
       ['fr-FR', 'France'],
