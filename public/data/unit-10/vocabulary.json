@@ -581,6 +581,162 @@
           ]
         }
       ]
+    },
+    {
+      "title": "When and what next",
+      "extra": true,
+      "words": [
+        {
+          "forms": [
+            {
+              "fr": "avant-hier",
+              "ipa": "avɑ̃jɛʁ",
+              "say": "ah-vah(n)-YEHR"
+            }
+          ],
+          "en": "the day before yesterday",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Je l’ai vu avant-hier.",
+              "en": "I saw him the day before yesterday."
+            },
+            {
+              "fr": "Avant-hier, il a neigé.",
+              "en": "It snowed the day before yesterday."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "hier matin",
+              "ipa": "jɛʁ matɛ̃",
+              "say": "yehr mah-TEH(N)"
+            }
+          ],
+          "en": "yesterday morning",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Hier matin, j’ai couru.",
+              "en": "Yesterday morning, I ran."
+            },
+            {
+              "fr": "Il est parti hier matin.",
+              "en": "He left yesterday morning."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "hier après-midi",
+              "ipa": "jɛʁ apʁɛmidi",
+              "say": "yehr ah-preh-mee-DEE"
+            }
+          ],
+          "en": "yesterday afternoon",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Hier après-midi, on a joué aux cartes.",
+              "en": "Yesterday afternoon, we played cards."
+            },
+            {
+              "fr": "Elle a téléphoné hier après-midi.",
+              "en": "She called yesterday afternoon."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la semaine passée",
+              "ipa": "la səmɛn pase",
+              "say": "lah suh-men pah-SAY",
+              "gender": "f."
+            }
+          ],
+          "en": "last week",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "La semaine passée, j’ai vu un film.",
+              "en": "Last week, I saw a movie."
+            },
+            {
+              "fr": "Ils ont gagné la semaine passée.",
+              "en": "They won last week."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "l’année passée",
+              "ipa": "lane pase",
+              "say": "lah-nay pah-SAY",
+              "gender": "f."
+            }
+          ],
+          "en": "last year",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "L’année passée, je suis allé en France.",
+              "en": "Last year, I went to France. (a man speaking)",
+              "voice": "male"
+            },
+            {
+              "fr": "C’était l’année passée.",
+              "en": "It was last year."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "ce jour-là",
+              "ipa": "sə ʒuʁla",
+              "say": "suh zhoor-LAH"
+            }
+          ],
+          "en": "that day",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Ce jour-là, il a plu.",
+              "en": "It rained that day."
+            },
+            {
+              "fr": "J’ai rencontré Marc ce jour-là.",
+              "en": "I met Marc that day."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "combien de temps",
+              "ipa": "kɔ̃bjɛ̃ də tɑ̃",
+              "say": "koh(n)-byeh(n) duh TAH(N)"
+            }
+          ],
+          "en": "how long",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Combien de temps es-tu resté ?",
+              "en": "How long did you stay?"
+            },
+            {
+              "fr": "Ça a duré combien de temps ?",
+              "en": "How long did it last?"
+            }
+          ]
+        }
+      ]
     }
   ]
 }
