@@ -296,6 +296,27 @@
           "en": "Please have a seat."
         }
       ]
+    },
+    {
+      "title": "11. Yes, me too, me neither",
+      "body": [
+        "Use si, not oui, to say yes to a negative question. Moi aussi means “me too”, and moi non plus means “me neither”.",
+        "Some words come in pairs: toujours and jamais, déjà and pas encore, encore and plus, partout and nulle part."
+      ],
+      "examples": [
+        {
+          "fr": "Tu n’aimais pas l’école ? Si !",
+          "en": "You didn’t like school? Yes, I did!"
+        },
+        {
+          "fr": "Je n’ai pas dormi. Moi non plus.",
+          "en": "I didn’t sleep. Me neither."
+        },
+        {
+          "fr": "Le chat n’est nulle part.",
+          "en": "The cat isn’t anywhere."
+        }
+      ]
     }
   ],
   "expressions": [
