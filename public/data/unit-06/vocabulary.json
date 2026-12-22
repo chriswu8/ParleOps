@@ -1462,6 +1462,474 @@
           ]
         }
       ]
+    },
+    {
+      "title": "Land and water",
+      "extra": true,
+      "words": [
+        {
+          "forms": [
+            {
+              "fr": "la terre",
+              "ipa": "la tɛʁ",
+              "say": "lah TEHR",
+              "gender": "f."
+            }
+          ],
+          "en": "the earth, the soil",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "La terre est sèche.",
+              "en": "The soil is dry."
+            },
+            {
+              "fr": "La Terre tourne.",
+              "en": "The Earth turns."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le continent",
+              "ipa": "lə kɔ̃tinɑ̃",
+              "say": "luh koh(n)-tee-NAH(N)",
+              "gender": "m."
+            }
+          ],
+          "en": "the continent",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "un grand continent",
+              "en": "a big continent"
+            },
+            {
+              "fr": "L’Afrique est un continent.",
+              "en": "Africa is a continent."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "l’océan",
+              "ipa": "lɔseɑ̃",
+              "say": "loh-say-AH(N)",
+              "gender": "m."
+            }
+          ],
+          "en": "the ocean",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "L’océan est bleu.",
+              "en": "The ocean is blue."
+            },
+            {
+              "fr": "Ils traversent l’océan.",
+              "en": "They’re crossing the ocean."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la vague",
+              "ipa": "la vaɡ",
+              "say": "lah VAHG",
+              "gender": "f."
+            }
+          ],
+          "en": "the wave",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "une grande vague",
+              "en": "a big wave"
+            },
+            {
+              "fr": "J’écoute les vagues.",
+              "en": "I’m listening to the waves."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le sable",
+              "ipa": "lə sabl",
+              "say": "luh SAHBL",
+              "gender": "m."
+            }
+          ],
+          "en": "the sand",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Le sable est chaud.",
+              "en": "The sand is hot."
+            },
+            {
+              "fr": "Il joue dans le sable.",
+              "en": "He’s playing in the sand."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la côte",
+              "ipa": "la kot",
+              "say": "lah KOHT",
+              "gender": "f."
+            }
+          ],
+          "en": "the coast",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "une route le long de la côte",
+              "en": "a road along the coast"
+            },
+            {
+              "fr": "La côte est belle.",
+              "en": "The coast is beautiful."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la baie",
+              "ipa": "la bɛ",
+              "say": "lah BEH",
+              "gender": "f."
+            }
+          ],
+          "en": "the bay",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Le bateau est dans la baie.",
+              "en": "The boat is in the bay."
+            },
+            {
+              "fr": "une baie tranquille",
+              "en": "a quiet bay"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la falaise",
+              "ipa": "la falɛz",
+              "say": "lah fah-LEZ",
+              "gender": "f."
+            }
+          ],
+          "en": "the cliff",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "La falaise est haute.",
+              "en": "The cliff is high."
+            },
+            {
+              "fr": "Attention à la falaise !",
+              "en": "Watch out for the cliff!"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la dune",
+              "ipa": "la dyn",
+              "say": "lah DEWN",
+              "gender": "f."
+            }
+          ],
+          "en": "the sand dune",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "On monte sur la dune.",
+              "en": "We’re climbing the dune."
+            },
+            {
+              "fr": "La dune est très haute.",
+              "en": "The dune is very high."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le désert",
+              "ipa": "lə dezɛʁ",
+              "say": "luh day-ZEHR",
+              "gender": "m."
+            }
+          ],
+          "en": "the desert",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Il fait chaud dans le désert.",
+              "en": "It’s hot in the desert."
+            },
+            {
+              "fr": "Le désert est silencieux.",
+              "en": "The desert is silent."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le lac",
+              "ipa": "lə lak",
+              "say": "luh LAHK",
+              "gender": "m."
+            }
+          ],
+          "en": "the lake",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "On nage dans le lac.",
+              "en": "We swim in the lake."
+            },
+            {
+              "fr": "Le lac est froid.",
+              "en": "The lake is cold."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la rivière",
+              "ipa": "la ʁivjɛʁ",
+              "say": "lah ree-VYEHR",
+              "gender": "f."
+            }
+          ],
+          "en": "the river",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "La rivière est rapide.",
+              "en": "The river is fast."
+            },
+            {
+              "fr": "une maison près de la rivière",
+              "en": "a house near the river"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le fleuve",
+              "ipa": "lə flœv",
+              "say": "luh FLUHV",
+              "gender": "m."
+            }
+          ],
+          "en": "the river (that reaches the sea)",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Le Saint-Laurent est un fleuve.",
+              "en": "The St. Lawrence is a river."
+            },
+            {
+              "fr": "Le fleuve est large.",
+              "en": "The river is wide."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le ruisseau",
+              "ipa": "lə ʁɥiso",
+              "say": "luh rwee-SOH",
+              "gender": "m."
+            }
+          ],
+          "en": "the stream",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Un ruisseau traverse le jardin.",
+              "en": "A stream runs through the garden."
+            },
+            {
+              "fr": "L’eau du ruisseau est froide.",
+              "en": "The water in the stream is cold."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le marais",
+              "ipa": "lə maʁɛ",
+              "say": "luh mah-REH",
+              "gender": "m."
+            }
+          ],
+          "en": "the marsh",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Il y a des oiseaux dans le marais.",
+              "en": "There are birds in the marsh."
+            },
+            {
+              "fr": "Le marais est grand.",
+              "en": "The marsh is big."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la colline",
+              "ipa": "la kɔlin",
+              "say": "lah koh-LEEN",
+              "gender": "f."
+            }
+          ],
+          "en": "the hill",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "La maison est sur la colline.",
+              "en": "The house is on the hill."
+            },
+            {
+              "fr": "une petite colline verte",
+              "en": "a small green hill"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la vallée",
+              "ipa": "la vale",
+              "say": "lah vah-LAY",
+              "gender": "f."
+            }
+          ],
+          "en": "the valley",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "La vallée est verte.",
+              "en": "The valley is green."
+            },
+            {
+              "fr": "un village dans la vallée",
+              "en": "a village in the valley"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la plaine",
+              "ipa": "la plɛn",
+              "say": "lah PLEN",
+              "gender": "f."
+            }
+          ],
+          "en": "the plain",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Le vent souffle sur la plaine.",
+              "en": "The wind blows over the plain."
+            },
+            {
+              "fr": "une grande plaine",
+              "en": "a big plain"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le canyon",
+              "ipa": "lə kanjɔn",
+              "say": "luh kah-NYUN",
+              "gender": "m."
+            }
+          ],
+          "en": "the canyon",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Le canyon est profond.",
+              "en": "The canyon is deep."
+            },
+            {
+              "fr": "On visite le canyon.",
+              "en": "We’re visiting the canyon."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la roche",
+              "ipa": "la ʁɔʃ",
+              "say": "lah RUSH",
+              "gender": "f."
+            }
+          ],
+          "en": "the rock",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "une roche rouge",
+              "en": "a red rock"
+            },
+            {
+              "fr": "La roche est dure.",
+              "en": "The rock is hard."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la grotte",
+              "ipa": "la ɡʁɔt",
+              "say": "lah GRUT",
+              "gender": "f."
+            }
+          ],
+          "en": "the cave",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "La grotte est froide.",
+              "en": "The cave is cold."
+            },
+            {
+              "fr": "On va visiter la grotte.",
+              "en": "We’re going to visit the cave."
+            }
+          ]
+        }
+      ]
     }
   ]
 }
