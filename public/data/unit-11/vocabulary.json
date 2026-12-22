@@ -3481,6 +3481,433 @@
           ]
         }
       ]
+    },
+    {
+      "title": "Verbs with a special meaning",
+      "extra": true,
+      "words": [
+        {
+          "forms": [
+            {
+              "fr": "s’appeler",
+              "ipa": "saple",
+              "say": "sah-PLAY"
+            }
+          ],
+          "en": "to be called",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Comment s’appelait ton école ?",
+              "en": "What was your school called?"
+            },
+            {
+              "fr": "Il s’appelle Olive.",
+              "en": "His name is Olive."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "s’arrêter de",
+              "ipa": "saʁɛte də",
+              "say": "sah-reh-TAY duh"
+            }
+          ],
+          "en": "to stop",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Il s’est arrêté de pleuvoir.",
+              "en": "It stopped raining."
+            },
+            {
+              "fr": "Le train s’arrête ici.",
+              "en": "The train stops here."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "s’apercevoir de",
+              "ipa": "sapɛʁsəvwaʁ də",
+              "say": "sah-pehr-suh-VWAR duh"
+            }
+          ],
+          "en": "to notice",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Je m’aperçois de mon erreur.",
+              "en": "I notice my mistake."
+            },
+            {
+              "fr": "Il ne s’est aperçu de rien.",
+              "en": "He didn’t notice anything."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "se rendre compte de",
+              "ipa": "sə ʁɑ̃dʁ kɔ̃t də",
+              "say": "suh rah(n)dr KOH(N)T duh"
+            }
+          ],
+          "en": "to realize",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Je me rends compte du problème.",
+              "en": "I realize there’s a problem."
+            },
+            {
+              "fr": "Tu te rends compte ?",
+              "en": "Can you believe it?"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "se souvenir de",
+              "ipa": "sə suvniʁ də",
+              "say": "suh soov-NEER duh"
+            }
+          ],
+          "en": "to remember",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Je me souviens de mon enfance.",
+              "en": "I remember my childhood."
+            },
+            {
+              "fr": "Tu te souviens de moi ?",
+              "en": "Do you remember me?"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "se rappeler",
+              "ipa": "sə ʁaple",
+              "say": "suh rah-PLAY"
+            }
+          ],
+          "en": "to recall",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Je me rappelle son nom.",
+              "en": "I recall his name."
+            },
+            {
+              "fr": "Rappelle-toi !",
+              "en": "Remember!"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "se décider à",
+              "ipa": "sə deside a",
+              "say": "suh day-see-DAY ah"
+            }
+          ],
+          "en": "to make up your mind to",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Il se décide à parler.",
+              "en": "He’s making up his mind to speak."
+            },
+            {
+              "fr": "Décide-toi !",
+              "en": "Make up your mind!"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "se dépêcher de",
+              "ipa": "sə depɛʃe də",
+              "say": "suh day-peh-SHAY duh"
+            }
+          ],
+          "en": "to hurry",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Dépêche-toi !",
+              "en": "Hurry up!"
+            },
+            {
+              "fr": "On se dépêchait de rentrer.",
+              "en": "We used to hurry home."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "se mettre à",
+              "ipa": "sə mɛtʁ a",
+              "say": "suh METR ah"
+            }
+          ],
+          "en": "to start",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Il se met à pleurer.",
+              "en": "He starts to cry."
+            },
+            {
+              "fr": "Elle s’est mise à rire.",
+              "en": "She started laughing."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "s’occuper de",
+              "ipa": "sɔkype də",
+              "say": "soh-kew-PAY duh"
+            }
+          ],
+          "en": "to take care of",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Je m’occupe des enfants.",
+              "en": "I’m taking care of the children."
+            },
+            {
+              "fr": "Elle s’occupait du jardin.",
+              "en": "She took care of the garden."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "se passer de",
+              "ipa": "sə pase də",
+              "say": "suh pah-SAY duh"
+            }
+          ],
+          "en": "to do without",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Je ne peux pas me passer de café.",
+              "en": "I can’t do without coffee."
+            },
+            {
+              "fr": "On se passait de télé.",
+              "en": "We did without TV."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "se tromper de",
+              "ipa": "sə tʁɔ̃pe də",
+              "say": "suh troh(n)-PAY duh"
+            }
+          ],
+          "en": "to get wrong",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Je me suis trompé de rue.",
+              "en": "I took the wrong street."
+            },
+            {
+              "fr": "Tu te trompes.",
+              "en": "You’re mistaken."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "se fâcher avec",
+              "ipa": "sə faʃe avɛk",
+              "say": "suh fah-SHAY ah-vek"
+            }
+          ],
+          "en": "to get angry with",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Il s’est fâché avec son frère.",
+              "en": "He had a falling-out with his brother."
+            },
+            {
+              "fr": "Ne te fâche pas !",
+              "en": "Don’t get angry!",
+              "audio": "audio/12.12/07.mp3"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "se disputer avec",
+              "ipa": "sə dispyte avɛk",
+              "say": "suh deess-pew-TAY ah-vek"
+            }
+          ],
+          "en": "to argue with",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Je me disputais avec ma sœur.",
+              "en": "I used to argue with my sister."
+            },
+            {
+              "fr": "Ils se disputent.",
+              "en": "They’re arguing."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "s’entendre avec",
+              "ipa": "sɑ̃tɑ̃dʁ avɛk",
+              "say": "sah(n)-TAH(N)DR ah-vek"
+            }
+          ],
+          "en": "to get along with",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Je m’entends bien avec Marc.",
+              "en": "I get along well with Marc."
+            },
+            {
+              "fr": "Ils ne s’entendent pas.",
+              "en": "They don’t get along."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "se marier avec",
+              "ipa": "sə maʁje avɛk",
+              "say": "suh mah-RYAY ah-vek"
+            }
+          ],
+          "en": "to marry",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Mamie s’est mariée avec un musicien.",
+              "en": "Grandma married a musician."
+            },
+            {
+              "fr": "Ils se marient en juin.",
+              "en": "They’re getting married in June."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "se téléphoner",
+              "ipa": "sə telefɔne",
+              "say": "suh tay-lay-foh-NAY"
+            }
+          ],
+          "en": "to phone each other",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "On se téléphone ce soir.",
+              "en": "We’ll talk on the phone tonight."
+            },
+            {
+              "fr": "Ils se téléphonent souvent.",
+              "en": "They phone each other often."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "s’écrire",
+              "ipa": "sekʁiʁ",
+              "say": "say-KREER"
+            }
+          ],
+          "en": "to write to each other",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Nous nous écrivions souvent.",
+              "en": "We used to write to each other often."
+            },
+            {
+              "fr": "On s’écrit ?",
+              "en": "Shall we write to each other?"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "se retrouver",
+              "ipa": "sə ʁətʁuve",
+              "say": "suh ruh-troo-VAY"
+            }
+          ],
+          "en": "to meet up",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "On se retrouve au café.",
+              "en": "We’re meeting at the café."
+            },
+            {
+              "fr": "Nous nous retrouvions ici.",
+              "en": "We used to meet here."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "se revoir",
+              "ipa": "sə ʁəvwaʁ",
+              "say": "suh ruh-VWAR"
+            }
+          ],
+          "en": "to see each other again",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "On se revoit demain ?",
+              "en": "See you again tomorrow?"
+            },
+            {
+              "fr": "Ils se sont revus à Paris.",
+              "en": "They saw each other again in Paris."
+            }
+          ]
+        }
+      ]
     }
   ]
 }
