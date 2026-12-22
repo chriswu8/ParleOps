@@ -333,6 +333,150 @@
           ]
         }
       ]
+    },
+    {
+      "title": "Work and study",
+      "words": [
+        {
+          "forms": [
+            {
+              "fr": "l’étudiant",
+              "ipa": "letydjɑ̃",
+              "say": "lay-tew-DYAH(N)",
+              "gender": "m."
+            },
+            {
+              "fr": "l’étudiante",
+              "ipa": "letydjɑ̃t",
+              "say": "lay-tew-DYAH(N)T",
+              "gender": "f.",
+              "audio": "audio/01.02/04-question.mp3"
+            }
+          ],
+          "en": "the student",
+          "inDialogue": true,
+          "examples": [
+            {
+              "fr": "Je suis étudiante.",
+              "en": "I’m a student. (a woman speaking)",
+              "audio": "audio/03.08/01-question.mp3"
+            },
+            {
+              "fr": "Marc est étudiant à Montréal.",
+              "en": "Marc is a student in Montréal."
+            },
+            {
+              "fr": "Tu es étudiante, n’est-ce pas ?",
+              "en": "You’re a student, aren’t you?",
+              "audio": "audio/03.08/01-answer.mp3"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le professeur",
+              "ipa": "lə pʁɔfɛsœʁ",
+              "say": "luh proh-feh-SUHR",
+              "gender": "m."
+            }
+          ],
+          "en": "the teacher, the professor",
+          "inDialogue": true,
+          "examples": [
+            {
+              "fr": "Êtes-vous professeur ?",
+              "en": "Are you a teacher?",
+              "audio": "audio/03.10/02.mp3"
+            },
+            {
+              "fr": "Charles est professeur. Il est jeune et intelligent.",
+              "en": "Charles is a teacher. He is young and intelligent.",
+              "audio": "audio/02.03/05.mp3"
+            },
+            {
+              "fr": "Le professeur est de Boston.",
+              "en": "The teacher is from Boston."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le médecin",
+              "ipa": "lə medsɛ̃",
+              "say": "luh mayd-SEH(N)",
+              "gender": "m.",
+              "audio": "audio/01.01/11.mp3"
+            }
+          ],
+          "en": "the doctor",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Je suis médecin.",
+              "en": "I’m a doctor."
+            },
+            {
+              "fr": "Ils sont médecins. Elle est dentiste.",
+              "en": "They are doctors. She is a dentist.",
+              "audio": "audio/02.02/02.mp3"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "l’ingénieur",
+              "ipa": "lɛ̃ʒenjœʁ",
+              "say": "leh(n)-zhay-NYUHR",
+              "gender": "m.",
+              "audio": "audio/01.01/07.mp3"
+            }
+          ],
+          "en": "the engineer",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Tu es ingénieur ?",
+              "en": "Are you an engineer?"
+            },
+            {
+              "fr": "L’ingénieur est de Lyon.",
+              "en": "The engineer is from Lyon."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "un artiste",
+              "ipa": "ɛ̃n‿aʁtist",
+              "say": "eh(n)-nar-TEEST",
+              "gender": "m."
+            },
+            {
+              "fr": "une artiste",
+              "ipa": "yn‿aʁtist",
+              "say": "ew-nar-TEEST",
+              "gender": "f.",
+              "audio": "audio/01.02/01-question.mp3"
+            }
+          ],
+          "en": "an artist",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Elle est artiste.",
+              "en": "She’s an artist."
+            },
+            {
+              "fr": "C’est un artiste canadien.",
+              "en": "He’s a Canadian artist."
+            }
+          ]
+        }
+      ]
     }
   ]
 }
