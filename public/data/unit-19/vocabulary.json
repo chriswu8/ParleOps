@@ -1,0 +1,159 @@
+{
+  "categories": [
+    {
+      "title": "Giving an opinion",
+      "words": [
+        {
+          "forms": [
+            {
+              "fr": "à mon avis",
+              "ipa": "a mɔ̃n‿avi",
+              "say": "ah moh(n)-nah-VEE"
+            }
+          ],
+          "en": "in my opinion",
+          "inDialogue": true,
+          "examples": [
+            {
+              "fr": "À mon avis, il a tort.",
+              "en": "In my opinion, he’s wrong."
+            },
+            {
+              "fr": "À mon avis, c’est trop cher.",
+              "en": "In my opinion, it’s too expensive."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "selon",
+              "ipa": "səlɔ̃",
+              "say": "suh-LOH(N)"
+            }
+          ],
+          "en": "according to",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Selon moi, c’est faux.",
+              "en": "According to me, it’s false."
+            },
+            {
+              "fr": "Selon Marc, il va pleuvoir.",
+              "en": "According to Marc, it’s going to rain."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "être d’accord",
+              "ipa": "ɛtʁ dakɔʁ",
+              "say": "etr dah-KOR"
+            }
+          ],
+          "en": "to agree",
+          "inDialogue": true,
+          "examples": [
+            {
+              "fr": "Je suis d’accord avec toi.",
+              "en": "I agree with you."
+            },
+            {
+              "fr": "Nous ne sommes pas d’accord.",
+              "en": "We don’t agree."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "convaincre",
+              "ipa": "kɔ̃vɛ̃kʁ",
+              "say": "koh(n)-VEH(N)KR"
+            }
+          ],
+          "en": "to convince",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Tu m’as convaincu.",
+              "en": "You’ve convinced me."
+            },
+            {
+              "fr": "Elle essaie de le convaincre.",
+              "en": "She’s trying to convince him."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "l’avantage",
+              "ipa": "lavɑ̃taʒ",
+              "say": "lah-vah(n)-TAHZH",
+              "gender": "m."
+            }
+          ],
+          "en": "the advantage",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Il y a un seul avantage.",
+              "en": "There’s only one advantage."
+            },
+            {
+              "fr": "les avantages et les inconvénients",
+              "en": "the pros and cons"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "l’inconvénient",
+              "ipa": "lɛ̃kɔ̃venjɑ̃",
+              "say": "leh(n)-koh(n)-vay-NYAH(N)",
+              "gender": "m."
+            }
+          ],
+          "en": "the drawback",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Le prix est un inconvénient.",
+              "en": "The price is a drawback."
+            },
+            {
+              "fr": "Je ne vois pas d’inconvénient.",
+              "en": "I don’t see any drawback."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le point de vue",
+              "ipa": "lə pwɛ̃ də vy",
+              "say": "luh pweh(n) duh VEW",
+              "gender": "m."
+            }
+          ],
+          "en": "the point of view",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "un autre point de vue",
+              "en": "another point of view"
+            },
+            {
+              "fr": "Je comprends ton point de vue.",
+              "en": "I understand your point of view."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
