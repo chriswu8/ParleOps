@@ -164,6 +164,59 @@
           "audio": "audio/03.12/04.mp3"
         }
       ]
+    },
+    {
+      "type": "repeat",
+      "title": "Repeat after me",
+      "instructions": "You hear each sentence twice, with a pause in between for you to speak. Try 0.75x first.",
+      "items": [
+        {
+          "fr": "Comment allez-vous ?",
+          "en": "How are you?",
+          "tip": "Link the t: koh-mah(n)-tah-lay-VOO.",
+          "audio": "audio/03.12/06.mp3"
+        },
+        {
+          "fr": "Je vais bien, merci.",
+          "en": "I’m doing well, thank you.",
+          "tip": "Let bien go through your nose. Do not close on the n.",
+          "audio": "audio/03.13/01-answer.mp3"
+        },
+        {
+          "fr": "Je m’appelle Rachelle.",
+          "en": "My name is Rachelle.",
+          "tip": "Both words end in a clear l sound. The final e is silent.",
+          "audio": "audio/05.07/02.mp3"
+        },
+        {
+          "fr": "Vous êtes du Canada ?",
+          "en": "Are you from Canada?",
+          "tip": "Link the s as z, and let your voice rise at the end.",
+          "audio": "audio/02.03/08.mp3"
+        },
+        {
+          "fr": "D’où êtes-vous ?",
+          "en": "Where are you from?",
+          "tip": "Keep ou round and long: doo et-VOO.",
+          "audio": "audio/03.13/03-question.mp3"
+        },
+        {
+          "fr": "Je suis étudiante.",
+          "en": "I’m a student. (a woman speaking)",
+          "tip": "You should hear the t at the end of étudiante.",
+          "audio": "audio/03.08/01-question.mp3"
+        },
+        {
+          "fr": "Désolé, je suis en retard.",
+          "en": "Sorry, I’m late. (a man speaking)",
+          "tip": "The d of retard is silent."
+        },
+        {
+          "fr": "Salut ! Comment vas-tu ?",
+          "en": "Hi! How are you?",
+          "tip": "Round your lips for the u in salut and tu."
+        }
+      ]
     }
   ]
 }
