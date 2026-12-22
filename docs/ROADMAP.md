@@ -25,7 +25,7 @@ Work from the top. Each item should land as several small commits.
 - [x] Unit 19: À mon avis
 - [x] Unit 20: Il était une fois
 - [x] Unit 21: Le mot juste
-- [ ] Unit 22: Le poste auquel je pense
+- [x] Unit 22: Le poste auquel je pense
 
 ## App
 
