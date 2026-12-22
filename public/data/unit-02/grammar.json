@@ -208,6 +208,30 @@
           "audio": "audio/02.02/05.mp3"
         }
       ]
+    },
+    {
+      "title": "6. Being hungry, cold or 25",
+      "body": [
+        "English says “I am hungry”. French says “I have hunger”: j’ai faim. The same pattern works for soif (thirst), froid (cold), chaud (heat) and sommeil (sleepiness).",
+        "Age works the same way, and you must say the word ans (years): J’ai vingt ans."
+      ],
+      "examples": [
+        {
+          "fr": "J’ai froid et j’ai sommeil.",
+          "en": "I’m cold and I’m sleepy.",
+          "audio": "audio/02.11/01.mp3"
+        },
+        {
+          "fr": "Les enfants ont soif.",
+          "en": "The children are thirsty.",
+          "audio": "audio/02.11/07.mp3"
+        },
+        {
+          "fr": "Il a vingt-cinq ans.",
+          "en": "He’s twenty-five years old.",
+          "audio": "audio/02.11/02.mp3"
+        }
+      ]
     }
   ],
   "expressions": []
