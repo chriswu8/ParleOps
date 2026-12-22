@@ -117,6 +117,38 @@
           "hint": "Let me speak."
         }
       ]
+    },
+    {
+      "type": "repeat",
+      "title": "Repeat after me",
+      "instructions": "You hear each sentence twice, with a pause in between for you to speak. Try 0.75x first.",
+      "items": [
+        {
+          "fr": "Je me fais couper les cheveux.",
+          "en": "I’m getting my hair cut.",
+          "tip": "Cheveux is shuh-VUH. In quick speech: SHVUH."
+        },
+        {
+          "fr": "Ne t’en fais pas !",
+          "en": "Don’t worry!",
+          "tip": "T’en is one nasal sound: tah(n)."
+        },
+        {
+          "fr": "Va-t’en !",
+          "en": "Go away!",
+          "tip": "Say vah-TAH(N), firmly."
+        },
+        {
+          "fr": "Ça y est !",
+          "en": "That’s it!",
+          "tip": "Three vowels run together: sah-ee-EH."
+        },
+        {
+          "fr": "Je n’y arrive pas.",
+          "en": "I can’t do it.",
+          "tip": "N’y arrive is nee-ah-REEV."
+        }
+      ]
     }
   ]
 }
