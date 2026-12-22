@@ -1,0 +1,238 @@
+{
+  "categories": [
+    {
+      "title": "Clothes",
+      "words": [
+        {
+          "forms": [
+            {
+              "fr": "le manteau",
+              "ipa": "lə mɑ̃to",
+              "say": "luh mah(n)-TOH",
+              "gender": "m."
+            }
+          ],
+          "en": "the coat",
+          "inDialogue": true,
+          "examples": [
+            {
+              "fr": "Ce manteau est chaud.",
+              "en": "This coat is warm."
+            },
+            {
+              "fr": "Je cherche un manteau noir.",
+              "en": "I’m looking for a black coat."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la veste",
+              "ipa": "la vɛst",
+              "say": "lah VEST",
+              "gender": "f."
+            }
+          ],
+          "en": "the jacket",
+          "inDialogue": true,
+          "examples": [
+            {
+              "fr": "la veste du voisin",
+              "en": "the neighbor’s jacket",
+              "audio": "audio/06.06/07.mp3"
+            },
+            {
+              "fr": "Il porte une veste bleue.",
+              "en": "He’s wearing a blue jacket."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la chemise",
+              "ipa": "la ʃəmiz",
+              "say": "lah shuh-MEEZ",
+              "gender": "f."
+            }
+          ],
+          "en": "the shirt",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Cette chemise est jolie.",
+              "en": "This shirt is pretty."
+            },
+            {
+              "fr": "une chemise blanche",
+              "en": "a white shirt"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le pantalon",
+              "ipa": "lə pɑ̃talɔ̃",
+              "say": "luh pah(n)-tah-LOH(N)",
+              "gender": "m."
+            }
+          ],
+          "en": "the pants",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Ce pantalon est trop long.",
+              "en": "These pants are too long."
+            },
+            {
+              "fr": "Le pantalon est gris.",
+              "en": "The pants are gray."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la robe",
+              "ipa": "la ʁɔb",
+              "say": "lah RUB",
+              "gender": "f."
+            }
+          ],
+          "en": "the dress",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Elle porte une robe rouge.",
+              "en": "She’s wearing a red dress."
+            },
+            {
+              "fr": "Cette robe est belle.",
+              "en": "This dress is beautiful."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la jupe",
+              "ipa": "la ʒyp",
+              "say": "lah ZHEWP",
+              "gender": "f."
+            }
+          ],
+          "en": "the skirt",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "une jupe",
+              "en": "a skirt",
+              "audio": "audio/05.10/16.mp3"
+            },
+            {
+              "fr": "La jupe est plus chère.",
+              "en": "The skirt is more expensive."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "les chaussures",
+              "ipa": "le ʃosyʁ",
+              "say": "lay shoh-SEWR",
+              "gender": "f."
+            }
+          ],
+          "en": "the shoes",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "des chaussures rouges",
+              "en": "red shoes",
+              "audio": "audio/01.07/03.mp3"
+            },
+            {
+              "fr": "Les chaussures sont en cuir.",
+              "en": "The shoes are leather.",
+              "audio": "audio/02.02/07.mp3"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le chapeau",
+              "ipa": "lə ʃapo",
+              "say": "luh shah-POH",
+              "gender": "m.",
+              "audio": "audio/01.02/07-question.mp3"
+            }
+          ],
+          "en": "the hat",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "les chapeaux orange",
+              "en": "the orange hats",
+              "audio": "audio/01.07/13.mp3"
+            },
+            {
+              "fr": "J’aime ton chapeau.",
+              "en": "I like your hat."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "les lunettes",
+              "ipa": "le lynɛt",
+              "say": "lay lew-NET",
+              "gender": "f."
+            }
+          ],
+          "en": "the glasses",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "des lunettes de soleil",
+              "en": "sunglasses",
+              "audio": "audio/05.10/13.mp3"
+            },
+            {
+              "fr": "Mets tes lunettes quand tu lis !",
+              "en": "Put on your glasses when you read!",
+              "audio": "audio/11.11/03-answer.mp3"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le sac",
+              "ipa": "lə sak",
+              "say": "luh SAHK",
+              "gender": "m."
+            }
+          ],
+          "en": "the bag",
+          "inDialogue": true,
+          "examples": [
+            {
+              "fr": "un sac à main",
+              "en": "a handbag",
+              "audio": "audio/05.10/09.mp3"
+            },
+            {
+              "fr": "Le sac est sur la chaise.",
+              "en": "The bag is on the chair."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
