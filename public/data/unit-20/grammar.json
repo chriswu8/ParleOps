@@ -335,5 +335,22 @@
       ]
     }
   ],
-  "expressions": []
+  "expressions": [
+    {
+      "title": "Il était une fois",
+      "body": [
+        "The French “once upon a time”. The usual ending is Ils vécurent heureux et eurent beaucoup d’enfants: they lived happily and had many children."
+      ],
+      "examples": [
+        {
+          "fr": "Il était une fois une princesse.",
+          "en": "Once upon a time there was a princess."
+        },
+        {
+          "fr": "Ils vécurent heureux et eurent beaucoup d’enfants.",
+          "en": "They lived happily ever after and had many children."
+        }
+      ]
+    }
+  ]
 }
