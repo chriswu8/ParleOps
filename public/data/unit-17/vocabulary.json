@@ -1192,6 +1192,180 @@
           ]
         }
       ]
+    },
+    {
+      "title": "Idioms about sleep and time",
+      "extra": true,
+      "words": [
+        {
+          "forms": [
+            {
+              "fr": "faire la grasse matinée",
+              "ipa": "fɛʁ la ɡʁas matine",
+              "say": "fehr lah grahss mah-tee-NAY"
+            }
+          ],
+          "en": "to sleep in",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Dimanche, je fais la grasse matinée.",
+              "en": "On Sunday I sleep in."
+            },
+            {
+              "fr": "Il a fait la grasse matinée.",
+              "en": "He slept in."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "passer une nuit blanche",
+              "ipa": "pase yn nɥi blɑ̃ʃ",
+              "say": "pah-say ewn nwee BLAH(N)SH"
+            }
+          ],
+          "en": "to have a sleepless night",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "J’ai passé une nuit blanche.",
+              "en": "I didn’t sleep all night."
+            },
+            {
+              "fr": "On va passer une nuit blanche !",
+              "en": "We’re going to be up all night!"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "dormir comme un loir",
+              "ipa": "dɔʁmiʁ kɔm ɛ̃ lwaʁ",
+              "say": "dor-meer kum eh(n) LWAR"
+            }
+          ],
+          "en": "to sleep like a log",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Il dort comme un loir.",
+              "en": "He sleeps like a log."
+            },
+            {
+              "fr": "J’ai dormi comme un loir.",
+              "en": "I slept like a log."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "dormir debout",
+              "ipa": "dɔʁmiʁ dəbu",
+              "say": "dor-meer duh-BOO"
+            }
+          ],
+          "en": "to be asleep on your feet",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Je dors debout !",
+              "en": "I’m asleep on my feet!"
+            },
+            {
+              "fr": "une histoire à dormir debout",
+              "en": "a tall tale"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la nuit porte conseil",
+              "ipa": "la nɥi pɔʁt kɔ̃sɛj",
+              "say": "lah nwee port koh(n)-SAY"
+            }
+          ],
+          "en": "sleep on it",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Attends demain, la nuit porte conseil.",
+              "en": "Wait until tomorrow, sleep on it."
+            },
+            {
+              "fr": "La nuit porte conseil, dit Mamie.",
+              "en": "Sleep on it, says Grandma."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "mieux vaut tard que jamais",
+              "ipa": "mjø vo taʁ kə ʒamɛ",
+              "say": "myuh voh tar kuh zhah-MEH"
+            }
+          ],
+          "en": "better late than never",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Te voilà ! Mieux vaut tard que jamais.",
+              "en": "There you are! Better late than never."
+            },
+            {
+              "fr": "Il a dit merci. Mieux vaut tard que jamais.",
+              "en": "He said thank you. Better late than never."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "chaque chose en son temps",
+              "ipa": "ʃak ʃoz ɑ̃ sɔ̃ tɑ̃",
+              "say": "shahk shohz ah(n) soh(n) TAH(N)"
+            }
+          ],
+          "en": "all in good time",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Du calme, chaque chose en son temps.",
+              "en": "Calm down, all in good time."
+            },
+            {
+              "fr": "Chaque chose en son temps, mon petit.",
+              "en": "All in good time, little one."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "quand les poules auront des dents",
+              "ipa": "kɑ̃ le pul oʁɔ̃ de dɑ̃",
+              "say": "kah(n) lay pool oh-roh(n) day DAH(N)"
+            }
+          ],
+          "en": "when pigs fly",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Il paiera quand les poules auront des dents !",
+              "en": "He’ll pay when pigs fly!"
+            },
+            {
+              "fr": "Tu cuisineras quand les poules auront des dents.",
+              "en": "You’ll cook when pigs fly."
+            }
+          ]
+        }
+      ]
     }
   ]
 }
