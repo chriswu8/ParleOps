@@ -230,6 +230,28 @@
           "audio": "audio/03.13/02-question.mp3"
         }
       ]
+    },
+    {
+      "title": "One or several? Vient and viennent",
+      "body": [
+        "Il vient ends in a nasal vowel. Ils viennent ends in a clear n. The same switch happens in prend and prennent, and in canadien and canadienne.",
+        "Il and ils sound the same here, so the verb tells you how many people are coming."
+      ],
+      "examples": [
+        {
+          "fr": "Il vient ce soir.",
+          "en": "He’s coming this evening."
+        },
+        {
+          "fr": "Ils viennent ce soir.",
+          "en": "They’re coming this evening."
+        },
+        {
+          "fr": "Elles viennent plus tard.",
+          "en": "They’re coming later.",
+          "audio": "audio/07.02/03.mp3"
+        }
+      ]
     }
   ]
 }
