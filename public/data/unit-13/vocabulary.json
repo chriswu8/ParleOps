@@ -514,6 +514,275 @@
           ]
         }
       ]
+    },
+    {
+      "title": "Cleaning the house",
+      "extra": true,
+      "words": [
+        {
+          "forms": [
+            {
+              "fr": "l’aspirateur",
+              "ipa": "laspiʁatœʁ",
+              "say": "lahss-pee-rah-TUHR",
+              "gender": "m."
+            }
+          ],
+          "en": "the vacuum cleaner",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Il faut que tu passes l’aspirateur.",
+              "en": "You have to vacuum."
+            },
+            {
+              "fr": "L’aspirateur fait du bruit.",
+              "en": "The vacuum cleaner is noisy."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le balai",
+              "ipa": "lə balɛ",
+              "say": "luh bah-LEH",
+              "gender": "m."
+            }
+          ],
+          "en": "the broom",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Où est le balai ?",
+              "en": "Where is the broom?"
+            },
+            {
+              "fr": "Passe-moi le balai.",
+              "en": "Hand me the broom."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la pelle",
+              "ipa": "la pɛl",
+              "say": "lah PEL",
+              "gender": "f."
+            }
+          ],
+          "en": "the dustpan, the shovel",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "le balai et la pelle",
+              "en": "the broom and dustpan"
+            },
+            {
+              "fr": "une pelle pour la neige",
+              "en": "a snow shovel"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la serpillière",
+              "ipa": "la sɛʁpijɛʁ",
+              "say": "lah sehr-pee-YEHR",
+              "gender": "f."
+            }
+          ],
+          "en": "the floor mop",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Je passe la serpillière.",
+              "en": "I’m mopping the floor."
+            },
+            {
+              "fr": "une serpillière propre",
+              "en": "a clean mop"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le chiffon",
+              "ipa": "lə ʃifɔ̃",
+              "say": "luh shee-FOH(N)",
+              "gender": "m."
+            }
+          ],
+          "en": "the rag, the cloth",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "un chiffon doux",
+              "en": "a soft cloth"
+            },
+            {
+              "fr": "Prends un chiffon.",
+              "en": "Take a cloth."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le plumeau",
+              "ipa": "lə plymo",
+              "say": "luh plew-MOH",
+              "gender": "m."
+            }
+          ],
+          "en": "the feather duster",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "un vieux plumeau",
+              "en": "an old feather duster"
+            },
+            {
+              "fr": "Le chat joue avec le plumeau.",
+              "en": "The cat is playing with the feather duster."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la brosse",
+              "ipa": "la bʁɔs",
+              "say": "lah BRUSS",
+              "gender": "f."
+            }
+          ],
+          "en": "the brush",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "une brosse dure",
+              "en": "a hard brush"
+            },
+            {
+              "fr": "Il faut une brosse.",
+              "en": "We need a brush."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le seau",
+              "ipa": "lə so",
+              "say": "luh SOH",
+              "gender": "m."
+            }
+          ],
+          "en": "the bucket",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "un seau d’eau chaude",
+              "en": "a bucket of hot water"
+            },
+            {
+              "fr": "Le seau est plein.",
+              "en": "The bucket is full."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la poubelle",
+              "ipa": "la pubɛl",
+              "say": "lah poo-BEL",
+              "gender": "f."
+            }
+          ],
+          "en": "the garbage can",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Sors la poubelle, s’il te plaît.",
+              "en": "Take out the garbage, please."
+            },
+            {
+              "fr": "La poubelle est pleine.",
+              "en": "The garbage can is full."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la ventouse",
+              "ipa": "la vɑ̃tuz",
+              "say": "lah vah(n)-TOOZ",
+              "gender": "f."
+            }
+          ],
+          "en": "the plunger",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Tu as une ventouse ?",
+              "en": "Do you have a plunger?"
+            },
+            {
+              "fr": "La ventouse est sous l’évier.",
+              "en": "The plunger is under the sink."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le tablier",
+              "ipa": "lə tablije",
+              "say": "luh tah-blee-YAY",
+              "gender": "m."
+            }
+          ],
+          "en": "the apron",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Mets un tablier.",
+              "en": "Put on an apron."
+            },
+            {
+              "fr": "un tablier de cuisine",
+              "en": "a kitchen apron"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "laver",
+              "ipa": "lave",
+              "say": "lah-VAY"
+            }
+          ],
+          "en": "to wash",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Je lave les fenêtres.",
+              "en": "I’m washing the windows."
+            },
+            {
+              "fr": "Il faut laver le plancher.",
+              "en": "We have to wash the floor."
+            }
+          ]
+        }
+      ]
     }
   ]
 }
