@@ -120,11 +120,13 @@
           "examples": [
             {
               "fr": "Enchanté, madame !",
-              "en": "Pleased to meet you, ma’am! (a man speaking)"
+              "en": "Pleased to meet you, ma’am! (a man speaking)",
+              "voice": "male"
             },
             {
               "fr": "Enchantée ! Je suis Nadia.",
-              "en": "Pleased to meet you! I’m Nadia. (a woman speaking)"
+              "en": "Pleased to meet you! I’m Nadia. (a woman speaking)",
+              "voice": "female"
             }
           ]
         },
@@ -148,11 +150,13 @@
           "examples": [
             {
               "fr": "Désolé, je suis en retard.",
-              "en": "Sorry, I’m late. (a man speaking)"
+              "en": "Sorry, I’m late. (a man speaking)",
+              "voice": "male"
             },
             {
               "fr": "Je suis désolée, madame.",
-              "en": "I’m sorry, ma’am. (a woman speaking)"
+              "en": "I’m sorry, ma’am. (a woman speaking)",
+              "voice": "female"
             }
           ]
         },
@@ -359,7 +363,8 @@
             {
               "fr": "Je suis étudiante.",
               "en": "I’m a student. (a woman speaking)",
-              "audio": "audio/03.08/01-question.mp3"
+              "audio": "audio/03.08/01-question.mp3",
+              "voice": "female"
             },
             {
               "fr": "Marc est étudiant à Montréal.",
@@ -510,7 +515,8 @@
             },
             {
               "fr": "Je suis américain, de Boston.",
-              "en": "I’m American, from Boston. (a man speaking)"
+              "en": "I’m American, from Boston. (a man speaking)",
+              "voice": "male"
             }
           ]
         },
@@ -771,7 +777,8 @@
           "examples": [
             {
               "fr": "Non, je suis canadien.",
-              "en": "No, I’m Canadian. (a man speaking)"
+              "en": "No, I’m Canadian. (a man speaking)",
+              "voice": "male"
             },
             {
               "fr": "Non, merci.",

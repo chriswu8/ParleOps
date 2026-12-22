@@ -25,7 +25,8 @@
             "Je suis étudiante.",
             "Tu es étudiante."
           ],
-          "audio": "audio/03.08/01-question.mp3"
+          "audio": "audio/03.08/01-question.mp3",
+          "voice": "female"
         },
         {
           "fr": "Êtes-vous américain ?",
@@ -204,12 +205,14 @@
           "fr": "Je suis étudiante.",
           "en": "I’m a student. (a woman speaking)",
           "tip": "You should hear the t at the end of étudiante.",
-          "audio": "audio/03.08/01-question.mp3"
+          "audio": "audio/03.08/01-question.mp3",
+          "voice": "female"
         },
         {
           "fr": "Désolé, je suis en retard.",
           "en": "Sorry, I’m late. (a man speaking)",
-          "tip": "The d of retard is silent."
+          "tip": "The d of retard is silent.",
+          "voice": "male"
         },
         {
           "fr": "Salut ! Comment vas-tu ?",
