@@ -229,6 +229,58 @@
           "audio": "audio/08.01/07.mp3"
         }
       ]
+    },
+    {
+      "title": "6. Conduire and its family",
+      "body": [
+        "Conduire (to drive) has a -s- sound like z in the plural: nous conduisons. Traduire, construire, produire, réduire and détruire follow it."
+      ],
+      "table": {
+        "headers": [
+          "Person",
+          "conduire"
+        ],
+        "rows": [
+          [
+            "je",
+            "conduis"
+          ],
+          [
+            "tu",
+            "conduis"
+          ],
+          [
+            "il, elle, on",
+            "conduit"
+          ],
+          [
+            "nous",
+            "conduisons"
+          ],
+          [
+            "vous",
+            "conduisez"
+          ],
+          [
+            "ils, elles",
+            "conduisent"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "fr": "Tu conduis trop vite !",
+          "en": "You’re driving too fast!"
+        },
+        {
+          "fr": "Nous conduisons à droite.",
+          "en": "We drive on the right."
+        },
+        {
+          "fr": "Elle traduit la carte.",
+          "en": "She’s translating the menu."
+        }
+      ]
     }
   ],
   "expressions": [
