@@ -280,6 +280,145 @@
           ]
         }
       ]
+    },
+    {
+      "title": "Daily routine",
+      "words": [
+        {
+          "forms": [
+            {
+              "fr": "se réveiller",
+              "ipa": "sə ʁevɛje",
+              "say": "suh ray-veh-YAY"
+            }
+          ],
+          "en": "to wake up",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Je me réveille tard le week-end.",
+              "en": "I wake up late on weekends.",
+              "audio": "audio/12.01/01.mp3"
+            },
+            {
+              "fr": "Réveille-toi !",
+              "en": "Wake up!",
+              "audio": "audio/12.06/01.mp3"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "se lever",
+              "ipa": "sə ləve",
+              "say": "suh luh-VAY"
+            }
+          ],
+          "en": "to get up",
+          "inDialogue": true,
+          "examples": [
+            {
+              "fr": "Nous nous levons de bonne heure lundi matin.",
+              "en": "We’re getting up early on Monday morning.",
+              "audio": "audio/12.01/03.mp3"
+            },
+            {
+              "fr": "Je me lève à sept heures.",
+              "en": "I get up at seven."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "se laver",
+              "ipa": "sə lave",
+              "say": "suh lah-VAY"
+            }
+          ],
+          "en": "to wash (yourself)",
+          "inDialogue": true,
+          "examples": [
+            {
+              "fr": "Lave-toi les mains !",
+              "en": "Wash your hands!",
+              "audio": "audio/12.06/03.mp3"
+            },
+            {
+              "fr": "Il se lave le matin.",
+              "en": "He washes in the morning."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "s’habiller",
+              "ipa": "sabije",
+              "say": "sah-bee-YAY"
+            }
+          ],
+          "en": "to get dressed",
+          "inDialogue": true,
+          "examples": [
+            {
+              "fr": "Elles s’habillent bien.",
+              "en": "They dress well.",
+              "audio": "audio/12.04/04-question.mp3"
+            },
+            {
+              "fr": "Je m’habille vite.",
+              "en": "I get dressed quickly."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "se coucher",
+              "ipa": "sə kuʃe",
+              "say": "suh koo-SHAY"
+            }
+          ],
+          "en": "to go to bed",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Nous nous couchons assez tard.",
+              "en": "We go to bed quite late.",
+              "audio": "audio/12.02/03.mp3"
+            },
+            {
+              "fr": "Je me couche à minuit.",
+              "en": "I go to bed at midnight."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "s’amuser",
+              "ipa": "samyze",
+              "say": "sah-mew-ZAY"
+            }
+          ],
+          "en": "to have fun",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Les enfants s’amusent après les cours.",
+              "en": "The children have fun after class.",
+              "audio": "audio/12.01/08.mp3"
+            },
+            {
+              "fr": "Amuse-toi !",
+              "en": "Have fun!",
+              "audio": "audio/12.05/08.mp3"
+            }
+          ]
+        }
+      ]
     }
   ]
 }
