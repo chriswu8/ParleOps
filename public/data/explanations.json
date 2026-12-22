@@ -14645,5 +14645,136 @@
     "articles": [
       "false-friends"
     ]
+  },
+  "la-location": {
+    "headword": "la location",
+    "picture": {
+      "meaning": "🔑🚗"
+    },
+    "meaning": "Renting, or something you rent.",
+    "mistake": "It is not a place. That is *un endroit* or *un lieu*.",
+    "articles": [
+      "false-friends"
+    ]
+  },
+  "le-college": {
+    "headword": "le collège",
+    "picture": {
+      "meaning": "🏫"
+    },
+    "meaning": "A school for ages 11 to 15 in France.",
+    "mistake": "It is not a university. In Québec, *un collège* can also be a *cégep*, after high school.",
+    "articles": [
+      "false-friends"
+    ]
+  },
+  "le-hasard": {
+    "headword": "le hasard",
+    "picture": {
+      "meaning": "🎲"
+    },
+    "meaning": "Chance, luck with no plan: *par hasard* is “by chance”.",
+    "mistake": "It is not a hazard, which is *un danger*.",
+    "articles": [
+      "false-friends"
+    ]
+  },
+  "blesse": {
+    "headword": "blessé",
+    "picture": {
+      "meaning": "🤕"
+    },
+    "meaning": "Hurt, wounded.",
+    "mistake": "It has nothing to do with “blessed”, which is *béni*.",
+    "articles": [
+      "false-friends"
+    ]
+  },
+  "blesser": {
+    "headword": "blesser",
+    "picture": {
+      "meaning": "🤕"
+    },
+    "meaning": "To hurt someone, in the body or in their feelings.",
+    "mistake": "It is not “to bless”, which is *bénir*.",
+    "articles": [
+      "false-friends"
+    ]
+  },
+  "sensible": {
+    "headword": "sensible",
+    "picture": {
+      "meaning": "💗"
+    },
+    "meaning": "Sensitive, easily moved.",
+    "mistake": "It is not “sensible”, which is *raisonnable*.",
+    "articles": [
+      "false-friends"
+    ]
+  },
+  "eventuellement": {
+    "headword": "éventuellement",
+    "picture": {
+      "meaning": "🤔"
+    },
+    "meaning": "Possibly, if needed.",
+    "mistake": "It is not “eventually”, which is *finalement*.",
+    "articles": [
+      "false-friends"
+    ]
+  },
+  "ignorer": {
+    "headword": "ignorer",
+    "picture": {
+      "meaning": "🤷"
+    },
+    "meaning": "Not to know: *j’ignore son nom* is “I don’t know their name”. It can also mean to ignore someone.",
+    "articles": [
+      "false-friends"
+    ]
+  },
+  "le-coin": {
+    "headword": "le coin",
+    "picture": {
+      "meaning": "📐"
+    },
+    "meaning": "A corner, or the area nearby: *dans le coin*.",
+    "mistake": "It is not a coin. That is *une pièce*.",
+    "articles": [
+      "false-friends"
+    ]
+  },
+  "comprehensif": {
+    "headword": "compréhensif",
+    "picture": {
+      "meaning": "🤗"
+    },
+    "meaning": "Understanding, said of a kind person.",
+    "mistake": "It is not “comprehensive”, which is *complet*.",
+    "articles": [
+      "false-friends"
+    ]
+  },
+  "le-crayon": {
+    "headword": "le crayon",
+    "picture": {
+      "meaning": "✏️"
+    },
+    "meaning": "A pencil.",
+    "mistake": "A wax crayon for children is *un crayon de cire* or *une craie grasse*.",
+    "articles": [
+      "false-friends"
+    ]
+  },
+  "le-front": {
+    "headword": "le front",
+    "picture": {
+      "meaning": "🙂"
+    },
+    "meaning": "The forehead.",
+    "mistake": "The front of a house is *la façade* or *le devant*.",
+    "articles": [
+      "false-friends"
+    ]
   }
 }
