@@ -302,6 +302,27 @@
           "en": "Do you agree?"
         }
       ]
+    },
+    {
+      "title": "9. Making words plural",
+      "body": [
+        "Most nouns and describing words add a silent -s. Words that already end in -s, -x or -z do not change: un tapis, des tapis.",
+        "Words in -eau add -x: un bureau, des bureaux. Most words in -al change to -aux: un journal, des journaux."
+      ],
+      "examples": [
+        {
+          "fr": "deux tableaux",
+          "en": "two paintings"
+        },
+        {
+          "fr": "J’ai trois animaux.",
+          "en": "I have three animals."
+        },
+        {
+          "fr": "Les nez sont rouges.",
+          "en": "The noses are red."
+        }
+      ]
     }
   ],
   "expressions": [
