@@ -2571,6 +2571,98 @@
       ],
       "mistake": "Mixing the two in one sentence: *s’il vous plaît*, *tu peux m’aider ?* Pick one and stay with it.",
       "lesson": "unit-01/grammar/tu-or-vous"
+    },
+    {
+      "slug": "casual-or-careful",
+      "title": "Casual, everyday or careful French",
+      "summary": "What the “casual” label means, and what people really say.",
+      "group": "Talking to people",
+      "body": [
+        {
+          "text": "French changes more than English between a chat with friends and a letter to a company. A word can be correct and still wrong for the moment."
+        },
+        {
+          "table": {
+            "headers": [
+              "Casual",
+              "Everyday",
+              "Careful"
+            ],
+            "rows": [
+              [
+                "un boulot",
+                "un travail",
+                "un emploi"
+              ],
+              [
+                "bosser",
+                "travailler",
+                "exercer une activité"
+              ],
+              [
+                "une bagnole",
+                "une voiture",
+                "un véhicule"
+              ],
+              [
+                "j’en ai marre",
+                "j’en ai assez",
+                "je suis lassé"
+              ],
+              [
+                "ouais",
+                "oui",
+                "en effet"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "What happens in fast speech"
+        },
+        {
+          "table": {
+            "headers": [
+              "You read",
+              "You hear"
+            ],
+            "rows": [
+              [
+                "je ne sais pas",
+                "je sais pas, or “shay pah”"
+              ],
+              [
+                "il y a",
+                "ya"
+              ],
+              [
+                "tu as",
+                "t’as"
+              ]
+            ]
+          }
+        },
+        {
+          "text": "You do not have to talk like this. You need to know it so that you can follow."
+        },
+        {
+          "heading": "How to use the label"
+        },
+        {
+          "text": "“Casual” in this app means: fine with friends, risky with your boss, wrong in a formal letter. Phrases with no label work almost everywhere."
+        },
+        {
+          "examples": [
+            {
+              "fr": "J’ai la flemme.",
+              "en": "I can’t be bothered.",
+              "literal": "I have the laziness."
+            }
+          ]
+        }
+      ],
+      "mistake": "Learning a casual word first and using it with everyone. Understand it, but answer with the everyday word.",
+      "lesson": "unit-15/grammar/casual-or-polite"
     }
   ]
 }
