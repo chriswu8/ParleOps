@@ -191,6 +191,27 @@
           "audio": "audio/11.02/09-answer.mp3"
         }
       ]
+    },
+    {
+      "title": "6. Each other",
+      "body": [
+        "The same little words can mean “each other” when the subject is plural: ils se parlent, nous nous écrivons.",
+        "On se + verb is the everyday way to say “we ... each other”."
+      ],
+      "examples": [
+        {
+          "fr": "Ils se téléphonaient tous les jours.",
+          "en": "They used to call each other every day."
+        },
+        {
+          "fr": "On se voyait en été.",
+          "en": "We used to see each other in summer."
+        },
+        {
+          "fr": "Nous nous connaissons depuis dix ans.",
+          "en": "We’ve known each other for ten years."
+        }
+      ]
     }
   ],
   "expressions": [
