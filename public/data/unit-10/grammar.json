@@ -90,6 +90,29 @@
           "en": "I was cold."
         }
       ]
+    },
+    {
+      "title": "3. The past with être",
+      "body": [
+        "A small group of verbs uses être, not avoir. Most are about coming, going or changing state: aller, venir, arriver, partir, entrer, sortir, monter, descendre, rester, tomber, naître, mourir.",
+        "With être, the past form agrees with the person: il est allé, elle est allée, ils sont allés. The ending is silent."
+      ],
+      "examples": [
+        {
+          "fr": "Il y a une semaine tu es allé au théâtre.",
+          "en": "A week ago you went to the theater.",
+          "audio": "audio/13.07/02.mp3"
+        },
+        {
+          "fr": "Il y a un instant le vase est tombé dans l’escalier.",
+          "en": "A moment ago the vase fell down the stairs.",
+          "audio": "audio/13.07/06.mp3"
+        },
+        {
+          "fr": "Elle est allée au marché.",
+          "en": "She went to the market."
+        }
+      ]
     }
   ],
   "expressions": []
