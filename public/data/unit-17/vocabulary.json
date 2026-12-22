@@ -160,6 +160,138 @@
           ]
         }
       ]
+    },
+    {
+      "title": "When, and too late",
+      "words": [
+        {
+          "forms": [
+            {
+              "fr": "une fois que",
+              "ipa": "yn fwa kə",
+              "say": "ewn FWAH kuh",
+              "gender": "f."
+            }
+          ],
+          "en": "once",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Une fois que tu auras fini, appelle-moi.",
+              "en": "Once you’ve finished, call me."
+            },
+            {
+              "fr": "Une fois qu’il dort, tout est calme.",
+              "en": "Once he’s asleep, everything is calm."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "après que",
+              "ipa": "apʁɛ kə",
+              "say": "ah-PREH kuh"
+            }
+          ],
+          "en": "after",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Après que tu seras parti, je dormirai.",
+              "en": "After you’ve left, I’ll sleep."
+            },
+            {
+              "fr": "après qu’il a mangé",
+              "en": "after he ate"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "tant que",
+              "ipa": "tɑ̃ kə",
+              "say": "TAH(N) kuh"
+            }
+          ],
+          "en": "as long as",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Reste tant que tu veux.",
+              "en": "Stay as long as you want."
+            },
+            {
+              "fr": "Tant qu’il pleut, on attend.",
+              "en": "As long as it’s raining, we wait."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "au lieu de",
+              "ipa": "o ljø də",
+              "say": "oh LYUH duh"
+            }
+          ],
+          "en": "instead of",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Aide-moi au lieu de rire !",
+              "en": "Help me instead of laughing!"
+            },
+            {
+              "fr": "du thé au lieu du café",
+              "en": "tea instead of coffee"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "tant pis",
+              "ipa": "tɑ̃pi",
+              "say": "tah(n)-PEE"
+            }
+          ],
+          "en": "too bad, oh well",
+          "inDialogue": true,
+          "examples": [
+            {
+              "fr": "Il est parti ? Tant pis.",
+              "en": "He left? Oh well."
+            },
+            {
+              "fr": "Tant pis pour lui !",
+              "en": "Too bad for him!"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "tant mieux",
+              "ipa": "tɑ̃mjø",
+              "say": "tah(n)-MYUH"
+            }
+          ],
+          "en": "good, all the better",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Tu vas mieux ? Tant mieux !",
+              "en": "You’re better? Good!"
+            },
+            {
+              "fr": "Tant mieux pour toi.",
+              "en": "Good for you."
+            }
+          ]
+        }
+      ]
     }
   ]
 }
