@@ -47,6 +47,16 @@ function renderExtraCategory({ title, words }) {
   return details;
 }
 
+function renderExtraCategories(categories) {
+  return h(
+    'section',
+    {},
+    h('h2', {}, 'More words'),
+    h('p', { class: 'setting' }, 'Open a group when you want to go further.'),
+    categories.map(renderExtraCategory),
+  );
+}
+
 export function renderVocabulary({ categories }) {
   const extra = categories.filter((category) => category.extra);
   return [
@@ -57,14 +67,6 @@ export function renderVocabulary({ categories }) {
       'capitals show the syllable to lean on and (n) means the vowel goes through your nose.',
     ),
     ...categories.filter((category) => !category.extra).map(renderCategory),
-    extra.length > 0
-      ? h(
-          'section',
-          {},
-          h('h2', {}, 'More words'),
-          h('p', { class: 'setting' }, 'Open a group when you want to go further.'),
-          extra.map(renderExtraCategory),
-        )
-      : null,
+    ...(extra.length > 0 ? [renderExtraCategories(extra)] : []),
   ];
 }
