@@ -1237,6 +1237,340 @@
           ]
         }
       ]
+    },
+    {
+      "title": "Jobs: law, business and offices",
+      "extra": true,
+      "words": [
+        {
+          "forms": [
+            {
+              "fr": "l’avocat",
+              "ipa": "lavɔka",
+              "say": "lah-voh-KAH",
+              "gender": "m."
+            },
+            {
+              "fr": "l’avocate",
+              "ipa": "lavɔkat",
+              "say": "lah-voh-KAHT",
+              "gender": "f."
+            }
+          ],
+          "en": "the lawyer",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "L’avocat parle bien.",
+              "en": "The lawyer speaks well."
+            },
+            {
+              "fr": "Ma mère est avocate.",
+              "en": "My mother is a lawyer."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le magistrat",
+              "ipa": "lə maʒistʁa",
+              "say": "luh mah-zheess-TRAH",
+              "gender": "m."
+            }
+          ],
+          "en": "the judge, the magistrate",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Le magistrat écoute l’avocat.",
+              "en": "The judge listens to the lawyer."
+            },
+            {
+              "fr": "Son oncle est magistrat.",
+              "en": "His uncle is a judge."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le maire",
+              "ipa": "lə mɛʁ",
+              "say": "luh MEHR",
+              "gender": "m."
+            }
+          ],
+          "en": "the mayor",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Le maire habite dans ma rue.",
+              "en": "The mayor lives on my street."
+            },
+            {
+              "fr": "C’est la fille du maire.",
+              "en": "She’s the mayor’s daughter."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "l’homme politique",
+              "ipa": "lɔm pɔlitik",
+              "say": "lum poh-lee-TEEK",
+              "gender": "m."
+            },
+            {
+              "fr": "la femme politique",
+              "ipa": "la fam pɔlitik",
+              "say": "lah fahm poh-lee-TEEK",
+              "gender": "f."
+            }
+          ],
+          "en": "the politician",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "C’est un homme politique connu.",
+              "en": "He’s a well-known politician."
+            },
+            {
+              "fr": "Elle est femme politique.",
+              "en": "She’s a politician."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le fonctionnaire",
+              "ipa": "lə fɔ̃ksjɔnɛʁ",
+              "say": "luh foh(n)k-syoh-NEHR",
+              "gender": "m."
+            },
+            {
+              "fr": "la fonctionnaire",
+              "ipa": "la fɔ̃ksjɔnɛʁ",
+              "say": "lah foh(n)k-syoh-NEHR",
+              "gender": "f."
+            }
+          ],
+          "en": "the civil servant",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Mon père est fonctionnaire.",
+              "en": "My father is a civil servant."
+            },
+            {
+              "fr": "La fonctionnaire est aimable.",
+              "en": "The civil servant is nice."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le cadre",
+              "ipa": "lə kadʁ",
+              "say": "luh KAHDR",
+              "gender": "m."
+            }
+          ],
+          "en": "the manager, the executive",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Elle est cadre dans une banque.",
+              "en": "She’s a manager at a bank."
+            },
+            {
+              "fr": "Les cadres travaillent tard.",
+              "en": "The managers work late."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le comptable",
+              "ipa": "lə kɔ̃tabl",
+              "say": "luh koh(n)-TAHBL",
+              "gender": "m."
+            },
+            {
+              "fr": "la comptable",
+              "ipa": "la kɔ̃tabl",
+              "say": "lah koh(n)-TAHBL",
+              "gender": "f."
+            }
+          ],
+          "en": "the accountant",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Le comptable aime les chiffres.",
+              "en": "The accountant likes numbers."
+            },
+            {
+              "fr": "Ma sœur est comptable.",
+              "en": "My sister is an accountant."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le banquier",
+              "ipa": "lə bɑ̃kje",
+              "say": "luh bah(n)-KYAY",
+              "gender": "m."
+            },
+            {
+              "fr": "la banquière",
+              "ipa": "la bɑ̃kjɛʁ",
+              "say": "lah bah(n)-KYEHR",
+              "gender": "f."
+            }
+          ],
+          "en": "the banker",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Son banquier est jeune.",
+              "en": "His banker is young."
+            },
+            {
+              "fr": "Elle est banquière.",
+              "en": "She’s a banker."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "l’agent de change",
+              "ipa": "laʒɑ̃ də ʃɑ̃ʒ",
+              "say": "lah-zhah(n) duh SHAH(N)ZH",
+              "gender": "m."
+            }
+          ],
+          "en": "the stockbroker",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Il est agent de change à Paris.",
+              "en": "He’s a stockbroker in Paris."
+            },
+            {
+              "fr": "L’agent de change est occupé.",
+              "en": "The stockbroker is busy."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "l’agent de voyages",
+              "ipa": "laʒɑ̃ də vwajaʒ",
+              "say": "lah-zhah(n) duh vwah-YAHZH",
+              "gender": "m."
+            }
+          ],
+          "en": "the travel agent",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "L’agent de voyages trouve un billet.",
+              "en": "The travel agent finds a ticket."
+            },
+            {
+              "fr": "Mon cousin est agent de voyages.",
+              "en": "My cousin is a travel agent."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "l’entrepreneur",
+              "ipa": "lɑ̃tʁəpʁənœʁ",
+              "say": "lah(n)-truh-pruh-NUHR",
+              "gender": "m."
+            }
+          ],
+          "en": "the entrepreneur",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "C’est un jeune entrepreneur.",
+              "en": "He’s a young entrepreneur."
+            },
+            {
+              "fr": "Son mari est entrepreneur.",
+              "en": "Her husband is an entrepreneur."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le représentant",
+              "ipa": "lə ʁəpʁezɑ̃tɑ̃",
+              "say": "luh ruh-pray-zah(n)-TAH(N)",
+              "gender": "m."
+            },
+            {
+              "fr": "la représentante",
+              "ipa": "la ʁəpʁezɑ̃tɑ̃t",
+              "say": "lah ruh-pray-zah(n)-TAH(N)T",
+              "gender": "f."
+            }
+          ],
+          "en": "the sales representative",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Le représentant voyage beaucoup.",
+              "en": "The sales rep travels a lot."
+            },
+            {
+              "fr": "Elle est représentante.",
+              "en": "She’s a sales rep."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le publicitaire",
+              "ipa": "lə pyblisitɛʁ",
+              "say": "luh pew-blee-see-TEHR",
+              "gender": "m."
+            },
+            {
+              "fr": "la publicitaire",
+              "ipa": "la pyblisitɛʁ",
+              "say": "lah pew-blee-see-TEHR",
+              "gender": "f."
+            }
+          ],
+          "en": "the advertising professional",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Le publicitaire a une idée.",
+              "en": "The advertising man has an idea."
+            },
+            {
+              "fr": "Ma cousine est publicitaire.",
+              "en": "My cousin works in advertising."
+            }
+          ]
+        }
+      ]
     }
   ]
 }
