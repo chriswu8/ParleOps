@@ -346,6 +346,112 @@
       ],
       "mistake": "*Un coup de main* has no violence in it. But *donner un coup de poing* (fist) is a real punch.",
       "lesson": "unit-16/vocabulary/un-coup-de-main"
+    },
+    {
+      "slug": "false-friends",
+      "title": "False friends: words that look English",
+      "summary": "Librairie, rester, déception and others that trick you.",
+      "group": "Meaning behind the words",
+      "body": [
+        {
+          "text": "English took thousands of words from French. Many still mean the same thing. Some have moved apart, and those are false friends."
+        },
+        {
+          "table": {
+            "headers": [
+              "French word",
+              "It means",
+              "It does not mean",
+              "For that, say"
+            ],
+            "rows": [
+              [
+                "une librairie",
+                "a bookshop",
+                "a library",
+                "une bibliothèque"
+              ],
+              [
+                "rester",
+                "to stay",
+                "to rest",
+                "se reposer"
+              ],
+              [
+                "attendre",
+                "to wait for",
+                "to attend",
+                "assister à"
+              ],
+              [
+                "assister à",
+                "to attend",
+                "to assist",
+                "aider"
+              ],
+              [
+                "demander",
+                "to ask",
+                "to demand",
+                "exiger"
+              ],
+              [
+                "une déception",
+                "a disappointment",
+                "a deception",
+                "une tromperie"
+              ],
+              [
+                "actuellement",
+                "currently",
+                "actually",
+                "en fait"
+              ],
+              [
+                "sensible",
+                "sensitive",
+                "sensible",
+                "raisonnable"
+              ],
+              [
+                "blesser",
+                "to hurt",
+                "to bless",
+                "bénir"
+              ],
+              [
+                "un collège",
+                "a middle school",
+                "a university",
+                "une université"
+              ],
+              [
+                "une pièce",
+                "a room or a coin",
+                "a piece (of cake)",
+                "un morceau"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "How to catch one"
+        },
+        {
+          "text": "If a sentence sounds strange with the English meaning, stop and check the word."
+        },
+        {
+          "examples": [
+            {
+              "fr": "Je reste à la maison.",
+              "en": "I’m staying home.",
+              "literal": "I stay at the house."
+            }
+          ]
+        }
+      ],
+      "mistake": "*Je suis plein* after a meal. *Plein* can suggest “drunk”, or “pregnant” for an animal. Say *j’ai trop mangé* or *je n’ai plus faim*.",
+      "lesson": "unit-10/grammar/false-friends-at-the-table"
     }
   ]
 }
