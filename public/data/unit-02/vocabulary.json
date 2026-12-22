@@ -1,0 +1,152 @@
+{
+  "categories": [
+    {
+      "title": "Rooms",
+      "words": [
+        {
+          "forms": [
+            {
+              "fr": "l’appartement",
+              "ipa": "lapaʁtəmɑ̃",
+              "say": "lah-par-tuh-MAH(N)",
+              "gender": "m."
+            }
+          ],
+          "en": "the apartment",
+          "inDialogue": true,
+          "examples": [
+            {
+              "fr": "Nous avons besoin d’un nouvel appartement.",
+              "en": "We need a new apartment.",
+              "audio": "audio/02.11/03.mp3"
+            },
+            {
+              "fr": "C’est un appartement agréable.",
+              "en": "It’s a pleasant apartment."
+            },
+            {
+              "fr": "le bel appartement",
+              "en": "the beautiful apartment",
+              "audio": "audio/01.06/06-question.mp3"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la chambre",
+              "ipa": "la ʃɑ̃bʁ",
+              "say": "lah SHAH(N)BR",
+              "gender": "f."
+            }
+          ],
+          "en": "the bedroom",
+          "inDialogue": true,
+          "examples": [
+            {
+              "fr": "La chambre est petite.",
+              "en": "The bedroom is small."
+            },
+            {
+              "fr": "Il y a deux chambres.",
+              "en": "There are two bedrooms."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la cuisine",
+              "ipa": "la kɥizin",
+              "say": "lah kwee-ZEEN",
+              "gender": "f."
+            }
+          ],
+          "en": "the kitchen",
+          "inDialogue": true,
+          "examples": [
+            {
+              "fr": "une cuisine moderne",
+              "en": "a modern kitchen",
+              "audio": "audio/02.13/01.mp3"
+            },
+            {
+              "fr": "Marc est dans la cuisine.",
+              "en": "Marc is in the kitchen."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le salon",
+              "ipa": "lə salɔ̃",
+              "say": "luh sah-LOH(N)",
+              "gender": "m."
+            }
+          ],
+          "en": "the living room",
+          "inDialogue": true,
+          "examples": [
+            {
+              "fr": "un grand salon",
+              "en": "a big living room",
+              "audio": "audio/02.13/12.mp3"
+            },
+            {
+              "fr": "Le chat est dans le salon.",
+              "en": "The cat is in the living room."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la salle de bains",
+              "ipa": "la sal də bɛ̃",
+              "say": "lah sahl duh BEH(N)",
+              "gender": "f."
+            }
+          ],
+          "en": "the bathroom",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "une salle de bains privée",
+              "en": "a private bathroom",
+              "audio": "audio/02.13/09.mp3"
+            },
+            {
+              "fr": "Où est la salle de bains ?",
+              "en": "Where is the bathroom?"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le jardin",
+              "ipa": "lə ʒaʁdɛ̃",
+              "say": "luh zhar-DEH(N)",
+              "gender": "m."
+            }
+          ],
+          "en": "the garden, the yard",
+          "inDialogue": true,
+          "examples": [
+            {
+              "fr": "Je suis dans le jardin.",
+              "en": "I am in the garden.",
+              "audio": "audio/02.03/01.mp3"
+            },
+            {
+              "fr": "Elles n’ont pas de jardin.",
+              "en": "They don’t have a garden.",
+              "audio": "audio/02.09/04.mp3"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
