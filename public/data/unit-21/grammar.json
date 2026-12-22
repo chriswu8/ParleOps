@@ -325,6 +325,30 @@
           "en": "a pound of butter and a book"
         }
       ]
+    },
+    {
+      "title": "7. An or année, jour or journée",
+      "body": [
+        "An, jour, matin and soir count or name a time. Année, journée, matinée and soirée stress how long it lasted."
+      ],
+      "examples": [
+        {
+          "fr": "J’ai vingt ans.",
+          "en": "I’m twenty."
+        },
+        {
+          "fr": "Toute l’année, il pleut.",
+          "en": "It rains all year long."
+        },
+        {
+          "fr": "Bonne journée et bonne soirée !",
+          "en": "Have a good day and a good evening!"
+        },
+        {
+          "fr": "Il y a sept jours dans une semaine.",
+          "en": "There are seven days in a week."
+        }
+      ]
     }
   ],
   "expressions": []
