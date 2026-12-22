@@ -159,6 +159,149 @@
           ]
         }
       ]
+    },
+    {
+      "title": "Work and study",
+      "words": [
+        {
+          "forms": [
+            {
+              "fr": "le poste",
+              "ipa": "lə pɔst",
+              "say": "luh PUST",
+              "gender": "m."
+            }
+          ],
+          "en": "the job, the position",
+          "inDialogue": true,
+          "examples": [
+            {
+              "fr": "J’ai trouvé un nouveau poste.",
+              "en": "I found a new job."
+            },
+            {
+              "fr": "C’est un bon poste.",
+              "en": "It’s a good job."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "l’emploi",
+              "ipa": "lɑ̃plwa",
+              "say": "lah(n)-PLWAH",
+              "gender": "m."
+            }
+          ],
+          "en": "the job, employment",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Je dois bientôt chercher un nouvel emploi.",
+              "en": "I have to look for a new job soon.",
+              "audio": "audio/07.05/01.mp3"
+            },
+            {
+              "fr": "Robert cherche un emploi.",
+              "en": "Robert is looking for a job.",
+              "audio": "audio/03.06/02.mp3"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la réponse",
+              "ipa": "la ʁepɔ̃s",
+              "say": "lah ray-POH(N)SS",
+              "gender": "f."
+            }
+          ],
+          "en": "the answer",
+          "inDialogue": true,
+          "examples": [
+            {
+              "fr": "Nous ne leur montrons pas les réponses.",
+              "en": "We’re not showing them the answers.",
+              "audio": "audio/09.07/12.mp3"
+            },
+            {
+              "fr": "J’attends la réponse.",
+              "en": "I’m waiting for the answer."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la nouvelle",
+              "ipa": "la nuvɛl",
+              "say": "lah noo-VEL",
+              "gender": "f."
+            }
+          ],
+          "en": "the piece of news",
+          "inDialogue": true,
+          "examples": [
+            {
+              "fr": "Ils ont appris la nouvelle.",
+              "en": "They heard the news.",
+              "audio": "audio/13.03/03.mp3"
+            },
+            {
+              "fr": "C’est une bonne nouvelle !",
+              "en": "That’s good news!"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "gagner",
+              "ipa": "ɡaɲe",
+              "say": "gah-NYAY"
+            }
+          ],
+          "en": "to earn, to win",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Je vais gagner deux mille dollars, peut-être.",
+              "en": "I’m going to earn two thousand dollars, maybe.",
+              "audio": "audio/06.02/03-answer.mp3"
+            },
+            {
+              "fr": "Ils gagnent plus d’argent que Pierre.",
+              "en": "They earn more money than Pierre.",
+              "audio": "audio/10.07/22.mp3"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "l’argent",
+              "ipa": "laʁʒɑ̃",
+              "say": "lar-ZHAH(N)",
+              "gender": "m."
+            }
+          ],
+          "en": "the money",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Je n’ai pas autant d’argent que mes parents.",
+              "en": "I don’t have as much money as my parents.",
+              "audio": "audio/10.07/16.mp3"
+            },
+            {
+              "fr": "Il faut de l’argent.",
+              "en": "You need money."
+            }
+          ]
+        }
+      ]
     }
   ]
 }
