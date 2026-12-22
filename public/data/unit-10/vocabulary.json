@@ -5599,6 +5599,96 @@
           ]
         }
       ]
+    },
+    {
+      "title": "More verbs in the past",
+      "extra": true,
+      "words": [
+        {
+          "forms": [
+            {
+              "fr": "tomber",
+              "ipa": "tɔ̃be",
+              "say": "toh(n)-BAY"
+            }
+          ],
+          "en": "to fall",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "J’ai peur de tomber.",
+              "en": "I’m afraid of falling."
+            },
+            {
+              "fr": "Elle est tombée hier.",
+              "en": "She fell yesterday."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "mourir",
+              "ipa": "muʁiʁ",
+              "say": "moo-REER"
+            }
+          ],
+          "en": "to die",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Son chat est mort.",
+              "en": "Her cat died."
+            },
+            {
+              "fr": "Je meurs de faim !",
+              "en": "I’m starving!"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "perdre du temps",
+              "ipa": "pɛʁdʁ dy tɑ̃",
+              "say": "pehrdr dew TAH(N)"
+            }
+          ],
+          "en": "to waste time",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "On a perdu du temps.",
+              "en": "We wasted time."
+            },
+            {
+              "fr": "Ne perds pas de temps !",
+              "en": "Don’t waste time!"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "en fin de matinée",
+              "ipa": "ɑ̃ fɛ̃ də matine",
+              "say": "ah(n) feh(n) duh mah-tee-NAY"
+            }
+          ],
+          "en": "in the late morning",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Il est arrivé en fin de matinée.",
+              "en": "He arrived in the late morning."
+            },
+            {
+              "fr": "On s’est vus en fin de matinée.",
+              "en": "We met in the late morning."
+            }
+          ]
+        }
+      ]
     }
   ]
 }
