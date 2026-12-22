@@ -4173,6 +4173,296 @@
           ]
         }
       ]
+    },
+    {
+      "title": "Computers",
+      "extra": true,
+      "words": [
+        {
+          "forms": [
+            {
+              "fr": "le clavier",
+              "ipa": "lə klavje",
+              "say": "luh klah-VYAY",
+              "gender": "m."
+            }
+          ],
+          "en": "the keyboard",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "J’ai nettoyé mon clavier.",
+              "en": "I cleaned my keyboard."
+            },
+            {
+              "fr": "un clavier français",
+              "en": "a French keyboard"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la touche",
+              "ipa": "la tuʃ",
+              "say": "lah TOOSH",
+              "gender": "f."
+            }
+          ],
+          "en": "the key (on a keyboard)",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "J’ai cassé une touche.",
+              "en": "I broke a key."
+            },
+            {
+              "fr": "Quelle touche ?",
+              "en": "Which key?"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la souris",
+              "ipa": "la suʁi",
+              "say": "lah soo-REE",
+              "gender": "f."
+            }
+          ],
+          "en": "the mouse",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Le chat a attrapé la souris.",
+              "en": "The cat caught the mouse."
+            },
+            {
+              "fr": "La souris ne marche plus.",
+              "en": "The mouse doesn’t work anymore."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "l’écran",
+              "ipa": "lekʁɑ̃",
+              "say": "lay-KRAH(N)",
+              "gender": "m."
+            }
+          ],
+          "en": "the screen",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "L’écran est devenu noir.",
+              "en": "The screen went black."
+            },
+            {
+              "fr": "un grand écran",
+              "en": "a big screen"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "l’imprimante",
+              "ipa": "lɛ̃pʁimɑ̃t",
+              "say": "leh(n)-pree-MAH(N)T",
+              "gender": "f."
+            }
+          ],
+          "en": "the printer",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "L’imprimante est tombée en panne.",
+              "en": "The printer broke down."
+            },
+            {
+              "fr": "une imprimante couleur",
+              "en": "a color printer"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "imprimer",
+              "ipa": "ɛ̃pʁime",
+              "say": "eh(n)-pree-MAY"
+            }
+          ],
+          "en": "to print",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "J’ai imprimé les billets.",
+              "en": "I printed the tickets."
+            },
+            {
+              "fr": "Tu as imprimé la page ?",
+              "en": "Did you print the page?"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le fichier",
+              "ipa": "lə fiʃje",
+              "say": "luh fee-SHYAY",
+              "gender": "m."
+            }
+          ],
+          "en": "the file",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "J’ai perdu le fichier.",
+              "en": "I lost the file."
+            },
+            {
+              "fr": "Ouvrez le fichier.",
+              "en": "Open the file."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le logiciel",
+              "ipa": "lə lɔʒisjɛl",
+              "say": "luh loh-zhee-SYEL",
+              "gender": "m."
+            }
+          ],
+          "en": "the software",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Il a écrit un logiciel.",
+              "en": "He wrote some software."
+            },
+            {
+              "fr": "un nouveau logiciel",
+              "en": "new software"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le traitement de texte",
+              "ipa": "lə tʁɛtmɑ̃ də tɛkst",
+              "say": "luh tret-mah(n) duh TEKST",
+              "gender": "m."
+            }
+          ],
+          "en": "word processing",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "un logiciel de traitement de texte",
+              "en": "a word processing program"
+            },
+            {
+              "fr": "J’ai utilisé un traitement de texte.",
+              "en": "I used a word processor."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "sur Internet",
+              "ipa": "syʁ ɛ̃tɛʁnɛt",
+              "say": "sewr eh(n)-tehr-NET"
+            }
+          ],
+          "en": "on the Internet",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "J’ai lu ça sur Internet.",
+              "en": "I read that on the Internet."
+            },
+            {
+              "fr": "On trouve tout sur Internet.",
+              "en": "You can find everything on the Internet."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le site Web",
+              "ipa": "lə sit wɛb",
+              "say": "luh seet WEB",
+              "gender": "m."
+            }
+          ],
+          "en": "the website",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "J’ai fait un site Web.",
+              "en": "I made a website."
+            },
+            {
+              "fr": "Quel est votre site Web ?",
+              "en": "What is your website?"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le lien",
+              "ipa": "lə ljɛ̃",
+              "say": "luh LYEH(N)",
+              "gender": "m."
+            }
+          ],
+          "en": "the link",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "J’ai envoyé le lien à Marc.",
+              "en": "I sent Marc the link."
+            },
+            {
+              "fr": "Clique sur le lien.",
+              "en": "Click on the link."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le moteur de recherche",
+              "ipa": "lə mɔtœʁ də ʁəʃɛʁʃ",
+              "say": "luh moh-tuhr duh ruh-SHEHRSH",
+              "gender": "m."
+            }
+          ],
+          "en": "the search engine",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "J’ai utilisé un moteur de recherche.",
+              "en": "I used a search engine."
+            },
+            {
+              "fr": "un moteur de recherche rapide",
+              "en": "a fast search engine"
+            }
+          ]
+        }
+      ]
     }
   ]
 }
