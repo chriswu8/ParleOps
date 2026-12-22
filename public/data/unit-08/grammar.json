@@ -287,6 +287,27 @@
           "audio": "audio/10.08/11.mp3"
         }
       ]
+    },
+    {
+      "title": "Useful phrases for shopping",
+      "body": [
+        "If you are only looking, say Je regarde, merci. If something suits a friend, say Ça te va bien !",
+        "To say you will buy it, Je le prends or Je la prends is all you need."
+      ],
+      "examples": [
+        {
+          "fr": "Je regarde, merci.",
+          "en": "I’m just looking, thanks."
+        },
+        {
+          "fr": "Ça te va bien !",
+          "en": "That suits you!"
+        },
+        {
+          "fr": "C’est trop cher pour moi.",
+          "en": "It’s too expensive for me."
+        }
+      ]
     }
   ]
 }
