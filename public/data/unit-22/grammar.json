@@ -395,5 +395,26 @@
       ]
     }
   ],
-  "expressions": []
+  "expressions": [
+    {
+      "title": "In an interview",
+      "body": [
+        "Use vous, full sentences and the conditional: Je souhaiterais, J’aimerais. Merci de + a verb thanks someone for doing something, and merci pour + a noun thanks for a thing."
+      ],
+      "examples": [
+        {
+          "fr": "Merci de votre attention.",
+          "en": "Thank you for your attention."
+        },
+        {
+          "fr": "Merci pour votre réponse.",
+          "en": "Thank you for your answer."
+        },
+        {
+          "fr": "Je souhaiterais en savoir plus.",
+          "en": "I would like to know more."
+        }
+      ]
+    }
+  ]
 }
