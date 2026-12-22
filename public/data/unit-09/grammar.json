@@ -362,6 +362,27 @@
           "en": "Why are you laughing?"
         }
       ]
+    },
+    {
+      "title": "9. Verb + verb: à, de or nothing",
+      "body": [
+        "Some verbs join straight to the next one: aimer, aller, devoir, espérer, pouvoir, vouloir. Some need à: aider à, apprendre à, commencer à, continuer à, hésiter à, réussir à.",
+        "Others need de: accepter de, décider de, essayer de, finir de, oublier de, refuser de."
+      ],
+      "examples": [
+        {
+          "fr": "J’hésite à partir.",
+          "en": "I’m hesitating to leave."
+        },
+        {
+          "fr": "Elle oublie de composter son billet.",
+          "en": "She forgets to stamp her ticket."
+        },
+        {
+          "fr": "Nous espérons revenir.",
+          "en": "We hope to come back."
+        }
+      ]
     }
   ],
   "expressions": [
