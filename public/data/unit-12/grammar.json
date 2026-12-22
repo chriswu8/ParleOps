@@ -238,6 +238,47 @@
           "en": "We hadn’t understood."
         }
       ]
+    },
+    {
+      "title": "8. Would have done",
+      "body": [
+        "Use the conditional of avoir or être + the past form: j’aurais aimé, elle serait venue.",
+        "For something that did not happen, join it with si and the “had done” form: Si j’avais su, je serais venu."
+      ],
+      "table": {
+        "headers": [
+          "If...",
+          "then..."
+        ],
+        "rows": [
+          [
+            "si + present",
+            "present or future"
+          ],
+          [
+            "si + imperfect",
+            "conditional"
+          ],
+          [
+            "si + “had done”",
+            "would have done"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "fr": "J’aurais aimé rester.",
+          "en": "I would have liked to stay."
+        },
+        {
+          "fr": "Si tu avais appelé, je t’aurais aidé.",
+          "en": "If you had called, I would have helped you."
+        },
+        {
+          "fr": "Tu aurais dû me le dire.",
+          "en": "You should have told me."
+        }
+      ]
     }
   ],
   "expressions": [
