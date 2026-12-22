@@ -236,6 +236,27 @@
           "en": "three thousand students"
         }
       ]
+    },
+    {
+      "title": "8. Depuis: still going on",
+      "body": [
+        "When something started in the past and is still true, French uses the present with depuis. English says “have been”.",
+        "To ask how long, say Depuis quand...? or Depuis combien de temps...?"
+      ],
+      "examples": [
+        {
+          "fr": "J’étudie le français depuis un an.",
+          "en": "I’ve been studying French for a year."
+        },
+        {
+          "fr": "Depuis quand est-ce que tu habites ici ?",
+          "en": "How long have you lived here?"
+        },
+        {
+          "fr": "Il pleut depuis ce matin.",
+          "en": "It’s been raining since this morning."
+        }
+      ]
     }
   ],
   "expressions": [
