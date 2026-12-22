@@ -708,6 +708,259 @@
           ]
         }
       ]
+    },
+    {
+      "title": "Environment and society",
+      "extra": true,
+      "words": [
+        {
+          "forms": [
+            {
+              "fr": "l’environnement",
+              "ipa": "lɑ̃viʁɔnmɑ̃",
+              "say": "lah(n)-vee-run-MAH(N)",
+              "gender": "m."
+            }
+          ],
+          "en": "the environment",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "protéger l’environnement",
+              "en": "to protect the environment"
+            },
+            {
+              "fr": "C’est bon pour l’environnement.",
+              "en": "It’s good for the environment."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le recyclage",
+              "ipa": "lə ʁəsiklaʒ",
+              "say": "luh ruh-see-KLAHZH",
+              "gender": "m."
+            }
+          ],
+          "en": "recycling",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "le bac de recyclage",
+              "en": "the recycling bin"
+            },
+            {
+              "fr": "Le recyclage est obligatoire ici.",
+              "en": "Recycling is compulsory here."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "les déchets",
+              "ipa": "le deʃɛ",
+              "say": "lay day-SHEH",
+              "gender": "m."
+            }
+          ],
+          "en": "the waste",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "trier les déchets",
+              "en": "to sort the waste"
+            },
+            {
+              "fr": "Ne laissez pas vos déchets.",
+              "en": "Don’t leave your trash."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "gaspiller",
+              "ipa": "ɡaspije",
+              "say": "gahss-pee-YAY"
+            }
+          ],
+          "en": "to waste",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Ne gaspille pas l’eau.",
+              "en": "Don’t waste water."
+            },
+            {
+              "fr": "On gaspille trop de nourriture.",
+              "en": "We waste too much food."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "l’énergie renouvelable",
+              "ipa": "lenɛʁʒi ʁənuvlabl",
+              "say": "lay-nehr-zhee ruh-noov-LAHBL",
+              "gender": "f."
+            }
+          ],
+          "en": "renewable energy",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Le vent est une énergie renouvelable.",
+              "en": "Wind is a renewable energy."
+            },
+            {
+              "fr": "investir dans l’énergie renouvelable",
+              "en": "to invest in renewable energy"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le climat",
+              "ipa": "lə klima",
+              "say": "luh klee-MAH",
+              "gender": "m."
+            }
+          ],
+          "en": "the climate",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "le changement du climat",
+              "en": "climate change"
+            },
+            {
+              "fr": "un climat doux",
+              "en": "a mild climate"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le bénévole",
+              "ipa": "lə benevɔl",
+              "say": "luh bay-nay-VUL",
+              "gender": "m."
+            },
+            {
+              "fr": "la bénévole",
+              "ipa": "la benevɔl",
+              "say": "lah bay-nay-VUL",
+              "gender": "f."
+            }
+          ],
+          "en": "the volunteer",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "On cherche des bénévoles.",
+              "en": "We’re looking for volunteers."
+            },
+            {
+              "fr": "Elle est bénévole le samedi.",
+              "en": "She volunteers on Saturdays."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la pauvreté",
+              "ipa": "la povʁəte",
+              "say": "lah poh-vruh-TAY",
+              "gender": "f."
+            }
+          ],
+          "en": "poverty",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "lutter contre la pauvreté",
+              "en": "to fight poverty"
+            },
+            {
+              "fr": "la pauvreté dans les villes",
+              "en": "poverty in cities"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "l’égalité",
+              "ipa": "leɡalite",
+              "say": "lay-gah-lee-TAY",
+              "gender": "f."
+            }
+          ],
+          "en": "equality",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "l’égalité des chances",
+              "en": "equal opportunity"
+            },
+            {
+              "fr": "Ils demandent l’égalité.",
+              "en": "They are asking for equality."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le droit",
+              "ipa": "lə dʁwa",
+              "say": "luh DRWAH",
+              "gender": "m."
+            }
+          ],
+          "en": "the right, law",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "le droit de vote",
+              "en": "the right to vote"
+            },
+            {
+              "fr": "Tu n’as pas le droit !",
+              "en": "You’re not allowed!"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le défi",
+              "ipa": "lə defi",
+              "say": "luh day-FEE",
+              "gender": "m."
+            }
+          ],
+          "en": "the challenge",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "un grand défi",
+              "en": "a big challenge"
+            },
+            {
+              "fr": "Je relève le défi.",
+              "en": "I accept the challenge."
+            }
+          ]
+        }
+      ]
     }
   ]
 }
