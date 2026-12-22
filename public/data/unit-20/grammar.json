@@ -1,0 +1,72 @@
+{
+  "grammar": [
+    {
+      "title": "1. The story past: passé simple",
+      "body": [
+        "Novels, tales and history books use this tense where speech uses the passé composé. You need to recognize it. You do not need to say it.",
+        "Il parla means the same as il a parlé. Most often you will meet the il and ils forms."
+      ],
+      "table": {
+        "headers": [
+          "Person",
+          "parler",
+          "finir",
+          "vouloir"
+        ],
+        "rows": [
+          [
+            "je",
+            "parlai",
+            "finis",
+            "voulus"
+          ],
+          [
+            "tu",
+            "parlas",
+            "finis",
+            "voulus"
+          ],
+          [
+            "il, elle",
+            "parla",
+            "finit",
+            "voulut"
+          ],
+          [
+            "nous",
+            "parlâmes",
+            "finîmes",
+            "voulûmes"
+          ],
+          [
+            "vous",
+            "parlâtes",
+            "finîtes",
+            "voulûtes"
+          ],
+          [
+            "ils, elles",
+            "parlèrent",
+            "finirent",
+            "voulurent"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "fr": "Le roi parla au peuple.",
+          "en": "The king spoke to the people."
+        },
+        {
+          "fr": "Ils arrivèrent à minuit.",
+          "en": "They arrived at midnight."
+        },
+        {
+          "fr": "Elle choisit la robe bleue.",
+          "en": "She chose the blue dress."
+        }
+      ]
+    }
+  ],
+  "expressions": []
+}
