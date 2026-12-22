@@ -1101,6 +1101,320 @@
           ]
         }
       ]
+    },
+    {
+      "title": "Fruit",
+      "extra": true,
+      "words": [
+        {
+          "forms": [
+            {
+              "fr": "le fruit",
+              "ipa": "lə fʁɥi",
+              "say": "luh FRWEE",
+              "gender": "m."
+            }
+          ],
+          "en": "the fruit",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Je mange des fruits.",
+              "en": "I eat fruit."
+            },
+            {
+              "fr": "Quel est ce fruit ?",
+              "en": "What fruit is this?"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "l’abricot",
+              "ipa": "labʁiko",
+              "say": "lah-bree-KOH",
+              "gender": "m."
+            }
+          ],
+          "en": "the apricot",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "un abricot mûr",
+              "en": "a ripe apricot"
+            },
+            {
+              "fr": "J’aime les abricots.",
+              "en": "I like apricots."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "l’ananas",
+              "ipa": "lanana",
+              "say": "lah-nah-NAH",
+              "gender": "m."
+            }
+          ],
+          "en": "the pineapple",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "L’ananas est sucré.",
+              "en": "The pineapple is sweet."
+            },
+            {
+              "fr": "du jus d’ananas",
+              "en": "pineapple juice"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la banane",
+              "ipa": "la banan",
+              "say": "lah bah-NAHN",
+              "gender": "f."
+            }
+          ],
+          "en": "the banana",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Je prends une banane.",
+              "en": "I’ll have a banana."
+            },
+            {
+              "fr": "Les bananes sont jaunes.",
+              "en": "The bananas are yellow."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la cerise",
+              "ipa": "la səʁiz",
+              "say": "lah suh-REEZ",
+              "gender": "f."
+            }
+          ],
+          "en": "the cherry",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "un kilo de cerises",
+              "en": "a kilo of cherries"
+            },
+            {
+              "fr": "une tarte aux cerises",
+              "en": "a cherry pie"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la fraise",
+              "ipa": "la fʁɛz",
+              "say": "lah FREZ",
+              "gender": "f."
+            }
+          ],
+          "en": "the strawberry",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "de la confiture de fraises",
+              "en": "strawberry jam"
+            },
+            {
+              "fr": "J’adore les fraises.",
+              "en": "I love strawberries."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la framboise",
+              "ipa": "la fʁɑ̃bwaz",
+              "say": "lah frah(n)-BWAHZ",
+              "gender": "f."
+            }
+          ],
+          "en": "the raspberry",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Les framboises sont chères.",
+              "en": "The raspberries are expensive."
+            },
+            {
+              "fr": "une glace à la framboise",
+              "en": "a raspberry ice cream"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le melon",
+              "ipa": "lə məlɔ̃",
+              "say": "luh muh-LOH(N)",
+              "gender": "m."
+            }
+          ],
+          "en": "the melon",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Le melon est bon en été.",
+              "en": "Melon is good in summer."
+            },
+            {
+              "fr": "une tranche de melon",
+              "en": "a slice of melon"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "l’orange",
+              "ipa": "lɔʁɑ̃ʒ",
+              "say": "loh-RAH(N)ZH",
+              "gender": "f."
+            }
+          ],
+          "en": "the orange",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "un jus d’orange",
+              "en": "an orange juice"
+            },
+            {
+              "fr": "Elle mange une orange.",
+              "en": "She’s eating an orange."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le pamplemousse",
+              "ipa": "lə pɑ̃pləmus",
+              "say": "luh pah(n)-pluh-MOOSS",
+              "gender": "m."
+            }
+          ],
+          "en": "the grapefruit",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Je mange un pamplemousse le matin.",
+              "en": "I eat a grapefruit in the morning."
+            },
+            {
+              "fr": "du jus de pamplemousse",
+              "en": "grapefruit juice"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la pêche",
+              "ipa": "la pɛʃ",
+              "say": "lah PESH",
+              "gender": "f."
+            }
+          ],
+          "en": "the peach",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Cette pêche est délicieuse.",
+              "en": "This peach is delicious."
+            },
+            {
+              "fr": "deux kilos de pêches",
+              "en": "two kilos of peaches"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la poire",
+              "ipa": "la pwaʁ",
+              "say": "lah PWAR",
+              "gender": "f."
+            }
+          ],
+          "en": "the pear",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "une tarte aux poires",
+              "en": "a pear tart"
+            },
+            {
+              "fr": "La poire est verte.",
+              "en": "The pear is green."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le raisin",
+              "ipa": "lə ʁɛzɛ̃",
+              "say": "luh reh-ZEH(N)",
+              "gender": "m."
+            }
+          ],
+          "en": "grapes",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "J’achète du raisin.",
+              "en": "I’m buying grapes."
+            },
+            {
+              "fr": "un kilo de raisin",
+              "en": "a kilo of grapes"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la noix",
+              "ipa": "la nwa",
+              "say": "lah NWAH",
+              "gender": "f."
+            }
+          ],
+          "en": "the nut, the walnut",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "un gâteau aux noix",
+              "en": "a walnut cake"
+            },
+            {
+              "fr": "Je ne mange pas de noix.",
+              "en": "I don’t eat nuts."
+            }
+          ]
+        }
+      ]
     }
   ]
 }
