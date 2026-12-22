@@ -166,6 +166,62 @@
           "en": "You shouldn’t have!"
         }
       ]
+    },
+    {
+      "title": "6. Subjunctive or not?",
+      "body": [
+        "Facts and things you are sure of take the normal form. Wishes, feelings, doubts and things that must happen take the subjunctive."
+      ],
+      "table": {
+        "headers": [
+          "Normal form",
+          "Subjunctive"
+        ],
+        "rows": [
+          [
+            "je sais que, je vois que",
+            "je veux que, je préfère que"
+          ],
+          [
+            "je pense que, je crois que",
+            "je ne pense pas que, je ne crois pas que"
+          ],
+          [
+            "j’espère que",
+            "je souhaite que"
+          ],
+          [
+            "il est certain que",
+            "il est possible que"
+          ],
+          [
+            "parce que, puisque",
+            "pour que, bien que"
+          ],
+          [
+            "après que, dès que",
+            "avant que, jusqu’à ce que"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "fr": "Je sais qu’il est là.",
+          "en": "I know he’s here."
+        },
+        {
+          "fr": "Je veux qu’il soit là.",
+          "en": "I want him to be here."
+        },
+        {
+          "fr": "J’espère qu’il viendra.",
+          "en": "I hope he’ll come."
+        },
+        {
+          "fr": "Je cherche quelqu’un qui sache cuisiner.",
+          "en": "I’m looking for someone who can cook."
+        }
+      ]
     }
   ],
   "expressions": []
