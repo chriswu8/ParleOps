@@ -61,6 +61,28 @@
           "en": "I used to play in the garden."
         }
       ]
+    },
+    {
+      "title": "2. C’était and il y avait",
+      "body": [
+        "These two set almost any scene. C’était (it was) comes from c’est, and il y avait (there was, there were) comes from il y a.",
+        "Age, weather and feelings in the past also take the imperfect: J’avais dix ans. Il faisait froid."
+      ],
+      "examples": [
+        {
+          "fr": "C’était vraiment une école spéciale.",
+          "en": "It was really a special school.",
+          "audio": "audio/14.03/07.mp3"
+        },
+        {
+          "fr": "Il y avait un arbre devant la maison.",
+          "en": "There was a tree in front of the house."
+        },
+        {
+          "fr": "J’avais dix ans.",
+          "en": "I was ten years old."
+        }
+      ]
     }
   ],
   "expressions": []
