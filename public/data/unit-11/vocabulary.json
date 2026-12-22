@@ -283,6 +283,9 @@
     },
     {
       "title": "Daily routine",
+      "articles": [
+        "verbs-with-se"
+      ],
       "words": [
         {
           "forms": [
@@ -3160,6 +3163,9 @@
     {
       "title": "More daily routine",
       "extra": true,
+      "articles": [
+        "verbs-with-se"
+      ],
       "words": [
         {
           "forms": [

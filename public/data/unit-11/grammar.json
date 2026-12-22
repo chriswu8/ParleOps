@@ -60,6 +60,9 @@
           "fr": "Je jouais dans le jardin.",
           "en": "I used to play in the garden."
         }
+      ],
+      "articles": [
+        "scene-or-event"
       ]
     },
     {
@@ -105,6 +108,9 @@
           "fr": "Un soir, un jeune homme est entré.",
           "en": "One evening, a young man came in."
         }
+      ],
+      "articles": [
+        "scene-or-event"
       ]
     },
     {
@@ -161,6 +167,9 @@
           "en": "The children have fun after class.",
           "audio": "audio/12.01/08.mp3"
         }
+      ],
+      "articles": [
+        "verbs-with-se"
       ]
     },
     {
@@ -190,6 +199,9 @@
           "en": "We no longer go to the beach every summer.",
           "audio": "audio/11.02/09-answer.mp3"
         }
+      ],
+      "articles": [
+        "ne-pas"
       ]
     },
     {
@@ -211,6 +223,9 @@
           "fr": "Nous nous connaissons depuis dix ans.",
           "en": "We’ve known each other for ten years."
         }
+      ],
+      "articles": [
+        "verbs-with-se"
       ]
     },
     {
@@ -232,6 +247,9 @@
           "fr": "Tu t’entends bien avec ta sœur ?",
           "en": "Do you get along well with your sister?"
         }
+      ],
+      "articles": [
+        "verbs-with-se"
       ]
     },
     {
@@ -274,6 +292,9 @@
           "fr": "Elle ne mangeait ni viande ni poisson.",
           "en": "She ate neither meat nor fish."
         }
+      ],
+      "articles": [
+        "ne-pas"
       ]
     },
     {
