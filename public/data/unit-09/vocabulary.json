@@ -3904,6 +3904,159 @@
           ]
         }
       ]
+    },
+    {
+      "title": "Verbs like connaître, courir and vivre",
+      "extra": true,
+      "words": [
+        {
+          "forms": [
+            {
+              "fr": "reconnaître",
+              "ipa": "ʁəkɔnɛtʁ",
+              "say": "ruh-koh-NETR"
+            }
+          ],
+          "en": "to recognize",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Je reconnais cette rue.",
+              "en": "I recognize this street."
+            },
+            {
+              "fr": "Tu me reconnais ?",
+              "en": "Do you recognize me?"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "paraître",
+              "ipa": "paʁɛtʁ",
+              "say": "pah-RETR"
+            }
+          ],
+          "en": "to seem, to appear",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Tu parais fatigué.",
+              "en": "You seem tired."
+            },
+            {
+              "fr": "Le livre paraît en mai.",
+              "en": "The book comes out in May."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "disparaître",
+              "ipa": "dispaʁɛtʁ",
+              "say": "deess-pah-RETR"
+            }
+          ],
+          "en": "to disappear",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Le train disparaît.",
+              "en": "The train is disappearing."
+            },
+            {
+              "fr": "Mes clés ont disparu.",
+              "en": "My keys have disappeared."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "accourir",
+              "ipa": "akuʁiʁ",
+              "say": "ah-koo-REER"
+            }
+          ],
+          "en": "to come running",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Les enfants accourent.",
+              "en": "The children come running."
+            },
+            {
+              "fr": "Le chien accourt.",
+              "en": "The dog comes running."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "concourir",
+              "ipa": "kɔ̃kuʁiʁ",
+              "say": "koh(n)-koo-REER"
+            }
+          ],
+          "en": "to compete",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Elle concourt demain.",
+              "en": "She’s competing tomorrow."
+            },
+            {
+              "fr": "Dix équipes concourent.",
+              "en": "Ten teams are competing."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "secourir",
+              "ipa": "səkuʁiʁ",
+              "say": "suh-koo-REER"
+            }
+          ],
+          "en": "to rescue",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "On secourt le skieur.",
+              "en": "They’re rescuing the skier."
+            },
+            {
+              "fr": "Les pompiers secourent la famille.",
+              "en": "The firefighters are rescuing the family."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "revivre",
+              "ipa": "ʁəvivʁ",
+              "say": "ruh-VEEVR"
+            }
+          ],
+          "en": "to relive",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Il revit son voyage.",
+              "en": "He’s reliving his trip."
+            },
+            {
+              "fr": "Je veux revivre ce moment.",
+              "en": "I want to relive this moment."
+            }
+          ]
+        }
+      ]
     }
   ]
 }
