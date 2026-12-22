@@ -200,6 +200,30 @@
           "en": "I can’t take any more!"
         }
       ]
+    },
+    {
+      "title": "7. Mal: four phrases to keep apart",
+      "body": [
+        "Avoir mal à is for pain. Avoir du mal à means something is hard to do. Faire mal à is to hurt someone. Se faire mal is to hurt yourself."
+      ],
+      "examples": [
+        {
+          "fr": "J’ai mal au genou.",
+          "en": "My knee hurts."
+        },
+        {
+          "fr": "J’ai du mal à marcher.",
+          "en": "I have trouble walking."
+        },
+        {
+          "fr": "Ça me fait mal !",
+          "en": "That hurts!"
+        },
+        {
+          "fr": "Il s’est fait mal en tombant.",
+          "en": "He hurt himself falling."
+        }
+      ]
     }
   ],
   "expressions": []
