@@ -191,6 +191,27 @@
           "audio": "audio/11.14/01.mp3"
         }
       ]
+    },
+    {
+      "title": "6. The little word en",
+      "body": [
+        "En replaces du, de la, des or de + a thing. It means “some” or “any”, and it goes before the verb.",
+        "Keep the number or quantity at the end. English often leaves “of them” out, but French always needs en."
+      ],
+      "examples": [
+        {
+          "fr": "Du pain ? J’en veux.",
+          "en": "Bread? I want some."
+        },
+        {
+          "fr": "Des pommes ? J’en prends trois.",
+          "en": "Apples? I’ll take three."
+        },
+        {
+          "fr": "Du sucre ? Je n’en prends pas.",
+          "en": "Sugar? I don’t take any."
+        }
+      ]
     }
   ],
   "expressions": [
