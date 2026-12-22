@@ -1,0 +1,97 @@
+{
+  "exercises": [
+    {
+      "type": "listen",
+      "title": "Listen and identify",
+      "instructions": "Play each sentence, then choose what you heard or what it means.",
+      "items": [
+        {
+          "fr": "Ils sont français.",
+          "en": "They are French.",
+          "answer": "Ils sont",
+          "choices": [
+            "Ils ont",
+            "Ils sont"
+          ],
+          "audio": "audio/02.01/07.mp3"
+        },
+        {
+          "fr": "Les enfants ont soif.",
+          "en": "The children are thirsty.",
+          "answer": "ont",
+          "choices": [
+            "sont",
+            "ont"
+          ],
+          "audio": "audio/02.11/07.mp3"
+        },
+        {
+          "fr": "les chats gris",
+          "en": "the gray cats",
+          "answer": "les chats gris",
+          "choices": [
+            "le chat gris",
+            "les chats gris"
+          ],
+          "audio": "audio/01.06/03-answer.mp3"
+        },
+        {
+          "fr": "La chambre est petite.",
+          "en": "The bedroom is small.",
+          "answer": "petite",
+          "choices": [
+            "petit",
+            "petite"
+          ]
+        },
+        {
+          "fr": "une lampe bleue",
+          "en": "a blue lamp",
+          "answer": "une lampe bleue",
+          "choices": [
+            "une lampe bleue",
+            "des lampes bleues",
+            "une lampe blanche"
+          ],
+          "audio": "audio/01.06/01-question.mp3"
+        },
+        {
+          "fr": "Elles n’ont pas de jardin.",
+          "en": "They don’t have a garden.",
+          "answer": "They don’t have a garden.",
+          "choices": [
+            "They have a garden.",
+            "They don’t have a garden.",
+            "They are in the garden."
+          ],
+          "choiceLang": "en",
+          "audio": "audio/02.09/04.mp3"
+        },
+        {
+          "fr": "J’ai froid et j’ai sommeil.",
+          "en": "I’m cold and I’m sleepy.",
+          "answer": "I’m cold and sleepy.",
+          "choices": [
+            "I’m hungry and thirsty.",
+            "I’m cold and sleepy.",
+            "I’m hot and sleepy."
+          ],
+          "choiceLang": "en",
+          "audio": "audio/02.11/01.mp3"
+        },
+        {
+          "fr": "Il y a une voiture devant la maison.",
+          "en": "There’s a car in front of the house.",
+          "answer": "There’s a car in front of the house.",
+          "choices": [
+            "There’s a car behind the house.",
+            "There’s no car in front of the house.",
+            "There’s a car in front of the house."
+          ],
+          "choiceLang": "en",
+          "audio": "audio/02.10/03-question.mp3"
+        }
+      ]
+    }
+  ]
+}
