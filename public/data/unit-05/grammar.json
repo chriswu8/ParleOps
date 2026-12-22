@@ -51,6 +51,9 @@
           "en": "Drink some water!",
           "audio": "audio/11.13/04-question.mp3"
         }
+      ],
+      "articles": [
+        "some-du-de-la-des"
       ]
     },
     {
@@ -75,6 +78,9 @@
           "en": "Christophe prefers green beans.",
           "audio": "audio/05.06/15.mp3"
         }
+      ],
+      "articles": [
+        "some-du-de-la-des"
       ]
     },
     {
@@ -104,6 +110,9 @@
           "en": "Eugène doesn’t take salt.",
           "audio": "audio/09.04/13.mp3"
         }
+      ],
+      "articles": [
+        "just-de"
       ]
     },
     {
@@ -190,6 +199,9 @@
           "en": "Do the dishes, please.",
           "audio": "audio/11.14/01.mp3"
         }
+      ],
+      "articles": [
+        "tu-or-vous"
       ]
     },
     {
@@ -211,6 +223,9 @@
           "fr": "Du sucre ? Je n’en prends pas.",
           "en": "Sugar? I don’t take any."
         }
+      ],
+      "articles": [
+        "y-and-en"
       ]
     },
     {
@@ -272,6 +287,9 @@
           "fr": "J’ai très faim !",
           "en": "I’m very hungry!"
         }
+      ],
+      "articles": [
+        "nasal-vowels"
       ]
     },
     {
@@ -295,6 +313,9 @@
           "en": "Aren’t you buying eggs?",
           "audio": "audio/05.05/11.mp3"
         }
+      ],
+      "articles": [
+        "silent-letters"
       ]
     },
     {
