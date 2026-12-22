@@ -273,6 +273,58 @@
           "en": "an hour and a half, half an hour"
         }
       ]
+    },
+    {
+      "title": "6. Le livre, la livre: gender changes the word",
+      "body": [
+        "A few nouns have two genders and two meanings. Listen to the small word in front."
+      ],
+      "table": {
+        "headers": [
+          "Le, un",
+          "La, une"
+        ],
+        "rows": [
+          [
+            "le livre (book)",
+            "la livre (pound)"
+          ],
+          [
+            "le tour (turn, trip around)",
+            "la tour (tower)"
+          ],
+          [
+            "le poste (job, position)",
+            "la poste (post office)"
+          ],
+          [
+            "le manche (handle)",
+            "la manche (sleeve)"
+          ],
+          [
+            "le mode (way)",
+            "la mode (fashion)"
+          ],
+          [
+            "le vase (vase)",
+            "la vase (mud)"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "fr": "Je fais un tour de la tour.",
+          "en": "I’m walking around the tower."
+        },
+        {
+          "fr": "Il a cassé le manche du couteau.",
+          "en": "He broke the handle of the knife."
+        },
+        {
+          "fr": "une livre de beurre et un livre",
+          "en": "a pound of butter and a book"
+        }
+      ]
     }
   ],
   "expressions": []
