@@ -1,0 +1,219 @@
+{
+  "setting": "It is the last day of the school year. The three friends are in the park, and David has news.",
+  "speakers": {
+    "Rachelle": "female",
+    "David": "male",
+    "Marc": "male"
+  },
+  "lines": [
+    {
+      "speaker": "Rachelle",
+      "fr": "Alors, David, que feras-tu l’année prochaine ?",
+      "en": "So, David, what will you do next year?",
+      "guide": [
+        {
+          "word": "feras-tu",
+          "ipa": "fəʁaty",
+          "say": "fuh-rah-TEW"
+        }
+      ]
+    },
+    {
+      "speaker": "David",
+      "fr": "J’ai une nouvelle. Mon école m’a offert un poste à Boston.",
+      "en": "I have news. My school offered me a job in Boston.",
+      "guide": [
+        {
+          "word": "m’a offert",
+          "ipa": "ma ɔfɛʁ",
+          "say": "mah oh-FEHR"
+        },
+        {
+          "word": "un poste",
+          "ipa": "ɛ̃ pɔst",
+          "say": "eh(n) PUST"
+        }
+      ]
+    },
+    {
+      "speaker": "Marc",
+      "fr": "Quoi ? Tu vas partir ?",
+      "en": "What? You’re going to leave?",
+      "guide": [
+        {
+          "word": "Quoi",
+          "ipa": "kwa",
+          "say": "KWAH"
+        }
+      ]
+    },
+    {
+      "speaker": "David",
+      "fr": "Je ne sais pas encore. Qu’est-ce que vous feriez à ma place ?",
+      "en": "I don’t know yet. What would you do in my place?",
+      "guide": [
+        {
+          "word": "pas encore",
+          "ipa": "paz‿ɑ̃kɔʁ",
+          "say": "pah-zah(n)-KOR"
+        },
+        {
+          "word": "feriez",
+          "ipa": "fəʁje",
+          "say": "fuh-RYAY"
+        },
+        {
+          "word": "à ma place",
+          "ipa": "a ma plas",
+          "say": "ah mah PLAHSS"
+        }
+      ]
+    },
+    {
+      "speaker": "Marc",
+      "fr": "Moi, si j’étais toi, je resterais ici !",
+      "en": "If I were you, I would stay here!",
+      "guide": [
+        {
+          "word": "si j’étais toi",
+          "ipa": "si ʒetɛ twa",
+          "say": "see zhay-teh TWAH"
+        },
+        {
+          "word": "resterais",
+          "ipa": "ʁɛstəʁɛ",
+          "say": "ress-tuh-REH"
+        }
+      ]
+    },
+    {
+      "speaker": "Rachelle",
+      "fr": "Si tu pars, tu nous manqueras beaucoup.",
+      "en": "If you leave, we’ll miss you a lot.",
+      "guide": [
+        {
+          "word": "manqueras",
+          "ipa": "mɑ̃kəʁa",
+          "say": "mah(n)-kuh-RAH"
+        }
+      ]
+    },
+    {
+      "speaker": "David",
+      "fr": "J’aimerais continuer mes cours de français.",
+      "en": "I would like to continue my French classes.",
+      "guide": [
+        {
+          "word": "J’aimerais",
+          "ipa": "ʒɛməʁɛ",
+          "say": "zheh-muh-REH"
+        },
+        {
+          "word": "continuer",
+          "ipa": "kɔ̃tinɥe",
+          "say": "koh(n)-tee-NWAY"
+        }
+      ]
+    },
+    {
+      "speaker": "Rachelle",
+      "fr": "Tu parles déjà très bien !",
+      "en": "You already speak very well!"
+    },
+    {
+      "speaker": "David",
+      "fr": "Merci. Il y a autre chose. Une école à Montréal cherche un professeur.",
+      "en": "Thanks. There’s something else. A school in Montréal is looking for a teacher.",
+      "guide": [
+        {
+          "word": "autre chose",
+          "ipa": "otʁ ʃoz",
+          "say": "oh-truh SHOHZ"
+        }
+      ]
+    },
+    {
+      "speaker": "Marc",
+      "fr": "C’est vrai ? Quand auras-tu la réponse ?",
+      "en": "Is that true? When will you have the answer?",
+      "guide": [
+        {
+          "word": "auras-tu",
+          "ipa": "oʁaty",
+          "say": "oh-rah-TEW"
+        },
+        {
+          "word": "réponse",
+          "ipa": "ʁepɔ̃s",
+          "say": "ray-POH(N)SS"
+        }
+      ]
+    },
+    {
+      "speaker": "David",
+      "fr": "Je l’ai déjà. Ils ont dit oui !",
+      "en": "I already have it. They said yes!"
+    },
+    {
+      "speaker": "Rachelle",
+      "fr": "David ! Alors, tu restes !",
+      "en": "David! So you’re staying!"
+    },
+    {
+      "speaker": "David",
+      "fr": "Oui, je serai ici en septembre !",
+      "en": "Yes, I’ll be here in September!",
+      "guide": [
+        {
+          "word": "serai",
+          "ipa": "səʁe",
+          "say": "suh-RAY"
+        },
+        {
+          "word": "septembre",
+          "ipa": "sɛptɑ̃bʁ",
+          "say": "sep-TAH(N)BR"
+        }
+      ]
+    },
+    {
+      "speaker": "Marc",
+      "fr": "Il faut fêter ça ! On ira au restaurant ce soir.",
+      "en": "We have to celebrate! We’ll go to the restaurant tonight.",
+      "guide": [
+        {
+          "word": "Il faut",
+          "ipa": "il fo",
+          "say": "eel FOH"
+        },
+        {
+          "word": "fêter",
+          "ipa": "fɛte",
+          "say": "feh-TAY"
+        },
+        {
+          "word": "ira",
+          "ipa": "iʁa",
+          "say": "ee-RAH"
+        }
+      ]
+    },
+    {
+      "speaker": "Rachelle",
+      "fr": "Et cet été, nous voyagerons tous ensemble !",
+      "en": "And this summer, we’ll all travel together!",
+      "guide": [
+        {
+          "word": "voyagerons",
+          "ipa": "vwajaʒəʁɔ̃",
+          "say": "vwah-yah-zhuh-ROH(N)"
+        },
+        {
+          "word": "ensemble",
+          "ipa": "ɑ̃sɑ̃bl",
+          "say": "ah(n)-SAH(N)BL"
+        }
+      ]
+    }
+  ]
+}
