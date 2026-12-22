@@ -136,6 +136,121 @@
           ]
         }
       ]
+    },
+    {
+      "title": "Accent marks",
+      "words": [
+        {
+          "forms": [
+            {
+              "fr": "l’accent aigu",
+              "ipa": "laksɑ̃ ɛɡy",
+              "say": "lahk-sah(n) eh-GEW",
+              "gender": "m."
+            }
+          ],
+          "en": "the acute accent (é)",
+          "inDialogue": true,
+          "examples": [
+            {
+              "fr": "« École » prend un accent aigu.",
+              "en": "“École” takes an acute accent."
+            },
+            {
+              "fr": "un « e » accent aigu",
+              "en": "an “e” with an acute accent"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "l’accent grave",
+              "ipa": "laksɑ̃ ɡʁav",
+              "say": "lahk-sah(n) GRAHV",
+              "gender": "m."
+            }
+          ],
+          "en": "the grave accent (è, à, ù)",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "« Mère » prend un accent grave.",
+              "en": "“Mère” takes a grave accent."
+            },
+            {
+              "fr": "un « a » accent grave",
+              "en": "an “a” with a grave accent"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "l’accent circonflexe",
+              "ipa": "laksɑ̃ siʁkɔ̃flɛks",
+              "say": "lahk-sah(n) seer-koh(n)-FLEKS",
+              "gender": "m."
+            }
+          ],
+          "en": "the circumflex (ê, â, î, ô, û)",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "« Fenêtre » prend un accent circonflexe.",
+              "en": "“Fenêtre” takes a circumflex."
+            },
+            {
+              "fr": "On dirait un petit chapeau.",
+              "en": "It looks like a little hat."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le tréma",
+              "ipa": "lə tʁema",
+              "say": "luh tray-MAH",
+              "gender": "m."
+            }
+          ],
+          "en": "the dieresis (ë, ï, ü)",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Il y a un tréma dans « Noël ».",
+              "en": "There is a dieresis in “Noël”."
+            },
+            {
+              "fr": "Le tréma sépare deux voyelles.",
+              "en": "The dieresis separates two vowels."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la cédille",
+              "ipa": "la sedij",
+              "say": "lah say-DEE-yuh",
+              "gender": "f."
+            }
+          ],
+          "en": "the cedilla (ç)",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "un « c » cédille",
+              "en": "a “c” with a cedilla"
+            },
+            {
+              "fr": "N’oublie pas la cédille de « français ».",
+              "en": "Don’t forget the cedilla in “français”."
+            }
+          ]
+        }
+      ]
     }
   ]
 }
