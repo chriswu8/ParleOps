@@ -621,6 +621,366 @@
           ]
         }
       ]
+    },
+    {
+      "title": "More family",
+      "extra": true,
+      "words": [
+        {
+          "forms": [
+            {
+              "fr": "l’époux",
+              "ipa": "lepu",
+              "say": "lay-POO",
+              "gender": "m."
+            },
+            {
+              "fr": "l’épouse",
+              "ipa": "lepuz",
+              "say": "lay-POOZ",
+              "gender": "f."
+            }
+          ],
+          "en": "the spouse",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Son époux est médecin.",
+              "en": "Her husband is a doctor."
+            },
+            {
+              "fr": "Il arrive avec son épouse.",
+              "en": "He’s arriving with his wife."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "les grands-parents",
+              "ipa": "le ɡʁɑ̃paʁɑ̃",
+              "say": "lay grah(n)-pah-RAH(N)",
+              "gender": "m."
+            }
+          ],
+          "en": "the grandparents",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Mes grands-parents sont à Québec.",
+              "en": "My grandparents are in Québec City."
+            },
+            {
+              "fr": "J’adore mes grands-parents.",
+              "en": "I love my grandparents."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "l’arrière-grand-père",
+              "ipa": "laʁjɛʁɡʁɑ̃pɛʁ",
+              "say": "lah-ryehr-grah(n)-PEHR",
+              "gender": "m."
+            },
+            {
+              "fr": "l’arrière-grand-mère",
+              "ipa": "laʁjɛʁɡʁɑ̃mɛʁ",
+              "say": "lah-ryehr-grah(n)-MEHR",
+              "gender": "f."
+            }
+          ],
+          "en": "the great-grandfather, the great-grandmother",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Mon arrière-grand-père est né en 1900.",
+              "en": "My great-grandfather was born in 1900."
+            },
+            {
+              "fr": "C’est une photo de mon arrière-grand-mère.",
+              "en": "It’s a photo of my great-grandmother."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le petit-fils",
+              "ipa": "lə pətifis",
+              "say": "luh puh-tee-FEESS",
+              "gender": "m."
+            },
+            {
+              "fr": "la petite-fille",
+              "ipa": "la pətitfij",
+              "say": "lah puh-teet-FEE-yuh",
+              "gender": "f."
+            }
+          ],
+          "en": "the grandson, the granddaughter",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Son petit-fils est drôle.",
+              "en": "Her grandson is funny."
+            },
+            {
+              "fr": "Rachelle est sa petite-fille.",
+              "en": "Rachelle is her granddaughter."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le neveu",
+              "ipa": "lə nəvø",
+              "say": "luh nuh-VUH",
+              "gender": "m."
+            },
+            {
+              "fr": "la nièce",
+              "ipa": "la njɛs",
+              "say": "lah NYESS",
+              "gender": "f."
+            }
+          ],
+          "en": "the nephew, the niece",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Mon neveu a cinq ans.",
+              "en": "My nephew is five."
+            },
+            {
+              "fr": "C’est ma nièce, Léa.",
+              "en": "This is my niece, Léa."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le beau-père",
+              "ipa": "lə bopɛʁ",
+              "say": "luh boh-PEHR",
+              "gender": "m."
+            },
+            {
+              "fr": "la belle-mère",
+              "ipa": "la bɛlmɛʁ",
+              "say": "lah bel-MEHR",
+              "gender": "f."
+            }
+          ],
+          "en": "the father-in-law or stepfather, the mother-in-law or stepmother",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Mon beau-père est américain.",
+              "en": "My father-in-law is American."
+            },
+            {
+              "fr": "Sa belle-mère est sympathique.",
+              "en": "Her mother-in-law is nice."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le beau-frère",
+              "ipa": "lə bofʁɛʁ",
+              "say": "luh boh-FREHR",
+              "gender": "m."
+            },
+            {
+              "fr": "la belle-sœur",
+              "ipa": "la bɛlsœʁ",
+              "say": "lah bel-SUHR",
+              "gender": "f."
+            }
+          ],
+          "en": "the brother-in-law, the sister-in-law",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Son beau-frère est drôle.",
+              "en": "His brother-in-law is funny."
+            },
+            {
+              "fr": "Ma belle-sœur est professeur.",
+              "en": "My sister-in-law is a teacher."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le beau-fils",
+              "ipa": "lə bofis",
+              "say": "luh boh-FEESS",
+              "gender": "m."
+            },
+            {
+              "fr": "la belle-fille",
+              "ipa": "la bɛlfij",
+              "say": "lah bel-FEE-yuh",
+              "gender": "f."
+            }
+          ],
+          "en": "the son-in-law or stepson, the daughter-in-law or stepdaughter",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Leur beau-fils cuisine bien.",
+              "en": "Their son-in-law cooks well."
+            },
+            {
+              "fr": "Ma belle-fille vient ce soir.",
+              "en": "My daughter-in-law is coming tonight."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le parent",
+              "ipa": "lə paʁɑ̃",
+              "say": "luh pah-RAH(N)",
+              "gender": "m."
+            },
+            {
+              "fr": "la parente",
+              "ipa": "la paʁɑ̃t",
+              "say": "lah pah-RAH(N)T",
+              "gender": "f."
+            }
+          ],
+          "en": "the relative",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "C’est un parent de Marc.",
+              "en": "He’s a relative of Marc’s."
+            },
+            {
+              "fr": "une parente éloignée",
+              "en": "a distant relative"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le parrain",
+              "ipa": "lə paʁɛ̃",
+              "say": "luh pah-REH(N)",
+              "gender": "m."
+            },
+            {
+              "fr": "la marraine",
+              "ipa": "la maʁɛn",
+              "say": "lah mah-REN",
+              "gender": "f."
+            }
+          ],
+          "en": "the godfather, the godmother",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Mon parrain habite à Nice.",
+              "en": "My godfather lives in Nice."
+            },
+            {
+              "fr": "Ma marraine est très chic.",
+              "en": "My godmother is very stylish."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le filleul",
+              "ipa": "lə fijœl",
+              "say": "luh fee-YUHL",
+              "gender": "m."
+            },
+            {
+              "fr": "la filleule",
+              "ipa": "la fijœl",
+              "say": "lah fee-YUHL",
+              "gender": "f."
+            }
+          ],
+          "en": "the godson, the goddaughter",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Mon filleul a deux ans.",
+              "en": "My godson is two."
+            },
+            {
+              "fr": "C’est l’anniversaire de ma filleule.",
+              "en": "It’s my goddaughter’s birthday."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "aîné",
+              "ipa": "ɛne",
+              "say": "eh-NAY"
+            },
+            {
+              "fr": "aînée",
+              "ipa": "ɛne",
+              "say": "eh-NAY"
+            }
+          ],
+          "en": "older, oldest",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "C’est mon frère aîné.",
+              "en": "He’s my older brother."
+            },
+            {
+              "fr": "Ma sœur aînée est mariée.",
+              "en": "My older sister is married."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "cadet",
+              "ipa": "kadɛ",
+              "say": "kah-DEH"
+            },
+            {
+              "fr": "cadette",
+              "ipa": "kadɛt",
+              "say": "kah-DET"
+            }
+          ],
+          "en": "younger, youngest",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "C’est mon frère cadet.",
+              "en": "He’s my younger brother."
+            },
+            {
+              "fr": "Ma sœur cadette étudie.",
+              "en": "My younger sister is a student."
+            }
+          ]
+        }
+      ]
     }
   ]
 }
