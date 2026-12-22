@@ -751,6 +751,206 @@
           ]
         }
       ]
+    },
+    {
+      "title": "Cycling, fishing, riding",
+      "extra": true,
+      "words": [
+        {
+          "forms": [
+            {
+              "fr": "le casque",
+              "ipa": "lə kask",
+              "say": "luh KAHSK",
+              "gender": "m."
+            }
+          ],
+          "en": "the helmet",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Mets ton casque !",
+              "en": "Put on your helmet!"
+            },
+            {
+              "fr": "un casque de vélo",
+              "en": "a bike helmet"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la piste cyclable",
+              "ipa": "la pist siklabl",
+              "say": "lah peest see-KLAHBL",
+              "gender": "f."
+            }
+          ],
+          "en": "the bike path",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "La piste cyclable suit la rivière.",
+              "en": "The bike path follows the river."
+            },
+            {
+              "fr": "Prends la piste cyclable.",
+              "en": "Take the bike path."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la roue",
+              "ipa": "la ʁu",
+              "say": "lah ROO",
+              "gender": "f."
+            }
+          ],
+          "en": "the wheel",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "la roue arrière",
+              "en": "the back wheel"
+            },
+            {
+              "fr": "Ma roue est cassée.",
+              "en": "My wheel is broken."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "crever",
+              "ipa": "kʁəve",
+              "say": "kruh-VAY"
+            }
+          ],
+          "en": "to get a flat tire",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "J’ai crevé ce matin.",
+              "en": "I got a flat this morning."
+            },
+            {
+              "fr": "Le pneu est crevé.",
+              "en": "The tire is flat."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "pédaler",
+              "ipa": "pedale",
+              "say": "pay-dah-LAY"
+            }
+          ],
+          "en": "to pedal",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Pédale plus vite !",
+              "en": "Pedal faster!"
+            },
+            {
+              "fr": "Il pédale sous la pluie.",
+              "en": "He’s pedaling in the rain."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la canne à pêche",
+              "ipa": "la kan a pɛʃ",
+              "say": "lah kahn ah PESH",
+              "gender": "f."
+            }
+          ],
+          "en": "the fishing rod",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Il achète une canne à pêche.",
+              "en": "He’s buying a fishing rod."
+            },
+            {
+              "fr": "Tiens bien ta canne à pêche.",
+              "en": "Hold your fishing rod tight."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "pêcher",
+              "ipa": "pɛʃe",
+              "say": "peh-SHAY"
+            }
+          ],
+          "en": "to fish",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "On pêche au bord du lac.",
+              "en": "We fish by the lake."
+            },
+            {
+              "fr": "J’ai pêché deux poissons.",
+              "en": "I caught two fish."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la selle",
+              "ipa": "la sɛl",
+              "say": "lah SEL",
+              "gender": "f."
+            }
+          ],
+          "en": "the saddle",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "La selle est trop haute.",
+              "en": "The saddle is too high."
+            },
+            {
+              "fr": "mettre la selle au cheval",
+              "en": "to saddle the horse"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "galoper",
+              "ipa": "ɡalɔpe",
+              "say": "gah-loh-PAY"
+            }
+          ],
+          "en": "to gallop",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Le cheval galope.",
+              "en": "The horse is galloping."
+            },
+            {
+              "fr": "galoper sur la plage",
+              "en": "to gallop on the beach"
+            }
+          ]
+        }
+      ]
     }
   ]
 }
