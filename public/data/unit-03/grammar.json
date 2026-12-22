@@ -239,6 +239,29 @@
           "en": "Does he play well?"
         }
       ]
+    },
+    {
+      "title": "The -ill- in travailler",
+      "body": [
+        "In travailler, the ill sounds like the y in “yes”: trah-vah-YAY. In je travaille, the word ends on that y sound.",
+        "Watch out for ville and tranquille, where you do hear an l."
+      ],
+      "examples": [
+        {
+          "fr": "Je déteste travailler.",
+          "en": "I hate working.",
+          "audio": "audio/03.06/01.mp3"
+        },
+        {
+          "fr": "Il travaille le soir.",
+          "en": "He works in the evening."
+        },
+        {
+          "fr": "Travaillez-vous en ville ?",
+          "en": "Do you work in town?",
+          "audio": "audio/03.10/03.mp3"
+        }
+      ]
     }
   ]
 }
