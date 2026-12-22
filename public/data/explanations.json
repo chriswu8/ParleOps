@@ -13692,5 +13692,211 @@
     "articles": [
       "words-built-from-words"
     ]
+  },
+  "les-petites-annonces": {
+    "headword": "les petites annonces",
+    "literal": "small announcements",
+    "words": [
+      {
+        "word": "petites",
+        "en": "small"
+      },
+      {
+        "word": "annonces",
+        "en": "announcements"
+      }
+    ],
+    "picture": {
+      "meaning": "📰"
+    },
+    "meaning": "Classified ads.",
+    "articles": [
+      "words-built-from-words"
+    ]
+  },
+  "le-moteur-de-recherche": {
+    "headword": "le moteur de recherche",
+    "literal": "engine of search",
+    "words": [
+      {
+        "word": "moteur",
+        "en": "engine"
+      },
+      {
+        "word": "de",
+        "en": "of"
+      },
+      {
+        "word": "recherche",
+        "en": "search"
+      }
+    ],
+    "picture": {
+      "meaning": "🔎"
+    },
+    "meaning": "A search engine.",
+    "articles": [
+      "words-built-from-words"
+    ]
+  },
+  "la-piece-de-theatre": {
+    "headword": "la pièce de théâtre",
+    "literal": "piece of theater",
+    "words": [
+      {
+        "word": "pièce",
+        "en": "play, piece"
+      },
+      {
+        "word": "de",
+        "en": "of"
+      },
+      {
+        "word": "théâtre",
+        "en": "theater"
+      }
+    ],
+    "picture": {
+      "meaning": "🎭"
+    },
+    "meaning": "A play.",
+    "articles": [
+      "words-built-from-words"
+    ]
+  },
+  "la-planche-a-roulettes": {
+    "headword": "la planche à roulettes",
+    "literal": "board with little wheels",
+    "words": [
+      {
+        "word": "planche",
+        "en": "board"
+      },
+      {
+        "word": "à",
+        "en": "with"
+      },
+      {
+        "word": "roulettes",
+        "en": "little wheels"
+      }
+    ],
+    "picture": {
+      "meaning": "🛹"
+    },
+    "meaning": "A skateboard. Many people also say *le skate*.",
+    "articles": [
+      "words-built-from-words"
+    ]
+  },
+  "le-jeu-de-societe": {
+    "headword": "le jeu de société",
+    "literal": "game of society",
+    "words": [
+      {
+        "word": "jeu",
+        "en": "game"
+      },
+      {
+        "word": "de",
+        "en": "of"
+      },
+      {
+        "word": "société",
+        "en": "company"
+      }
+    ],
+    "picture": {
+      "meaning": "🎲"
+    },
+    "meaning": "A board game. *Société* here means company: you play it with other people.",
+    "articles": [
+      "words-built-from-words"
+    ]
+  },
+  "le-football-americain": {
+    "headword": "le football américain",
+    "words": [
+      {
+        "word": "football",
+        "en": "football"
+      },
+      {
+        "word": "américain",
+        "en": "American"
+      }
+    ],
+    "picture": {
+      "meaning": "🏈"
+    },
+    "meaning": "American football. In France *le football* is soccer.",
+    "articles": [
+      "words-built-from-words"
+    ]
+  },
+  "assister-a": {
+    "headword": "assister à",
+    "literal": "to attend at",
+    "words": [
+      {
+        "word": "assister",
+        "en": "to be present"
+      },
+      {
+        "word": "à",
+        "en": "to, at"
+      }
+    ],
+    "picture": {
+      "meaning": "🎤👀"
+    },
+    "meaning": "To attend or watch an event.",
+    "mistake": "It is not “to assist”. To help is *aider*.",
+    "articles": [
+      "false-friends"
+    ]
+  },
+  "la-chambre": {
+    "headword": "la chambre",
+    "picture": {
+      "meaning": "🛏️"
+    },
+    "meaning": "A bedroom, or a hotel room.",
+    "mistake": "It is only for sleeping. A room in general is *une pièce*, and a classroom is *une salle*."
+  },
+  "la-piece": {
+    "headword": "la pièce",
+    "picture": {
+      "meaning": "🚪🪙🎭"
+    },
+    "meaning": "A room, a coin or a play. The words around it tell you which.",
+    "articles": [
+      "false-friends"
+    ]
+  },
+  "l-etage": {
+    "headword": "l’étage",
+    "picture": {
+      "meaning": "🏢"
+    },
+    "meaning": "A floor above the ground floor. *Le premier étage* is one flight of stairs up."
+  },
+  "le-prix": {
+    "headword": "le prix",
+    "picture": {
+      "meaning": "🏷️🏆"
+    },
+    "meaning": "A price, or a prize. The x is silent, and the word is the same for one or many."
+  },
+  "la-librairie": {
+    "headword": "la librairie",
+    "picture": {
+      "meaning": "📚💶"
+    },
+    "meaning": "A store that sells books.",
+    "mistake": "It is not a library. A library is *une bibliothèque*.",
+    "articles": [
+      "false-friends"
+    ]
   }
 }
