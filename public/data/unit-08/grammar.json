@@ -264,6 +264,29 @@
           "audio": "audio/04.02/02.mp3"
         }
       ]
+    },
+    {
+      "title": "The y sound in taille and soleil",
+      "body": [
+        "The letters il or ille after a vowel sound like y: taille is TAH-ee, meilleur is meh-YUHR and soleil is soh-LAY.",
+        "You met the same sound in travaille and famille."
+      ],
+      "examples": [
+        {
+          "fr": "Quelle est votre taille ?",
+          "en": "What is your size?"
+        },
+        {
+          "fr": "des lunettes de soleil",
+          "en": "sunglasses",
+          "audio": "audio/05.10/13.mp3"
+        },
+        {
+          "fr": "Voici le meilleur plat de ce restaurant.",
+          "en": "Here’s the best dish in this restaurant.",
+          "audio": "audio/10.08/11.mp3"
+        }
+      ]
     }
   ]
 }
