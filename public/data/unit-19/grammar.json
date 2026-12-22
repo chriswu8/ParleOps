@@ -158,6 +158,26 @@
           "en": "He’s taller than I thought."
         }
       ]
+    },
+    {
+      "title": "7. On and l’on",
+      "body": [
+        "On means “we”, “people” or “someone”. In writing you will also see l’on, mostly after et, ou, si, où and que. It means the same and sounds smoother."
+      ],
+      "examples": [
+        {
+          "fr": "Si l’on veut, on peut.",
+          "en": "If you want to, you can."
+        },
+        {
+          "fr": "la ville où l’on habite",
+          "en": "the town where we live"
+        },
+        {
+          "fr": "On m’a appelé.",
+          "en": "Someone called me."
+        }
+      ]
     }
   ],
   "expressions": []
