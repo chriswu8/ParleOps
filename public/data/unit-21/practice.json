@@ -1,0 +1,74 @@
+{
+  "exercises": [
+    {
+      "type": "listen",
+      "title": "Listen and identify",
+      "instructions": "Play each sentence, then choose what you heard or what it means.",
+      "items": [
+        {
+          "fr": "Je vais à la librairie.",
+          "en": "I’m going to the bookstore.",
+          "choices": [
+            "the library",
+            "the bookstore",
+            "the bakery"
+          ],
+          "choiceLang": "en",
+          "answer": "the bookstore"
+        },
+        {
+          "fr": "Elle a de beaux yeux.",
+          "en": "She has beautiful eyes.",
+          "choices": [
+            "yeux",
+            "œufs",
+            "jeux"
+          ],
+          "answer": "yeux"
+        },
+        {
+          "fr": "C’est inutile.",
+          "en": "It’s useless.",
+          "choices": [
+            "utile",
+            "inutile",
+            "illisible"
+          ],
+          "answer": "inutile"
+        },
+        {
+          "fr": "Il est très sensible.",
+          "en": "He’s very sensitive.",
+          "choices": [
+            "He’s sensible.",
+            "He’s sensitive.",
+            "He’s sensational."
+          ],
+          "choiceLang": "en",
+          "answer": "He’s sensitive."
+        },
+        {
+          "fr": "Bonne journée !",
+          "en": "Have a good day!",
+          "choices": [
+            "jour",
+            "journée",
+            "journal"
+          ],
+          "answer": "journée"
+        },
+        {
+          "fr": "C’est mon ancien professeur.",
+          "en": "He’s my former teacher.",
+          "choices": [
+            "My teacher is very old.",
+            "He used to be my teacher.",
+            "He is an antiques teacher."
+          ],
+          "choiceLang": "en",
+          "answer": "He used to be my teacher."
+        }
+      ]
+    }
+  ]
+}
