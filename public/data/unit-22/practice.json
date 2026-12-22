@@ -1,0 +1,73 @@
+{
+  "exercises": [
+    {
+      "type": "listen",
+      "title": "Listen and identify",
+      "instructions": "Play each sentence, then choose what you heard or what it means.",
+      "items": [
+        {
+          "fr": "Le projet auquel je pense est difficile.",
+          "en": "The project I’m thinking of is difficult.",
+          "choices": [
+            "auquel",
+            "duquel",
+            "lequel"
+          ],
+          "answer": "auquel"
+        },
+        {
+          "fr": "Ils sont tous là.",
+          "en": "They’re all here.",
+          "choices": [
+            "tout",
+            "tous",
+            "toux"
+          ],
+          "answer": "tous"
+        },
+        {
+          "fr": "Je n’ai vu personne.",
+          "en": "I saw nobody.",
+          "choices": [
+            "I saw a person.",
+            "I saw nobody.",
+            "Nobody saw me."
+          ],
+          "choiceLang": "en",
+          "answer": "I saw nobody."
+        },
+        {
+          "fr": "Quant à moi, je reste.",
+          "en": "As for me, I’m staying.",
+          "choices": [
+            "The speaker is staying.",
+            "The speaker is leaving.",
+            "The speaker asks when."
+          ],
+          "choiceLang": "en",
+          "answer": "The speaker is staying."
+        },
+        {
+          "fr": "Je bois du café.",
+          "en": "I drink coffee.",
+          "choices": [
+            "du",
+            "deux",
+            "de"
+          ],
+          "answer": "du"
+        },
+        {
+          "fr": "Merci de me recevoir.",
+          "en": "Thank you for seeing me.",
+          "choices": [
+            "recevoir",
+            "revoir",
+            "savoir"
+          ],
+          "answer": "recevoir"
+        }
+      ]
+    }
+  ]
+}
