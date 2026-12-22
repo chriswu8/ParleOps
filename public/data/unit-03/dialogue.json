@@ -1,0 +1,261 @@
+{
+  "setting": "It is Monday. David and Rachelle meet again at the café, and they decide to say tu from now on.",
+  "lines": [
+    {
+      "speaker": "David",
+      "fr": "Salut, Rachelle ! On se dit « tu » ?",
+      "en": "Hi, Rachelle! Shall we say tu to each other?",
+      "guide": [
+        {
+          "word": "On se dit",
+          "ipa": "ɔ̃ sə di",
+          "say": "oh(n) suh DEE"
+        }
+      ]
+    },
+    {
+      "speaker": "Rachelle",
+      "fr": "Oui, bien sûr !",
+      "en": "Yes, of course!",
+      "guide": [
+        {
+          "word": "bien sûr",
+          "ipa": "bjɛ̃ syʁ",
+          "say": "byeh(n) SEWR"
+        }
+      ]
+    },
+    {
+      "speaker": "Rachelle",
+      "fr": "Comment vas-tu ?",
+      "en": "How are you?",
+      "audio": "audio/03.12/04.mp3"
+    },
+    {
+      "speaker": "David",
+      "fr": "Je suis fatigué. C’est lundi !",
+      "en": "I’m tired. It’s Monday!",
+      "guide": [
+        {
+          "word": "fatigué",
+          "ipa": "fatiɡe",
+          "say": "fah-tee-GAY"
+        },
+        {
+          "word": "lundi",
+          "ipa": "lɛ̃di",
+          "say": "leh(n)-DEE"
+        }
+      ]
+    },
+    {
+      "speaker": "Rachelle",
+      "fr": "Est-ce que tu travailles beaucoup ?",
+      "en": "Do you work a lot?",
+      "guide": [
+        {
+          "word": "Est-ce que",
+          "ipa": "ɛskə",
+          "say": "ESS-kuh"
+        },
+        {
+          "word": "travailles",
+          "ipa": "tʁavaj",
+          "say": "trah-VAH-ee"
+        },
+        {
+          "word": "beaucoup",
+          "ipa": "boku",
+          "say": "boh-KOO"
+        }
+      ]
+    },
+    {
+      "speaker": "David",
+      "fr": "Oui, je travaille du lundi au vendredi.",
+      "en": "Yes, I work from Monday to Friday.",
+      "guide": [
+        {
+          "word": "vendredi",
+          "ipa": "vɑ̃dʁədi",
+          "say": "vah(n)-druh-DEE"
+        }
+      ]
+    },
+    {
+      "speaker": "David",
+      "fr": "Et toi, quand est-ce que tu étudies ?",
+      "en": "And you, when do you study?",
+      "guide": [
+        {
+          "word": "quand est-ce que",
+          "ipa": "kɑ̃t‿ɛskə",
+          "say": "kah(n)-TESS-kuh"
+        },
+        {
+          "word": "étudies",
+          "ipa": "etydi",
+          "say": "ay-tew-DEE"
+        }
+      ]
+    },
+    {
+      "speaker": "Rachelle",
+      "fr": "J’étudie le matin, et le soir, je travaille dans un café.",
+      "en": "I study in the morning, and in the evening I work in a café.",
+      "guide": [
+        {
+          "word": "matin",
+          "ipa": "matɛ̃",
+          "say": "mah-TEH(N)"
+        },
+        {
+          "word": "soir",
+          "ipa": "swaʁ",
+          "say": "SWAR"
+        }
+      ]
+    },
+    {
+      "speaker": "David",
+      "fr": "Et le week-end ?",
+      "en": "And on weekends?",
+      "guide": [
+        {
+          "word": "week-end",
+          "ipa": "wikɛnd",
+          "say": "wee-KEND"
+        }
+      ]
+    },
+    {
+      "speaker": "Rachelle",
+      "fr": "Le samedi, je joue au tennis avec Marc.",
+      "en": "On Saturdays, I play tennis with Marc.",
+      "guide": [
+        {
+          "word": "samedi",
+          "ipa": "samdi",
+          "say": "sahm-DEE"
+        },
+        {
+          "word": "joue",
+          "ipa": "ʒu",
+          "say": "ZHOO"
+        }
+      ]
+    },
+    {
+      "speaker": "David",
+      "fr": "Est-ce qu’il joue bien ?",
+      "en": "Does he play well?",
+      "guide": [
+        {
+          "word": "Est-ce qu’il",
+          "ipa": "ɛskil",
+          "say": "ess-KEEL"
+        }
+      ]
+    },
+    {
+      "speaker": "Rachelle",
+      "fr": "Non, il ne joue pas bien, mais il adore le tennis !",
+      "en": "No, he doesn’t play well, but he loves tennis!",
+      "guide": [
+        {
+          "word": "il adore",
+          "ipa": "il‿adɔʁ",
+          "say": "ee-lah-DOR"
+        }
+      ]
+    },
+    {
+      "speaker": "Rachelle",
+      "fr": "Et toi, est-ce que tu aimes le sport ?",
+      "en": "And you, do you like sports?",
+      "guide": [
+        {
+          "word": "aimes",
+          "ipa": "ɛm",
+          "say": "EM"
+        },
+        {
+          "word": "sport",
+          "ipa": "spɔʁ",
+          "say": "SPOR"
+        }
+      ]
+    },
+    {
+      "speaker": "David",
+      "fr": "Non, j’aime mieux la musique.",
+      "en": "No, I prefer music.",
+      "guide": [
+        {
+          "word": "mieux",
+          "ipa": "mjø",
+          "say": "MYUH"
+        },
+        {
+          "word": "musique",
+          "ipa": "myzik",
+          "say": "mew-ZEEK"
+        }
+      ]
+    },
+    {
+      "speaker": "David",
+      "fr": "J’aime danser.",
+      "en": "I like to dance.",
+      "guide": [
+        {
+          "word": "danser",
+          "ipa": "dɑ̃se",
+          "say": "dah(n)-SAY"
+        }
+      ],
+      "audio": "audio/07.09/01.mp3"
+    },
+    {
+      "speaker": "Rachelle",
+      "fr": "Parfait ! Il y a une fête vendredi soir, chez Marc.",
+      "en": "Perfect! There’s a party on Friday evening, at Marc’s place.",
+      "guide": [
+        {
+          "word": "fête",
+          "ipa": "fɛt",
+          "say": "FET"
+        },
+        {
+          "word": "chez",
+          "ipa": "ʃe",
+          "say": "SHAY"
+        }
+      ]
+    },
+    {
+      "speaker": "David",
+      "fr": "Super ! Où est-ce qu’il habite ?",
+      "en": "Great! Where does he live?",
+      "guide": [
+        {
+          "word": "il habite",
+          "ipa": "il‿abit",
+          "say": "ee-lah-BEET"
+        }
+      ]
+    },
+    {
+      "speaker": "Rachelle",
+      "fr": "Il habite en ville. À vendredi !",
+      "en": "He lives in town. See you Friday!",
+      "guide": [
+        {
+          "word": "en ville",
+          "ipa": "ɑ̃ vil",
+          "say": "ah(n) VEEL"
+        }
+      ]
+    }
+  ]
+}
