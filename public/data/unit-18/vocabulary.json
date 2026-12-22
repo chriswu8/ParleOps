@@ -152,6 +152,137 @@
           ]
         }
       ]
+    },
+    {
+      "title": "Off you go: verbs with en",
+      "words": [
+        {
+          "forms": [
+            {
+              "fr": "s’en aller",
+              "ipa": "sɑ̃n‿ale",
+              "say": "sah(n)-nah-LAY"
+            }
+          ],
+          "en": "to go away, to leave",
+          "inDialogue": true,
+          "examples": [
+            {
+              "fr": "Je m’en vais.",
+              "en": "I’m leaving."
+            },
+            {
+              "fr": "Va-t’en !",
+              "en": "Go away!"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "s’en sortir",
+              "ipa": "sɑ̃ sɔʁtiʁ",
+              "say": "sah(n) sor-TEER"
+            }
+          ],
+          "en": "to manage, to pull through",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Tu t’en sors bien.",
+              "en": "You’re managing well."
+            },
+            {
+              "fr": "Il va s’en sortir.",
+              "en": "He’s going to pull through."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "s’en faire",
+              "ipa": "sɑ̃ fɛʁ",
+              "say": "sah(n) FEHR"
+            }
+          ],
+          "en": "to worry",
+          "inDialogue": true,
+          "examples": [
+            {
+              "fr": "Ne t’en fais pas.",
+              "en": "Don’t worry."
+            },
+            {
+              "fr": "Elle s’en fait trop.",
+              "en": "She worries too much."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "s’en occuper",
+              "ipa": "sɑ̃n‿ɔkype",
+              "say": "sah(n)-noh-kew-PAY"
+            }
+          ],
+          "en": "to take care of it",
+          "inDialogue": true,
+          "examples": [
+            {
+              "fr": "Je m’en occupe.",
+              "en": "I’ll take care of it."
+            },
+            {
+              "fr": "Qui s’en occupe ?",
+              "en": "Who’s taking care of it?"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "en vouloir à",
+              "ipa": "ɑ̃ vulwaʁ a",
+              "say": "ah(n) voo-LWAR ah"
+            }
+          ],
+          "en": "to be angry with, to hold it against",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Tu m’en veux ?",
+              "en": "Are you angry with me?"
+            },
+            {
+              "fr": "Je ne t’en veux pas.",
+              "en": "I don’t hold it against you."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "s’y connaître en",
+              "ipa": "si kɔnɛtʁ ɑ̃",
+              "say": "see koh-netr AH(N)"
+            }
+          ],
+          "en": "to know a lot about",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Il s’y connaît en vin.",
+              "en": "He knows a lot about wine."
+            },
+            {
+              "fr": "Je ne m’y connais pas.",
+              "en": "I don’t know much about it."
+            }
+          ]
+        }
+      ]
     }
   ]
 }
