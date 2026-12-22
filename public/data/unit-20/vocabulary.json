@@ -1089,6 +1089,149 @@
           ]
         }
       ]
+    },
+    {
+      "title": "Idioms about love",
+      "extra": true,
+      "words": [
+        {
+          "forms": [
+            {
+              "fr": "tomber amoureux de",
+              "ipa": "tɔ̃be amuʁø də",
+              "say": "toh(n)-bay ah-moo-RUH duh"
+            },
+            {
+              "fr": "tomber amoureuse de",
+              "ipa": "tɔ̃be amuʁøz də",
+              "say": "toh(n)-bay ah-moo-RUHZ duh"
+            }
+          ],
+          "en": "to fall in love with",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Il est tombé amoureux d’elle.",
+              "en": "He fell in love with her."
+            },
+            {
+              "fr": "Elle tombe amoureuse chaque été.",
+              "en": "She falls in love every summer."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "avoir un faible pour",
+              "ipa": "avwaʁ ɛ̃ fɛbl puʁ",
+              "say": "ah-vwar eh(n) febl POOR"
+            }
+          ],
+          "en": "to have a soft spot for",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "J’ai un faible pour le chocolat.",
+              "en": "I have a weakness for chocolate."
+            },
+            {
+              "fr": "Il a un faible pour elle.",
+              "en": "He has a soft spot for her."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "avoir le cœur sur la main",
+              "ipa": "avwaʁ lə kœʁ syʁ la mɛ̃",
+              "say": "ah-vwar luh kuhr sewr lah MEH(N)"
+            }
+          ],
+          "en": "to be generous",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Mamie a le cœur sur la main.",
+              "en": "Grandma has a heart of gold."
+            },
+            {
+              "fr": "Il a le cœur sur la main.",
+              "en": "He’s very generous."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "avoir le cœur brisé",
+              "ipa": "avwaʁ lə kœʁ bʁize",
+              "say": "ah-vwar luh kuhr bree-ZAY"
+            }
+          ],
+          "en": "to be heartbroken",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Elle a le cœur brisé.",
+              "en": "She’s heartbroken."
+            },
+            {
+              "fr": "J’ai eu le cœur brisé.",
+              "en": "I was heartbroken."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "loin des yeux, loin du cœur",
+              "ipa": "lwɛ̃ dez‿jø lwɛ̃ dy kœʁ",
+              "say": "lweh(n) day-zyuh lweh(n) dew KUHR"
+            }
+          ],
+          "en": "out of sight, out of mind",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Loin des yeux, loin du cœur, dit-on.",
+              "en": "Out of sight, out of mind, they say."
+            },
+            {
+              "fr": "C’est triste : loin des yeux, loin du cœur.",
+              "en": "It’s sad: out of sight, out of mind."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "être fou de",
+              "ipa": "ɛtʁ fu də",
+              "say": "etr FOO duh"
+            },
+            {
+              "fr": "être folle de",
+              "ipa": "ɛtʁ fɔl də",
+              "say": "etr FUL duh"
+            }
+          ],
+          "en": "to be crazy about",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Il est fou de toi.",
+              "en": "He’s crazy about you."
+            },
+            {
+              "fr": "Je suis folle de ce livre.",
+              "en": "I’m crazy about this book. (a woman speaking)",
+              "voice": "female"
+            }
+          ]
+        }
+      ]
     }
   ]
 }
