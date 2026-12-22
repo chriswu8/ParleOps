@@ -98,6 +98,69 @@
           "en": "I’m not going to work tomorrow."
         }
       ]
+    },
+    {
+      "title": "5. Faire and vouloir",
+      "body": [
+        "Faire is used for many activities: faire du ski, faire la cuisine (to cook), faire une promenade (to take a walk).",
+        "Vouloir can be followed by a noun or by a second verb. Look out for vous faites, which does not end in -ez."
+      ],
+      "table": {
+        "headers": [
+          "Person",
+          "faire",
+          "vouloir"
+        ],
+        "rows": [
+          [
+            "je",
+            "fais",
+            "veux"
+          ],
+          [
+            "tu",
+            "fais",
+            "veux"
+          ],
+          [
+            "il, elle, on",
+            "fait",
+            "veut"
+          ],
+          [
+            "nous",
+            "faisons",
+            "voulons"
+          ],
+          [
+            "vous",
+            "faites",
+            "voulez"
+          ],
+          [
+            "ils, elles",
+            "font",
+            "veulent"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "fr": "Marguerite fait la cuisine et les enfants font la vaisselle.",
+          "en": "Marguerite is cooking and the children are doing the dishes.",
+          "audio": "audio/06.13/03.mp3"
+        },
+        {
+          "fr": "Tu veux faire une promenade avec nous ?",
+          "en": "Do you want to take a walk with us?",
+          "audio": "audio/07.08/03.mp3"
+        },
+        {
+          "fr": "Ils veulent acheter une maison.",
+          "en": "They want to buy a house.",
+          "audio": "audio/07.06/10.mp3"
+        }
+      ]
     }
   ],
   "expressions": []
