@@ -402,6 +402,118 @@
           ]
         }
       ]
+    },
+    {
+      "title": "Settling in",
+      "words": [
+        {
+          "forms": [
+            {
+              "fr": "l’étagère",
+              "ipa": "letaʒɛʁ",
+              "say": "lay-tah-ZHEHR",
+              "gender": "f."
+            }
+          ],
+          "en": "the shelf",
+          "inDialogue": true,
+          "examples": [
+            {
+              "fr": "Les livres sont sur l’étagère.",
+              "en": "The books are on the shelf."
+            },
+            {
+              "fr": "Il faut une autre étagère.",
+              "en": "We need another shelf."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "déménager",
+              "ipa": "demenaʒe",
+              "say": "day-may-nah-ZHAY"
+            }
+          ],
+          "en": "to move (to a new home)",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "David a déménagé en août.",
+              "en": "David moved in August."
+            },
+            {
+              "fr": "Nous allons déménager.",
+              "en": "We’re going to move."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "réparer",
+              "ipa": "ʁepaʁe",
+              "say": "ray-pah-RAY"
+            }
+          ],
+          "en": "to repair",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Il faut réparer la porte.",
+              "en": "We have to repair the door."
+            },
+            {
+              "fr": "Marc répare la lampe.",
+              "en": "Marc is repairing the lamp."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "se servir de",
+              "ipa": "sə sɛʁviʁ də",
+              "say": "suh sehr-VEER duh"
+            }
+          ],
+          "en": "to use",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Je me sers de ton marteau.",
+              "en": "I’m using your hammer."
+            },
+            {
+              "fr": "Tu te sers de cette chaise ?",
+              "en": "Are you using this chair?"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la crémaillère",
+              "ipa": "la kʁemajɛʁ",
+              "say": "lah kray-mah-YEHR",
+              "gender": "f."
+            }
+          ],
+          "en": "the housewarming party",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "On pend la crémaillère samedi.",
+              "en": "We’re having a housewarming on Saturday."
+            },
+            {
+              "fr": "Tu viens à ma crémaillère ?",
+              "en": "Are you coming to my housewarming?"
+            }
+          ]
+        }
+      ]
     }
   ]
 }
