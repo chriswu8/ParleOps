@@ -37,8 +37,8 @@ export function readAloud(item) {
   });
 }
 
-// A French sentence with its button and English translation.
-export function exampleLine(item) {
+// A row with a play button, a French sentence and its English translation.
+export function exampleRow(item, sentence = item.fr) {
   return h(
     'li',
     { class: 'example' },
@@ -46,7 +46,7 @@ export function exampleLine(item) {
     h(
       'div',
       {},
-      h('span', { lang: 'fr', class: 'fr' }, item.fr),
+      h('span', { lang: 'fr', class: 'fr' }, sentence),
       h('span', { class: 'en' }, item.en),
     ),
   );
