@@ -283,6 +283,292 @@
           ]
         }
       ]
+    },
+    {
+      "title": "Health",
+      "extra": true,
+      "words": [
+        {
+          "forms": [
+            {
+              "fr": "tomber malade",
+              "ipa": "tɔ̃be malad",
+              "say": "toh(n)-bay mah-LAHD"
+            }
+          ],
+          "en": "to get sick",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Il est tombé malade.",
+              "en": "He got sick."
+            },
+            {
+              "fr": "Je tombe malade chaque hiver.",
+              "en": "I get sick every winter."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le rhume",
+              "ipa": "lə ʁym",
+              "say": "luh REWM",
+              "gender": "m."
+            }
+          ],
+          "en": "the cold",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "J’ai un rhume.",
+              "en": "I have a cold."
+            },
+            {
+              "fr": "un gros rhume",
+              "en": "a bad cold"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la grippe",
+              "ipa": "la ɡʁip",
+              "say": "lah GREEP",
+              "gender": "f."
+            }
+          ],
+          "en": "the flu",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Elle a la grippe.",
+              "en": "She has the flu."
+            },
+            {
+              "fr": "le vaccin contre la grippe",
+              "en": "the flu shot"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la fièvre",
+              "ipa": "la fjɛvʁ",
+              "say": "lah FYEVR",
+              "gender": "f."
+            }
+          ],
+          "en": "the fever",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Tu as de la fièvre ?",
+              "en": "Do you have a fever?"
+            },
+            {
+              "fr": "une forte fièvre",
+              "en": "a high fever"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "tousser",
+              "ipa": "tuse",
+              "say": "too-SAY"
+            }
+          ],
+          "en": "to cough",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Il tousse la nuit.",
+              "en": "He coughs at night."
+            },
+            {
+              "fr": "Arrête de tousser !",
+              "en": "Stop coughing!"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "éternuer",
+              "ipa": "etɛʁnɥe",
+              "say": "ay-tehr-NWAY"
+            }
+          ],
+          "en": "to sneeze",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "J’éternue au printemps.",
+              "en": "I sneeze in the spring."
+            },
+            {
+              "fr": "Elle a éternué trois fois.",
+              "en": "She sneezed three times."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "à tes souhaits",
+              "ipa": "a te swɛ",
+              "say": "ah tay SWEH"
+            }
+          ],
+          "en": "bless you",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Atchoum ! À tes souhaits !",
+              "en": "Achoo! Bless you!"
+            },
+            {
+              "fr": "À tes souhaits ! Merci.",
+              "en": "Bless you! Thanks."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "l’ordonnance",
+              "ipa": "lɔʁdɔnɑ̃s",
+              "say": "lor-doh-NAH(N)SS",
+              "gender": "f."
+            }
+          ],
+          "en": "the prescription",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Voici votre ordonnance.",
+              "en": "Here is your prescription."
+            },
+            {
+              "fr": "Il faut une ordonnance.",
+              "en": "You need a prescription."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la blessure",
+              "ipa": "la blɛsyʁ",
+              "say": "lah bleh-SEWR",
+              "gender": "f."
+            }
+          ],
+          "en": "the injury",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "une blessure au genou",
+              "en": "a knee injury"
+            },
+            {
+              "fr": "La blessure est légère.",
+              "en": "The injury is slight."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "guérir",
+              "ipa": "ɡeʁiʁ",
+              "say": "gay-REER"
+            }
+          ],
+          "en": "to recover, to cure",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Je suis guéri.",
+              "en": "I’ve recovered. (a man speaking)",
+              "voice": "male"
+            },
+            {
+              "fr": "Ça va guérir vite.",
+              "en": "It will heal quickly."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "les urgences",
+              "ipa": "lez‿yʁʒɑ̃s",
+              "say": "lay-zewr-ZHAH(N)SS",
+              "gender": "f."
+            }
+          ],
+          "en": "the emergency room",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "On va aux urgences.",
+              "en": "We’re going to the emergency room."
+            },
+            {
+              "fr": "Où sont les urgences ?",
+              "en": "Where is the emergency room?"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "avoir du mal à",
+              "ipa": "avwaʁ dy mal a",
+              "say": "ah-vwar dew MAHL ah"
+            }
+          ],
+          "en": "to have trouble (doing)",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "J’ai du mal à dormir.",
+              "en": "I have trouble sleeping."
+            },
+            {
+              "fr": "Il a du mal à comprendre.",
+              "en": "He has trouble understanding."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "se faire mal",
+              "ipa": "sə fɛʁ mal",
+              "say": "suh fehr MAHL"
+            }
+          ],
+          "en": "to hurt yourself",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Tu t’es fait mal ?",
+              "en": "Did you hurt yourself?"
+            },
+            {
+              "fr": "Elle s’est fait mal au bras.",
+              "en": "She hurt her arm."
+            }
+          ]
+        }
+      ]
     }
   ]
 }
