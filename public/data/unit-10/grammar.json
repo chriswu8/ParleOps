@@ -113,6 +113,29 @@
           "en": "She went to the market."
         }
       ]
+    },
+    {
+      "title": "4. Saying what you did not do",
+      "body": [
+        "Put ne and pas around avoir or être, and leave the past form at the end: Je n’ai pas mangé.",
+        "As before, un, une and des become de: Je n’ai pas lu de roman."
+      ],
+      "examples": [
+        {
+          "fr": "Non, je n’ai pas vu mes amis.",
+          "en": "No, I didn’t see my friends.",
+          "audio": "audio/13.05/02-answer.mp3"
+        },
+        {
+          "fr": "Non, je n’ai pas lu de roman.",
+          "en": "No, I didn’t read a novel.",
+          "audio": "audio/13.05/01-answer.mp3"
+        },
+        {
+          "fr": "Je ne suis pas sorti.",
+          "en": "I didn’t go out."
+        }
+      ]
     }
   ],
   "expressions": []
