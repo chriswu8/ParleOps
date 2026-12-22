@@ -1,0 +1,100 @@
+{
+  "exercises": [
+    {
+      "type": "listen",
+      "title": "Listen and identify",
+      "instructions": "Play each sentence, then choose what you heard or what it means.",
+      "items": [
+        {
+          "fr": "Comment allez-vous ?",
+          "en": "How are you? (polite)",
+          "answer": "Comment allez-vous ?",
+          "choices": [
+            "Comment vas-tu ?",
+            "Comment allez-vous ?",
+            "D’où êtes-vous ?"
+          ],
+          "audio": "audio/03.12/06.mp3"
+        },
+        {
+          "fr": "Je suis étudiante.",
+          "en": "I’m a student. (a woman speaking)",
+          "answer": "Je suis étudiante.",
+          "choices": [
+            "Je suis étudiant.",
+            "Je suis étudiante.",
+            "Tu es étudiante."
+          ],
+          "audio": "audio/03.08/01-question.mp3"
+        },
+        {
+          "fr": "Êtes-vous américain ?",
+          "en": "Are you American? (to a man)",
+          "answer": "Êtes-vous américain ?",
+          "choices": [
+            "Êtes-vous américain ?",
+            "Êtes-vous américaine ?",
+            "Êtes-vous professeur ?"
+          ],
+          "audio": "audio/03.09/03.mp3"
+        },
+        {
+          "fr": "Sophie est française.",
+          "en": "Sophie is French.",
+          "answer": "française",
+          "choices": [
+            "français",
+            "française"
+          ]
+        },
+        {
+          "fr": "Elles sont au travail.",
+          "en": "They are at work.",
+          "answer": "Elles sont au travail.",
+          "choices": [
+            "Elle est au travail.",
+            "Elles sont au travail.",
+            "Nous sommes au travail."
+          ],
+          "audio": "audio/02.01/03.mp3"
+        },
+        {
+          "fr": "D’où êtes-vous ?",
+          "en": "Where are you from?",
+          "answer": "Where are you from?",
+          "choices": [
+            "How are you?",
+            "Where are you from?",
+            "Are you a teacher?"
+          ],
+          "choiceLang": "en",
+          "audio": "audio/03.13/03-question.mp3"
+        },
+        {
+          "fr": "Je vais bien, merci.",
+          "en": "I’m doing well, thank you.",
+          "answer": "I’m doing well, thank you.",
+          "choices": [
+            "I’m late, sorry.",
+            "Goodbye, thank you.",
+            "I’m doing well, thank you."
+          ],
+          "choiceLang": "en",
+          "audio": "audio/03.13/01-answer.mp3"
+        },
+        {
+          "fr": "Vous êtes du Canada ?",
+          "en": "Are you from Canada?",
+          "answer": "Are you from Canada?",
+          "choices": [
+            "Are you from Canada?",
+            "They are from Canada.",
+            "I’m from Canada."
+          ],
+          "choiceLang": "en",
+          "audio": "audio/02.03/08.mp3"
+        }
+      ]
+    }
+  ]
+}
