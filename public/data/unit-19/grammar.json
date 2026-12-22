@@ -255,6 +255,26 @@
           "en": "That’s debatable."
         }
       ]
+    },
+    {
+      "title": "En fait, au fait, d’ailleurs, ailleurs",
+      "body": [
+        "En fait means “actually”. Au fait means “by the way” and you can hear the t. D’ailleurs means “besides”. Ailleurs, alone, means “somewhere else”."
+      ],
+      "examples": [
+        {
+          "fr": "En fait, je préfère le thé.",
+          "en": "Actually, I prefer tea."
+        },
+        {
+          "fr": "Au fait, tu as appelé Marc ?",
+          "en": "By the way, did you call Marc?"
+        },
+        {
+          "fr": "Allons ailleurs.",
+          "en": "Let’s go somewhere else."
+        }
+      ]
     }
   ]
 }
