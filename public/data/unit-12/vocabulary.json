@@ -824,6 +824,274 @@
           ]
         }
       ]
+    },
+    {
+      "title": "Cash and cards",
+      "extra": true,
+      "words": [
+        {
+          "forms": [
+            {
+              "fr": "les espèces",
+              "ipa": "lez‿ɛspɛs",
+              "say": "lay-zess-PESS",
+              "gender": "f."
+            }
+          ],
+          "en": "cash",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Je paierai en espèces.",
+              "en": "I’ll pay in cash."
+            },
+            {
+              "fr": "Vous prenez les espèces ?",
+              "en": "Do you take cash?"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le billet de banque",
+              "ipa": "lə bijɛ də bɑ̃k",
+              "say": "luh bee-yeh duh BAH(N)K",
+              "gender": "m."
+            }
+          ],
+          "en": "the banknote",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "un billet de vingt dollars",
+              "en": "a twenty-dollar bill"
+            },
+            {
+              "fr": "J’ai trouvé un billet de banque.",
+              "en": "I found a banknote."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la monnaie",
+              "ipa": "la mɔnɛ",
+              "say": "lah moh-NEH",
+              "gender": "f."
+            }
+          ],
+          "en": "the change, the currency",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Vous avez de la monnaie ?",
+              "en": "Do you have change?"
+            },
+            {
+              "fr": "Gardez la monnaie.",
+              "en": "Keep the change."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la petite monnaie",
+              "ipa": "la pətit mɔnɛ",
+              "say": "lah puh-teet moh-NEH",
+              "gender": "f."
+            }
+          ],
+          "en": "the small change",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Je n’ai pas de petite monnaie.",
+              "en": "I don’t have any small change."
+            },
+            {
+              "fr": "Il me faudrait de la petite monnaie.",
+              "en": "I would need some small change."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "faire de la monnaie",
+              "ipa": "fɛʁ də la mɔnɛ",
+              "say": "fehr duh lah moh-NEH"
+            }
+          ],
+          "en": "to make change",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Pourriez-vous me faire de la monnaie ?",
+              "en": "Could you make change for me?"
+            },
+            {
+              "fr": "Il fait de la monnaie à la caisse.",
+              "en": "He’s getting change at the register."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "les grosses coupures",
+              "ipa": "le ɡʁos kupyʁ",
+              "say": "lay grohss koo-PEWR",
+              "gender": "f."
+            }
+          ],
+          "en": "the large bills",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "On n’accepte pas les grosses coupures.",
+              "en": "We don’t accept large bills."
+            },
+            {
+              "fr": "Donnez-moi des grosses coupures.",
+              "en": "Give me large bills."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la carte de crédit",
+              "ipa": "la kaʁt də kʁedi",
+              "say": "lah kart duh kray-DEE",
+              "gender": "f."
+            }
+          ],
+          "en": "the credit card",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Vous acceptez la carte de crédit ?",
+              "en": "Do you take credit cards?"
+            },
+            {
+              "fr": "J’ai perdu ma carte de crédit.",
+              "en": "I lost my credit card."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la carte de paiement",
+              "ipa": "la kaʁt də pɛmɑ̃",
+              "say": "lah kart duh peh-MAH(N)",
+              "gender": "f."
+            }
+          ],
+          "en": "the debit card",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Je paierai avec ma carte de paiement.",
+              "en": "I’ll pay with my debit card."
+            },
+            {
+              "fr": "Votre carte de paiement est prête.",
+              "en": "Your debit card is ready."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le distributeur",
+              "ipa": "lə distʁibytœʁ",
+              "say": "luh deess-tree-bew-TUHR",
+              "gender": "m."
+            }
+          ],
+          "en": "the ATM",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Où est le distributeur ?",
+              "en": "Where is the ATM?"
+            },
+            {
+              "fr": "Le distributeur est en panne.",
+              "en": "The ATM is out of order."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le bureau de change",
+              "ipa": "lə byʁo də ʃɑ̃ʒ",
+              "say": "luh bew-roh duh SHAH(N)ZH",
+              "gender": "m."
+            }
+          ],
+          "en": "the currency exchange",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Le bureau de change est à l’aéroport.",
+              "en": "The currency exchange is at the airport."
+            },
+            {
+              "fr": "Je chercherai un bureau de change.",
+              "en": "I’ll look for a currency exchange."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "changer de l’argent",
+              "ipa": "ʃɑ̃ʒe də laʁʒɑ̃",
+              "say": "shah(n)-zhay duh lar-ZHAH(N)"
+            }
+          ],
+          "en": "to exchange money",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Je voudrais changer de l’argent.",
+              "en": "I’d like to exchange some money."
+            },
+            {
+              "fr": "On changera de l’argent là-bas.",
+              "en": "We’ll exchange money there."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le taux de change",
+              "ipa": "lə to də ʃɑ̃ʒ",
+              "say": "luh toh duh SHAH(N)ZH",
+              "gender": "m."
+            }
+          ],
+          "en": "the exchange rate",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Quel est le taux de change ?",
+              "en": "What is the exchange rate?"
+            },
+            {
+              "fr": "Le taux de change est bon.",
+              "en": "The exchange rate is good."
+            }
+          ]
+        }
+      ]
     }
   ]
 }
