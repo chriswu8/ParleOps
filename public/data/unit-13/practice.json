@@ -97,6 +97,75 @@
           "audio": "audio/08.11/02.mp3"
         }
       ]
+    },
+    {
+      "type": "fill",
+      "title": "Fill in the blank",
+      "instructions": "Type the missing word. Missing accents are accepted, and the correct spelling is shown.",
+      "items": [
+        {
+          "fr": "Il faut que tu sois à l’heure.",
+          "en": "You have to be on time.",
+          "prompt": "Il faut que tu ___ à l’heure.",
+          "answer": "sois",
+          "hint": "You have to be on time. (être)",
+          "audio": "audio/16.02/01.mp3"
+        },
+        {
+          "fr": "Il faut que je finisse cette étagère.",
+          "en": "I have to finish this shelf.",
+          "prompt": "Il faut que je ___ cette étagère.",
+          "answer": "finisse",
+          "hint": "I have to finish this shelf. (finir)"
+        },
+        {
+          "fr": "Il est important que nous allions au bureau.",
+          "en": "It is important that we go to the office.",
+          "prompt": "Il est important que nous ___ au bureau.",
+          "answer": "allions",
+          "hint": "It is important that we go to the office. (aller)",
+          "audio": "audio/16.02/03.mp3"
+        },
+        {
+          "fr": "Je veux que vous veniez.",
+          "en": "I want you to come.",
+          "prompt": "Je veux que vous ___.",
+          "answer": "veniez",
+          "hint": "I want you to come. (venir)"
+        },
+        {
+          "fr": "Je descends à un hôtel qui a une bonne réputation.",
+          "en": "I’m staying at a hotel that has a good reputation.",
+          "prompt": "Je descends à un hôtel ___ a une bonne réputation.",
+          "answer": "qui",
+          "hint": "I’m staying at a hotel that has a good reputation. (qui, que, où)",
+          "audio": "audio/08.09/06.mp3"
+        },
+        {
+          "fr": "Ils achètent l’appartement où je vais habiter.",
+          "en": "They’re buying the apartment where I’m going to live.",
+          "prompt": "Ils achètent l’appartement ___ je vais habiter.",
+          "answer": "où",
+          "hint": "They’re buying the apartment where I’m going to live. (qui, que, où)",
+          "audio": "audio/08.08/13.mp3"
+        },
+        {
+          "fr": "C’est le dictionnaire français dont j’ai besoin.",
+          "en": "It’s the French dictionary I need.",
+          "prompt": "C’est le dictionnaire français ___ j’ai besoin.",
+          "answer": "dont",
+          "hint": "It’s the French dictionary I need. (avoir besoin de)",
+          "audio": "audio/08.11/02.mp3"
+        },
+        {
+          "fr": "Je ne sais pas ce qu’elle veut.",
+          "en": "I don’t know what she wants.",
+          "prompt": "Je ne sais pas ___ qu’elle veut.",
+          "answer": "ce",
+          "hint": "I don’t know what she wants.",
+          "audio": "audio/08.12/02.mp3"
+        }
+      ]
     }
   ]
 }
