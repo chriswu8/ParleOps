@@ -702,6 +702,299 @@
           ]
         }
       ]
+    },
+    {
+      "title": "Casual words you will hear",
+      "extra": true,
+      "words": [
+        {
+          "forms": [
+            {
+              "fr": "le truc",
+              "ipa": "lə tʁyk",
+              "say": "luh TREWK",
+              "gender": "m."
+            }
+          ],
+          "en": "the thing, the trick",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "C’est quoi, ce truc ?",
+              "en": "What’s that thing?"
+            },
+            {
+              "fr": "J’ai un truc à te dire.",
+              "en": "I have something to tell you."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le mec",
+              "ipa": "lə mɛk",
+              "say": "luh MEK",
+              "gender": "m."
+            }
+          ],
+          "en": "the guy (casual)",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Ce mec est drôle.",
+              "en": "That guy is funny."
+            },
+            {
+              "fr": "C’est un mec bien.",
+              "en": "He’s a good guy."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le boulot",
+              "ipa": "lə bulo",
+              "say": "luh boo-LOH",
+              "gender": "m."
+            }
+          ],
+          "en": "the job, work (casual)",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Je vais au boulot.",
+              "en": "I’m going to work."
+            },
+            {
+              "fr": "Elle a trouvé un boulot.",
+              "en": "She found a job."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la bouffe",
+              "ipa": "la buf",
+              "say": "lah BOOF",
+              "gender": "f."
+            }
+          ],
+          "en": "the food (casual)",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "La bouffe est bonne ici.",
+              "en": "The food is good here."
+            },
+            {
+              "fr": "On fait une bouffe samedi ?",
+              "en": "Shall we have a meal on Saturday?"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le bouquin",
+              "ipa": "lə bukɛ̃",
+              "say": "luh boo-KEH(N)",
+              "gender": "m."
+            }
+          ],
+          "en": "the book (casual)",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "un bon bouquin",
+              "en": "a good book"
+            },
+            {
+              "fr": "Rends-moi mon bouquin.",
+              "en": "Give me back my book."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la bagnole",
+              "ipa": "la baɲɔl",
+              "say": "lah bah-NYUL",
+              "gender": "f."
+            }
+          ],
+          "en": "the car (casual)",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Sa bagnole est en panne.",
+              "en": "His car has broken down."
+            },
+            {
+              "fr": "une vieille bagnole",
+              "en": "an old car"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le fric",
+              "ipa": "lə fʁik",
+              "say": "luh FREEK",
+              "gender": "m."
+            }
+          ],
+          "en": "the money (casual)",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Je n’ai plus de fric.",
+              "en": "I’m out of money."
+            },
+            {
+              "fr": "Ça coûte trop de fric.",
+              "en": "It costs too much money."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le gamin",
+              "ipa": "lə ɡamɛ̃",
+              "say": "luh gah-MEH(N)",
+              "gender": "m."
+            },
+            {
+              "fr": "la gamine",
+              "ipa": "la ɡamin",
+              "say": "lah gah-MEEN",
+              "gender": "f."
+            }
+          ],
+          "en": "the kid",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Les gamins jouent dehors.",
+              "en": "The kids are playing outside."
+            },
+            {
+              "fr": "C’est encore une gamine.",
+              "en": "She’s still a kid."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "bosser",
+              "ipa": "bɔse",
+              "say": "boh-SAY"
+            }
+          ],
+          "en": "to work (casual)",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Je bosse demain.",
+              "en": "I’m working tomorrow."
+            },
+            {
+              "fr": "Elle bosse trop.",
+              "en": "She works too much."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "piger",
+              "ipa": "piʒe",
+              "say": "pee-ZHAY"
+            }
+          ],
+          "en": "to get, to understand (casual)",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Je ne pige rien.",
+              "en": "I don’t get any of it."
+            },
+            {
+              "fr": "Tu as pigé ?",
+              "en": "Did you get it?"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "avoir la flemme",
+              "ipa": "avwaʁ la flɛm",
+              "say": "ah-vwar lah FLEM"
+            }
+          ],
+          "en": "to feel too lazy",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "J’ai la flemme de cuisiner.",
+              "en": "I can’t be bothered to cook."
+            },
+            {
+              "fr": "Il a la flemme de sortir.",
+              "en": "He’s too lazy to go out."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "laisse tomber",
+              "ipa": "lɛs tɔ̃be",
+              "say": "less toh(n)-BAY"
+            }
+          ],
+          "en": "forget it, drop it",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Laisse tomber, c’est trop cher.",
+              "en": "Forget it, it’s too expensive."
+            },
+            {
+              "fr": "Laisse tomber cette idée.",
+              "en": "Drop that idea."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "en avoir marre de",
+              "ipa": "ɑ̃n‿avwaʁ maʁ də",
+              "say": "ah(n)-nah-vwar MAR duh"
+            }
+          ],
+          "en": "to be fed up with",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "J’en ai marre de la pluie.",
+              "en": "I’m fed up with the rain."
+            },
+            {
+              "fr": "Elle en a marre d’attendre.",
+              "en": "She’s fed up with waiting."
+            }
+          ]
+        }
+      ]
     }
   ]
 }
