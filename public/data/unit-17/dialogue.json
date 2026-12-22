@@ -1,0 +1,199 @@
+{
+  "setting": "December 24. Rachelle and David are at Mamie’s house in Québec. Mamie asked David to say tu to her.",
+  "speakers": {
+    "Mamie": "female",
+    "Rachelle": "female",
+    "David": "male"
+  },
+  "lines": [
+    {
+      "speaker": "Mamie",
+      "fr": "Rachelle, as-tu mis la table ?",
+      "en": "Rachelle, have you set the table?",
+      "guide": [
+        {
+          "word": "mis la table",
+          "ipa": "mi la tabl",
+          "say": "mee lah TAHBL"
+        }
+      ]
+    },
+    {
+      "speaker": "Rachelle",
+      "fr": "Pas encore. Je la mettrai dès que j’aurai emballé les cadeaux.",
+      "en": "Not yet. I’ll set it as soon as I’ve wrapped the presents.",
+      "guide": [
+        {
+          "word": "dès que",
+          "ipa": "dɛ kə",
+          "say": "DEH kuh"
+        },
+        {
+          "word": "j’aurai emballé",
+          "ipa": "ʒoʁe ɑ̃bale",
+          "say": "zhoh-ray ah(n)-bah-LAY"
+        },
+        {
+          "word": "cadeaux",
+          "ipa": "kado",
+          "say": "kah-DOH"
+        }
+      ]
+    },
+    {
+      "speaker": "David",
+      "fr": "Est-ce que je peux donner un coup de main ?",
+      "en": "Can I lend a hand?",
+      "guide": [
+        {
+          "word": "un coup de main",
+          "ipa": "ɛ̃ ku də mɛ̃",
+          "say": "eh(n) koo duh MEH(N)"
+        }
+      ]
+    },
+    {
+      "speaker": "Mamie",
+      "fr": "Oui ! Allume les bougies avant que les invités arrivent.",
+      "en": "Yes! Light the candles before the guests arrive.",
+      "guide": [
+        {
+          "word": "Allume",
+          "ipa": "alym",
+          "say": "ah-LEWM"
+        },
+        {
+          "word": "bougies",
+          "ipa": "buʒi",
+          "say": "boo-ZHEE"
+        },
+        {
+          "word": "invités",
+          "ipa": "ɛ̃vite",
+          "say": "eh(n)-vee-TAY"
+        }
+      ]
+    },
+    {
+      "speaker": "David",
+      "fr": "Je suis content que tu m’aies invité, Mamie.",
+      "en": "I’m glad you invited me, Mamie.",
+      "guide": [
+        {
+          "word": "aies invité",
+          "ipa": "ɛ ɛ̃vite",
+          "say": "eh eh(n)-vee-TAY"
+        }
+      ]
+    },
+    {
+      "speaker": "Mamie",
+      "fr": "C’est normal, tu fais partie de la famille.",
+      "en": "Of course, you’re part of the family.",
+      "guide": [
+        {
+          "word": "tu fais partie de",
+          "ipa": "ty fɛ paʁti də",
+          "say": "tew feh par-TEE duh"
+        }
+      ]
+    },
+    {
+      "speaker": "Rachelle",
+      "fr": "Zut, j’aurais dû acheter plus de papier cadeau !",
+      "en": "Darn, I should have bought more wrapping paper!",
+      "guide": [
+        {
+          "word": "Zut",
+          "ipa": "zyt",
+          "say": "ZEWT"
+        },
+        {
+          "word": "j’aurais dû",
+          "ipa": "ʒoʁɛ dy",
+          "say": "zhoh-reh DEW"
+        },
+        {
+          "word": "papier cadeau",
+          "ipa": "papje kado",
+          "say": "pah-pyay kah-DOH"
+        }
+      ]
+    },
+    {
+      "speaker": "Mamie",
+      "fr": "Tant pis ! Prends un journal.",
+      "en": "Oh well! Use a newspaper.",
+      "guide": [
+        {
+          "word": "Tant pis",
+          "ipa": "tɑ̃pi",
+          "say": "tah(n)-PEE"
+        },
+        {
+          "word": "journal",
+          "ipa": "ʒuʁnal",
+          "say": "zhoor-NAHL"
+        }
+      ]
+    },
+    {
+      "speaker": "David",
+      "fr": "Après avoir allumé les bougies, je fais quoi ?",
+      "en": "After I light the candles, what do I do?",
+      "guide": [
+        {
+          "word": "Après avoir allumé",
+          "ipa": "apʁɛz avwaʁ alyme",
+          "say": "ah-prez ah-vwar ah-lew-MAY"
+        }
+      ]
+    },
+    {
+      "speaker": "Mamie",
+      "fr": "Tu te reposes. Demain, on fera la grasse matinée !",
+      "en": "You rest. Tomorrow we’ll sleep in!",
+      "guide": [
+        {
+          "word": "te reposes",
+          "ipa": "tə ʁəpoz",
+          "say": "tuh ruh-POHZ"
+        },
+        {
+          "word": "la grasse matinée",
+          "ipa": "la ɡʁas matine",
+          "say": "lah grahss mah-tee-NAY"
+        }
+      ]
+    },
+    {
+      "speaker": "Rachelle",
+      "fr": "Quand on aura tout mangé, surtout !",
+      "en": "Especially once we’ve eaten everything!",
+      "guide": [
+        {
+          "word": "aura tout mangé",
+          "ipa": "oʁa tu mɑ̃ʒe",
+          "say": "oh-rah too mah(n)-ZHAY"
+        },
+        {
+          "word": "surtout",
+          "ipa": "syʁtu",
+          "say": "sewr-TOO"
+        }
+      ]
+    },
+    {
+      "speaker": "David",
+      "fr": "Joyeux Noël, tout le monde !",
+      "en": "Merry Christmas, everyone!",
+      "guide": [
+        {
+          "word": "Joyeux Noël",
+          "ipa": "ʒwajø nɔɛl",
+          "say": "zhwah-yuh noh-EL"
+        }
+      ]
+    }
+  ]
+}
