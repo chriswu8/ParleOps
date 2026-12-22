@@ -149,6 +149,30 @@
           "audio": "audio/15.04/04.mp3"
         }
       ]
+    },
+    {
+      "title": "4. If this, then that",
+      "body": [
+        "For a real possibility, use si + present, then the future: Si j’ai le temps, je viendrai.",
+        "For something imagined, use si + imperfect, then “would”: Si j’avais le temps, je viendrais. Never put the future or “would” right after si."
+      ],
+      "examples": [
+        {
+          "fr": "Si j’ai l’argent, j’irai à Québec cet été.",
+          "en": "If I have the money, I’ll go to Québec City this summer.",
+          "audio": "audio/15.02/05.mp3"
+        },
+        {
+          "fr": "Si j’étais libre, je serais avec toi.",
+          "en": "If I were free, I would be with you.",
+          "audio": "audio/15.05/01.mp3"
+        },
+        {
+          "fr": "S’il venait à la fête, elle serait heureuse.",
+          "en": "If he came to the party, she would be happy.",
+          "audio": "audio/15.05/03.mp3"
+        }
+      ]
     }
   ],
   "expressions": []
