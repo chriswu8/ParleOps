@@ -97,6 +97,76 @@
           "audio": "audio/05.06/03.mp3"
         }
       ]
+    },
+    {
+      "type": "fill",
+      "title": "Fill in the blank",
+      "instructions": "Type the missing word. Missing accents are accepted, and the correct spelling is shown.",
+      "items": [
+        {
+          "fr": "Je vais en France.",
+          "en": "I’m going to France.",
+          "prompt": "Je vais ___ France.",
+          "answer": "en",
+          "hint": "I’m going to France."
+        },
+        {
+          "fr": "J’aime mieux passer les vacances au Mexique.",
+          "en": "I prefer to spend my vacation in Mexico.",
+          "prompt": "J’aime mieux passer les vacances ___ Mexique.",
+          "answer": "au",
+          "hint": "I prefer to spend my vacation in Mexico.",
+          "audio": "audio/06.12/04.mp3"
+        },
+        {
+          "fr": "Ils arrivent du Canada.",
+          "en": "They’re arriving from Canada.",
+          "prompt": "Ils arrivent ___ Canada.",
+          "answer": "du",
+          "hint": "They’re arriving from Canada.",
+          "audio": "audio/06.12/09.mp3"
+        },
+        {
+          "fr": "Éliane part pour New York.",
+          "en": "Éliane is leaving for New York.",
+          "prompt": "Éliane ___ pour New York.",
+          "answer": "part",
+          "hint": "Éliane is leaving for New York. (partir)",
+          "audio": "audio/07.01/04.mp3"
+        },
+        {
+          "fr": "Tu ne dois pas mentir.",
+          "en": "You must not lie.",
+          "prompt": "Tu ne ___ pas mentir.",
+          "answer": "dois",
+          "hint": "You must not lie. (devoir)",
+          "audio": "audio/07.06/04.mp3"
+        },
+        {
+          "fr": "J’y vais bientôt.",
+          "en": "I’m going there soon.",
+          "prompt": "J’___ vais bientôt.",
+          "answer": "y",
+          "hint": "I’m going there soon.",
+          "audio": "audio/09.11/03-answer.mp3"
+        },
+        {
+          "fr": "Savez-vous qui arrive ce soir ?",
+          "en": "Do you know who’s arriving this evening?",
+          "prompt": "___-vous qui arrive ce soir ?",
+          "answer": "Savez",
+          "hint": "Do you know who’s arriving this evening? (savoir)",
+          "audio": "audio/08.01/03.mp3"
+        },
+        {
+          "fr": "Nous allons voyager l’année prochaine.",
+          "en": "We’re going to travel next year.",
+          "prompt": "Nous allons voyager l’année ___.",
+          "answer": "prochaine",
+          "hint": "We’re going to travel next year.",
+          "audio": "audio/06.03/03.mp3"
+        }
+      ]
     }
   ]
 }
