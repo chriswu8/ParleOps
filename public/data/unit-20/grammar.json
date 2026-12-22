@@ -155,6 +155,26 @@
           "en": "He had hardly spoken when people laughed."
         }
       ]
+    },
+    {
+      "title": "4. A subjunctive only in books",
+      "body": [
+        "Old and very formal texts use the imperfect subjunctive. The il form ends in -ât, -ît or -ût, always with a circumflex. Today people use the present subjunctive instead."
+      ],
+      "examples": [
+        {
+          "fr": "Il fallait qu’il partît.",
+          "en": "He had to leave. (book French)"
+        },
+        {
+          "fr": "Il fallait qu’il parte.",
+          "en": "He had to leave. (today)"
+        },
+        {
+          "fr": "Bien qu’elle fût triste, elle sourit.",
+          "en": "Although she was sad, she smiled. (book French)"
+        }
+      ]
     }
   ],
   "expressions": []
