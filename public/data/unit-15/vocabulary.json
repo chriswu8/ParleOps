@@ -131,6 +131,116 @@
           ]
         }
       ]
+    },
+    {
+      "title": "Someone, anyone, no one",
+      "words": [
+        {
+          "forms": [
+            {
+              "fr": "quelqu’un d’autre",
+              "ipa": "kɛlkɛ̃ dotʁ",
+              "say": "kel-keh(n) DOHTR"
+            }
+          ],
+          "en": "someone else",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Demande à quelqu’un d’autre.",
+              "en": "Ask someone else."
+            },
+            {
+              "fr": "Il aime quelqu’un d’autre.",
+              "en": "He loves someone else."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "n’importe qui",
+              "ipa": "nɛ̃pɔʁt ki",
+              "say": "neh(n)-port KEE"
+            }
+          ],
+          "en": "anyone at all",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "N’importe qui peut le faire.",
+              "en": "Anyone can do it."
+            },
+            {
+              "fr": "Ne parle pas à n’importe qui.",
+              "en": "Don’t talk to just anyone."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "n’importe quoi",
+              "ipa": "nɛ̃pɔʁt kwa",
+              "say": "neh(n)-port KWAH"
+            }
+          ],
+          "en": "anything, nonsense",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Il mange n’importe quoi.",
+              "en": "He eats anything."
+            },
+            {
+              "fr": "Tu dis n’importe quoi !",
+              "en": "You’re talking nonsense!"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "n’importe où",
+              "ipa": "nɛ̃pɔʁt u",
+              "say": "neh(n)-port OO"
+            }
+          ],
+          "en": "anywhere",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Assieds-toi n’importe où.",
+              "en": "Sit anywhere."
+            },
+            {
+              "fr": "Je dors n’importe où.",
+              "en": "I can sleep anywhere."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "autrui",
+              "ipa": "otʁɥi",
+              "say": "oh-TRWEE"
+            }
+          ],
+          "en": "other people (formal)",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "le respect d’autrui",
+              "en": "respect for others"
+            },
+            {
+              "fr": "Il pense toujours à autrui.",
+              "en": "He always thinks of others."
+            }
+          ]
+        }
+      ]
     }
   ]
 }
