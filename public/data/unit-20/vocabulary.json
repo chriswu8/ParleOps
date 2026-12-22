@@ -394,6 +394,221 @@
           ]
         }
       ]
+    },
+    {
+      "title": "Fairy tales and the circus",
+      "extra": true,
+      "words": [
+        {
+          "forms": [
+            {
+              "fr": "la fée",
+              "ipa": "la fe",
+              "say": "lah FAY",
+              "gender": "f."
+            }
+          ],
+          "en": "the fairy",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "une bonne fée",
+              "en": "a good fairy"
+            },
+            {
+              "fr": "La fée a une baguette magique.",
+              "en": "The fairy has a magic wand."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le prince",
+              "ipa": "lə pʁɛ̃s",
+              "say": "luh PREH(N)SS",
+              "gender": "m."
+            },
+            {
+              "fr": "la princesse",
+              "ipa": "la pʁɛ̃sɛs",
+              "say": "lah preh(n)-SESS",
+              "gender": "f."
+            }
+          ],
+          "en": "the prince, the princess",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "un prince charmant",
+              "en": "a Prince Charming"
+            },
+            {
+              "fr": "La princesse s’enfuit.",
+              "en": "The princess runs away."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le château",
+              "ipa": "lə ʃato",
+              "say": "luh shah-TOH",
+              "gender": "m."
+            }
+          ],
+          "en": "the castle",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "le château du roi",
+              "en": "the king’s castle"
+            },
+            {
+              "fr": "visiter un château",
+              "en": "to visit a castle"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le trésor",
+              "ipa": "lə tʁezɔʁ",
+              "say": "luh tray-ZOR",
+              "gender": "m."
+            }
+          ],
+          "en": "the treasure",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Ils cherchent un trésor.",
+              "en": "They’re looking for a treasure."
+            },
+            {
+              "fr": "Où est caché le trésor ?",
+              "en": "Where is the treasure hidden?"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le chevalier",
+              "ipa": "lə ʃəvalje",
+              "say": "luh shuh-vah-LYAY",
+              "gender": "m."
+            }
+          ],
+          "en": "the knight",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "un chevalier courageux",
+              "en": "a brave knight"
+            },
+            {
+              "fr": "le cheval du chevalier",
+              "en": "the knight’s horse"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le dragon",
+              "ipa": "lə dʁaɡɔ̃",
+              "say": "luh drah-GOH(N)",
+              "gender": "m."
+            }
+          ],
+          "en": "the dragon",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Le dragon garde le pont.",
+              "en": "The dragon guards the bridge."
+            },
+            {
+              "fr": "un dragon à trois têtes",
+              "en": "a three-headed dragon"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le clown",
+              "ipa": "lə klun",
+              "say": "luh KLOON",
+              "gender": "m."
+            }
+          ],
+          "en": "the clown",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Le clown fait rire les enfants.",
+              "en": "The clown makes the children laugh."
+            },
+            {
+              "fr": "un nez de clown",
+              "en": "a clown nose"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le magicien",
+              "ipa": "lə maʒisjɛ̃",
+              "say": "luh mah-zhee-SYEH(N)",
+              "gender": "m."
+            },
+            {
+              "fr": "la magicienne",
+              "ipa": "la maʒisjɛn",
+              "say": "lah mah-zhee-SYEN",
+              "gender": "f."
+            }
+          ],
+          "en": "the magician",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "un tour de magicien",
+              "en": "a magician’s trick"
+            },
+            {
+              "fr": "La magicienne disparaît.",
+              "en": "The magician disappears."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "l’acrobate",
+              "ipa": "lakʁɔbat",
+              "say": "lah-kroh-BAHT"
+            }
+          ],
+          "en": "the acrobat",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "L’acrobate saute très haut.",
+              "en": "The acrobat jumps very high."
+            },
+            {
+              "fr": "deux acrobates russes",
+              "en": "two Russian acrobats"
+            }
+          ]
+        }
+      ]
     }
   ]
 }
