@@ -73,6 +73,9 @@
           "fr": "Ici, on parle français.",
           "en": "French is spoken here."
         }
+      ],
+      "articles": [
+        "on"
       ]
     },
     {
@@ -200,6 +203,9 @@
           "fr": "Il vaut mieux attendre.",
           "en": "It’s better to wait."
         }
+      ],
+      "articles": [
+        "il-with-nobody"
       ]
     },
     {
@@ -283,6 +289,9 @@
           "fr": "Tout est bien qui finit bien.",
           "en": "All’s well that ends well."
         }
+      ],
+      "articles": [
+        "learn-an-idiom"
       ]
     },
     {
