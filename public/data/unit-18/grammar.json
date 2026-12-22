@@ -45,6 +45,30 @@
           "en": "I had my bag stolen."
         }
       ]
+    },
+    {
+      "title": "3. Letting it happen: laisser, se laisser",
+      "body": [
+        "Laisser + the basic verb means to let someone do something. Se laisser means you do nothing to stop it."
+      ],
+      "examples": [
+        {
+          "fr": "Laisse-moi parler.",
+          "en": "Let me speak."
+        },
+        {
+          "fr": "Laissez refroidir le gâteau.",
+          "en": "Let the cake cool."
+        },
+        {
+          "fr": "Il se laisse faire.",
+          "en": "He doesn’t stand up for himself."
+        },
+        {
+          "fr": "Ne te laisse pas abattre !",
+          "en": "Don’t let it get you down!"
+        }
+      ]
     }
   ],
   "expressions": []
