@@ -160,6 +160,53 @@
           "en": "Sophie is French."
         }
       ]
+    },
+    {
+      "title": "5. Saying what you do",
+      "body": [
+        "After être, a job or a nationality normally has no word for “a”. French says “I am teacher”.",
+        "Once you add a description, switch to c’est un or c’est une."
+      ],
+      "examples": [
+        {
+          "fr": "Je suis étudiante.",
+          "en": "I’m a student.",
+          "audio": "audio/03.08/01-question.mp3"
+        },
+        {
+          "fr": "Charles est professeur. Il est jeune et intelligent.",
+          "en": "Charles is a teacher. He is young and intelligent.",
+          "audio": "audio/02.03/05.mp3"
+        },
+        {
+          "fr": "C’est un professeur sympathique.",
+          "en": "He’s a nice teacher."
+        }
+      ]
+    },
+    {
+      "title": "6. Asking questions",
+      "body": [
+        "The easiest question is a statement with a rising voice: Vous êtes du Canada ? You can also swap the verb and the pronoun, which sounds more careful: Êtes-vous professeur ?",
+        "With a question word such as comment (how) or d’où (from where), your voice usually falls at the end."
+      ],
+      "examples": [
+        {
+          "fr": "Vous êtes du Canada ?",
+          "en": "Are you from Canada?",
+          "audio": "audio/02.03/08.mp3"
+        },
+        {
+          "fr": "Êtes-vous professeur ?",
+          "en": "Are you a teacher?",
+          "audio": "audio/03.10/02.mp3"
+        },
+        {
+          "fr": "D’où êtes-vous ?",
+          "en": "Where are you from?",
+          "audio": "audio/03.13/03-question.mp3"
+        }
+      ]
     }
   ],
   "expressions": []
