@@ -171,6 +171,9 @@
           "fr": "C’est ça !",
           "en": "That’s it!"
         }
+      ],
+      "articles": [
+        "cest-or-il-est"
       ]
     },
     {
@@ -367,6 +370,9 @@
           "fr": "Elle ne dit plus jamais rien.",
           "en": "She never says anything any more."
         }
+      ],
+      "articles": [
+        "ne-pas"
       ]
     },
     {
