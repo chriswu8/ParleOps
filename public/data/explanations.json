@@ -7778,5 +7778,425 @@
       "en": "What a pity, the museum is closed!"
     },
     "mistake": "Real damage is *les dégâts*."
+  },
+  "que-faites-vous-dans-la-vie": {
+    "headword": "Que faites-vous dans la vie ?",
+    "literal": "What do you do in life?",
+    "words": [
+      {
+        "word": "Que",
+        "en": "what"
+      },
+      {
+        "word": "faites",
+        "en": "do"
+      },
+      {
+        "word": "vous",
+        "en": "you"
+      },
+      {
+        "word": "dans",
+        "en": "in"
+      },
+      {
+        "word": "la",
+        "en": "the"
+      },
+      {
+        "word": "vie",
+        "en": "life"
+      }
+    ],
+    "picture": {
+      "literal": "💼",
+      "meaning": "❓"
+    },
+    "meaning": "What do you do for a living? It asks about your job, not about the meaning of life.",
+    "example": {
+      "fr": "Et ton frère, que fait-il dans la vie ?",
+      "en": "And your brother, what does he do?"
+    },
+    "mistake": "With *tu*, say *Tu fais quoi dans la vie ?* Answer without *un* or *une*: *je suis médecin*."
+  },
+  "je-m-appelle": {
+    "headword": "je m’appelle",
+    "literal": "I call myself",
+    "words": [
+      {
+        "word": "je",
+        "en": "I"
+      },
+      {
+        "word": "m’",
+        "en": "myself (me)"
+      },
+      {
+        "word": "appelle",
+        "en": "call"
+      }
+    ],
+    "picture": {
+      "literal": "👋",
+      "meaning": "📛"
+    },
+    "meaning": "My name is. You are saying “I call myself”.",
+    "scene": {
+      "situation": "Two people meet at a party.",
+      "lines": [
+        {
+          "speaker": "A",
+          "fr": "Je m’appelle Nina. Et toi ?",
+          "en": "My name is Nina. And you?",
+          "voice": "female"
+        },
+        {
+          "speaker": "B",
+          "fr": "Moi, c’est Paul.",
+          "en": "I’m Paul.",
+          "voice": "male"
+        }
+      ],
+      "why": "She introduces herself first, and then asks."
+    },
+    "example": {
+      "fr": "Mon chat s’appelle Biscuit.",
+      "en": "My cat’s name is Biscuit."
+    },
+    "mistake": "Do not say *je suis appelle*. *Moi*, *c’est Paul* is a relaxed way to say the same thing.",
+    "articles": [
+      "verbs-with-se"
+    ]
+  },
+  "il-se-peut-que": {
+    "headword": "il se peut que",
+    "literal": "it can itself that",
+    "words": [
+      {
+        "word": "il",
+        "en": "it"
+      },
+      {
+        "word": "se",
+        "en": "itself"
+      },
+      {
+        "word": "peut",
+        "en": "can"
+      },
+      {
+        "word": "que",
+        "en": "that"
+      }
+    ],
+    "picture": {
+      "literal": "🤔",
+      "meaning": "🌧️"
+    },
+    "meaning": "Maybe, it may be that. The next verb is in the subjunctive.",
+    "usage": "A little formal. In speech, *peut-être que* is easier.",
+    "example": {
+      "fr": "Il se peut qu’elle soit déjà partie.",
+      "en": "She may have already left."
+    },
+    "articles": [
+      "il-with-nobody",
+      "subjunctive"
+    ]
+  },
+  "il-vaut-mieux-que": {
+    "headword": "il vaut mieux que",
+    "literal": "it is worth better that",
+    "words": [
+      {
+        "word": "il",
+        "en": "it"
+      },
+      {
+        "word": "vaut",
+        "en": "is worth"
+      },
+      {
+        "word": "mieux",
+        "en": "better"
+      },
+      {
+        "word": "que",
+        "en": "that"
+      }
+    ],
+    "picture": {
+      "literal": "⚖️",
+      "meaning": "👍"
+    },
+    "meaning": "It would be better if.",
+    "example": {
+      "fr": "Il vaut mieux que tu prennes un taxi.",
+      "en": "You’d better take a taxi."
+    },
+    "mistake": "With no second person, use the basic verb: *il vaut mieux attendre*.",
+    "articles": [
+      "il-with-nobody",
+      "subjunctive"
+    ]
+  },
+  "bien-que": {
+    "headword": "bien que",
+    "literal": "well that",
+    "words": [
+      {
+        "word": "bien",
+        "en": "well"
+      },
+      {
+        "word": "que",
+        "en": "that"
+      }
+    ],
+    "picture": {
+      "literal": "↔️",
+      "meaning": "😐"
+    },
+    "meaning": "Although. It has nothing to do with “good” here.",
+    "example": {
+      "fr": "Bien qu’il pleuve, on sort.",
+      "en": "Although it’s raining, we’re going out."
+    },
+    "mistake": "The next verb is in the subjunctive. *Même si* means nearly the same and takes the normal form.",
+    "articles": [
+      "subjunctive"
+    ]
+  },
+  "quelqu-un-d-autre": {
+    "headword": "quelqu’un d’autre",
+    "literal": "some one of other",
+    "words": [
+      {
+        "word": "quelqu’",
+        "en": "some"
+      },
+      {
+        "word": "un",
+        "en": "one"
+      },
+      {
+        "word": "d’",
+        "en": "of"
+      },
+      {
+        "word": "autre",
+        "en": "other"
+      }
+    ],
+    "picture": {
+      "literal": "👤",
+      "meaning": "👥"
+    },
+    "meaning": "Someone else.",
+    "example": {
+      "fr": "Il y a quelqu’un d’autre dans la salle ?",
+      "en": "Is there anyone else in the room?"
+    },
+    "mistake": "Keep the *d’*. “Something else” is *quelque chose d’autre* or *autre chose*."
+  },
+  "n-importe-qui": {
+    "headword": "n’importe qui",
+    "literal": "it does not matter who",
+    "words": [
+      {
+        "word": "n’",
+        "en": "not (first part)"
+      },
+      {
+        "word": "importe",
+        "en": "matters"
+      },
+      {
+        "word": "qui",
+        "en": "who"
+      }
+    ],
+    "picture": {
+      "literal": "👤❓",
+      "meaning": "🤷"
+    },
+    "meaning": "Anyone at all. *N’importe* says “it doesn’t matter”.",
+    "example": {
+      "fr": "N’importe qui te dira la même chose.",
+      "en": "Anyone will tell you the same thing."
+    },
+    "mistake": "In a “no” sentence, use *personne*: *je ne vois personne*."
+  },
+  "n-importe-quoi": {
+    "headword": "n’importe quoi",
+    "literal": "it does not matter what",
+    "words": [
+      {
+        "word": "n’",
+        "en": "not (first part)"
+      },
+      {
+        "word": "importe",
+        "en": "matters"
+      },
+      {
+        "word": "quoi",
+        "en": "what"
+      }
+    ],
+    "picture": {
+      "literal": "📦❓",
+      "meaning": "🙄"
+    },
+    "meaning": "Anything at all. Alone, it means “Nonsense!”",
+    "scene": {
+      "situation": "A friend makes a wild claim.",
+      "lines": [
+        {
+          "speaker": "B",
+          "fr": "Je peux courir plus vite qu’un cheval.",
+          "en": "I can run faster than a horse.",
+          "voice": "male"
+        },
+        {
+          "speaker": "A",
+          "fr": "N’importe quoi !",
+          "en": "Nonsense!",
+          "voice": "female"
+        }
+      ],
+      "why": "What he says is silly, as if he said “anything at all”."
+    },
+    "example": {
+      "fr": "Ne mets pas n’importe quoi dans la soupe !",
+      "en": "Don’t put just anything in the soup!"
+    },
+    "mistake": "N’*importe quoi !* can sound rude to someone you do not know."
+  },
+  "n-importe-ou": {
+    "headword": "n’importe où",
+    "literal": "it does not matter where",
+    "words": [
+      {
+        "word": "n’",
+        "en": "not (first part)"
+      },
+      {
+        "word": "importe",
+        "en": "matters"
+      },
+      {
+        "word": "où",
+        "en": "where"
+      }
+    ],
+    "picture": {
+      "literal": "📍❓",
+      "meaning": "🤷"
+    },
+    "meaning": "Anywhere.",
+    "example": {
+      "fr": "Pose ton sac n’importe où.",
+      "en": "Put your bag down anywhere."
+    },
+    "mistake": "In a “no” sentence, use *nulle part*: *je ne vais nulle part*."
+  },
+  "bien-sur": {
+    "headword": "bien sûr",
+    "literal": "well sure",
+    "words": [
+      {
+        "word": "bien",
+        "en": "well, good"
+      },
+      {
+        "word": "sûr",
+        "en": "sure"
+      }
+    ],
+    "picture": {
+      "literal": "👍",
+      "meaning": "😊"
+    },
+    "meaning": "Of course.",
+    "example": {
+      "fr": "Bien sûr que je viens !",
+      "en": "Of course I’m coming!"
+    },
+    "mistake": "*Bien sûr que non* means “of course not”."
+  },
+  "tout-a-fait": {
+    "headword": "tout à fait",
+    "literal": "all at fact",
+    "words": [
+      {
+        "word": "tout",
+        "en": "all"
+      },
+      {
+        "word": "à",
+        "en": "to, at"
+      },
+      {
+        "word": "fait",
+        "en": "fact"
+      }
+    ],
+    "picture": {
+      "literal": "💯",
+      "meaning": "👍"
+    },
+    "meaning": "Absolutely, completely. As an answer, it is a strong yes.",
+    "example": {
+      "fr": "Ce n’est pas tout à fait prêt.",
+      "en": "It’s not quite ready."
+    },
+    "mistake": "With “not”, it becomes “not quite”: *pas tout à fait*."
+  },
+  "ca-marche": {
+    "headword": "ça marche",
+    "literal": "that walks, that works",
+    "words": [
+      {
+        "word": "ça",
+        "en": "that"
+      },
+      {
+        "word": "marche",
+        "en": "walks, works"
+      }
+    ],
+    "picture": {
+      "literal": "🚶",
+      "meaning": "👌"
+    },
+    "meaning": "Okay, that works for me. *Marcher* means to walk, and also to work, for a machine or a plan.",
+    "register": "casual",
+    "scene": {
+      "situation": "Friends choose a time.",
+      "lines": [
+        {
+          "speaker": "A",
+          "fr": "Demain, dix heures ?",
+          "en": "Tomorrow at ten?",
+          "voice": "female"
+        },
+        {
+          "speaker": "B",
+          "fr": "Ça marche !",
+          "en": "Sounds good!",
+          "voice": "male"
+        }
+      ],
+      "why": "The plan “works” for him."
+    },
+    "example": {
+      "fr": "La télé ne marche plus.",
+      "en": "The TV doesn’t work any more."
+    },
+    "mistake": "People do not use *travailler* for machines. A person *travaille*, a machine *marche*.",
+    "articles": [
+      "casual-or-careful"
+    ]
   }
 }
