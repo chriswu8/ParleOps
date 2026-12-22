@@ -1,0 +1,228 @@
+{
+  "setting": "Rachelle has a job interview at a museum. She does not know the director, so they say vous.",
+  "speakers": {
+    "La directrice": "female",
+    "Rachelle": "female"
+  },
+  "lines": [
+    {
+      "speaker": "La directrice",
+      "fr": "Bonjour, madame. Asseyez-vous, je vous en prie.",
+      "en": "Hello. Please sit down.",
+      "guide": [
+        {
+          "word": "Asseyez-vous",
+          "ipa": "asɛjevu",
+          "say": "ah-seh-yay-VOO"
+        },
+        {
+          "word": "je vous en prie",
+          "ipa": "ʒə vuz‿ɑ̃ pʁi",
+          "say": "zhuh voo-zah(n) PREE"
+        }
+      ]
+    },
+    {
+      "speaker": "Rachelle",
+      "fr": "Merci de me recevoir.",
+      "en": "Thank you for seeing me.",
+      "guide": [
+        {
+          "word": "Merci de",
+          "ipa": "mɛʁsi də",
+          "say": "mehr-SEE duh"
+        },
+        {
+          "word": "recevoir",
+          "ipa": "ʁəsəvwaʁ",
+          "say": "ruh-suh-VWAR"
+        }
+      ]
+    },
+    {
+      "speaker": "La directrice",
+      "fr": "Parlez-moi du projet auquel vous avez participé l’an dernier.",
+      "en": "Tell me about the project you took part in last year.",
+      "guide": [
+        {
+          "word": "projet",
+          "ipa": "pʁɔʒɛ",
+          "say": "proh-ZHEH"
+        },
+        {
+          "word": "auquel",
+          "ipa": "okɛl",
+          "say": "oh-KEL"
+        },
+        {
+          "word": "participé",
+          "ipa": "paʁtisipe",
+          "say": "par-tee-see-PAY"
+        }
+      ]
+    },
+    {
+      "speaker": "Rachelle",
+      "fr": "C’était une exposition au cours de laquelle j’ai guidé des écoliers.",
+      "en": "It was an exhibition during which I guided schoolchildren.",
+      "guide": [
+        {
+          "word": "exposition",
+          "ipa": "ɛkspozisjɔ̃",
+          "say": "eks-poh-zee-SYOH(N)"
+        },
+        {
+          "word": "au cours de laquelle",
+          "ipa": "o kuʁ də lakɛl",
+          "say": "oh koor duh lah-KEL"
+        },
+        {
+          "word": "écoliers",
+          "ipa": "ekɔlje",
+          "say": "ay-koh-LYAY"
+        }
+      ]
+    },
+    {
+      "speaker": "La directrice",
+      "fr": "En tant que guide, qu’est-ce qui vous plaisait le plus ?",
+      "en": "As a guide, what did you like the most?",
+      "guide": [
+        {
+          "word": "En tant que",
+          "ipa": "ɑ̃ tɑ̃ kə",
+          "say": "ah(n) TAH(N) kuh"
+        },
+        {
+          "word": "plaisait",
+          "ipa": "plɛzɛ",
+          "say": "pleh-ZEH"
+        }
+      ]
+    },
+    {
+      "speaker": "Rachelle",
+      "fr": "Les questions auxquelles je ne savais pas répondre !",
+      "en": "The questions I couldn’t answer!",
+      "guide": [
+        {
+          "word": "auxquelles",
+          "ipa": "okɛl",
+          "say": "oh-KEL"
+        },
+        {
+          "word": "répondre",
+          "ipa": "ʁepɔ̃dʁ",
+          "say": "ray-POH(N)DR"
+        }
+      ]
+    },
+    {
+      "speaker": "La directrice",
+      "fr": "Voilà une bonne réponse. Quant au salaire, il n’est pas très élevé.",
+      "en": "That’s a good answer. As for the salary, it’s not very high.",
+      "guide": [
+        {
+          "word": "Quant au",
+          "ipa": "kɑ̃t‿o",
+          "say": "kah(n)-TOH"
+        },
+        {
+          "word": "salaire",
+          "ipa": "salɛʁ",
+          "say": "sah-LEHR"
+        },
+        {
+          "word": "élevé",
+          "ipa": "elve",
+          "say": "ayl-VAY"
+        }
+      ]
+    },
+    {
+      "speaker": "Rachelle",
+      "fr": "Cela ne me fait pas peur. L’important, c’est d’apprendre.",
+      "en": "That doesn’t scare me. The important thing is to learn.",
+      "guide": [
+        {
+          "word": "Cela",
+          "ipa": "səla",
+          "say": "suh-LAH"
+        },
+        {
+          "word": "L’important",
+          "ipa": "lɛ̃pɔʁtɑ̃",
+          "say": "leh(n)-por-TAH(N)"
+        }
+      ]
+    },
+    {
+      "speaker": "La directrice",
+      "fr": "Êtes-vous disponible dès lundi ?",
+      "en": "Are you available as of Monday?",
+      "guide": [
+        {
+          "word": "disponible",
+          "ipa": "dispɔnibl",
+          "say": "deess-poh-NEEBL"
+        },
+        {
+          "word": "dès",
+          "ipa": "dɛ",
+          "say": "DEH"
+        }
+      ]
+    },
+    {
+      "speaker": "Rachelle",
+      "fr": "Oui ! Je n’ai aucun empêchement.",
+      "en": "Yes! There’s nothing to stop me.",
+      "guide": [
+        {
+          "word": "aucun",
+          "ipa": "okɛ̃",
+          "say": "oh-KEH(N)"
+        },
+        {
+          "word": "empêchement",
+          "ipa": "ɑ̃pɛʃmɑ̃",
+          "say": "ah(n)-pesh-MAH(N)"
+        }
+      ]
+    },
+    {
+      "speaker": "La directrice",
+      "fr": "Alors, bienvenue parmi nous !",
+      "en": "Then welcome aboard!",
+      "guide": [
+        {
+          "word": "bienvenue",
+          "ipa": "bjɛ̃vəny",
+          "say": "byeh(n)-vuh-NEW"
+        },
+        {
+          "word": "parmi",
+          "ipa": "paʁmi",
+          "say": "par-MEE"
+        }
+      ]
+    },
+    {
+      "speaker": "Rachelle",
+      "fr": "Je suis aux anges ! Merci infiniment.",
+      "en": "I’m over the moon! Thank you so much.",
+      "guide": [
+        {
+          "word": "aux anges",
+          "ipa": "oz‿ɑ̃ʒ",
+          "say": "oh-ZAH(N)ZH"
+        },
+        {
+          "word": "infiniment",
+          "ipa": "ɛ̃finimɑ̃",
+          "say": "eh(n)-fee-nee-MAH(N)"
+        }
+      ]
+    }
+  ]
+}
