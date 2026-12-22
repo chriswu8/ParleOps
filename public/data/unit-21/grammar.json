@@ -251,6 +251,9 @@
           "fr": "un homme pauvre",
           "en": "a poor man (no money)"
         }
+      ],
+      "articles": [
+        "describing-words"
       ]
     },
     {
@@ -272,6 +275,9 @@
           "fr": "une heure et demie, une demi-heure",
           "en": "an hour and a half, half an hour"
         }
+      ],
+      "articles": [
+        "describing-words"
       ]
     },
     {
@@ -324,6 +330,9 @@
           "fr": "une livre de beurre et un livre",
           "en": "a pound of butter and a book"
         }
+      ],
+      "articles": [
+        "masculine-and-feminine"
       ]
     },
     {
@@ -348,6 +357,9 @@
           "fr": "Il y a sept jours dans une semaine.",
           "en": "There are seven days in a week."
         }
+      ],
+      "articles": [
+        "words-for-time"
       ]
     },
     {
@@ -417,6 +429,9 @@
           "fr": "Un peu de sel, mais peu de sucre.",
           "en": "A little salt, but not much sugar."
         }
+      ],
+      "articles": [
+        "false-friends"
       ]
     }
   ],
