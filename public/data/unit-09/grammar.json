@@ -288,6 +288,33 @@
           "en": "My mother is a doctor."
         }
       ]
+    },
+    {
+      "title": "On the platform",
+      "body": [
+        "To say goodbye to a traveler, use Bon voyage ! or Bonne route ! for someone who is driving. On y va ! gets your group moving.",
+        "Québec without an article is the city, and le Québec is the province. That gives you à Québec for the city and au Québec for the province."
+      ],
+      "examples": [
+        {
+          "fr": "Bon voyage !",
+          "en": "Have a good trip!"
+        },
+        {
+          "fr": "On y va !",
+          "en": "Let’s go!"
+        },
+        {
+          "fr": "Au Québec, tout le monde parle français.",
+          "en": "In Québec, everyone speaks French.",
+          "audio": "audio/06.12/06.mp3"
+        },
+        {
+          "fr": "Je suis de Québec.",
+          "en": "I’m from Québec City.",
+          "audio": "audio/03.13/03-answer.mp3"
+        }
+      ]
     }
   ]
 }
