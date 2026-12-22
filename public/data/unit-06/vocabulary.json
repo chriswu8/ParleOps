@@ -2391,6 +2391,306 @@
           ]
         }
       ]
+    },
+    {
+      "title": "Activities with faire",
+      "extra": true,
+      "words": [
+        {
+          "forms": [
+            {
+              "fr": "faire une promenade",
+              "ipa": "fɛʁ yn pʁɔmnad",
+              "say": "fehr ewn prum-NAHD"
+            }
+          ],
+          "en": "to take a walk",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "On fait une promenade ?",
+              "en": "Shall we take a walk?"
+            },
+            {
+              "fr": "Je fais une promenade au parc.",
+              "en": "I’m taking a walk in the park."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "faire un voyage",
+              "ipa": "fɛʁ ɛ̃ vwajaʒ",
+              "say": "fehr eh(n) vwah-YAHZH"
+            }
+          ],
+          "en": "to take a trip",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Nous allons faire un voyage.",
+              "en": "We’re going to take a trip."
+            },
+            {
+              "fr": "Ils font un voyage en Italie.",
+              "en": "They’re taking a trip to Italy."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "faire la sieste",
+              "ipa": "fɛʁ la sjɛst",
+              "say": "fehr lah SYEST"
+            }
+          ],
+          "en": "to take a nap",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Mamie fait la sieste.",
+              "en": "Grandma is taking a nap."
+            },
+            {
+              "fr": "J’ai envie de faire la sieste.",
+              "en": "I feel like taking a nap."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "faire du sport",
+              "ipa": "fɛʁ dy spɔʁ",
+              "say": "fehr dew SPOR"
+            }
+          ],
+          "en": "to exercise, to play sports",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Tu fais du sport ?",
+              "en": "Do you play sports?"
+            },
+            {
+              "fr": "Je fais du sport le matin.",
+              "en": "I exercise in the morning."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "faire du vélo",
+              "ipa": "fɛʁ dy velo",
+              "say": "fehr dew vay-LOH"
+            }
+          ],
+          "en": "to go cycling",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "On fait du vélo en été.",
+              "en": "We go cycling in summer."
+            },
+            {
+              "fr": "Elle fait du vélo.",
+              "en": "She’s riding her bike."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "faire du camping",
+              "ipa": "fɛʁ dy kɑ̃piŋ",
+              "say": "fehr dew kah(n)-PEENG"
+            }
+          ],
+          "en": "to go camping",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Nous faisons du camping en août.",
+              "en": "We go camping in August."
+            },
+            {
+              "fr": "Il déteste faire du camping.",
+              "en": "He hates camping."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "faire ses devoirs",
+              "ipa": "fɛʁ se dəvwaʁ",
+              "say": "fehr say duh-VWAR"
+            }
+          ],
+          "en": "to do one’s homework",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Je fais mes devoirs.",
+              "en": "I’m doing my homework."
+            },
+            {
+              "fr": "Fais tes devoirs !",
+              "en": "Do your homework!"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "faire des études",
+              "ipa": "fɛʁ dez‿etyd",
+              "say": "fehr day-zay-TEWD"
+            }
+          ],
+          "en": "to study, to be in school",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Elle fait des études de médecine.",
+              "en": "She’s studying medicine."
+            },
+            {
+              "fr": "Il fait des études à Lyon.",
+              "en": "He’s studying in Lyon."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "faire son droit",
+              "ipa": "fɛʁ sɔ̃ dʁwa",
+              "say": "fehr soh(n) DRWAH"
+            }
+          ],
+          "en": "to study law",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Il fait son droit à Paris.",
+              "en": "He’s studying law in Paris."
+            },
+            {
+              "fr": "Elle veut faire son droit.",
+              "en": "She wants to study law."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "faire de la musique",
+              "ipa": "fɛʁ də la myzik",
+              "say": "fehr duh lah mew-ZEEK"
+            }
+          ],
+          "en": "to play music",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Nous faisons de la musique.",
+              "en": "We play music."
+            },
+            {
+              "fr": "Tu fais de la musique ?",
+              "en": "Do you play music?"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "faire du piano",
+              "ipa": "fɛʁ dy pjano",
+              "say": "fehr dew pyah-NOH"
+            }
+          ],
+          "en": "to play the piano",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Elle fait du piano.",
+              "en": "She plays the piano."
+            },
+            {
+              "fr": "Je veux faire du piano.",
+              "en": "I want to play the piano."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "faire de la guitare",
+              "ipa": "fɛʁ də la ɡitaʁ",
+              "say": "fehr duh lah gee-TAR"
+            }
+          ],
+          "en": "to play the guitar",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Marc fait de la guitare.",
+              "en": "Marc plays the guitar."
+            },
+            {
+              "fr": "J’aime faire de la guitare.",
+              "en": "I like playing the guitar."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "faire du bricolage",
+              "ipa": "fɛʁ dy bʁikɔlaʒ",
+              "say": "fehr dew bree-koh-LAHZH"
+            }
+          ],
+          "en": "to do projects around the house",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Il fait du bricolage le dimanche.",
+              "en": "He does projects around the house on Sundays."
+            },
+            {
+              "fr": "Elle adore faire du bricolage.",
+              "en": "She loves do-it-yourself projects."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "faire du théâtre",
+              "ipa": "fɛʁ dy teatʁ",
+              "say": "fehr dew tay-AHTR"
+            }
+          ],
+          "en": "to act in plays",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Je fais du théâtre.",
+              "en": "I act in plays."
+            },
+            {
+              "fr": "Ils font du théâtre à l’école.",
+              "en": "They do theater at school."
+            }
+          ]
+        }
+      ]
     }
   ]
 }
