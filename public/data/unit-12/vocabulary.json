@@ -571,6 +571,259 @@
           ]
         }
       ]
+    },
+    {
+      "title": "At the bank",
+      "extra": true,
+      "words": [
+        {
+          "forms": [
+            {
+              "fr": "le compte en banque",
+              "ipa": "lə kɔ̃t ɑ̃ bɑ̃k",
+              "say": "luh koh(n)t ah(n) BAH(N)K",
+              "gender": "m."
+            }
+          ],
+          "en": "the bank account",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "J’ouvrirai un compte en banque.",
+              "en": "I’ll open a bank account."
+            },
+            {
+              "fr": "Mon compte en banque est vide !",
+              "en": "My bank account is empty!"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "ouvrir un compte",
+              "ipa": "uvʁiʁ ɛ̃ kɔ̃t",
+              "say": "oo-vreer eh(n) KOH(N)T"
+            }
+          ],
+          "en": "to open an account",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Je voudrais ouvrir un compte.",
+              "en": "I’d like to open an account."
+            },
+            {
+              "fr": "Il faut un passeport pour ouvrir un compte.",
+              "en": "You need a passport to open an account."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le compte courant",
+              "ipa": "lə kɔ̃t kuʁɑ̃",
+              "say": "luh koh(n)t koo-RAH(N)",
+              "gender": "m."
+            }
+          ],
+          "en": "the checking account",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "un compte courant sans frais",
+              "en": "a checking account with no fees"
+            },
+            {
+              "fr": "C’est sur mon compte courant.",
+              "en": "It’s in my checking account."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le compte d’épargne",
+              "ipa": "lə kɔ̃t depaʁɲ",
+              "say": "luh koh(n)t day-PAR-nyuh",
+              "gender": "m."
+            }
+          ],
+          "en": "the savings account",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Elle a un compte d’épargne.",
+              "en": "She has a savings account."
+            },
+            {
+              "fr": "Le compte d’épargne rapporte un peu.",
+              "en": "The savings account earns a little."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le livret",
+              "ipa": "lə livʁɛ",
+              "say": "luh lee-VREH",
+              "gender": "m."
+            }
+          ],
+          "en": "the bankbook",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "un livret d’épargne",
+              "en": "a savings book"
+            },
+            {
+              "fr": "Mamie garde son livret.",
+              "en": "Grandma keeps her bankbook."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le guichet",
+              "ipa": "lə ɡiʃɛ",
+              "say": "luh gee-SHEH",
+              "gender": "m."
+            }
+          ],
+          "en": "the teller’s window",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Allez au guichet numéro deux.",
+              "en": "Go to window number two."
+            },
+            {
+              "fr": "Le guichet est fermé.",
+              "en": "The window is closed."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la caisse",
+              "ipa": "la kɛs",
+              "say": "lah KESS",
+              "gender": "f."
+            }
+          ],
+          "en": "the cashier’s desk",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Vous paierez à la caisse.",
+              "en": "You’ll pay at the cashier’s desk."
+            },
+            {
+              "fr": "Il y a une longue queue à la caisse.",
+              "en": "There’s a long line at the cashier’s desk."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le caissier",
+              "ipa": "lə kɛsje",
+              "say": "luh keh-SYAY",
+              "gender": "m."
+            },
+            {
+              "fr": "la caissière",
+              "ipa": "la kɛsjɛʁ",
+              "say": "lah keh-SYEHR",
+              "gender": "f."
+            }
+          ],
+          "en": "the cashier, the teller",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Le caissier compte les billets.",
+              "en": "The cashier is counting the bills."
+            },
+            {
+              "fr": "Demandez à la caissière.",
+              "en": "Ask the cashier."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "les heures d’ouverture",
+              "ipa": "lez‿œʁ duvɛʁtyʁ",
+              "say": "lay-zuhr doo-vehr-TEWR",
+              "gender": "f."
+            }
+          ],
+          "en": "the opening hours",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Quelles sont les heures d’ouverture ?",
+              "en": "What are the opening hours?"
+            },
+            {
+              "fr": "Les heures d’ouverture changeront.",
+              "en": "The opening hours will change."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le coffre de sûreté",
+              "ipa": "lə kɔfʁ də syʁte",
+              "say": "luh kufr duh sewr-TAY",
+              "gender": "m."
+            }
+          ],
+          "en": "the safe-deposit box",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "un coffre de sûreté à la banque",
+              "en": "a safe-deposit box at the bank"
+            },
+            {
+              "fr": "Les bijoux sont dans le coffre de sûreté.",
+              "en": "The jewels are in the safe-deposit box."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la fiche",
+              "ipa": "la fiʃ",
+              "say": "lah FEESH",
+              "gender": "f."
+            }
+          ],
+          "en": "the slip, the form",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Remplissez cette fiche.",
+              "en": "Fill in this slip."
+            },
+            {
+              "fr": "une fiche de dépôt",
+              "en": "a deposit slip"
+            }
+          ]
+        }
+      ]
     }
   ]
 }
