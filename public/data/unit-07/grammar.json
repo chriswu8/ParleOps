@@ -74,6 +74,28 @@
           "audio": "audio/10.01/04.mp3"
         }
       ]
+    },
+    {
+      "title": "2. Mon amie, not ma amie",
+      "body": [
+        "Before a feminine word that starts with a vowel sound, use mon, ton and son. This avoids two vowels bumping into each other: mon amie, ton adresse, son école.",
+        "The n then links to the next word: moh(n)-nah-MEE."
+      ],
+      "examples": [
+        {
+          "fr": "C’est mon amie Nadia.",
+          "en": "This is my friend Nadia."
+        },
+        {
+          "fr": "Son école est en ville.",
+          "en": "Her school is in town."
+        },
+        {
+          "fr": "son oncle",
+          "en": "his uncle, her uncle",
+          "audio": "audio/10.01/02.mp3"
+        }
+      ]
     }
   ],
   "expressions": []
