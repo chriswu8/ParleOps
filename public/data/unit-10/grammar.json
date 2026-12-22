@@ -62,6 +62,34 @@
           "audio": "audio/13.02/03.mp3"
         }
       ]
+    },
+    {
+      "title": "2. Past forms to learn by heart",
+      "body": [
+        "The most common verbs have their own past forms. Many are only one syllable: fait, vu, pris, mis, bu, lu, dit, eu.",
+        "Eu, from avoir, is a surprise. It sounds like the French u alone: J’ai eu is zhay EW."
+      ],
+      "examples": [
+        {
+          "fr": "Nous avons fait le ménage.",
+          "en": "We did the housework.",
+          "audio": "audio/13.03/01.mp3"
+        },
+        {
+          "fr": "Isabelle a écrit une lettre.",
+          "en": "Isabelle wrote a letter.",
+          "audio": "audio/13.03/02.mp3"
+        },
+        {
+          "fr": "Ils ont appris la nouvelle.",
+          "en": "They heard the news.",
+          "audio": "audio/13.03/03.mp3"
+        },
+        {
+          "fr": "J’ai eu froid.",
+          "en": "I was cold."
+        }
+      ]
     }
   ],
   "expressions": []
