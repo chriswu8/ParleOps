@@ -1,0 +1,139 @@
+{
+  "categories": [
+    {
+      "title": "Looking for work",
+      "words": [
+        {
+          "forms": [
+            {
+              "fr": "l’entretien d’embauche",
+              "ipa": "lɑ̃tʁətjɛ̃ dɑ̃boʃ",
+              "say": "lah(n)-truh-tyeh(n) dah(n)-BOHSH",
+              "gender": "m."
+            }
+          ],
+          "en": "the job interview",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "J’ai un entretien d’embauche demain.",
+              "en": "I have a job interview tomorrow."
+            },
+            {
+              "fr": "préparer un entretien d’embauche",
+              "en": "to prepare for a job interview"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le salaire",
+              "ipa": "lə salɛʁ",
+              "say": "luh sah-LEHR",
+              "gender": "m."
+            }
+          ],
+          "en": "the salary",
+          "inDialogue": true,
+          "examples": [
+            {
+              "fr": "un bon salaire",
+              "en": "a good salary"
+            },
+            {
+              "fr": "Le salaire est payé le trente.",
+              "en": "The salary is paid on the thirtieth."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "disponible",
+              "ipa": "dispɔnibl",
+              "say": "deess-poh-NEEBL"
+            }
+          ],
+          "en": "available",
+          "inDialogue": true,
+          "examples": [
+            {
+              "fr": "Je suis disponible mardi.",
+              "en": "I’m available on Tuesday."
+            },
+            {
+              "fr": "La chambre est disponible.",
+              "en": "The room is available."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "l’expérience",
+              "ipa": "lɛkspeʁjɑ̃s",
+              "say": "leks-pay-RYAH(N)SS",
+              "gender": "f."
+            }
+          ],
+          "en": "the experience",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "cinq ans d’expérience",
+              "en": "five years of experience"
+            },
+            {
+              "fr": "C’était une belle expérience.",
+              "en": "It was a great experience."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "embaucher",
+              "ipa": "ɑ̃boʃe",
+              "say": "ah(n)-boh-SHAY"
+            }
+          ],
+          "en": "to hire",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "On l’a embauchée hier.",
+              "en": "They hired her yesterday."
+            },
+            {
+              "fr": "L’usine embauche.",
+              "en": "The factory is hiring."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le contrat",
+              "ipa": "lə kɔ̃tʁa",
+              "say": "luh koh(n)-TRAH",
+              "gender": "m."
+            }
+          ],
+          "en": "the contract",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "signer un contrat",
+              "en": "to sign a contract"
+            },
+            {
+              "fr": "un contrat d’un an",
+              "en": "a one-year contract"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
