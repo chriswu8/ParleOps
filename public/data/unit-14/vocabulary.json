@@ -251,6 +251,254 @@
           ]
         }
       ]
+    },
+    {
+      "title": "Punctuation",
+      "extra": true,
+      "words": [
+        {
+          "forms": [
+            {
+              "fr": "la ponctuation",
+              "ipa": "la pɔ̃ktɥasjɔ̃",
+              "say": "lah poh(n)k-twah-SYOH(N)",
+              "gender": "f."
+            }
+          ],
+          "en": "the punctuation",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "La ponctuation est importante.",
+              "en": "Punctuation is important."
+            },
+            {
+              "fr": "Il oublie la ponctuation.",
+              "en": "He forgets the punctuation."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le point",
+              "ipa": "lə pwɛ̃",
+              "say": "luh PWEH(N)",
+              "gender": "m."
+            }
+          ],
+          "en": "the period, the dot",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Mets un point à la fin.",
+              "en": "Put a period at the end."
+            },
+            {
+              "fr": "point final",
+              "en": "period, end of story"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la virgule",
+              "ipa": "la viʁɡyl",
+              "say": "lah veer-GEWL",
+              "gender": "f."
+            }
+          ],
+          "en": "the comma",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Il manque une virgule.",
+              "en": "A comma is missing."
+            },
+            {
+              "fr": "deux virgule cinq",
+              "en": "two point five"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le point d’interrogation",
+              "ipa": "lə pwɛ̃ dɛ̃tɛʁɔɡasjɔ̃",
+              "say": "luh pweh(n) deh(n)-teh-roh-gah-SYOH(N)",
+              "gender": "m."
+            }
+          ],
+          "en": "the question mark",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Ajoute un point d’interrogation.",
+              "en": "Add a question mark."
+            },
+            {
+              "fr": "Où est le point d’interrogation ?",
+              "en": "Where is the question mark?"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le point d’exclamation",
+              "ipa": "lə pwɛ̃ dɛksklamasjɔ̃",
+              "say": "luh pweh(n) deks-klah-mah-SYOH(N)",
+              "gender": "m."
+            }
+          ],
+          "en": "the exclamation point",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "trop de points d’exclamation",
+              "en": "too many exclamation points"
+            },
+            {
+              "fr": "Un seul point d’exclamation suffit.",
+              "en": "A single exclamation point is enough."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "les deux-points",
+              "ipa": "le døpwɛ̃",
+              "say": "lay duh-PWEH(N)",
+              "gender": "m."
+            }
+          ],
+          "en": "the colon",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Mettez deux-points avant la liste.",
+              "en": "Put a colon before the list."
+            },
+            {
+              "fr": "une espace avant les deux-points",
+              "en": "a space before the colon"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le point-virgule",
+              "ipa": "lə pwɛ̃viʁɡyl",
+              "say": "luh pweh(n)-veer-GEWL",
+              "gender": "m."
+            }
+          ],
+          "en": "the semicolon",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "On utilise peu le point-virgule.",
+              "en": "People don’t use the semicolon much."
+            },
+            {
+              "fr": "un point-virgule entre deux phrases",
+              "en": "a semicolon between two sentences"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "les guillemets",
+              "ipa": "le ɡijmɛ",
+              "say": "lay gee-yuh-MEH",
+              "gender": "m."
+            }
+          ],
+          "en": "the quotation marks",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "entre guillemets",
+              "en": "in quotation marks"
+            },
+            {
+              "fr": "Ouvrez les guillemets.",
+              "en": "Open quotation marks."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la parenthèse",
+              "ipa": "la paʁɑ̃tɛz",
+              "say": "lah pah-rah(n)-TEZ",
+              "gender": "f."
+            }
+          ],
+          "en": "the parenthesis",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "entre parenthèses",
+              "en": "in parentheses"
+            },
+            {
+              "fr": "Fermez la parenthèse.",
+              "en": "Close the parenthesis."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le tiret",
+              "ipa": "lə tiʁɛ",
+              "say": "luh tee-REH",
+              "gender": "m."
+            }
+          ],
+          "en": "the dash, the hyphen in an address",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "un tiret au milieu",
+              "en": "a dash in the middle"
+            },
+            {
+              "fr": "tiret du bas",
+              "en": "underscore"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le trait d’union",
+              "ipa": "lə tʁɛ dynjɔ̃",
+              "say": "luh treh dew-NYOH(N)",
+              "gender": "m."
+            }
+          ],
+          "en": "the hyphen",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "« Grand-mère » a un trait d’union.",
+              "en": "“Grand-mère” has a hyphen."
+            },
+            {
+              "fr": "Il faut un trait d’union ici.",
+              "en": "You need a hyphen here."
+            }
+          ]
+        }
+      ]
     }
   ]
 }
