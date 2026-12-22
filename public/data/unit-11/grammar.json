@@ -193,5 +193,28 @@
       ]
     }
   ],
-  "expressions": []
+  "expressions": [
+    {
+      "title": "Three spellings, one sound",
+      "body": [
+        "The endings -ais, -ait and -aient all sound like an open “eh”: jouais, jouait and jouaient are the same to the ear.",
+        "Do not pronounce the -ent in ils jouaient."
+      ],
+      "examples": [
+        {
+          "fr": "Je jouais dans le jardin.",
+          "en": "I used to play in the garden."
+        },
+        {
+          "fr": "Il jouait du violon.",
+          "en": "He used to play the violin."
+        },
+        {
+          "fr": "les chats se disputaient",
+          "en": "the cats were fighting",
+          "audio": "audio/14.02/06.mp3"
+        }
+      ]
+    }
+  ]
 }
