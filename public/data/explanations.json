@@ -10363,5 +10363,336 @@
     "articles": [
       "y-and-en"
     ]
+  },
+  "en-avoir-assez": {
+    "headword": "en avoir assez",
+    "literal": "to have enough of it",
+    "words": [
+      {
+        "word": "en",
+        "en": "of it"
+      },
+      {
+        "word": "avoir",
+        "en": "to have"
+      },
+      {
+        "word": "assez",
+        "en": "enough"
+      }
+    ],
+    "picture": {
+      "literal": "✋",
+      "meaning": "😤"
+    },
+    "meaning": "To have had enough. It is a polite cousin of *en avoir marre*.",
+    "mistake": "*Assez de* + a noun simply means “enough”: *assez de pain*.",
+    "articles": [
+      "y-and-en"
+    ]
+  },
+  "avoir-beau": {
+    "headword": "avoir beau",
+    "literal": "to have beautiful",
+    "words": [
+      {
+        "word": "avoir",
+        "en": "to have"
+      },
+      {
+        "word": "beau",
+        "en": "beautiful"
+      }
+    ],
+    "picture": {
+      "literal": "🔁",
+      "meaning": "🤷"
+    },
+    "meaning": "To do something with no result, however hard you try. *Beau* has lost its meaning here.",
+    "mistake": "It must come first, and the second half says that nothing changes. The verb after *beau* stays in its basic form."
+  },
+  "en-fait": {
+    "headword": "en fait",
+    "literal": "in fact",
+    "words": [
+      {
+        "word": "en",
+        "en": "in"
+      },
+      {
+        "word": "fait",
+        "en": "fact"
+      }
+    ],
+    "picture": {
+      "literal": "☝️",
+      "meaning": "💬"
+    },
+    "meaning": "Actually, in fact.",
+    "mistake": "The t is said by most people: ah(n)-FET. *Actuellement* does not mean “actually”."
+  },
+  "au-fait": {
+    "headword": "au fait",
+    "literal": "to the fact",
+    "words": [
+      {
+        "word": "au",
+        "en": "to the, at the (à + le)"
+      },
+      {
+        "word": "fait",
+        "en": "fact"
+      }
+    ],
+    "picture": {
+      "literal": "💡",
+      "meaning": "💬"
+    },
+    "meaning": "By the way. You just remembered something.",
+    "mistake": "Do not mix it up with *en fait* (actually). Say the t: oh-FET.",
+    "articles": [
+      "au-aux-du-des"
+    ]
+  },
+  "sans-doute": {
+    "headword": "sans doute",
+    "literal": "without doubt",
+    "words": [
+      {
+        "word": "sans",
+        "en": "without"
+      },
+      {
+        "word": "doute",
+        "en": "doubt"
+      }
+    ],
+    "picture": {
+      "literal": "🤔",
+      "meaning": "👍"
+    },
+    "meaning": "Probably. It sounds certain, but it is not.",
+    "mistake": "For “without any doubt”, say *sans aucun doute*."
+  },
+  "il-etait-une-fois": {
+    "headword": "il était une fois",
+    "literal": "there was one time",
+    "words": [
+      {
+        "word": "il",
+        "en": "it"
+      },
+      {
+        "word": "était",
+        "en": "was"
+      },
+      {
+        "word": "une",
+        "en": "one"
+      },
+      {
+        "word": "fois",
+        "en": "time"
+      }
+    ],
+    "picture": {
+      "literal": "📖",
+      "meaning": "🏰"
+    },
+    "meaning": "Once upon a time. It opens fairy tales.",
+    "mistake": "You will meet it only in stories. For “once” in daily life, say *une fois* or *un jour*.",
+    "articles": [
+      "il-with-nobody"
+    ]
+  },
+  "oh-la-la": {
+    "headword": "oh là là",
+    "literal": "oh there there",
+    "words": [
+      {
+        "word": "oh",
+        "en": "oh"
+      },
+      {
+        "word": "là",
+        "en": "there"
+      },
+      {
+        "word": "là",
+        "en": "there"
+      }
+    ],
+    "picture": {
+      "literal": "😮",
+      "meaning": "❤️‍🔥"
+    },
+    "meaning": "Oh dear, wow or goodness. The voice shows if it is good or bad.",
+    "mistake": "It is not “ooh la la”. French people use it for problems much more than for romance."
+  },
+  "avoir-du-fil-a-retordre": {
+    "headword": "avoir du fil à retordre",
+    "literal": "to have thread to twist again",
+    "words": [
+      {
+        "word": "avoir",
+        "en": "to have"
+      },
+      {
+        "word": "du",
+        "en": "some (de + le)"
+      },
+      {
+        "word": "fil",
+        "en": "wire, thread"
+      },
+      {
+        "word": "à",
+        "en": "to, at"
+      },
+      {
+        "word": "retordre",
+        "en": "to twist again"
+      }
+    ],
+    "picture": {
+      "literal": "🧵🌀",
+      "meaning": "😓"
+    },
+    "meaning": "To have a hard time with something or someone. Twisting thread again and again is slow, tiring work.",
+    "usage": "You will mostly hear it with *donner*: something “gives” you thread to twist.",
+    "scene": {
+      "situation": "A teacher talks about a lively class.",
+      "lines": [
+        {
+          "speaker": "A",
+          "fr": "Cette classe est difficile ?",
+          "en": "Is this class difficult?",
+          "voice": "female"
+        },
+        {
+          "speaker": "B",
+          "fr": "Oui, elle me donne du fil à retordre !",
+          "en": "Yes, it gives me a hard time!",
+          "voice": "male"
+        }
+      ],
+      "why": "The class takes a lot of his energy."
+    },
+    "mistake": "*Fil* (thread) has a clear *l* at the end: FEEL."
+  },
+  "a-quelque-chose-malheur-est-bon": {
+    "headword": "à quelque chose malheur est bon",
+    "literal": "for something misfortune is good",
+    "words": [
+      {
+        "word": "à",
+        "en": "to, at"
+      },
+      {
+        "word": "quelque",
+        "en": "some"
+      },
+      {
+        "word": "chose",
+        "en": "thing"
+      },
+      {
+        "word": "malheur",
+        "en": "misfortune"
+      },
+      {
+        "word": "est",
+        "en": "is"
+      },
+      {
+        "word": "bon",
+        "en": "good"
+      }
+    ],
+    "picture": {
+      "literal": "🌧️",
+      "meaning": "🌈"
+    },
+    "meaning": "Something good can come out of something bad.",
+    "usage": "A proverb. It sounds a little old-fashioned and wise.",
+    "mistake": "The word order is old. In a normal sentence, you would say *le malheur est bon à quelque chose*."
+  },
+  "il-s-agit-de": {
+    "headword": "il s’agit de",
+    "literal": "it acts itself of",
+    "words": [
+      {
+        "word": "il",
+        "en": "it"
+      },
+      {
+        "word": "s’",
+        "en": "itself"
+      },
+      {
+        "word": "agit",
+        "en": "acts"
+      },
+      {
+        "word": "de",
+        "en": "of"
+      }
+    ],
+    "picture": {
+      "literal": "👉",
+      "meaning": "📄"
+    },
+    "meaning": "It is about, it is a matter of.",
+    "mistake": "The subject is always *il*. Do not say *ce film s’agit de*. Say *ce film parle de* or *dans ce film*, *il s’agit de*.",
+    "articles": [
+      "il-with-nobody"
+    ]
+  },
+  "il-parait-que": {
+    "headword": "il paraît que",
+    "literal": "it appears that",
+    "words": [
+      {
+        "word": "il",
+        "en": "it"
+      },
+      {
+        "word": "paraît",
+        "en": "appears"
+      },
+      {
+        "word": "que",
+        "en": "that"
+      }
+    ],
+    "picture": {
+      "literal": "👂",
+      "meaning": "💬"
+    },
+    "meaning": "I hear that, people say that.",
+    "mistake": "It is about news you heard, not about how something looks. For that, say *on dirait que* or *il a l’air*.",
+    "articles": [
+      "il-with-nobody"
+    ]
+  },
+  "d-ici": {
+    "headword": "d’ici",
+    "literal": "from here",
+    "words": [
+      {
+        "word": "d’",
+        "en": "from"
+      },
+      {
+        "word": "ici",
+        "en": "here"
+      }
+    ],
+    "picture": {
+      "literal": "📍➡️",
+      "meaning": "📅"
+    },
+    "meaning": "With a time after it, it means “by”: between here and then.",
+    "mistake": "*D’ici* also keeps its normal sense: *loin d’ici*, “far from here”."
   }
 }
