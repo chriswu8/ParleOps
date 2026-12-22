@@ -233,6 +233,27 @@
           "en": "Do you get along well with your sister?"
         }
       ]
+    },
+    {
+      "title": "8. While doing: en + -ant",
+      "body": [
+        "Take the nous form, drop -ons and add -ant: nous mangeons, en mangeant. Three verbs are irregular: étant, ayant, sachant.",
+        "En + -ant means “while doing” or “by doing”. Both actions must have the same person."
+      ],
+      "examples": [
+        {
+          "fr": "Elle chantait en cuisinant.",
+          "en": "She used to sing while cooking."
+        },
+        {
+          "fr": "On apprend en parlant.",
+          "en": "You learn by speaking."
+        },
+        {
+          "fr": "Il est tombé en courant.",
+          "en": "He fell while running."
+        }
+      ]
     }
   ],
   "expressions": [
