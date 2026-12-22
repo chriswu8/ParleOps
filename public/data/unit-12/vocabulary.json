@@ -1646,6 +1646,76 @@
           ]
         }
       ]
+    },
+    {
+      "title": "Joining ideas about the future",
+      "extra": true,
+      "words": [
+        {
+          "forms": [
+            {
+              "fr": "lorsque",
+              "ipa": "lɔʁskə",
+              "say": "lors-KUH"
+            }
+          ],
+          "en": "when",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Lorsque tu arriveras, appelle-moi.",
+              "en": "When you arrive, call me."
+            },
+            {
+              "fr": "Lorsque j’aurai le temps, je lirai.",
+              "en": "When I have time, I’ll read."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "dès que",
+              "ipa": "dɛ kə",
+              "say": "DEH kuh"
+            }
+          ],
+          "en": "as soon as",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Je partirai dès que je serai prêt.",
+              "en": "I’ll leave as soon as I’m ready. (a man speaking)",
+              "voice": "male"
+            },
+            {
+              "fr": "Dès qu’il arrivera, on mangera.",
+              "en": "As soon as he arrives, we’ll eat."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "aussitôt que",
+              "ipa": "osito kə",
+              "say": "oh-see-TOH kuh"
+            }
+          ],
+          "en": "as soon as",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Je t’écrirai aussitôt que je pourrai.",
+              "en": "I’ll write to you as soon as I can."
+            },
+            {
+              "fr": "Aussitôt qu’elle saura, elle nous dira.",
+              "en": "As soon as she knows, she’ll tell us."
+            }
+          ]
+        }
+      ]
     }
   ]
 }
