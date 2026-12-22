@@ -1,0 +1,66 @@
+{
+  "grammar": [
+    {
+      "title": "1. Verbs that end in -er",
+      "body": [
+        "Most French verbs end in -er and follow one pattern. Take off the -er and add the endings in the table.",
+        "Four of the six written forms sound exactly the same: parle, parles, parle and parlent are all “PARL”. Only nous and vous sound different."
+      ],
+      "table": {
+        "headers": [
+          "Person",
+          "parler (to speak)",
+          "Sounds like"
+        ],
+        "rows": [
+          [
+            "I",
+            "je parle",
+            "zhuh PARL"
+          ],
+          [
+            "you (informal)",
+            "tu parles",
+            "tew PARL"
+          ],
+          [
+            "he, she, we (everyday)",
+            "il, elle, on parle",
+            "eel, el, oh(n) PARL"
+          ],
+          [
+            "we",
+            "nous parlons",
+            "noo par-LOH(N)"
+          ],
+          [
+            "you (polite or plural)",
+            "vous parlez",
+            "voo par-LAY"
+          ],
+          [
+            "they",
+            "ils, elles parlent",
+            "eel, el PARL"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "fr": "Il travaille le soir.",
+          "en": "He works in the evening."
+        },
+        {
+          "fr": "Nous étudions après les cours.",
+          "en": "We study after class.",
+          "audio": "audio/03.05/02.mp3"
+        },
+        {
+          "fr": "Vous parlez français ?",
+          "en": "Do you speak French?"
+        }
+      ]
+    }
+  ],
+  "expressions": []
+}
