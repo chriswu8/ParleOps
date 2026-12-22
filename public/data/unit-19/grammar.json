@@ -1,0 +1,53 @@
+{
+  "grammar": [
+    {
+      "title": "1. Putting ideas in order",
+      "body": [
+        "To make a point, give your ideas in steps. These words go at the start, followed by a comma in writing."
+      ],
+      "table": {
+        "headers": [
+          "Step",
+          "Words"
+        ],
+        "rows": [
+          [
+            "Start",
+            "tout d’abord, premièrement"
+          ],
+          [
+            "Add",
+            "ensuite, de plus, en outre"
+          ],
+          [
+            "Give an example",
+            "par exemple, comme"
+          ],
+          [
+            "Say it again",
+            "autrement dit, c’est-à-dire"
+          ],
+          [
+            "End",
+            "enfin, en conclusion, bref"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "fr": "Tout d’abord, c’est loin. Ensuite, c’est cher.",
+          "en": "First of all, it’s far. Next, it’s expensive."
+        },
+        {
+          "fr": "De plus, il n’y a pas de train.",
+          "en": "Moreover, there’s no train."
+        },
+        {
+          "fr": "En conclusion, restons ici.",
+          "en": "In conclusion, let’s stay here."
+        }
+      ]
+    }
+  ],
+  "expressions": []
+}
