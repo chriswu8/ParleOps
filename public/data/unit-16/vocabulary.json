@@ -118,6 +118,137 @@
           ]
         }
       ]
+    },
+    {
+      "title": "Causes and results",
+      "words": [
+        {
+          "forms": [
+            {
+              "fr": "à cause de",
+              "ipa": "a koz də",
+              "say": "ah KOHZ duh"
+            }
+          ],
+          "en": "because of (something bad)",
+          "inDialogue": true,
+          "examples": [
+            {
+              "fr": "On est en retard à cause de la neige.",
+              "en": "We’re late because of the snow."
+            },
+            {
+              "fr": "C’est à cause de toi !",
+              "en": "It’s because of you!"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "grâce à",
+              "ipa": "ɡʁas a",
+              "say": "GRAHSS ah"
+            }
+          ],
+          "en": "thanks to",
+          "inDialogue": true,
+          "examples": [
+            {
+              "fr": "J’ai réussi grâce à toi.",
+              "en": "I succeeded thanks to you."
+            },
+            {
+              "fr": "Grâce au train, on arrive tôt.",
+              "en": "Thanks to the train, we get in early."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "faute de",
+              "ipa": "fot də",
+              "say": "FOHT duh"
+            }
+          ],
+          "en": "for lack of",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Faute de temps, je mange un sandwich.",
+              "en": "For lack of time, I’m eating a sandwich."
+            },
+            {
+              "fr": "Le magasin a fermé faute de clients.",
+              "en": "The store closed for lack of customers."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "c’est pourquoi",
+              "ipa": "sɛ puʁkwa",
+              "say": "seh poor-KWAH"
+            }
+          ],
+          "en": "that is why",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Il pleut, c’est pourquoi je reste.",
+              "en": "It’s raining, that’s why I’m staying."
+            },
+            {
+              "fr": "C’est pourquoi elle est partie.",
+              "en": "That’s why she left."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "du coup",
+              "ipa": "dy ku",
+              "say": "dew KOO"
+            }
+          ],
+          "en": "so, as a result (casual)",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Il est malade, du coup il reste au lit.",
+              "en": "He’s sick, so he’s staying in bed."
+            },
+            {
+              "fr": "Du coup, on fait quoi ?",
+              "en": "So what do we do?"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "provoquer",
+              "ipa": "pʁɔvɔke",
+              "say": "proh-voh-KAY"
+            }
+          ],
+          "en": "to cause",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "La glace provoque des accidents.",
+              "en": "Ice causes accidents."
+            },
+            {
+              "fr": "Le vent a provoqué une panne.",
+              "en": "The wind caused an outage."
+            }
+          ]
+        }
+      ]
     }
   ]
 }
