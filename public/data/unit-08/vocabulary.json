@@ -623,6 +623,408 @@
           ]
         }
       ]
+    },
+    {
+      "title": "More clothes",
+      "extra": true,
+      "words": [
+        {
+          "forms": [
+            {
+              "fr": "le pull",
+              "ipa": "lə pyl",
+              "say": "luh PEWL",
+              "gender": "m."
+            }
+          ],
+          "en": "the sweater",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Ce pull est trop petit.",
+              "en": "This sweater is too small."
+            },
+            {
+              "fr": "J’achète un pull en laine.",
+              "en": "I’m buying a wool sweater."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le chemisier",
+              "ipa": "lə ʃəmizje",
+              "say": "luh shuh-mee-ZYAY",
+              "gender": "m."
+            }
+          ],
+          "en": "the blouse",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "un chemisier blanc",
+              "en": "a white blouse"
+            },
+            {
+              "fr": "Ce chemisier vous va bien.",
+              "en": "This blouse suits you."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le T-shirt",
+              "ipa": "lə tiʃœʁt",
+              "say": "luh tee-SHUHRT",
+              "gender": "m."
+            }
+          ],
+          "en": "the T-shirt",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "un T-shirt rouge",
+              "en": "a red T-shirt"
+            },
+            {
+              "fr": "Ces T-shirts sont en solde.",
+              "en": "These T-shirts are on sale."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le sweat-shirt",
+              "ipa": "lə switʃœʁt",
+              "say": "luh sweet-SHUHRT",
+              "gender": "m."
+            }
+          ],
+          "en": "the sweatshirt",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "un sweat-shirt gris",
+              "en": "a gray sweatshirt"
+            },
+            {
+              "fr": "Je mets mon sweat-shirt.",
+              "en": "I’m putting on my sweatshirt."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le jean",
+              "ipa": "lə dʒin",
+              "say": "luh DZHEEN",
+              "gender": "m."
+            }
+          ],
+          "en": "the jeans",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Ce jean est trop long.",
+              "en": "These jeans are too long."
+            },
+            {
+              "fr": "Je porte un jean.",
+              "en": "I’m wearing jeans."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le short",
+              "ipa": "lə ʃɔʁt",
+              "say": "luh SHORT",
+              "gender": "m."
+            }
+          ],
+          "en": "the shorts",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Il porte un short en hiver !",
+              "en": "He wears shorts in winter!"
+            },
+            {
+              "fr": "un short bleu",
+              "en": "blue shorts"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le gilet",
+              "ipa": "lə ʒilɛ",
+              "say": "luh zhee-LEH",
+              "gender": "m."
+            }
+          ],
+          "en": "the vest, the cardigan",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "un gilet noir",
+              "en": "a black vest"
+            },
+            {
+              "fr": "Prends ton gilet.",
+              "en": "Take your vest."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le maillot de bain",
+              "ipa": "lə majo də bɛ̃",
+              "say": "luh mah-yoh duh BEH(N)",
+              "gender": "m."
+            }
+          ],
+          "en": "the swimsuit",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Je cherche un maillot de bain.",
+              "en": "I’m looking for a swimsuit."
+            },
+            {
+              "fr": "Ton maillot de bain est sec.",
+              "en": "Your swimsuit is dry."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le pyjama",
+              "ipa": "lə piʒama",
+              "say": "luh pee-zhah-MAH",
+              "gender": "m."
+            }
+          ],
+          "en": "the pajamas",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "un pyjama chaud",
+              "en": "warm pajamas"
+            },
+            {
+              "fr": "Il est encore en pyjama.",
+              "en": "He’s still in his pajamas."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la robe de nuit",
+              "ipa": "la ʁɔb də nɥi",
+              "say": "lah rub duh NWEE",
+              "gender": "f."
+            }
+          ],
+          "en": "the nightgown",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "une robe de nuit rose",
+              "en": "a pink nightgown"
+            },
+            {
+              "fr": "Elle achète une robe de nuit.",
+              "en": "She’s buying a nightgown."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "les sous-vêtements",
+              "ipa": "le suvɛtmɑ̃",
+              "say": "lay soo-vet-MAH(N)",
+              "gender": "m."
+            }
+          ],
+          "en": "the underwear",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Les sous-vêtements sont au fond.",
+              "en": "The underwear is at the back."
+            },
+            {
+              "fr": "J’ai besoin de sous-vêtements.",
+              "en": "I need underwear."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le slip",
+              "ipa": "lə slip",
+              "say": "luh SLEEP",
+              "gender": "m."
+            }
+          ],
+          "en": "the briefs, the panties",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "un slip en coton",
+              "en": "cotton briefs"
+            },
+            {
+              "fr": "Il achète des slips.",
+              "en": "He’s buying briefs."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le caleçon",
+              "ipa": "lə kalsɔ̃",
+              "say": "luh kahl-SOH(N)",
+              "gender": "m."
+            }
+          ],
+          "en": "the boxer shorts",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "un caleçon à carreaux",
+              "en": "checked boxer shorts"
+            },
+            {
+              "fr": "Ces caleçons sont moins chers.",
+              "en": "These boxer shorts are cheaper."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le soutien-gorge",
+              "ipa": "lə sutjɛ̃ɡɔʁʒ",
+              "say": "luh soo-tyeh(n)-GORZH",
+              "gender": "m."
+            }
+          ],
+          "en": "the bra",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "un soutien-gorge blanc",
+              "en": "a white bra"
+            },
+            {
+              "fr": "Elle essaie un soutien-gorge.",
+              "en": "She’s trying on a bra."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "les bas",
+              "ipa": "le ba",
+              "say": "lay BAH",
+              "gender": "m."
+            }
+          ],
+          "en": "the stockings",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "des bas noirs",
+              "en": "black stockings"
+            },
+            {
+              "fr": "Elle met ses bas.",
+              "en": "She’s putting on her stockings."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "les chaussettes",
+              "ipa": "le ʃosɛt",
+              "say": "lay shoh-SET",
+              "gender": "f."
+            }
+          ],
+          "en": "the socks",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "des chaussettes chaudes",
+              "en": "warm socks"
+            },
+            {
+              "fr": "Je perds toujours mes chaussettes.",
+              "en": "I always lose my socks."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "les sandales",
+              "ipa": "le sɑ̃dal",
+              "say": "lay sah(n)-DAHL",
+              "gender": "f."
+            }
+          ],
+          "en": "the sandals",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "des sandales en cuir",
+              "en": "leather sandals"
+            },
+            {
+              "fr": "Ces sandales sont jolies.",
+              "en": "These sandals are pretty."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "les pantoufles",
+              "ipa": "le pɑ̃tufl",
+              "say": "lay pah(n)-TOOFL",
+              "gender": "f."
+            }
+          ],
+          "en": "the slippers",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Mamie porte des pantoufles.",
+              "en": "Grandma wears slippers."
+            },
+            {
+              "fr": "Où sont mes pantoufles ?",
+              "en": "Where are my slippers?"
+            }
+          ]
+        }
+      ]
     }
   ]
 }
