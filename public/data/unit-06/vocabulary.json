@@ -758,6 +758,286 @@
           ]
         }
       ]
+    },
+    {
+      "title": "When?",
+      "extra": true,
+      "words": [
+        {
+          "forms": [
+            {
+              "fr": "ce matin",
+              "ipa": "sə matɛ̃",
+              "say": "suh mah-TEH(N)"
+            }
+          ],
+          "en": "this morning",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Il pleut ce matin.",
+              "en": "It’s raining this morning."
+            },
+            {
+              "fr": "Je travaille ce matin.",
+              "en": "I’m working this morning."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "cet après-midi",
+              "ipa": "sɛt apʁɛmidi",
+              "say": "set ah-preh-mee-DEE"
+            }
+          ],
+          "en": "this afternoon",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "On sort cet après-midi ?",
+              "en": "Shall we go out this afternoon?"
+            },
+            {
+              "fr": "Il va neiger cet après-midi.",
+              "en": "It’s going to snow this afternoon."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "ce soir",
+              "ipa": "sə swaʁ",
+              "say": "suh SWAR"
+            }
+          ],
+          "en": "tonight, this evening",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Qu’est-ce que tu fais ce soir ?",
+              "en": "What are you doing tonight?"
+            },
+            {
+              "fr": "Ce soir, il fait froid.",
+              "en": "It’s cold tonight."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "ce week-end",
+              "ipa": "sə wikɛnd",
+              "say": "suh wee-KEND"
+            }
+          ],
+          "en": "this weekend",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "On va skier ce week-end.",
+              "en": "We’re going skiing this weekend."
+            },
+            {
+              "fr": "Tu travailles ce week-end ?",
+              "en": "Are you working this weekend?"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la semaine prochaine",
+              "ipa": "la səmɛn pʁɔʃɛn",
+              "say": "lah suh-men proh-SHEN",
+              "gender": "f."
+            }
+          ],
+          "en": "next week",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Je pars la semaine prochaine.",
+              "en": "I’m leaving next week."
+            },
+            {
+              "fr": "La semaine prochaine, il va faire beau.",
+              "en": "Next week, the weather is going to be nice."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "après-demain",
+              "ipa": "apʁɛdəmɛ̃",
+              "say": "ah-preh-duh-MEH(N)"
+            }
+          ],
+          "en": "the day after tomorrow",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Il arrive après-demain.",
+              "en": "He arrives the day after tomorrow."
+            },
+            {
+              "fr": "Après-demain, c’est samedi.",
+              "en": "The day after tomorrow is Saturday."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "dans huit jours",
+              "ipa": "dɑ̃ ɥi ʒuʁ",
+              "say": "dah(n) wee ZHOOR"
+            }
+          ],
+          "en": "in a week",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Je pars dans huit jours.",
+              "en": "I’m leaving in a week."
+            },
+            {
+              "fr": "La fête est dans huit jours.",
+              "en": "The party is in a week."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "dans quinze jours",
+              "ipa": "dɑ̃ kɛ̃z ʒuʁ",
+              "say": "dah(n) keh(n)z ZHOOR"
+            }
+          ],
+          "en": "in two weeks",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Les vacances sont dans quinze jours.",
+              "en": "The vacation is in two weeks."
+            },
+            {
+              "fr": "On va déménager dans quinze jours.",
+              "en": "We’re going to move in two weeks."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "tout de suite",
+              "ipa": "tu də sɥit",
+              "say": "too duh SWEET"
+            }
+          ],
+          "en": "right away",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "J’arrive tout de suite !",
+              "en": "I’m coming right away!"
+            },
+            {
+              "fr": "Appelle-moi tout de suite.",
+              "en": "Call me right away."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "tout à l’heure",
+              "ipa": "tut a lœʁ",
+              "say": "toot ah LUHR"
+            }
+          ],
+          "en": "in a little while, a while ago",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Je vais sortir tout à l’heure.",
+              "en": "I’m going out in a little while."
+            },
+            {
+              "fr": "À tout à l’heure !",
+              "en": "See you later!"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "plus tard",
+              "ipa": "ply taʁ",
+              "say": "plew TAR"
+            }
+          ],
+          "en": "later",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Il va arriver plus tard.",
+              "en": "He’s going to arrive later."
+            },
+            {
+              "fr": "Un peu plus tard ?",
+              "en": "A little later?"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "en ce moment",
+              "ipa": "ɑ̃ sə mɔmɑ̃",
+              "say": "ah(n) suh moh-MAH(N)"
+            }
+          ],
+          "en": "right now",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "En ce moment, il neige.",
+              "en": "Right now, it’s snowing."
+            },
+            {
+              "fr": "Que fais-tu en ce moment ?",
+              "en": "What are you doing right now?"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "actuellement",
+              "ipa": "aktɥɛlmɑ̃",
+              "say": "ahk-twel-MAH(N)"
+            }
+          ],
+          "en": "currently",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Actuellement, je travaille à Lyon.",
+              "en": "I’m currently working in Lyon."
+            },
+            {
+              "fr": "Il voyage actuellement.",
+              "en": "He’s currently traveling."
+            }
+          ]
+        }
+      ]
     }
   ]
 }
