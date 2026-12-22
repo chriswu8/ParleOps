@@ -145,6 +145,61 @@
           "en": "I remember it very well."
         }
       ]
+    },
+    {
+      "title": "6. Y and en for ideas",
+      "body": [
+        "Y replaces à + an idea, and en replaces de + an idea. Look at the verb: penser à gives j’y pense, avoir besoin de gives j’en ai besoin.",
+        "For people, use à lui, à elle, de lui or d’elle: Je pense à lui."
+      ],
+      "table": {
+        "headers": [
+          "Verb",
+          "Question",
+          "Answer"
+        ],
+        "rows": [
+          [
+            "penser à",
+            "Tu penses au prix ?",
+            "Oui, j’y pense."
+          ],
+          [
+            "tenir à",
+            "Tu tiens à ce livre ?",
+            "Oui, j’y tiens."
+          ],
+          [
+            "parler de",
+            "Tu parles de ton travail ?",
+            "Oui, j’en parle."
+          ],
+          [
+            "avoir envie de",
+            "Tu as envie de partir ?",
+            "Oui, j’en ai envie."
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "fr": "J’y réfléchis.",
+          "en": "I’m thinking about it."
+        },
+        {
+          "fr": "Tu y crois, toi ?",
+          "en": "Do you believe in it?"
+        },
+        {
+          "fr": "J’en suis sûr.",
+          "en": "I’m sure of it. (a man speaking)",
+          "voice": "male"
+        },
+        {
+          "fr": "Je n’en peux plus !",
+          "en": "I can’t take any more!"
+        }
+      ]
     }
   ],
   "expressions": []
