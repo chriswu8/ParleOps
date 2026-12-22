@@ -1,5 +1,10 @@
 {
   "setting": "David, an American teacher, meets Rachelle at a café in Montréal. They have never met, so they use the polite vous. Marc is a friend of Rachelle, so she says tu to him.",
+  "speakers": {
+    "Rachelle": "female",
+    "David": "male",
+    "Marc": "male"
+  },
   "lines": [
     {
       "speaker": "Rachelle",
