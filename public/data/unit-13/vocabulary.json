@@ -1482,6 +1482,320 @@
           ]
         }
       ]
+    },
+    {
+      "title": "Repairs and power",
+      "extra": true,
+      "words": [
+        {
+          "forms": [
+            {
+              "fr": "l’ampoule",
+              "ipa": "lɑ̃pul",
+              "say": "lah(n)-POOL",
+              "gender": "f."
+            }
+          ],
+          "en": "the lightbulb",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Il faut changer l’ampoule.",
+              "en": "The lightbulb needs changing."
+            },
+            {
+              "fr": "une ampoule de rechange",
+              "en": "a spare lightbulb"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la lampe de poche",
+              "ipa": "la lɑ̃p də pɔʃ",
+              "say": "lah lah(n)p duh PUSH",
+              "gender": "f."
+            }
+          ],
+          "en": "the flashlight",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Prends la lampe de poche.",
+              "en": "Take the flashlight."
+            },
+            {
+              "fr": "Ma lampe de poche est faible.",
+              "en": "My flashlight is weak."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "l’interrupteur",
+              "ipa": "lɛ̃tɛʁyptœʁ",
+              "say": "leh(n)-teh-rewp-TUHR",
+              "gender": "m."
+            }
+          ],
+          "en": "the switch",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "L’interrupteur est à gauche.",
+              "en": "The switch is on the left."
+            },
+            {
+              "fr": "Où est l’interrupteur ?",
+              "en": "Where is the switch?"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la prise de courant",
+              "ipa": "la pʁiz də kuʁɑ̃",
+              "say": "lah preez duh koo-RAH(N)",
+              "gender": "f."
+            }
+          ],
+          "en": "the electrical outlet",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Il y a une prise de courant ici.",
+              "en": "There’s an outlet here."
+            },
+            {
+              "fr": "La prise de courant est derrière le lit.",
+              "en": "The outlet is behind the bed."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la fiche électrique",
+              "ipa": "la fiʃ elɛktʁik",
+              "say": "lah feesh ay-lek-TREEK",
+              "gender": "f."
+            }
+          ],
+          "en": "the electric plug",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "La fiche électrique est cassée.",
+              "en": "The plug is broken."
+            },
+            {
+              "fr": "une fiche électrique américaine",
+              "en": "an American plug"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le chauffage",
+              "ipa": "lə ʃofaʒ",
+              "say": "luh shoh-FAHZH",
+              "gender": "m."
+            }
+          ],
+          "en": "the heating",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Le chauffage ne marche pas.",
+              "en": "The heating doesn’t work."
+            },
+            {
+              "fr": "Baisse le chauffage.",
+              "en": "Turn down the heat."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le chauffe-eau",
+              "ipa": "lə ʃofo",
+              "say": "luh shoh-FOH",
+              "gender": "m."
+            }
+          ],
+          "en": "the water heater",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Le chauffe-eau est neuf.",
+              "en": "The water heater is new."
+            },
+            {
+              "fr": "Le chauffe-eau fait un bruit étrange.",
+              "en": "The water heater is making a strange noise."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la climatisation",
+              "ipa": "la klimatizasjɔ̃",
+              "say": "lah klee-mah-tee-zah-SYOH(N)",
+              "gender": "f."
+            }
+          ],
+          "en": "the air conditioning",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Il n’y a pas de climatisation.",
+              "en": "There’s no air conditioning."
+            },
+            {
+              "fr": "La climatisation est trop forte.",
+              "en": "The air conditioning is too strong."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le ventilateur",
+              "ipa": "lə vɑ̃tilatœʁ",
+              "say": "luh vah(n)-tee-lah-TUHR",
+              "gender": "m."
+            }
+          ],
+          "en": "the fan",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "un petit ventilateur",
+              "en": "a small fan"
+            },
+            {
+              "fr": "Allume le ventilateur.",
+              "en": "Turn on the fan."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la plomberie",
+              "ipa": "la plɔ̃bʁi",
+              "say": "lah ploh(n)-BREE",
+              "gender": "f."
+            }
+          ],
+          "en": "the plumbing",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "La plomberie est vieille.",
+              "en": "The plumbing is old."
+            },
+            {
+              "fr": "un problème de plomberie",
+              "en": "a plumbing problem"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le robinet",
+              "ipa": "lə ʁɔbinɛ",
+              "say": "luh roh-bee-NEH",
+              "gender": "m."
+            }
+          ],
+          "en": "the faucet",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Ferme le robinet !",
+              "en": "Turn off the faucet!"
+            },
+            {
+              "fr": "Le robinet coule.",
+              "en": "The faucet is leaking."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le tuyau",
+              "ipa": "lə tɥijo",
+              "say": "luh twee-YOH",
+              "gender": "m."
+            }
+          ],
+          "en": "the pipe, the hose",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Le tuyau est percé.",
+              "en": "The pipe has a hole in it."
+            },
+            {
+              "fr": "un tuyau d’arrosage",
+              "en": "a garden hose"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la serrure",
+              "ipa": "la sɛʁyʁ",
+              "say": "lah seh-REWR",
+              "gender": "f."
+            }
+          ],
+          "en": "the lock",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Il faut changer la serrure.",
+              "en": "The lock needs changing."
+            },
+            {
+              "fr": "La clé est dans la serrure.",
+              "en": "The key is in the lock."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le moteur",
+              "ipa": "lə mɔtœʁ",
+              "say": "luh moh-TUHR",
+              "gender": "m."
+            }
+          ],
+          "en": "the motor",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Le moteur de l’aspirateur chauffe.",
+              "en": "The vacuum’s motor is getting hot."
+            },
+            {
+              "fr": "un petit moteur",
+              "en": "a small motor"
+            }
+          ]
+        }
+      ]
     }
   ]
 }
