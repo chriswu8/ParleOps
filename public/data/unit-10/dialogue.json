@@ -1,0 +1,203 @@
+{
+  "setting": "It is Monday morning. Marc meets David and Rachelle at the café and asks about their weekend in Québec City.",
+  "speakers": {
+    "Rachelle": "female",
+    "David": "male",
+    "Marc": "male"
+  },
+  "lines": [
+    {
+      "speaker": "Marc",
+      "fr": "Alors, qu’est-ce que vous avez fait ce week-end ?",
+      "en": "So, what did you do this weekend?",
+      "guide": [
+        {
+          "word": "avez fait",
+          "ipa": "ave fɛ",
+          "say": "ah-vay FEH"
+        }
+      ]
+    },
+    {
+      "speaker": "Rachelle",
+      "fr": "Nous sommes allés à Québec !",
+      "en": "We went to Québec City!",
+      "guide": [
+        {
+          "word": "sommes allés",
+          "ipa": "sɔmz‿ale",
+          "say": "sum-zah-LAY"
+        }
+      ]
+    },
+    {
+      "speaker": "Marc",
+      "fr": "Ah oui ? Vous avez pris le train ?",
+      "en": "Oh yes? Did you take the train?",
+      "guide": [
+        {
+          "word": "pris",
+          "ipa": "pʁi",
+          "say": "PREE"
+        }
+      ]
+    },
+    {
+      "speaker": "David",
+      "fr": "Oui. Nous sommes partis samedi matin.",
+      "en": "Yes. We left on Saturday morning.",
+      "guide": [
+        {
+          "word": "partis",
+          "ipa": "paʁti",
+          "say": "par-TEE"
+        }
+      ]
+    },
+    {
+      "speaker": "David",
+      "fr": "D’abord, nous avons visité la vieille ville.",
+      "en": "First, we visited the old town.",
+      "guide": [
+        {
+          "word": "D’abord",
+          "ipa": "dabɔʁ",
+          "say": "dah-BOR"
+        },
+        {
+          "word": "avons visité",
+          "ipa": "avɔ̃ vizite",
+          "say": "ah-voh(n) vee-zee-TAY"
+        },
+        {
+          "word": "vieille",
+          "ipa": "vjɛj",
+          "say": "VYEH-ee"
+        }
+      ]
+    },
+    {
+      "speaker": "Rachelle",
+      "fr": "Puis, nous avons mangé chez mes parents.",
+      "en": "Then we ate at my parents’ place.",
+      "guide": [
+        {
+          "word": "Puis",
+          "ipa": "pɥi",
+          "say": "PWEE"
+        },
+        {
+          "word": "mangé",
+          "ipa": "mɑ̃ʒe",
+          "say": "mah(n)-ZHAY"
+        }
+      ]
+    },
+    {
+      "speaker": "David",
+      "fr": "Son père a fait un repas délicieux.",
+      "en": "Her father made a delicious meal.",
+      "guide": [
+        {
+          "word": "repas",
+          "ipa": "ʁəpa",
+          "say": "ruh-PAH"
+        }
+      ]
+    },
+    {
+      "speaker": "Marc",
+      "fr": "Et toi, David, tu as parlé français ?",
+      "en": "And you, David, did you speak French?",
+      "guide": [
+        {
+          "word": "as parlé",
+          "ipa": "a paʁle",
+          "say": "ah par-LAY"
+        }
+      ]
+    },
+    {
+      "speaker": "David",
+      "fr": "Oui ! J’ai parlé avec Mamie pendant deux heures.",
+      "en": "Yes! I talked with Grandma for two hours.",
+      "guide": [
+        {
+          "word": "pendant",
+          "ipa": "pɑ̃dɑ̃",
+          "say": "pah(n)-DAH(N)"
+        }
+      ]
+    },
+    {
+      "speaker": "Rachelle",
+      "fr": "Elle a beaucoup ri !",
+      "en": "She laughed a lot!",
+      "guide": [
+        {
+          "word": "ri",
+          "ipa": "ʁi",
+          "say": "REE"
+        }
+      ]
+    },
+    {
+      "speaker": "David",
+      "fr": "J’ai dit « je suis plein ». Ce n’est pas très poli…",
+      "en": "I said “je suis plein”. It’s not very polite…",
+      "guide": [
+        {
+          "word": "plein",
+          "ipa": "plɛ̃",
+          "say": "PLEH(N)"
+        },
+        {
+          "word": "poli",
+          "ipa": "pɔli",
+          "say": "poh-LEE"
+        }
+      ]
+    },
+    {
+      "speaker": "Marc",
+      "fr": "Ha ha ! On dit « j’ai bien mangé ».",
+      "en": "Ha ha! We say “I’ve eaten well”.",
+      "guide": [
+        {
+          "word": "bien mangé",
+          "ipa": "bjɛ̃ mɑ̃ʒe",
+          "say": "byeh(n) mah(n)-ZHAY"
+        }
+      ]
+    },
+    {
+      "speaker": "Rachelle",
+      "fr": "Et toi, Marc, tu es sorti ?",
+      "en": "And you, Marc, did you go out?",
+      "guide": [
+        {
+          "word": "es sorti",
+          "ipa": "ɛ sɔʁti",
+          "say": "eh sor-TEE"
+        }
+      ]
+    },
+    {
+      "speaker": "Marc",
+      "fr": "Non, je suis resté à la maison. J’ai dormi !",
+      "en": "No, I stayed home. I slept!",
+      "guide": [
+        {
+          "word": "resté",
+          "ipa": "ʁɛste",
+          "say": "ress-TAY"
+        },
+        {
+          "word": "dormi",
+          "ipa": "dɔʁmi",
+          "say": "dor-MEE"
+        }
+      ]
+    }
+  ]
+}
