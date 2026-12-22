@@ -96,6 +96,30 @@
           "audio": "audio/10.01/02.mp3"
         }
       ]
+    },
+    {
+      "title": "3. Rachelle’s brother: using de",
+      "body": [
+        "French has no ’s. Say “the brother of Rachelle”: le frère de Rachelle.",
+        "Remember du and des: le sac du professeur, les livres des enfants."
+      ],
+      "examples": [
+        {
+          "fr": "la maison de Monsieur Dupont",
+          "en": "Mr. Dupont’s house",
+          "audio": "audio/06.06/04.mp3"
+        },
+        {
+          "fr": "le sac du professeur",
+          "en": "the teacher’s bag",
+          "audio": "audio/06.06/03.mp3"
+        },
+        {
+          "fr": "les livres des enfants",
+          "en": "the children’s books",
+          "audio": "audio/06.06/05.mp3"
+        }
+      ]
     }
   ],
   "expressions": []
