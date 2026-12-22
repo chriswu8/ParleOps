@@ -10002,5 +10002,366 @@
       "en": "As for us, we’re leaving tomorrow."
     },
     "mistake": "*Quant* ends in t. *Quand*, with a *d*, means “when”."
+  },
+  "en-tant-que": {
+    "headword": "en tant que",
+    "literal": "in as much as",
+    "words": [
+      {
+        "word": "en",
+        "en": "in"
+      },
+      {
+        "word": "tant",
+        "en": "so much"
+      },
+      {
+        "word": "que",
+        "en": "as"
+      }
+    ],
+    "picture": {
+      "literal": "🎩",
+      "meaning": "💼"
+    },
+    "meaning": "As, in the role of.",
+    "example": {
+      "fr": "En tant que médecin, je vous conseille de dormir.",
+      "en": "As a doctor, I advise you to sleep."
+    },
+    "mistake": "No *un* or *une* after it: *en tant que médecin*. *Comme* compares: *il dort comme un enfant*."
+  },
+  "au-cours-de": {
+    "headword": "au cours de",
+    "literal": "at the course of",
+    "words": [
+      {
+        "word": "au",
+        "en": "to the, at the (à + le)"
+      },
+      {
+        "word": "cours",
+        "en": "course"
+      },
+      {
+        "word": "de",
+        "en": "of"
+      }
+    ],
+    "picture": {
+      "literal": "⏳",
+      "meaning": "📖"
+    },
+    "meaning": "During, in the course of.",
+    "example": {
+      "fr": "Au cours du repas, il a annoncé la nouvelle.",
+      "en": "During the meal he announced the news."
+    },
+    "mistake": "*Pendant* is the everyday word.",
+    "articles": [
+      "au-aux-du-des"
+    ]
+  },
+  "il-y-a": {
+    "headword": "il y a",
+    "literal": "it there has",
+    "words": [
+      {
+        "word": "il",
+        "en": "it"
+      },
+      {
+        "word": "y",
+        "en": "there"
+      },
+      {
+        "word": "a",
+        "en": "has"
+      }
+    ],
+    "picture": {
+      "literal": "📍",
+      "meaning": "👉"
+    },
+    "meaning": "There is or there are. It is the same for one thing or many. Before a length of time, it means “ago”.",
+    "scene": {
+      "situation": "Someone looks for a pharmacy.",
+      "lines": [
+        {
+          "speaker": "B",
+          "fr": "Il y a une pharmacie près d’ici ?",
+          "en": "Is there a pharmacy near here?",
+          "voice": "male"
+        },
+        {
+          "speaker": "A",
+          "fr": "Oui, il y en a deux !",
+          "en": "Yes, there are two!",
+          "voice": "female"
+        }
+      ],
+      "why": "He asks if one exists nearby. The words do not change for two."
+    },
+    "mistake": "Do not add *est*: never *il y est un chat*. For “ago”, *il y a* goes before the time: *il y a deux ans*.",
+    "articles": [
+      "il-with-nobody",
+      "y-and-en"
+    ]
+  },
+  "il-faut": {
+    "headword": "il faut",
+    "literal": "it is necessary",
+    "words": [
+      {
+        "word": "il",
+        "en": "it"
+      },
+      {
+        "word": "faut",
+        "en": "is needed (from falloir)"
+      }
+    ],
+    "picture": {
+      "literal": "❗",
+      "meaning": "📋"
+    },
+    "meaning": "You have to, one must. *Il* is nobody here, so it can mean I, you, we or everyone.",
+    "mistake": "*Il faut* has no *je* or *tu* form. For a certain person, say *je dois* or *il faut que je*....",
+    "articles": [
+      "il-with-nobody"
+    ]
+  },
+  "ca-va": {
+    "headword": "ça va",
+    "literal": "that goes",
+    "words": [
+      {
+        "word": "ça",
+        "en": "that, it"
+      },
+      {
+        "word": "va",
+        "en": "goes (from aller)"
+      }
+    ],
+    "picture": {
+      "literal": "🚶",
+      "meaning": "🙂"
+    },
+    "meaning": "How are you? or I’m fine. The voice tells you which: it goes up for the question.",
+    "scene": {
+      "situation": "Two friends meet.",
+      "lines": [
+        {
+          "speaker": "A",
+          "fr": "Salut, ça va ?",
+          "en": "Hi, how are you?",
+          "voice": "female"
+        },
+        {
+          "speaker": "B",
+          "fr": "Ça va, et toi ?",
+          "en": "Good, and you?",
+          "voice": "male"
+        }
+      ],
+      "why": "The same two words ask and answer."
+    },
+    "mistake": "It is for people you know a little. With *vous*, say *comment allez-vous ?* A long, honest answer is not expected."
+  },
+  "comment-allez-vous": {
+    "headword": "comment allez-vous",
+    "literal": "how go you",
+    "words": [
+      {
+        "word": "comment",
+        "en": "how"
+      },
+      {
+        "word": "allez",
+        "en": "go"
+      },
+      {
+        "word": "vous",
+        "en": "you"
+      }
+    ],
+    "picture": {
+      "literal": "🙂",
+      "meaning": "❓"
+    },
+    "meaning": "How are you? French asks how you “go”.",
+    "usage": "The polite form. With friends, say *ça va ?*",
+    "mistake": "Do not say *comment êtes-vous ?* It asks what you look like or what you are like.",
+    "articles": [
+      "tu-or-vous"
+    ]
+  },
+  "venir-de": {
+    "headword": "venir de",
+    "literal": "to come from",
+    "words": [
+      {
+        "word": "venir",
+        "en": "to come"
+      },
+      {
+        "word": "de",
+        "en": "from"
+      }
+    ],
+    "picture": {
+      "literal": "⏪",
+      "meaning": "✅"
+    },
+    "meaning": "With a verb after it, it means to have just done something. You “come from” doing it.",
+    "mistake": "Do not add a past form: *je viens de manger*, not *je viens d’avoir mangé*. With a place, it keeps its normal meaning: *je viens de Lyon*."
+  },
+  "vouloir-dire": {
+    "headword": "vouloir dire",
+    "literal": "to want to say",
+    "words": [
+      {
+        "word": "vouloir",
+        "en": "to want"
+      },
+      {
+        "word": "dire",
+        "en": "to say"
+      }
+    ],
+    "picture": {
+      "literal": "💬",
+      "meaning": "💡"
+    },
+    "meaning": "To mean. What a word “wants to say” is what it means.",
+    "mistake": "Do not use *moyen* for “mean”. *Moyen* is average, or a way of doing something."
+  },
+  "ca-y-est": {
+    "headword": "ça y est",
+    "literal": "that there is",
+    "words": [
+      {
+        "word": "ça",
+        "en": "that"
+      },
+      {
+        "word": "y",
+        "en": "there"
+      },
+      {
+        "word": "est",
+        "en": "is"
+      }
+    ],
+    "picture": {
+      "literal": "🏁",
+      "meaning": "🎉"
+    },
+    "meaning": "That’s it, it’s done, it has happened at last.",
+    "scene": {
+      "situation": "Someone has been putting together a shelf for hours.",
+      "lines": [
+        {
+          "speaker": "B",
+          "fr": "Ça y est, elle tient debout !",
+          "en": "That’s it, it’s standing!",
+          "voice": "male"
+        },
+        {
+          "speaker": "A",
+          "fr": "Bravo !",
+          "en": "Well done!",
+          "voice": "female"
+        }
+      ],
+      "why": "He says it at the moment the job is finished."
+    },
+    "articles": [
+      "y-and-en"
+    ]
+  },
+  "on-y-va": {
+    "headword": "on y va",
+    "literal": "one there goes",
+    "words": [
+      {
+        "word": "on",
+        "en": "we"
+      },
+      {
+        "word": "y",
+        "en": "there"
+      },
+      {
+        "word": "va",
+        "en": "goes"
+      }
+    ],
+    "picture": {
+      "literal": "🚪",
+      "meaning": "🚶"
+    },
+    "meaning": "Let’s go. As a question, it means “Shall we go?”",
+    "mistake": "You do not need to say where. The y already means “there”.",
+    "articles": [
+      "on",
+      "y-and-en"
+    ]
+  },
+  "vas-y": {
+    "headword": "vas-y",
+    "literal": "go there",
+    "words": [
+      {
+        "word": "vas",
+        "en": "go"
+      },
+      {
+        "word": "y",
+        "en": "there"
+      }
+    ],
+    "picture": {
+      "literal": "👉",
+      "meaning": "💪"
+    },
+    "meaning": "Go on, go ahead.",
+    "usage": "For people you call *tu*. With *vous*, say *allez-y*.",
+    "mistake": "It is written *vas* with an s before y. Say the s like z: vah-ZEE.",
+    "articles": [
+      "y-and-en"
+    ]
+  },
+  "ne-plus-en-pouvoir": {
+    "headword": "ne plus en pouvoir",
+    "literal": "to be able no more of it",
+    "words": [
+      {
+        "word": "ne",
+        "en": "not (first part)"
+      },
+      {
+        "word": "plus",
+        "en": "any more"
+      },
+      {
+        "word": "en",
+        "en": "of it"
+      },
+      {
+        "word": "pouvoir",
+        "en": "to be able to"
+      }
+    ],
+    "picture": {
+      "literal": "🪫",
+      "meaning": "😩"
+    },
+    "meaning": "To be exhausted, or unable to take any more.",
+    "mistake": "The *en* is part of the phrase: *je n’en peux plus*. *Je ne peux plus* alone means “I can no longer (do it)”.",
+    "articles": [
+      "y-and-en"
+    ]
   }
 }
