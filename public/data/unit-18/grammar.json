@@ -272,5 +272,26 @@
       ]
     }
   ],
-  "expressions": []
+  "expressions": [
+    {
+      "title": "At the hairdresser",
+      "body": [
+        "Say what you want with Je voudrais + a noun or the basic verb. Rafraîchir means a light trim."
+      ],
+      "examples": [
+        {
+          "fr": "Juste les pointes, s’il vous plaît.",
+          "en": "Just the ends, please."
+        },
+        {
+          "fr": "Pas trop court devant.",
+          "en": "Not too short in front."
+        },
+        {
+          "fr": "C’est pour une coupe.",
+          "en": "It’s for a haircut."
+        }
+      ]
+    }
+  ]
 }
