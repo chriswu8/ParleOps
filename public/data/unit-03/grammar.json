@@ -221,6 +221,24 @@
           "en": "They like music."
         }
       ]
+    },
+    {
+      "title": "Est-ce que is one sound",
+      "body": [
+        "It looks long, but it is only two quick beats: ESS-kuh. Say it as one word and save your energy for what follows.",
+        "Before il and elle it runs straight on: ess-KEEL, ess-KEL."
+      ],
+      "examples": [
+        {
+          "fr": "Est-ce que tu m’écoutes ?",
+          "en": "Are you listening to me?",
+          "audio": "audio/09.05/01-question.mp3"
+        },
+        {
+          "fr": "Est-ce qu’il joue bien ?",
+          "en": "Does he play well?"
+        }
+      ]
     }
   ]
 }
