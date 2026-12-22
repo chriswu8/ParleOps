@@ -2159,6 +2159,72 @@
       ],
       "mistake": "Choosing *son* because the owner is a man. Look at the noun, not at the person.",
       "lesson": "unit-07/grammar/my-your-his-her"
+    },
+    {
+      "slug": "cest-or-il-est",
+      "title": "C’est or il est?",
+      "summary": "Naming someone or describing them.",
+      "group": "How French sentences work",
+      "body": [
+        {
+          "text": "Both can mean “he is”, “she is” or “it is”. Look at the word that comes next."
+        },
+        {
+          "table": {
+            "headers": [
+              "Next word",
+              "Use",
+              "Example"
+            ],
+            "rows": [
+              [
+                "un, le, mon + noun",
+                "c’est",
+                "C’est un ami."
+              ],
+              [
+                "a name",
+                "c’est",
+                "C’est Marc."
+              ],
+              [
+                "a describing word alone",
+                "il est, elle est",
+                "Elle est gentille."
+              ],
+              [
+                "a job with no article",
+                "il est, elle est",
+                "Il est médecin."
+              ]
+            ]
+          }
+        },
+        {
+          "examples": [
+            {
+              "fr": "C’est mon frère. Il est très drôle.",
+              "en": "That’s my brother. He’s very funny."
+            }
+          ]
+        },
+        {
+          "heading": "When you talk about a whole situation"
+        },
+        {
+          "text": "Use *c’est* + a describing word, always masculine."
+        },
+        {
+          "examples": [
+            {
+              "fr": "C’est beau !",
+              "en": "It’s beautiful!"
+            }
+          ]
+        }
+      ],
+      "mistake": "*Il est un médecin*. Say *il est médecin*, or *c’est un médecin*.",
+      "lesson": "unit-07/grammar/c-est-or-il-est"
     }
   ]
 }
