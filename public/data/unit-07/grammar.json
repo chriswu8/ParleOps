@@ -73,6 +73,9 @@
           "en": "their dog",
           "audio": "audio/10.01/04.mp3"
         }
+      ],
+      "articles": [
+        "his-her-son-sa"
       ]
     },
     {
@@ -95,6 +98,9 @@
           "en": "his uncle, her uncle",
           "audio": "audio/10.01/02.mp3"
         }
+      ],
+      "articles": [
+        "his-her-son-sa"
       ]
     },
     {
@@ -119,6 +125,9 @@
           "en": "the children’s books",
           "audio": "audio/06.06/05.mp3"
         }
+      ],
+      "articles": [
+        "au-aux-du-des"
       ]
     },
     {
@@ -142,6 +151,9 @@
           "fr": "C’est ma sœur.",
           "en": "That’s my sister."
         }
+      ],
+      "articles": [
+        "cest-or-il-est"
       ]
     },
     {
