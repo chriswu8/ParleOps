@@ -436,6 +436,276 @@
           ]
         }
       ]
+    },
+    {
+      "title": "Describing words",
+      "words": [
+        {
+          "forms": [
+            {
+              "fr": "petit",
+              "ipa": "pəti",
+              "say": "puh-TEE",
+              "gender": "m."
+            },
+            {
+              "fr": "petite",
+              "ipa": "pətit",
+              "say": "puh-TEET",
+              "gender": "f."
+            }
+          ],
+          "en": "small, short",
+          "inDialogue": true,
+          "examples": [
+            {
+              "fr": "Le salon est petit.",
+              "en": "The living room is small."
+            },
+            {
+              "fr": "Sylvie est petite, mais Sylvain est très grand.",
+              "en": "Sylvie is short, but Sylvain is very tall.",
+              "audio": "audio/02.07/08.mp3"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "grand",
+              "ipa": "ɡʁɑ̃",
+              "say": "GRAH(N)",
+              "gender": "m."
+            },
+            {
+              "fr": "grande",
+              "ipa": "ɡʁɑ̃d",
+              "say": "GRAH(N)D",
+              "gender": "f."
+            }
+          ],
+          "en": "big, tall",
+          "inDialogue": true,
+          "examples": [
+            {
+              "fr": "un grand homme",
+              "en": "a great man",
+              "audio": "audio/01.05/07.mp3"
+            },
+            {
+              "fr": "La cuisine est grande.",
+              "en": "The kitchen is big."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "beau",
+              "ipa": "bo",
+              "say": "BOH",
+              "gender": "m."
+            },
+            {
+              "fr": "belle",
+              "ipa": "bɛl",
+              "say": "BEL",
+              "gender": "f."
+            }
+          ],
+          "en": "beautiful, handsome",
+          "inDialogue": true,
+          "examples": [
+            {
+              "fr": "la belle maison",
+              "en": "the beautiful house",
+              "audio": "audio/01.05/03.mp3"
+            },
+            {
+              "fr": "Les fleurs rouges sont belles.",
+              "en": "The red flowers are beautiful.",
+              "audio": "audio/02.03/02.mp3"
+            },
+            {
+              "fr": "un très beau piano",
+              "en": "a very beautiful piano",
+              "audio": "audio/02.13/13.mp3"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "nouveau",
+              "ipa": "nuvo",
+              "say": "noo-VOH",
+              "gender": "m."
+            },
+            {
+              "fr": "nouvelle",
+              "ipa": "nuvɛl",
+              "say": "noo-VEL",
+              "gender": "f."
+            }
+          ],
+          "en": "new",
+          "inDialogue": true,
+          "examples": [
+            {
+              "fr": "Arthur a une nouvelle amie.",
+              "en": "Arthur has a new friend.",
+              "audio": "audio/02.09/02.mp3"
+            },
+            {
+              "fr": "C’est le nouveau professeur.",
+              "en": "He’s the new teacher."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "vieux",
+              "ipa": "vjø",
+              "say": "VYUH",
+              "gender": "m."
+            },
+            {
+              "fr": "vieille",
+              "ipa": "vjɛj",
+              "say": "VYEH-ee",
+              "gender": "f."
+            }
+          ],
+          "en": "old",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "le vieil homme",
+              "en": "the old man",
+              "audio": "audio/01.05/01.mp3"
+            },
+            {
+              "fr": "une vieille glace",
+              "en": "an old mirror",
+              "audio": "audio/02.13/06.mp3"
+            },
+            {
+              "fr": "La maison est vieille.",
+              "en": "The house is old."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "rouge",
+              "ipa": "ʁuʒ",
+              "say": "ROOZH"
+            }
+          ],
+          "en": "red",
+          "inDialogue": true,
+          "examples": [
+            {
+              "fr": "des chaussures rouges",
+              "en": "red shoes",
+              "audio": "audio/01.07/03.mp3"
+            },
+            {
+              "fr": "La voiture est rouge.",
+              "en": "The car is red."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "bleu",
+              "ipa": "blø",
+              "say": "BLUH",
+              "gender": "m."
+            },
+            {
+              "fr": "bleue",
+              "ipa": "blø",
+              "say": "BLUH",
+              "gender": "f."
+            }
+          ],
+          "en": "blue",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Le vélo est bleu.",
+              "en": "The bicycle is blue."
+            },
+            {
+              "fr": "des lampes bleues",
+              "en": "blue lamps",
+              "audio": "audio/01.06/01-answer.mp3"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "blanc",
+              "ipa": "blɑ̃",
+              "say": "BLAH(N)",
+              "gender": "m."
+            },
+            {
+              "fr": "blanche",
+              "ipa": "blɑ̃ʃ",
+              "say": "BLAH(N)SH",
+              "gender": "f."
+            }
+          ],
+          "en": "white",
+          "inDialogue": true,
+          "examples": [
+            {
+              "fr": "un frigo blanc",
+              "en": "a white fridge",
+              "audio": "audio/02.13/15.mp3"
+            },
+            {
+              "fr": "La chaise est blanche.",
+              "en": "The chair is white."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "gris",
+              "ipa": "ɡʁi",
+              "say": "GREE",
+              "gender": "m."
+            },
+            {
+              "fr": "grise",
+              "ipa": "ɡʁiz",
+              "say": "GREEZ",
+              "gender": "f."
+            }
+          ],
+          "en": "gray",
+          "inDialogue": true,
+          "examples": [
+            {
+              "fr": "les chats gris",
+              "en": "the gray cats",
+              "audio": "audio/01.06/03-answer.mp3"
+            },
+            {
+              "fr": "La porte est grise.",
+              "en": "The door is gray."
+            }
+          ]
+        }
+      ]
     }
   ]
 }
