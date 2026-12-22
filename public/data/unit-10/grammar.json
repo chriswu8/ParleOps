@@ -290,6 +290,26 @@
           "en": "A long time ago, I played soccer."
         }
       ]
+    },
+    {
+      "title": "12. Asking about the past",
+      "body": [
+        "Put est-ce que in front, or trade places between the person and avoir or être. The past form stays at the end: As-tu mangé ?"
+      ],
+      "examples": [
+        {
+          "fr": "Est-ce que tu as vu Marc ?",
+          "en": "Did you see Marc?"
+        },
+        {
+          "fr": "Avez-vous bien dormi ?",
+          "en": "Did you sleep well?"
+        },
+        {
+          "fr": "Où est-elle allée ?",
+          "en": "Where did she go?"
+        }
+      ]
     }
   ],
   "expressions": [
