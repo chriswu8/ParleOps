@@ -90,6 +90,76 @@
           "en": "Rosa and Mario, are you Italian? (a group)"
         }
       ]
+    },
+    {
+      "title": "3. Masculine and feminine nouns",
+      "body": [
+        "Every French noun is masculine or feminine, even the names of things. The small word in front of the noun shows which one it is, so learn the two together: la maison, not just maison.",
+        "Before a vowel sound or a silent h, le and la both shorten to l’."
+      ],
+      "table": {
+        "headers": [
+          "",
+          "Masculine",
+          "Feminine",
+          "Before a vowel"
+        ],
+        "rows": [
+          [
+            "the",
+            "le travail",
+            "la maison",
+            "l’ami"
+          ],
+          [
+            "a, an",
+            "un médecin",
+            "une ville",
+            "un ami, une amie"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "fr": "C’est un ami.",
+          "en": "He’s a friend."
+        },
+        {
+          "fr": "la femme",
+          "en": "the woman",
+          "audio": "audio/01.03/20.mp3"
+        },
+        {
+          "fr": "l’homme",
+          "en": "the man",
+          "audio": "audio/01.01/02.mp3"
+        }
+      ]
+    },
+    {
+      "title": "4. Feminine forms you can hear",
+      "body": [
+        "Words that describe a woman usually add -e. The -e itself is silent, but it wakes up the consonant before it. This is often the only difference you hear.",
+        "Américain ends in a nasal vowel. Américaine ends in a clear n. Français ends in a vowel. Française ends in a z sound."
+      ],
+      "examples": [
+        {
+          "fr": "David est américain.",
+          "en": "David is American."
+        },
+        {
+          "fr": "Emma est américaine.",
+          "en": "Emma is American."
+        },
+        {
+          "fr": "Paul est français.",
+          "en": "Paul is French."
+        },
+        {
+          "fr": "Sophie est française.",
+          "en": "Sophie is French."
+        }
+      ]
     }
   ],
   "expressions": []
