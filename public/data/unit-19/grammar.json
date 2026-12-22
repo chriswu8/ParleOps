@@ -92,6 +92,27 @@
           "en": "Say what you like, he’s right."
         }
       ]
+    },
+    {
+      "title": "4. Saying what it is for",
+      "body": [
+        "Pour and afin de take the basic verb. Pour que and afin que take the subjunctive, for two different people.",
+        "De peur de and de peur que mean “for fear of” and “for fear that”."
+      ],
+      "examples": [
+        {
+          "fr": "Je note tout afin de ne rien oublier.",
+          "en": "I write everything down so as to forget nothing."
+        },
+        {
+          "fr": "Parle fort afin qu’on t’entende.",
+          "en": "Speak loudly so that we can hear you."
+        },
+        {
+          "fr": "Il chuchote de peur de la réveiller.",
+          "en": "He whispers for fear of waking her."
+        }
+      ]
     }
   ],
   "expressions": []
