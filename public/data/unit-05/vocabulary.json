@@ -189,6 +189,131 @@
           ]
         }
       ]
+    },
+    {
+      "title": "Drinks",
+      "words": [
+        {
+          "forms": [
+            {
+              "fr": "l’eau",
+              "ipa": "lo",
+              "say": "LOH",
+              "gender": "f.",
+              "audio": "audio/01.02/08-question.mp3"
+            }
+          ],
+          "en": "the water",
+          "inDialogue": true,
+          "examples": [
+            {
+              "fr": "Ils boivent beaucoup d’eau en été.",
+              "en": "They drink a lot of water in the summer.",
+              "audio": "audio/09.01/06.mp3"
+            },
+            {
+              "fr": "Bois de l’eau !",
+              "en": "Drink some water!",
+              "audio": "audio/11.13/04-question.mp3"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le café",
+              "ipa": "lə kafe",
+              "say": "luh kah-FAY",
+              "gender": "m."
+            }
+          ],
+          "en": "the coffee, the café",
+          "inDialogue": true,
+          "examples": [
+            {
+              "fr": "Je sers le café.",
+              "en": "I’m serving the coffee.",
+              "audio": "audio/07.01/01.mp3"
+            },
+            {
+              "fr": "trop de café",
+              "en": "too much coffee",
+              "audio": "audio/09.04/02.mp3"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le thé",
+              "ipa": "lə te",
+              "say": "luh TAY",
+              "gender": "m."
+            }
+          ],
+          "en": "the tea",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Je bois une grande tasse de thé.",
+              "en": "I’m drinking a big cup of tea.",
+              "audio": "audio/09.01/01.mp3"
+            },
+            {
+              "fr": "Préférez-vous le café ou le thé ?",
+              "en": "Do you prefer coffee or tea?",
+              "audio": "audio/05.06/13.mp3"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le lait",
+              "ipa": "lə lɛ",
+              "say": "luh LEH",
+              "gender": "m."
+            }
+          ],
+          "en": "the milk",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "un litre de lait",
+              "en": "a liter of milk",
+              "audio": "audio/09.04/04.mp3"
+            },
+            {
+              "fr": "Est-ce que tu bois du lait ?",
+              "en": "Do you drink milk?",
+              "audio": "audio/09.10/03-question.mp3"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le vin",
+              "ipa": "lə vɛ̃",
+              "say": "luh VEH(N)",
+              "gender": "m."
+            }
+          ],
+          "en": "the wine",
+          "inDialogue": true,
+          "examples": [
+            {
+              "fr": "Elle ne doit pas boire tant de vin.",
+              "en": "She shouldn’t drink so much wine.",
+              "audio": "audio/09.04/14.mp3"
+            },
+            {
+              "fr": "un verre de vin rouge",
+              "en": "a glass of red wine"
+            }
+          ]
+        }
+      ]
     }
   ]
 }
