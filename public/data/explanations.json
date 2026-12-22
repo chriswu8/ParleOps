@@ -5537,5 +5537,412 @@
     "articles": [
       "faire-makes-and-does"
     ]
+  },
+  "faire-partie-de": {
+    "headword": "faire partie de",
+    "literal": "to make part of",
+    "words": [
+      {
+        "word": "faire",
+        "en": "to make, to do"
+      },
+      {
+        "word": "partie",
+        "en": "part"
+      },
+      {
+        "word": "de",
+        "en": "of"
+      }
+    ],
+    "picture": {
+      "literal": "🧩",
+      "meaning": "👨‍👩‍👧"
+    },
+    "meaning": "To belong to a group, to be one part of it.",
+    "example": {
+      "fr": "Ce chien fait partie de la famille.",
+      "en": "This dog is part of the family."
+    },
+    "mistake": "*Partie* has no *la* in front of it here. *Prendre part à* means to take part in an event.",
+    "articles": [
+      "faire-makes-and-does"
+    ]
+  },
+  "faire-plaisir-a": {
+    "headword": "faire plaisir à",
+    "literal": "to make pleasure to",
+    "words": [
+      {
+        "word": "faire",
+        "en": "to make, to do"
+      },
+      {
+        "word": "plaisir",
+        "en": "pleasure"
+      },
+      {
+        "word": "à",
+        "en": "to, at"
+      }
+    ],
+    "picture": {
+      "literal": "🎁",
+      "meaning": "😊"
+    },
+    "meaning": "To make someone happy, to please them.",
+    "scene": {
+      "situation": "A man gives flowers to his mother.",
+      "lines": [
+        {
+          "speaker": "A",
+          "fr": "Des fleurs ! Ça me fait plaisir !",
+          "en": "Flowers! That makes me so happy!",
+          "voice": "female"
+        },
+        {
+          "speaker": "B",
+          "fr": "Je voulais te faire plaisir.",
+          "en": "I wanted to please you.",
+          "voice": "male"
+        }
+      ],
+      "why": "The flowers give her pleasure. The person goes with *à*, so it is me or *te*."
+    },
+    "example": {
+      "fr": "Ta visite a fait plaisir à Mamie.",
+      "en": "Your visit made Grandma happy."
+    },
+    "mistake": "“With pleasure” is *avec plaisir*, which has no *faire*.",
+    "articles": [
+      "faire-makes-and-does"
+    ]
+  },
+  "faire-peur-a": {
+    "headword": "faire peur à",
+    "literal": "to make fear to",
+    "words": [
+      {
+        "word": "faire",
+        "en": "to make, to do"
+      },
+      {
+        "word": "peur",
+        "en": "fear"
+      },
+      {
+        "word": "à",
+        "en": "to, at"
+      }
+    ],
+    "picture": {
+      "literal": "👻",
+      "meaning": "😱"
+    },
+    "meaning": "To scare someone.",
+    "example": {
+      "fr": "Tu m’as fait peur !",
+      "en": "You scared me!"
+    },
+    "mistake": "*Avoir peur* is to be scared. *Faire peur* is to scare someone else.",
+    "articles": [
+      "faire-makes-and-does"
+    ]
+  },
+  "faire-du-bien-a": {
+    "headword": "faire du bien à",
+    "literal": "to make some good to",
+    "words": [
+      {
+        "word": "faire",
+        "en": "to make, to do"
+      },
+      {
+        "word": "du",
+        "en": "some (de + le)"
+      },
+      {
+        "word": "bien",
+        "en": "well, good"
+      },
+      {
+        "word": "à",
+        "en": "to, at"
+      }
+    ],
+    "picture": {
+      "literal": "🌿",
+      "meaning": "😌"
+    },
+    "meaning": "To do someone good, to make them feel better.",
+    "example": {
+      "fr": "Un peu de soleil me fait du bien.",
+      "en": "A little sun does me good."
+    },
+    "mistake": "*Faire du bien* is about feeling better. *Bien faire quelque chose* is to do something well.",
+    "articles": [
+      "faire-makes-and-does"
+    ]
+  },
+  "faire-mal-a": {
+    "headword": "faire mal à",
+    "literal": "to make pain to",
+    "words": [
+      {
+        "word": "faire",
+        "en": "to make, to do"
+      },
+      {
+        "word": "mal",
+        "en": "pain"
+      },
+      {
+        "word": "à",
+        "en": "to, at"
+      }
+    ],
+    "picture": {
+      "literal": "👟",
+      "meaning": "🤕"
+    },
+    "meaning": "To hurt someone, or to be painful.",
+    "example": {
+      "fr": "Ces chaussures me font mal aux pieds.",
+      "en": "These shoes hurt my feet."
+    },
+    "mistake": "*Avoir mal* is what you feel. *Faire mal* is what causes it.",
+    "articles": [
+      "faire-makes-and-does"
+    ]
+  },
+  "faire-de-la-peine-a": {
+    "headword": "faire de la peine à",
+    "literal": "to make some sorrow to",
+    "words": [
+      {
+        "word": "faire",
+        "en": "to make, to do"
+      },
+      {
+        "word": "de",
+        "en": "some"
+      },
+      {
+        "word": "la",
+        "en": "the"
+      },
+      {
+        "word": "peine",
+        "en": "sorrow"
+      },
+      {
+        "word": "à",
+        "en": "to, at"
+      }
+    ],
+    "picture": {
+      "literal": "💧",
+      "meaning": "😢"
+    },
+    "meaning": "To make someone sad.",
+    "example": {
+      "fr": "Son départ me fait de la peine.",
+      "en": "His leaving makes me sad."
+    },
+    "mistake": "*Peine* is sorrow here. It is not the “pain” of a hurt knee, and it is not *pain* (bread).",
+    "articles": [
+      "faire-makes-and-does"
+    ]
+  },
+  "faire-de-son-mieux": {
+    "headword": "faire de son mieux",
+    "literal": "to make of one’s best",
+    "words": [
+      {
+        "word": "faire",
+        "en": "to make, to do"
+      },
+      {
+        "word": "de",
+        "en": "of"
+      },
+      {
+        "word": "son",
+        "en": "one’s (his, her)"
+      },
+      {
+        "word": "mieux",
+        "en": "better"
+      }
+    ],
+    "picture": {
+      "literal": "💪",
+      "meaning": "🏅"
+    },
+    "meaning": "To do your best.",
+    "example": {
+      "fr": "Faites de votre mieux, c’est tout.",
+      "en": "Do your best, that’s all."
+    },
+    "mistake": "Change the small word with the person: *je fais de mon mieux*, *tu fais de ton mieux*.",
+    "articles": [
+      "faire-makes-and-does"
+    ]
+  },
+  "faire-les-courses": {
+    "headword": "faire les courses",
+    "literal": "to make the shopping trips",
+    "words": [
+      {
+        "word": "faire",
+        "en": "to make, to do"
+      },
+      {
+        "word": "les",
+        "en": "the"
+      },
+      {
+        "word": "courses",
+        "en": "errands"
+      }
+    ],
+    "picture": {
+      "literal": "🛒",
+      "meaning": "🥕🧀"
+    },
+    "meaning": "To do the shopping, usually for food and household things.",
+    "usage": "For clothes and fun shopping, say *faire du shopping* or *faire les magasins*.",
+    "example": {
+      "fr": "On fait les courses le samedi matin.",
+      "en": "We do the grocery shopping on Saturday mornings."
+    },
+    "mistake": "*La course*, in the singular, is a race or a run.",
+    "articles": [
+      "faire-makes-and-does"
+    ]
+  },
+  "faire-des-achats": {
+    "headword": "faire des achats",
+    "literal": "to make purchases",
+    "words": [
+      {
+        "word": "faire",
+        "en": "to make, to do"
+      },
+      {
+        "word": "des",
+        "en": "some"
+      },
+      {
+        "word": "achats",
+        "en": "purchases"
+      }
+    ],
+    "picture": {
+      "literal": "🛍️",
+      "meaning": "👕"
+    },
+    "meaning": "To buy things, to go shopping.",
+    "example": {
+      "fr": "J’ai fait des achats en ligne.",
+      "en": "I did some shopping online."
+    },
+    "articles": [
+      "faire-makes-and-does"
+    ]
+  },
+  "faire-le-marche": {
+    "headword": "faire le marché",
+    "literal": "to make the market",
+    "words": [
+      {
+        "word": "faire",
+        "en": "to make, to do"
+      },
+      {
+        "word": "le",
+        "en": "the"
+      },
+      {
+        "word": "marché",
+        "en": "market"
+      }
+    ],
+    "picture": {
+      "literal": "🧺",
+      "meaning": "🍅🥬"
+    },
+    "meaning": "To shop for food at an outdoor market.",
+    "example": {
+      "fr": "Mamie fait le marché tous les jeudis.",
+      "en": "Grandma shops at the market every Thursday."
+    },
+    "mistake": "In Québec, *magasiner* is the everyday verb for shopping in stores.",
+    "articles": [
+      "faire-makes-and-does",
+      "france-and-quebec"
+    ]
+  },
+  "faire-la-cuisine": {
+    "headword": "faire la cuisine",
+    "literal": "to make the kitchen, the cooking",
+    "words": [
+      {
+        "word": "faire",
+        "en": "to make, to do"
+      },
+      {
+        "word": "la",
+        "en": "the"
+      },
+      {
+        "word": "cuisine",
+        "en": "cooking"
+      }
+    ],
+    "picture": {
+      "literal": "🍳",
+      "meaning": "🍲"
+    },
+    "meaning": "To cook. *Cuisine* is both the room and the cooking.",
+    "example": {
+      "fr": "Ce soir, c’est moi qui fais la cuisine.",
+      "en": "Tonight I’m the one cooking."
+    },
+    "mistake": "To cook a certain dish, use *préparer* or *faire*: *je fais une soupe*. *Cuire* is what the food does in the oven.",
+    "articles": [
+      "faire-makes-and-does"
+    ]
+  },
+  "faire-la-vaisselle": {
+    "headword": "faire la vaisselle",
+    "literal": "to make the dishes",
+    "words": [
+      {
+        "word": "faire",
+        "en": "to make, to do"
+      },
+      {
+        "word": "la",
+        "en": "the"
+      },
+      {
+        "word": "vaisselle",
+        "en": "dishes"
+      }
+    ],
+    "picture": {
+      "literal": "🍽️🧽",
+      "meaning": "✨"
+    },
+    "meaning": "To wash the dishes. *Vaisselle* means plates and dishes as a group.",
+    "example": {
+      "fr": "Qui fait la vaisselle ce soir ?",
+      "en": "Who’s doing the dishes tonight?"
+    },
+    "mistake": "*Vaisselle* is singular in French, though “dishes” is plural.",
+    "articles": [
+      "faire-makes-and-does"
+    ]
   }
 }
