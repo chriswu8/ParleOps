@@ -937,6 +937,342 @@
           ]
         }
       ]
+    },
+    {
+      "title": "Africa and the Middle East",
+      "extra": true,
+      "words": [
+        {
+          "forms": [
+            {
+              "fr": "le Maroc",
+              "ipa": "lə maʁɔk",
+              "say": "luh mah-RUK",
+              "gender": "m."
+            }
+          ],
+          "en": "Morocco",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Je vais au Maroc.",
+              "en": "I’m going to Morocco."
+            },
+            {
+              "fr": "Le Maroc est magnifique.",
+              "en": "Morocco is magnificent."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "l’Algérie",
+              "ipa": "lalʒeʁi",
+              "say": "lahl-zhay-REE",
+              "gender": "f."
+            }
+          ],
+          "en": "Algeria",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Son père vient d’Algérie.",
+              "en": "His father comes from Algeria."
+            },
+            {
+              "fr": "On parle français en Algérie.",
+              "en": "People speak French in Algeria."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la Tunisie",
+              "ipa": "la tynizi",
+              "say": "lah tew-nee-ZEE",
+              "gender": "f."
+            }
+          ],
+          "en": "Tunisia",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Ils sont en Tunisie.",
+              "en": "They’re in Tunisia."
+            },
+            {
+              "fr": "La Tunisie a de belles plages.",
+              "en": "Tunisia has beautiful beaches."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la Libye",
+              "ipa": "la libi",
+              "say": "lah lee-BEE",
+              "gender": "f."
+            }
+          ],
+          "en": "Libya",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "La Libye est un grand pays.",
+              "en": "Libya is a big country."
+            },
+            {
+              "fr": "Il travaille en Libye.",
+              "en": "He works in Libya."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "l’Égypte",
+              "ipa": "leʒipt",
+              "say": "lay-ZHEEPT",
+              "gender": "f."
+            }
+          ],
+          "en": "Egypt",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Je rêve de visiter l’Égypte.",
+              "en": "I dream of visiting Egypt."
+            },
+            {
+              "fr": "Le Caire est en Égypte.",
+              "en": "Cairo is in Egypt."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le Sénégal",
+              "ipa": "lə seneɡal",
+              "say": "luh say-nay-GAHL",
+              "gender": "m."
+            }
+          ],
+          "en": "Senegal",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Dakar est au Sénégal.",
+              "en": "Dakar is in Senegal."
+            },
+            {
+              "fr": "Elle revient du Sénégal.",
+              "en": "She’s coming back from Senegal."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la Côte-d’Ivoire",
+              "ipa": "la kotdivwaʁ",
+              "say": "lah koht-dee-VWAR",
+              "gender": "f."
+            }
+          ],
+          "en": "Ivory Coast",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Il est né en Côte-d’Ivoire.",
+              "en": "He was born in Ivory Coast."
+            },
+            {
+              "fr": "On parle français en Côte-d’Ivoire.",
+              "en": "People speak French in Ivory Coast."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le Cameroun",
+              "ipa": "lə kamʁun",
+              "say": "luh kahm-ROON",
+              "gender": "m."
+            }
+          ],
+          "en": "Cameroon",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Mon ami vient du Cameroun.",
+              "en": "My friend comes from Cameroon."
+            },
+            {
+              "fr": "Nous allons au Cameroun.",
+              "en": "We’re going to Cameroon."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "Israël",
+              "ipa": "isʁaɛl",
+              "say": "eess-rah-EL",
+              "gender": "m."
+            }
+          ],
+          "en": "Israel",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Elle habite en Israël.",
+              "en": "She lives in Israel."
+            },
+            {
+              "fr": "Israël est un petit pays.",
+              "en": "Israel is a small country."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le Liban",
+              "ipa": "lə libɑ̃",
+              "say": "luh lee-BAH(N)",
+              "gender": "m."
+            }
+          ],
+          "en": "Lebanon",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Beyrouth est au Liban.",
+              "en": "Beirut is in Lebanon."
+            },
+            {
+              "fr": "Sa famille vient du Liban.",
+              "en": "His family comes from Lebanon."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la Jordanie",
+              "ipa": "la ʒɔʁdani",
+              "say": "lah zhor-dah-NEE",
+              "gender": "f."
+            }
+          ],
+          "en": "Jordan",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Nous visitons la Jordanie.",
+              "en": "We’re visiting Jordan."
+            },
+            {
+              "fr": "Il travaille en Jordanie.",
+              "en": "He works in Jordan."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la Syrie",
+              "ipa": "la siʁi",
+              "say": "lah see-REE",
+              "gender": "f."
+            }
+          ],
+          "en": "Syria",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Sa mère vient de Syrie.",
+              "en": "Her mother comes from Syria."
+            },
+            {
+              "fr": "La Syrie a une longue histoire.",
+              "en": "Syria has a long history."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "l’Irak",
+              "ipa": "liʁak",
+              "say": "lee-RAHK",
+              "gender": "m."
+            }
+          ],
+          "en": "Iraq",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Il vient d’Irak.",
+              "en": "He comes from Iraq."
+            },
+            {
+              "fr": "Bagdad est en Irak.",
+              "en": "Baghdad is in Iraq."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "l’Iran",
+              "ipa": "liʁɑ̃",
+              "say": "lee-RAH(N)",
+              "gender": "m."
+            }
+          ],
+          "en": "Iran",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Elle est née en Iran.",
+              "en": "She was born in Iran."
+            },
+            {
+              "fr": "Téhéran est en Iran.",
+              "en": "Tehran is in Iran."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "l’Arabie saoudite",
+              "ipa": "laʁabi saudit",
+              "say": "lah-rah-bee sah-oo-DEET",
+              "gender": "f."
+            }
+          ],
+          "en": "Saudi Arabia",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Il fait chaud en Arabie saoudite.",
+              "en": "It’s hot in Saudi Arabia."
+            },
+            {
+              "fr": "Il travaille en Arabie saoudite.",
+              "en": "He works in Saudi Arabia."
+            }
+          ]
+        }
+      ]
     }
   ]
 }
