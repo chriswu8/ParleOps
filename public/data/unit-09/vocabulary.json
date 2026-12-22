@@ -3791,6 +3791,119 @@
           ]
         }
       ]
+    },
+    {
+      "title": "More ways to get there",
+      "extra": true,
+      "words": [
+        {
+          "forms": [
+            {
+              "fr": "à bicyclette",
+              "ipa": "a bisiklɛt",
+              "say": "ah bee-see-KLET"
+            }
+          ],
+          "en": "by bicycle",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "On visite l’île à bicyclette.",
+              "en": "We’re touring the island by bicycle."
+            },
+            {
+              "fr": "Elle arrive à bicyclette.",
+              "en": "She’s arriving by bicycle."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "à scooter",
+              "ipa": "a skutœʁ",
+              "say": "ah skoo-TUHR"
+            }
+          ],
+          "en": "by scooter",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Il va au bureau à scooter.",
+              "en": "He goes to the office by scooter."
+            },
+            {
+              "fr": "On traverse Rome à scooter.",
+              "en": "We’re crossing Rome by scooter."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "à l’étranger",
+              "ipa": "a letʁɑ̃ʒe",
+              "say": "ah lay-trah(n)-ZHAY"
+            }
+          ],
+          "en": "abroad",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Je veux vivre à l’étranger.",
+              "en": "I want to live abroad."
+            },
+            {
+              "fr": "Elle travaille à l’étranger.",
+              "en": "She works abroad."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "les Territoires du Nord-Ouest",
+              "ipa": "le tɛʁitwaʁ dy nɔʁ wɛst",
+              "say": "lay teh-ree-twar dew nor WEST",
+              "gender": "m."
+            }
+          ],
+          "en": "the Northwest Territories",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Il vit dans les Territoires du Nord-Ouest.",
+              "en": "He lives in the Northwest Territories."
+            },
+            {
+              "fr": "Il fait froid dans les Territoires du Nord-Ouest.",
+              "en": "It’s cold in the Northwest Territories."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le Yukon",
+              "ipa": "lə jykɔ̃",
+              "say": "luh yew-KOH(N)",
+              "gender": "m."
+            }
+          ],
+          "en": "Yukon",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Nous allons au Yukon.",
+              "en": "We’re going to Yukon."
+            },
+            {
+              "fr": "Le Yukon est magnifique.",
+              "en": "Yukon is magnificent."
+            }
+          ]
+        }
+      ]
     }
   ]
 }
