@@ -194,6 +194,129 @@
           ]
         }
       ]
+    },
+    {
+      "title": "Extended family",
+      "words": [
+        {
+          "forms": [
+            {
+              "fr": "le mari",
+              "ipa": "lə maʁi",
+              "say": "luh mah-REE",
+              "gender": "m."
+            },
+            {
+              "fr": "la femme",
+              "ipa": "la fam",
+              "say": "lah FAHM",
+              "gender": "f.",
+              "audio": "audio/01.03/20.mp3"
+            }
+          ],
+          "en": "the husband, the wife",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Son mari est français.",
+              "en": "Her husband is French."
+            },
+            {
+              "fr": "Marcel danse plus mal que sa femme.",
+              "en": "Marcel dances worse than his wife.",
+              "audio": "audio/10.10/12.mp3"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le grand-père",
+              "ipa": "lə ɡʁɑ̃pɛʁ",
+              "say": "luh grah(n)-PEHR",
+              "gender": "m."
+            },
+            {
+              "fr": "la grand-mère",
+              "ipa": "la ɡʁɑ̃mɛʁ",
+              "say": "lah grah(n)-MEHR",
+              "gender": "f."
+            }
+          ],
+          "en": "the grandfather, the grandmother",
+          "inDialogue": true,
+          "examples": [
+            {
+              "fr": "Voilà ma grand-mère ; sa maison est en Provence.",
+              "en": "There’s my grandmother. Her house is in Provence.",
+              "audio": "audio/10.02/05.mp3"
+            },
+            {
+              "fr": "Elles rendent visite à Grand-père.",
+              "en": "They’re visiting Grandpa.",
+              "audio": "audio/05.01/05.mp3"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "l’oncle",
+              "ipa": "lɔ̃kl",
+              "say": "LOH(N)KL",
+              "gender": "m."
+            },
+            {
+              "fr": "la tante",
+              "ipa": "la tɑ̃t",
+              "say": "lah TAH(N)T",
+              "gender": "f."
+            }
+          ],
+          "en": "the uncle, the aunt",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Le frère de ma mère est mon oncle.",
+              "en": "My mother’s brother is my uncle.",
+              "audio": "audio/10.12/01.mp3"
+            },
+            {
+              "fr": "Ma tante habite à Dakar.",
+              "en": "My aunt lives in Dakar."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le cousin",
+              "ipa": "lə kuzɛ̃",
+              "say": "luh koo-ZEH(N)",
+              "gender": "m."
+            },
+            {
+              "fr": "la cousine",
+              "ipa": "la kuzin",
+              "say": "lah koo-ZEEN",
+              "gender": "f."
+            }
+          ],
+          "en": "the cousin",
+          "inDialogue": true,
+          "examples": [
+            {
+              "fr": "Le fils de ma tante est mon cousin.",
+              "en": "My aunt’s son is my cousin.",
+              "audio": "audio/10.12/02.mp3"
+            },
+            {
+              "fr": "Ma cousine est mariée.",
+              "en": "My cousin is married."
+            }
+          ]
+        }
+      ]
     }
   ]
 }
