@@ -1415,6 +1415,298 @@
           ]
         }
       ]
+    },
+    {
+      "title": "Vegetables",
+      "extra": true,
+      "words": [
+        {
+          "forms": [
+            {
+              "fr": "la carotte",
+              "ipa": "la kaʁɔt",
+              "say": "lah kah-RUT",
+              "gender": "f."
+            }
+          ],
+          "en": "the carrot",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "une soupe de carottes",
+              "en": "a carrot soup"
+            },
+            {
+              "fr": "Le cheval aime les carottes.",
+              "en": "The horse likes carrots."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le céleri",
+              "ipa": "lə seleʁi",
+              "say": "luh say-lay-REE",
+              "gender": "m."
+            }
+          ],
+          "en": "celery",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Il y a du céleri dans la soupe.",
+              "en": "There’s celery in the soup."
+            },
+            {
+              "fr": "Je n’aime pas le céleri.",
+              "en": "I don’t like celery."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le champignon",
+              "ipa": "lə ʃɑ̃piɲɔ̃",
+              "say": "luh shah(n)-pee-NYOH(N)",
+              "gender": "m."
+            }
+          ],
+          "en": "the mushroom",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "une omelette aux champignons",
+              "en": "a mushroom omelet"
+            },
+            {
+              "fr": "J’adore les champignons.",
+              "en": "I love mushrooms."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "les haricots verts",
+              "ipa": "le aʁiko vɛʁ",
+              "say": "lay ah-ree-koh VEHR",
+              "gender": "m."
+            }
+          ],
+          "en": "the green beans",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "du poulet avec des haricots verts",
+              "en": "chicken with green beans"
+            },
+            {
+              "fr": "Les haricots verts sont frais.",
+              "en": "The green beans are fresh."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "les petits pois",
+              "ipa": "le pəti pwa",
+              "say": "lay puh-tee PWAH",
+              "gender": "m."
+            }
+          ],
+          "en": "the peas",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Il déteste les petits pois.",
+              "en": "He hates peas."
+            },
+            {
+              "fr": "une boîte de petits pois",
+              "en": "a can of peas"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le poivron",
+              "ipa": "lə pwavʁɔ̃",
+              "say": "luh pwah-VROH(N)",
+              "gender": "m."
+            }
+          ],
+          "en": "the bell pepper",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "un poivron rouge",
+              "en": "a red pepper"
+            },
+            {
+              "fr": "Je coupe le poivron.",
+              "en": "I’m cutting the pepper."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la pomme de terre",
+              "ipa": "la pɔm də tɛʁ",
+              "say": "lah pum duh TEHR",
+              "gender": "f."
+            }
+          ],
+          "en": "the potato",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "un kilo de pommes de terre",
+              "en": "a kilo of potatoes"
+            },
+            {
+              "fr": "une soupe de pommes de terre",
+              "en": "a potato soup"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "les frites",
+              "ipa": "le fʁit",
+              "say": "lay FREET",
+              "gender": "f."
+            }
+          ],
+          "en": "the French fries",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Un steak avec des frites !",
+              "en": "A steak with fries!"
+            },
+            {
+              "fr": "Les frites sont chaudes.",
+              "en": "The fries are hot."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la tomate",
+              "ipa": "la tɔmat",
+              "say": "lah toh-MAHT",
+              "gender": "f."
+            }
+          ],
+          "en": "the tomato",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "une salade de tomates",
+              "en": "a tomato salad"
+            },
+            {
+              "fr": "Les tomates sont rouges.",
+              "en": "The tomatoes are red."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "l’olive",
+              "ipa": "lɔliv",
+              "say": "loh-LEEV",
+              "gender": "f."
+            }
+          ],
+          "en": "the olive",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "des olives noires",
+              "en": "black olives"
+            },
+            {
+              "fr": "Tu veux une olive ?",
+              "en": "Do you want an olive?"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la salade",
+              "ipa": "la salad",
+              "say": "lah sah-LAHD",
+              "gender": "f."
+            }
+          ],
+          "en": "the salad, the lettuce",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Je prends une salade.",
+              "en": "I’ll have a salad."
+            },
+            {
+              "fr": "La salade est fraîche.",
+              "en": "The lettuce is fresh."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la soupe",
+              "ipa": "la sup",
+              "say": "lah SOOP",
+              "gender": "f."
+            }
+          ],
+          "en": "the soup",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "La soupe est trop chaude.",
+              "en": "The soup is too hot."
+            },
+            {
+              "fr": "une soupe de légumes",
+              "en": "a vegetable soup"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le potage",
+              "ipa": "lə pɔtaʒ",
+              "say": "luh poh-TAHZH",
+              "gender": "m."
+            }
+          ],
+          "en": "the soup (smooth, with vegetables)",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Le potage du jour, s’il vous plaît.",
+              "en": "The soup of the day, please."
+            },
+            {
+              "fr": "un potage aux légumes",
+              "en": "a vegetable soup"
+            }
+          ]
+        }
+      ]
     }
   ]
 }
