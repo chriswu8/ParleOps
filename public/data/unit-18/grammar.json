@@ -24,6 +24,27 @@
           "en": "Let the cat in."
         }
       ]
+    },
+    {
+      "title": "2. Having it done to yourself: se faire",
+      "body": [
+        "Use se faire + the basic verb when it is done to you or for you: a haircut, an operation, or something bad.",
+        "In the past, fait never changes: Elle s’est fait opérer."
+      ],
+      "examples": [
+        {
+          "fr": "Il se fait couper les cheveux.",
+          "en": "He’s getting his hair cut."
+        },
+        {
+          "fr": "Elle s’est fait opérer du genou.",
+          "en": "She had a knee operation."
+        },
+        {
+          "fr": "Je me suis fait voler mon sac.",
+          "en": "I had my bag stolen."
+        }
+      ]
     }
   ],
   "expressions": []
