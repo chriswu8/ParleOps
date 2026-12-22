@@ -281,6 +281,27 @@
           "audio": "audio/01.06/01-answer.mp3"
         }
       ]
+    },
+    {
+      "title": "Petit and petite",
+      "body": [
+        "The final t of petit is silent. The -e in petite makes you say it. Grand and grande work the same way with d, and gris and grise with a z sound.",
+        "Finish the consonant clearly in the feminine form."
+      ],
+      "examples": [
+        {
+          "fr": "Le salon est petit.",
+          "en": "The living room is small."
+        },
+        {
+          "fr": "La chambre est petite.",
+          "en": "The bedroom is small."
+        },
+        {
+          "fr": "La cuisine est grande.",
+          "en": "The kitchen is big."
+        }
+      ]
     }
   ]
 }
