@@ -1,0 +1,73 @@
+{
+  "exercises": [
+    {
+      "type": "listen",
+      "title": "Listen and identify",
+      "instructions": "Play each sentence, then choose what you heard or what it means.",
+      "items": [
+        {
+          "fr": "Je fais réparer ma voiture.",
+          "en": "I’m having my car repaired.",
+          "choices": [
+            "I’m repairing my car myself.",
+            "Someone is repairing my car.",
+            "My car is new."
+          ],
+          "choiceLang": "en",
+          "answer": "Someone is repairing my car."
+        },
+        {
+          "fr": "Elle s’est fait couper les cheveux.",
+          "en": "She got her hair cut.",
+          "choices": [
+            "fait",
+            "faite",
+            "fête"
+          ],
+          "answer": "fait"
+        },
+        {
+          "fr": "J’ai du mal à dormir.",
+          "en": "I have trouble sleeping.",
+          "choices": [
+            "I have trouble sleeping.",
+            "I hurt when I sleep.",
+            "I slept badly yesterday."
+          ],
+          "choiceLang": "en",
+          "answer": "I have trouble sleeping."
+        },
+        {
+          "fr": "On s’en va.",
+          "en": "We’re leaving.",
+          "choices": [
+            "s’en va",
+            "y va",
+            "sent"
+          ],
+          "answer": "s’en va"
+        },
+        {
+          "fr": "J’y pense.",
+          "en": "I’m thinking about it.",
+          "choices": [
+            "J’y",
+            "J’en",
+            "Je"
+          ],
+          "answer": "J’y"
+        },
+        {
+          "fr": "Il emmène sa sœur.",
+          "en": "He’s taking his sister along.",
+          "choices": [
+            "amène",
+            "emmène",
+            "emporte"
+          ],
+          "answer": "emmène"
+        }
+      ]
+    }
+  ]
+}
