@@ -1361,6 +1361,222 @@
           ]
         }
       ]
+    },
+    {
+      "title": "Idioms about the body",
+      "extra": true,
+      "words": [
+        {
+          "forms": [
+            {
+              "fr": "coûter les yeux de la tête",
+              "ipa": "kute lez‿jø də la tɛt",
+              "say": "koo-tay lay-zyuh duh lah TET"
+            }
+          ],
+          "en": "to cost an arm and a leg",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Ça coûte les yeux de la tête !",
+              "en": "It costs an arm and a leg!"
+            },
+            {
+              "fr": "Son sac a coûté les yeux de la tête.",
+              "en": "Her bag cost a fortune."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "avoir le bras long",
+              "ipa": "avwaʁ lə bʁa lɔ̃",
+              "say": "ah-vwar luh brah LOH(N)"
+            }
+          ],
+          "en": "to have connections",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Son oncle a le bras long.",
+              "en": "Her uncle has connections."
+            },
+            {
+              "fr": "Il faut avoir le bras long.",
+              "en": "You have to know the right people."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "casser les pieds à",
+              "ipa": "kase le pje a",
+              "say": "kah-say lay PYAY ah"
+            }
+          ],
+          "en": "to annoy, to bore",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Tu me casses les pieds !",
+              "en": "You’re getting on my nerves!"
+            },
+            {
+              "fr": "Il casse les pieds à tout le monde.",
+              "en": "He annoys everybody."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "donner sa langue au chat",
+              "ipa": "dɔne sa lɑ̃ɡ o ʃa",
+              "say": "doh-nay sah lah(n)g oh SHAH"
+            }
+          ],
+          "en": "to give up guessing",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Je donne ma langue au chat.",
+              "en": "I give up, tell me."
+            },
+            {
+              "fr": "Tu donnes ta langue au chat ?",
+              "en": "Do you give up?"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "avoir un chat dans la gorge",
+              "ipa": "avwaʁ ɛ̃ ʃa dɑ̃ la ɡɔʁʒ",
+              "say": "ah-vwar eh(n) shah dah(n) lah GORZH"
+            }
+          ],
+          "en": "to have a frog in your throat",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Pardon, j’ai un chat dans la gorge.",
+              "en": "Sorry, I have a frog in my throat."
+            },
+            {
+              "fr": "Il avait un chat dans la gorge.",
+              "en": "He had a frog in his throat."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "en avoir plein le dos",
+              "ipa": "ɑ̃n‿avwaʁ plɛ̃ lə do",
+              "say": "ah(n)-nah-vwar pleh(n) luh DOH"
+            }
+          ],
+          "en": "to be fed up",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "J’en ai plein le dos !",
+              "en": "I’m fed up!"
+            },
+            {
+              "fr": "Elle en a plein le dos de ce travail.",
+              "en": "She’s fed up with this job."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "mettre les pieds dans le plat",
+              "ipa": "mɛtʁ le pje dɑ̃ lə pla",
+              "say": "metr lay pyay dah(n) luh PLAH"
+            }
+          ],
+          "en": "to put your foot in it",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "J’ai mis les pieds dans le plat.",
+              "en": "I put my foot in it."
+            },
+            {
+              "fr": "Il met toujours les pieds dans le plat.",
+              "en": "He always puts his foot in it."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "prendre ses jambes à son cou",
+              "ipa": "pʁɑ̃dʁ se ʒɑ̃b a sɔ̃ ku",
+              "say": "prah(n)dr say zhah(n)b ah soh(n) KOO"
+            }
+          ],
+          "en": "to run for it",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Il a pris ses jambes à son cou.",
+              "en": "He ran for it."
+            },
+            {
+              "fr": "Prenez vos jambes à votre cou !",
+              "en": "Run for it!"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "être tiré par les cheveux",
+              "ipa": "ɛtʁ tiʁe paʁ le ʃəvø",
+              "say": "etr tee-ray par lay shuh-VUH"
+            }
+          ],
+          "en": "to be far-fetched",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Cette histoire est tirée par les cheveux.",
+              "en": "This story is far-fetched."
+            },
+            {
+              "fr": "C’est un peu tiré par les cheveux.",
+              "en": "It’s a bit far-fetched."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "avoir la tête dans les étoiles",
+              "ipa": "avwaʁ la tɛt dɑ̃ lez‿etwal",
+              "say": "ah-vwar lah tet dah(n) lay-zay-TWAHL"
+            }
+          ],
+          "en": "to be a dreamer",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Elle a la tête dans les étoiles.",
+              "en": "She’s a dreamer."
+            },
+            {
+              "fr": "J’avais la tête dans les étoiles.",
+              "en": "I was in a dream."
+            }
+          ]
+        }
+      ]
     }
   ]
 }
