@@ -1891,6 +1891,328 @@
           ]
         }
       ]
+    },
+    {
+      "title": "More verbs for work and plans",
+      "extra": true,
+      "words": [
+        {
+          "forms": [
+            {
+              "fr": "gérer",
+              "ipa": "ʒeʁe",
+              "say": "zhay-RAY"
+            }
+          ],
+          "en": "to manage",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Elle gérera le bureau.",
+              "en": "She’ll manage the office."
+            },
+            {
+              "fr": "Il gère bien son argent.",
+              "en": "He manages his money well."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "améliorer",
+              "ipa": "ameljɔʁe",
+              "say": "ah-may-lyoh-RAY"
+            }
+          ],
+          "en": "to improve",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "J’améliorerai mon français.",
+              "en": "I’ll improve my French."
+            },
+            {
+              "fr": "Il faut améliorer le texte.",
+              "en": "We have to improve the text."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "indiquer",
+              "ipa": "ɛ̃dike",
+              "say": "eh(n)-dee-KAY"
+            }
+          ],
+          "en": "to point out, to show",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Il nous indiquera la route.",
+              "en": "He’ll show us the way."
+            },
+            {
+              "fr": "Pourriez-vous m’indiquer la gare ?",
+              "en": "Could you show me where the station is?"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "garder",
+              "ipa": "ɡaʁde",
+              "say": "gar-DAY"
+            }
+          ],
+          "en": "to keep",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Je garderai cette lettre.",
+              "en": "I’ll keep this letter."
+            },
+            {
+              "fr": "Garde ta place.",
+              "en": "Keep your seat."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "évoluer",
+              "ipa": "evɔlɥe",
+              "say": "ay-voh-LWAY"
+            }
+          ],
+          "en": "to change, to evolve",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Le monde évoluera.",
+              "en": "The world will change."
+            },
+            {
+              "fr": "La langue évolue.",
+              "en": "The language is evolving."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "acquérir",
+              "ipa": "akeʁiʁ",
+              "say": "ah-kay-REER"
+            }
+          ],
+          "en": "to acquire",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Tu acquerras de l’expérience.",
+              "en": "You’ll gain experience."
+            },
+            {
+              "fr": "Il veut acquérir une maison.",
+              "en": "He wants to acquire a house."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "atteindre",
+              "ipa": "atɛ̃dʁ",
+              "say": "ah-TEH(N)DR"
+            }
+          ],
+          "en": "to reach",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Nous atteindrons notre but.",
+              "en": "We’ll reach our goal."
+            },
+            {
+              "fr": "Elle atteint le sommet.",
+              "en": "She’s reaching the summit."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "renoncer à",
+              "ipa": "ʁənɔ̃se a",
+              "say": "ruh-noh(n)-SAY ah"
+            }
+          ],
+          "en": "to give up",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Je ne renoncerai pas à mon rêve.",
+              "en": "I won’t give up my dream."
+            },
+            {
+              "fr": "Il renonce à partir.",
+              "en": "He’s giving up on leaving."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "se réunir avec",
+              "ipa": "sə ʁeyniʁ avɛk",
+              "say": "suh ray-ew-NEER ah-vek"
+            }
+          ],
+          "en": "to get together with",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "On se réunira avec nos amis.",
+              "en": "We’ll get together with our friends."
+            },
+            {
+              "fr": "Elle se réunit avec son équipe.",
+              "en": "She’s meeting with her team."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "plaire à",
+              "ipa": "plɛʁ a",
+              "say": "PLEHR ah"
+            }
+          ],
+          "en": "to please",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Ce poste plairait à David.",
+              "en": "David would like this job."
+            },
+            {
+              "fr": "Ça te plaît ?",
+              "en": "Do you like it?"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "penser à",
+              "ipa": "pɑ̃se a",
+              "say": "pah(n)-SAY ah"
+            }
+          ],
+          "en": "to think about",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Je penserai à toi.",
+              "en": "I’ll think of you."
+            },
+            {
+              "fr": "Tu penses à l’avenir ?",
+              "en": "Do you think about the future?"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "penser de",
+              "ipa": "pɑ̃se də",
+              "say": "pah(n)-SAY duh"
+            }
+          ],
+          "en": "to have an opinion of",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Que penses-tu de ce projet ?",
+              "en": "What do you think of this plan?"
+            },
+            {
+              "fr": "Que penseraient-ils de moi ?",
+              "en": "What would they think of me?"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le chômage",
+              "ipa": "lə ʃomaʒ",
+              "say": "luh shoh-MAHZH",
+              "gender": "m."
+            }
+          ],
+          "en": "unemployment",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Le chômage baissera.",
+              "en": "Unemployment will go down."
+            },
+            {
+              "fr": "Il est au chômage.",
+              "en": "He’s unemployed."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "en revanche",
+              "ipa": "ɑ̃ ʁəvɑ̃ʃ",
+              "say": "ah(n) ruh-VAH(N)SH"
+            }
+          ],
+          "en": "on the other hand",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "En revanche, je serai libre lundi.",
+              "en": "On the other hand, I’ll be free on Monday."
+            },
+            {
+              "fr": "C’est loin. En revanche, c’est beau.",
+              "en": "It’s far. On the other hand, it’s beautiful."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "ainsi que",
+              "ipa": "ɛ̃si kə",
+              "say": "eh(n)-SEE kuh"
+            }
+          ],
+          "en": "as well as",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Marc viendra, ainsi que sa sœur.",
+              "en": "Marc will come, as well as his sister."
+            },
+            {
+              "fr": "du pain ainsi que du fromage",
+              "en": "bread as well as cheese"
+            }
+          ]
+        }
+      ]
     }
   ]
 }
