@@ -6711,5 +6711,378 @@
       "verbs-with-se",
       "faire-makes-and-does"
     ]
+  },
+  "etre-pris": {
+    "headword": "être pris",
+    "literal": "to be taken",
+    "words": [
+      {
+        "word": "être",
+        "en": "to be"
+      },
+      {
+        "word": "pris",
+        "en": "taken"
+      }
+    ],
+    "picture": {
+      "literal": "📅🔒",
+      "meaning": "🙅"
+    },
+    "meaning": "To be busy at a set time. Your time is already “taken”.",
+    "example": {
+      "fr": "Demain, je suis pris toute la journée.",
+      "en": "Tomorrow I’m busy all day. (a man speaking)",
+      "voice": "male"
+    },
+    "mistake": "A woman says *je suis prise*, with a z sound at the end. A seat can also be taken: *cette place est prise*."
+  },
+  "tomber-malade": {
+    "headword": "tomber malade",
+    "literal": "to fall ill",
+    "words": [
+      {
+        "word": "tomber",
+        "en": "to fall"
+      },
+      {
+        "word": "malade",
+        "en": "sick"
+      }
+    ],
+    "picture": {
+      "literal": "🤧",
+      "meaning": "🤒"
+    },
+    "meaning": "To get sick.",
+    "example": {
+      "fr": "Toute la classe est tombée malade.",
+      "en": "The whole class got sick."
+    },
+    "mistake": "*Tomber* takes *être* in the past: *il est tombé malade*."
+  },
+  "tomber-en-panne": {
+    "headword": "tomber en panne",
+    "literal": "to fall in breakdown",
+    "words": [
+      {
+        "word": "tomber",
+        "en": "to fall"
+      },
+      {
+        "word": "en",
+        "en": "in"
+      },
+      {
+        "word": "panne",
+        "en": "breakdown"
+      }
+    ],
+    "picture": {
+      "literal": "🚗💨",
+      "meaning": "🔧"
+    },
+    "meaning": "To break down, for a car or a machine.",
+    "example": {
+      "fr": "L’ascenseur est tombé en panne.",
+      "en": "The elevator broke down."
+    },
+    "mistake": "*Être en panne* describes the state now: *la voiture est en panne*. *Casser* is for things that break into pieces."
+  },
+  "des-que": {
+    "headword": "dès que",
+    "literal": "from the moment that",
+    "words": [
+      {
+        "word": "dès",
+        "en": "from (a moment)"
+      },
+      {
+        "word": "que",
+        "en": "that"
+      }
+    ],
+    "picture": {
+      "literal": "🔔",
+      "meaning": "🏃"
+    },
+    "meaning": "As soon as.",
+    "example": {
+      "fr": "Appelle dès que tu peux.",
+      "en": "Call as soon as you can."
+    },
+    "mistake": "For the future, French uses the future after it: *dès que j’arriverai*, “as soon as I arrive”."
+  },
+  "tout-de-suite": {
+    "headword": "tout de suite",
+    "literal": "all of following",
+    "words": [
+      {
+        "word": "tout",
+        "en": "all"
+      },
+      {
+        "word": "de",
+        "en": "of"
+      },
+      {
+        "word": "suite",
+        "en": "what follows"
+      }
+    ],
+    "picture": {
+      "literal": "⏱️",
+      "meaning": "🏃"
+    },
+    "meaning": "Right away, immediately.",
+    "example": {
+      "fr": "Venez tout de suite !",
+      "en": "Come right away!"
+    },
+    "mistake": "In casual speech you will hear it as one word: toot-SWEET."
+  },
+  "tout-a-l-heure": {
+    "headword": "tout à l’heure",
+    "literal": "all at the hour",
+    "words": [
+      {
+        "word": "tout",
+        "en": "all"
+      },
+      {
+        "word": "à",
+        "en": "to, at"
+      },
+      {
+        "word": "l’",
+        "en": "the"
+      },
+      {
+        "word": "heure",
+        "en": "hour"
+      }
+    ],
+    "picture": {
+      "literal": "⏪⏩",
+      "meaning": "🕐"
+    },
+    "meaning": "Either “a little later today” or “a little while ago today”. The verb tells you which.",
+    "scene": {
+      "situation": "Two colleagues meet in the hall.",
+      "lines": [
+        {
+          "speaker": "A",
+          "fr": "Tu as vu Marc ?",
+          "en": "Have you seen Marc?",
+          "voice": "female"
+        },
+        {
+          "speaker": "B",
+          "fr": "Oui, je l’ai vu tout à l’heure.",
+          "en": "Yes, I saw him a little while ago.",
+          "voice": "male"
+        }
+      ],
+      "why": "*Ai vu* is in the past, so the phrase means “earlier”."
+    },
+    "example": {
+      "fr": "À tout à l’heure !",
+      "en": "See you later!"
+    },
+    "mistake": "*Je l’ai vu tout à l’heure* is the past. *Je le verrai tout à l’heure* is the future."
+  },
+  "en-ce-moment": {
+    "headword": "en ce moment",
+    "literal": "in this moment",
+    "words": [
+      {
+        "word": "en",
+        "en": "in"
+      },
+      {
+        "word": "ce",
+        "en": "this"
+      },
+      {
+        "word": "moment",
+        "en": "moment"
+      }
+    ],
+    "picture": {
+      "literal": "📍🕐",
+      "meaning": "📅"
+    },
+    "meaning": "These days, or right now.",
+    "example": {
+      "fr": "Je lis beaucoup en ce moment.",
+      "en": "I’m reading a lot these days."
+    },
+    "mistake": "*À ce moment-là* means “at that time”, in the past or in a story.",
+    "articles": [
+      "false-friends"
+    ]
+  },
+  "dans-huit-jours": {
+    "headword": "dans huit jours",
+    "literal": "in eight days",
+    "words": [
+      {
+        "word": "dans",
+        "en": "in"
+      },
+      {
+        "word": "huit",
+        "en": "eight"
+      },
+      {
+        "word": "jours",
+        "en": "days"
+      }
+    ],
+    "picture": {
+      "literal": "8️⃣",
+      "meaning": "📅"
+    },
+    "meaning": "In a week. French counts today as day one, so a week makes eight days.",
+    "example": {
+      "fr": "Les vacances commencent dans huit jours.",
+      "en": "The holidays start in a week."
+    },
+    "mistake": "It is not eight days on the calendar. You can also say *dans une semaine*."
+  },
+  "dans-quinze-jours": {
+    "headword": "dans quinze jours",
+    "literal": "in fifteen days",
+    "words": [
+      {
+        "word": "dans",
+        "en": "in"
+      },
+      {
+        "word": "quinze",
+        "en": "fifteen"
+      },
+      {
+        "word": "jours",
+        "en": "days"
+      }
+    ],
+    "picture": {
+      "literal": "1️⃣5️⃣",
+      "meaning": "📅📅"
+    },
+    "meaning": "In two weeks. Counting today, two weeks make fifteen days.",
+    "example": {
+      "fr": "Mon permis arrive dans quinze jours.",
+      "en": "My license is coming in two weeks."
+    },
+    "mistake": "*Quinze jours* is a common way to say “a fortnight”: *quinze jours de vacances*."
+  },
+  "s-il-vous-plait": {
+    "headword": "s’il vous plaît",
+    "literal": "if it pleases you",
+    "words": [
+      {
+        "word": "s’",
+        "en": "if"
+      },
+      {
+        "word": "il",
+        "en": "it"
+      },
+      {
+        "word": "vous",
+        "en": "you"
+      },
+      {
+        "word": "plaît",
+        "en": "pleases"
+      }
+    ],
+    "picture": {
+      "literal": "🙏",
+      "meaning": "🙂"
+    },
+    "meaning": "Please. The words say “if it pleases you”.",
+    "usage": "Use it with people you call *vous*. With friends and family, say *s’il te plaît*.",
+    "scene": {
+      "situation": "At a bakery.",
+      "lines": [
+        {
+          "speaker": "B",
+          "fr": "Une baguette, s’il vous plaît.",
+          "en": "A baguette, please.",
+          "voice": "male"
+        },
+        {
+          "speaker": "A",
+          "fr": "Voilà, monsieur.",
+          "en": "Here you are, sir.",
+          "voice": "female"
+        }
+      ],
+      "why": "He does not know the baker, so he uses *vous*."
+    },
+    "example": {
+      "fr": "Un peu de silence, s’il vous plaît !",
+      "en": "A little quiet, please!"
+    },
+    "mistake": "Do not mix *vous* and *tu*: *s’il te plaît* goes with *tu*.",
+    "articles": [
+      "tu-or-vous"
+    ]
+  },
+  "au-revoir": {
+    "headword": "au revoir",
+    "literal": "until the seeing again",
+    "words": [
+      {
+        "word": "au",
+        "en": "to the, at the (à + le)"
+      },
+      {
+        "word": "revoir",
+        "en": "to see again"
+      }
+    ],
+    "picture": {
+      "literal": "👋",
+      "meaning": "🔁"
+    },
+    "meaning": "Goodbye. *Revoir* means to see again, so you are hoping to meet again.",
+    "usage": "It works with everyone. *Salut* is for friends.",
+    "example": {
+      "fr": "Au revoir et merci !",
+      "en": "Goodbye and thank you!"
+    },
+    "mistake": "The e in *revoir* almost disappears: ohr-VWAR.",
+    "articles": [
+      "tu-or-vous"
+    ]
+  },
+  "a-bientot": {
+    "headword": "à bientôt",
+    "literal": "to soon",
+    "words": [
+      {
+        "word": "à",
+        "en": "to, at"
+      },
+      {
+        "word": "bientôt",
+        "en": "soon"
+      }
+    ],
+    "picture": {
+      "literal": "👋",
+      "meaning": "📅"
+    },
+    "meaning": "See you soon.",
+    "usage": "Say it when you expect to meet again, but no time is fixed.",
+    "example": {
+      "fr": "Bon voyage et à bientôt !",
+      "en": "Have a good trip and see you soon!"
+    },
+    "mistake": "With a day or time, use *à* + the time: *à demain*, *à lundi*, *à ce soir*."
   }
 }
