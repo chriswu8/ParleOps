@@ -321,6 +321,28 @@
           "en": "What are you interested in?"
         }
       ]
+    },
+    {
+      "title": "Inviting, accepting, saying no",
+      "body": [
+        "Ask Êtes-vous libre samedi ? or Voudriez-vous venir ? To accept, say Volontiers, Avec plaisir or J’aimerais bien.",
+        "To say no kindly, start with Désolé or C’est dommage and give a reason: je suis pris ce soir-là."
+      ],
+      "examples": [
+        {
+          "fr": "Voudriez-vous y aller ensemble ?",
+          "en": "Would you like to go together?"
+        },
+        {
+          "fr": "Pourriez-vous venir nous voir ?",
+          "en": "Could you come and see us?"
+        },
+        {
+          "fr": "C’est dommage, je suis prise.",
+          "en": "That’s too bad, I have plans. (a woman speaking)",
+          "voice": "female"
+        }
+      ]
     }
   ]
 }
