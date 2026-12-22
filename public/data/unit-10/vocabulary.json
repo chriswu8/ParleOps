@@ -737,6 +737,101 @@
           ]
         }
       ]
+    },
+    {
+      "title": "Playing and watching sports",
+      "extra": true,
+      "words": [
+        {
+          "forms": [
+            {
+              "fr": "assister à",
+              "ipa": "asiste a",
+              "say": "ah-seess-TAY ah"
+            }
+          ],
+          "en": "to attend",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "J’ai assisté au match.",
+              "en": "I attended the game."
+            },
+            {
+              "fr": "Nous avons assisté à un concert.",
+              "en": "We attended a concert."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "être fana de",
+              "ipa": "ɛtʁ fana də",
+              "say": "etr fah-NAH duh"
+            }
+          ],
+          "en": "to be crazy about",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Marc est fana de hockey.",
+              "en": "Marc is crazy about hockey."
+            },
+            {
+              "fr": "Je suis fana de tennis.",
+              "en": "I’m crazy about tennis."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "être passionné de",
+              "ipa": "ɛtʁ pasjɔne də",
+              "say": "etr pah-syoh-NAY duh"
+            },
+            {
+              "fr": "être passionnée de",
+              "ipa": "ɛtʁ pasjɔne də",
+              "say": "etr pah-syoh-NAY duh"
+            }
+          ],
+          "en": "to be passionate about",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Il est passionné de cinéma.",
+              "en": "He’s passionate about movies."
+            },
+            {
+              "fr": "Elle est passionnée de musique.",
+              "en": "She’s passionate about music."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "jouer au tennis",
+              "ipa": "ʒwe o tenis",
+              "say": "zhway oh tay-NEESS"
+            }
+          ],
+          "en": "to play tennis",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "On a joué au tennis hier.",
+              "en": "We played tennis yesterday."
+            },
+            {
+              "fr": "Tu joues au tennis ?",
+              "en": "Do you play tennis?"
+            }
+          ]
+        }
+      ]
     }
   ]
 }
