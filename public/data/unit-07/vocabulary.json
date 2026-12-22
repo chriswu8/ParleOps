@@ -317,6 +317,174 @@
           ]
         }
       ]
+    },
+    {
+      "title": "Describing people",
+      "words": [
+        {
+          "forms": [
+            {
+              "fr": "marié",
+              "ipa": "maʁje",
+              "say": "mah-RYAY",
+              "gender": "m."
+            },
+            {
+              "fr": "mariée",
+              "ipa": "maʁje",
+              "say": "mah-RYAY",
+              "gender": "f."
+            }
+          ],
+          "en": "married",
+          "inDialogue": true,
+          "examples": [
+            {
+              "fr": "Êtes-vous marié ?",
+              "en": "Are you married? (to a man)",
+              "audio": "audio/03.10/08.mp3"
+            },
+            {
+              "fr": "Ma sœur est mariée.",
+              "en": "My sister is married."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "gentil",
+              "ipa": "ʒɑ̃ti",
+              "say": "zhah(n)-TEE",
+              "gender": "m."
+            },
+            {
+              "fr": "gentille",
+              "ipa": "ʒɑ̃tij",
+              "say": "zhah(n)-TEE-yuh",
+              "gender": "f."
+            }
+          ],
+          "en": "kind, nice",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "la femme gentille",
+              "en": "the kind woman",
+              "audio": "audio/01.07/02.mp3"
+            },
+            {
+              "fr": "Mon voisin est gentil. C’est un voisin super sympathique.",
+              "en": "My neighbor is kind. He’s a really nice neighbor.",
+              "audio": "audio/02.04/04.mp3"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "heureux",
+              "ipa": "œʁø",
+              "say": "uh-RUH",
+              "gender": "m."
+            },
+            {
+              "fr": "heureuse",
+              "ipa": "œʁøz",
+              "say": "uh-RUHZ",
+              "gender": "f."
+            }
+          ],
+          "en": "happy",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Je suis quelquefois très heureuse.",
+              "en": "I’m sometimes very happy. (a woman speaking)",
+              "voice": "female",
+              "audio": "audio/02.07/01.mp3"
+            },
+            {
+              "fr": "Léon, lui, est heureux.",
+              "en": "Léon is happy.",
+              "audio": "audio/11.06/03.mp3"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "drôle",
+              "ipa": "dʁol",
+              "say": "DROHL"
+            }
+          ],
+          "en": "funny",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Georges et Marilyn, vous êtes drôles !",
+              "en": "Georges and Marilyn, you’re funny!",
+              "audio": "audio/02.01/09.mp3"
+            },
+            {
+              "fr": "Mon oncle est très drôle.",
+              "en": "My uncle is very funny."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "jeune",
+              "ipa": "ʒœn",
+              "say": "ZHUHN"
+            }
+          ],
+          "en": "young",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "un jeune garçon",
+              "en": "a young boy",
+              "audio": "audio/01.06/07-question.mp3"
+            },
+            {
+              "fr": "Elle est jeune.",
+              "en": "She is young."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "élégant",
+              "ipa": "eleɡɑ̃",
+              "say": "ay-lay-GAH(N)",
+              "gender": "m."
+            },
+            {
+              "fr": "élégante",
+              "ipa": "eleɡɑ̃t",
+              "say": "ay-lay-GAH(N)T",
+              "gender": "f."
+            }
+          ],
+          "en": "elegant",
+          "inDialogue": true,
+          "examples": [
+            {
+              "fr": "une fête élégante",
+              "en": "an elegant party",
+              "audio": "audio/03.14/03.mp3"
+            },
+            {
+              "fr": "Il est très élégant ce soir.",
+              "en": "He’s very elegant this evening."
+            }
+          ]
+        }
+      ]
     }
   ]
 }
