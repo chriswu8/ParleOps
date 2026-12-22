@@ -297,6 +297,58 @@
           "en": "The saleswoman is talking to us."
         }
       ]
+    },
+    {
+      "title": "11. Offrir and ouvrir",
+      "body": [
+        "Offrir, ouvrir, couvrir, découvrir and souffrir end in -ir but take the same endings as parler."
+      ],
+      "table": {
+        "headers": [
+          "Person",
+          "ouvrir"
+        ],
+        "rows": [
+          [
+            "je",
+            "ouvre"
+          ],
+          [
+            "tu",
+            "ouvres"
+          ],
+          [
+            "il, elle, on",
+            "ouvre"
+          ],
+          [
+            "nous",
+            "ouvrons"
+          ],
+          [
+            "vous",
+            "ouvrez"
+          ],
+          [
+            "ils, elles",
+            "ouvrent"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "fr": "Le magasin ouvre à neuf heures.",
+          "en": "The store opens at nine."
+        },
+        {
+          "fr": "J’offre un livre à Rachelle.",
+          "en": "I’m giving Rachelle a book."
+        },
+        {
+          "fr": "Nous découvrons un nouveau quartier.",
+          "en": "We’re discovering a new neighborhood."
+        }
+      ]
     }
   ],
   "expressions": [
