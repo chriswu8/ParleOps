@@ -1571,6 +1571,274 @@
           ]
         }
       ]
+    },
+    {
+      "title": "Jobs: shops and service",
+      "extra": true,
+      "words": [
+        {
+          "forms": [
+            {
+              "fr": "le vendeur",
+              "ipa": "lə vɑ̃dœʁ",
+              "say": "luh vah(n)-DUHR",
+              "gender": "m."
+            },
+            {
+              "fr": "la vendeuse",
+              "ipa": "la vɑ̃døz",
+              "say": "lah vah(n)-DUHZ",
+              "gender": "f."
+            }
+          ],
+          "en": "the salesperson",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Le vendeur est poli.",
+              "en": "The salesman is polite."
+            },
+            {
+              "fr": "La vendeuse aide ma mère.",
+              "en": "The saleswoman is helping my mother."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le commerçant",
+              "ipa": "lə kɔmɛʁsɑ̃",
+              "say": "luh koh-mehr-SAH(N)",
+              "gender": "m."
+            },
+            {
+              "fr": "la commerçante",
+              "ipa": "la kɔmɛʁsɑ̃t",
+              "say": "lah koh-mehr-SAH(N)T",
+              "gender": "f."
+            }
+          ],
+          "en": "the shopkeeper",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Le commerçant ouvre à neuf heures.",
+              "en": "The shopkeeper opens at nine."
+            },
+            {
+              "fr": "Sa mère est commerçante.",
+              "en": "Her mother is a shopkeeper."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le boulanger",
+              "ipa": "lə bulɑ̃ʒe",
+              "say": "luh boo-lah(n)-ZHAY",
+              "gender": "m."
+            },
+            {
+              "fr": "la boulangère",
+              "ipa": "la bulɑ̃ʒɛʁ",
+              "say": "lah boo-lah(n)-ZHEHR",
+              "gender": "f."
+            }
+          ],
+          "en": "the baker",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Le boulanger travaille la nuit.",
+              "en": "The baker works at night."
+            },
+            {
+              "fr": "La boulangère connaît mon nom.",
+              "en": "The baker knows my name."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "l’épicier",
+              "ipa": "lepisje",
+              "say": "lay-pee-SYAY",
+              "gender": "m."
+            },
+            {
+              "fr": "l’épicière",
+              "ipa": "lepisjɛʁ",
+              "say": "lay-pee-SYEHR",
+              "gender": "f."
+            }
+          ],
+          "en": "the grocer",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "L’épicier vend des fruits.",
+              "en": "The grocer sells fruit."
+            },
+            {
+              "fr": "L’épicière est gentille.",
+              "en": "The grocer is kind."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le serveur",
+              "ipa": "lə sɛʁvœʁ",
+              "say": "luh sehr-VUHR",
+              "gender": "m."
+            },
+            {
+              "fr": "la serveuse",
+              "ipa": "la sɛʁvøz",
+              "say": "lah sehr-VUHZ",
+              "gender": "f."
+            }
+          ],
+          "en": "the server",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Le serveur apporte l’eau.",
+              "en": "The server brings the water."
+            },
+            {
+              "fr": "Ma sœur est serveuse.",
+              "en": "My sister is a server."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le chauffeur de taxi",
+              "ipa": "lə ʃofœʁ də taksi",
+              "say": "luh shoh-fuhr duh tahk-SEE",
+              "gender": "m."
+            }
+          ],
+          "en": "the taxi driver",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Le chauffeur de taxi est bavard.",
+              "en": "The taxi driver is talkative."
+            },
+            {
+              "fr": "Son père est chauffeur de taxi.",
+              "en": "His father is a taxi driver."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le steward",
+              "ipa": "lə stiwaʁt",
+              "say": "luh stee-WART",
+              "gender": "m."
+            },
+            {
+              "fr": "l’hôtesse de l’air",
+              "ipa": "lotɛs də lɛʁ",
+              "say": "loh-tess duh LEHR",
+              "gender": "f."
+            }
+          ],
+          "en": "the flight attendant",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Le steward parle trois langues.",
+              "en": "The flight attendant speaks three languages."
+            },
+            {
+              "fr": "Elle est hôtesse de l’air.",
+              "en": "She’s a flight attendant."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le pilote",
+              "ipa": "lə pilɔt",
+              "say": "luh pee-LUT",
+              "gender": "m."
+            }
+          ],
+          "en": "the pilot",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Son mari est pilote.",
+              "en": "Her husband is a pilot."
+            },
+            {
+              "fr": "Le pilote est calme.",
+              "en": "The pilot is calm."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "l’interprète",
+              "ipa": "lɛ̃tɛʁpʁɛt",
+              "say": "leh(n)-tehr-PRET",
+              "gender": "m."
+            }
+          ],
+          "en": "the interpreter",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "L’interprète traduit pour nous.",
+              "en": "The interpreter translates for us."
+            },
+            {
+              "fr": "Elle est interprète.",
+              "en": "She’s an interpreter."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le traducteur",
+              "ipa": "lə tʁadyktœʁ",
+              "say": "luh trah-dewk-TUHR",
+              "gender": "m."
+            },
+            {
+              "fr": "la traductrice",
+              "ipa": "la tʁadyktʁis",
+              "say": "lah trah-dewk-TREESS",
+              "gender": "f."
+            }
+          ],
+          "en": "the translator",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Le traducteur travaille chez lui.",
+              "en": "The translator works at home."
+            },
+            {
+              "fr": "Ma tante est traductrice.",
+              "en": "My aunt is a translator."
+            }
+          ]
+        }
+      ]
     }
   ]
 }
