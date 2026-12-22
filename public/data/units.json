@@ -61,7 +61,7 @@
       "number": 9,
       "title": "Bon voyage",
       "summary": "Plan a trip and get around.",
-      "ready": false
+      "ready": true
     },
     {
       "id": "unit-10",
