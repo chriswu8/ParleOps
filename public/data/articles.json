@@ -2424,6 +2424,72 @@
       ],
       "mistake": "Saying the *n* at the end. *Bon* is not “bone”. Your tongue should not touch the top of your mouth.",
       "lesson": "unit-01/grammar/nasal-vowels"
+    },
+    {
+      "slug": "reading-the-guide",
+      "title": "How to read the pronunciation guide",
+      "summary": "What the slashes, capitals and (n) mean.",
+      "group": "Sound and spelling",
+      "body": [
+        {
+          "text": "Next to each word you see two guides. The one between slashes uses the International Phonetic Alphabet, the same signs you find in dictionaries. The other uses English spelling, so you can start right away."
+        },
+        {
+          "table": {
+            "headers": [
+              "Sign in the simple guide",
+              "What to do"
+            ],
+            "rows": [
+              [
+                "CAPITALS",
+                "lean on this syllable a little"
+              ],
+              [
+                "(n)",
+                "send the vowel through your nose and do not say n"
+              ],
+              [
+                "zh",
+                "the sound in the middle of “measure”"
+              ],
+              [
+                "ew",
+                "say “ee” with your lips rounded for “oo”"
+              ],
+              [
+                "uh",
+                "the short sound in “the”"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Where French leans"
+        },
+        {
+          "text": "English words have one strong beat, and it moves around. French leans gently on the last syllable you hear."
+        },
+        {
+          "examples": [
+            {
+              "fr": "Bonjour !",
+              "en": "Hello!"
+            }
+          ]
+        },
+        {
+          "text": "Say boh(n)-ZHOOR, with the weight at the end."
+        },
+        {
+          "heading": "How far to trust it"
+        },
+        {
+          "text": "English letters cannot show every French sound. Use the guide to get started, then copy the voice when you press the speaker button."
+        }
+      ],
+      "mistake": "Making the capitals too loud. The last syllable is a little longer, not shouted.",
+      "lesson": "unit-01/grammar/the-french-u"
     }
   ]
 }
