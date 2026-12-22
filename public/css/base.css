@@ -100,6 +100,21 @@ button {
   text-decoration: none;
 }
 
+.site-nav {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.back {
+  display: inline-flex;
+  align-items: center;
+  min-height: 2.25rem;
+  padding: 0 0.7rem;
+  font-size: 0.9rem;
+  text-decoration: none;
+}
+
 .audio-controls {
   display: flex;
   gap: 0.5rem;

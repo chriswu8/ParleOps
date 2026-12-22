@@ -17,6 +17,7 @@ const SECTIONS = {
 };
 
 const view = document.querySelector('#view');
+const back = document.querySelector('#back');
 let navigation = 0;
 
 // Routes look like #/unit-01/dialogue.
@@ -49,6 +50,7 @@ async function navigate() {
   }
   if (mine !== navigation) return;
   document.title = page.title;
+  back.hidden = /^#?\/?$/.test(location.hash);
   view.replaceChildren(...page.content);
   window.scrollTo(0, 0);
 }
