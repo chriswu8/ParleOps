@@ -142,6 +142,27 @@
           "en": "I have to go to the bank."
         }
       ]
+    },
+    {
+      "title": "3. After wishes, feelings and doubts",
+      "body": [
+        "Use the subjunctive after vouloir que, souhaiter que, être content que, avoir peur que and douter que. It also follows il est possible que and il vaut mieux que.",
+        "Espérer que does not take it: J’espère que tu viendras. Penser que and croire que take it only in a “no” or a question."
+      ],
+      "examples": [
+        {
+          "fr": "Je veux que vous veniez.",
+          "en": "I want you to come."
+        },
+        {
+          "fr": "J’ai peur qu’il soit malade.",
+          "en": "I’m afraid he’s sick."
+        },
+        {
+          "fr": "Je ne pense pas qu’elle comprenne.",
+          "en": "I don’t think she understands."
+        }
+      ]
     }
   ],
   "expressions": []
