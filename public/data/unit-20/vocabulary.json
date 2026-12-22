@@ -852,6 +852,243 @@
           ]
         }
       ]
+    },
+    {
+      "title": "Idioms about animals",
+      "extra": true,
+      "words": [
+        {
+          "forms": [
+            {
+              "fr": "avoir la chair de poule",
+              "ipa": "avwaʁ la ʃɛʁ də pul",
+              "say": "ah-vwar lah shehr duh POOL"
+            }
+          ],
+          "en": "to have goosebumps",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "J’ai la chair de poule.",
+              "en": "I have goosebumps."
+            },
+            {
+              "fr": "Cette musique me donne la chair de poule.",
+              "en": "This music gives me goosebumps."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "poser un lapin à",
+              "ipa": "poze ɛ̃ lapɛ̃ a",
+              "say": "poh-zay eh(n) lah-PEH(N) ah"
+            }
+          ],
+          "en": "to stand someone up",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Il m’a posé un lapin !",
+              "en": "He stood me up!"
+            },
+            {
+              "fr": "Elle a posé un lapin à Marc.",
+              "en": "She stood Marc up."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "avoir d’autres chats à fouetter",
+              "ipa": "avwaʁ dotʁ ʃa a fwɛte",
+              "say": "ah-vwar dohtr shah ah fweh-TAY"
+            }
+          ],
+          "en": "to have bigger fish to fry",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "J’ai d’autres chats à fouetter.",
+              "en": "I have bigger fish to fry."
+            },
+            {
+              "fr": "On a d’autres chats à fouetter.",
+              "en": "We have better things to do."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "quand on parle du loup",
+              "ipa": "kɑ̃t‿ɔ̃ paʁl dy lu",
+              "say": "kah(n)-toh(n) parl dew LOO"
+            }
+          ],
+          "en": "speak of the devil",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Tiens, quand on parle du loup !",
+              "en": "Look, speak of the devil!"
+            },
+            {
+              "fr": "Quand on parle du loup... bonjour Marc !",
+              "en": "Speak of the devil... hello Marc!"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "être une poule mouillée",
+              "ipa": "ɛtʁ yn pul muje",
+              "say": "etr ewn pool moo-YAY"
+            }
+          ],
+          "en": "to be a chicken",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Saute ! Tu es une poule mouillée ?",
+              "en": "Jump! Are you a chicken?"
+            },
+            {
+              "fr": "Je ne suis pas une poule mouillée.",
+              "en": "I’m not a chicken."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "avoir le cafard",
+              "ipa": "avwaʁ lə kafaʁ",
+              "say": "ah-vwar luh kah-FAR"
+            }
+          ],
+          "en": "to feel down",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "J’ai le cafard ce soir.",
+              "en": "I’m feeling down tonight."
+            },
+            {
+              "fr": "Elle a le cafard quand il pleut.",
+              "en": "She feels down when it rains."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "être têtu comme une mule",
+              "ipa": "ɛtʁ tɛty kɔm yn myl",
+              "say": "etr teh-tew kum ewn MEWL"
+            }
+          ],
+          "en": "to be stubborn as a mule",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Il est têtu comme une mule.",
+              "en": "He’s stubborn as a mule."
+            },
+            {
+              "fr": "Tu es têtue comme une mule !",
+              "en": "You’re stubborn as a mule! (to a woman)"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "faire d’une pierre deux coups",
+              "ipa": "fɛʁ dyn pjɛʁ dø ku",
+              "say": "fehr dewn pyehr duh KOO"
+            }
+          ],
+          "en": "to kill two birds with one stone",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "On fera d’une pierre deux coups.",
+              "en": "We’ll kill two birds with one stone."
+            },
+            {
+              "fr": "J’ai fait d’une pierre deux coups.",
+              "en": "I killed two birds with one stone."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "prendre le taureau par les cornes",
+              "ipa": "pʁɑ̃dʁ lə toʁo paʁ le kɔʁn",
+              "say": "prah(n)dr luh toh-roh par lay KORN"
+            }
+          ],
+          "en": "to take the bull by the horns",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Prends le taureau par les cornes !",
+              "en": "Take the bull by the horns!"
+            },
+            {
+              "fr": "Il a pris le taureau par les cornes.",
+              "en": "He took the bull by the horns."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "revenir à ses moutons",
+              "ipa": "ʁəvniʁ a se mutɔ̃",
+              "say": "ruhv-neer ah say moo-TOH(N)"
+            }
+          ],
+          "en": "to get back to the subject",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Revenons à nos moutons.",
+              "en": "Let’s get back to the subject."
+            },
+            {
+              "fr": "Bref, revenons à nos moutons.",
+              "en": "Anyway, back to what we were saying."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "il n’y a pas un chat",
+              "ipa": "il ni a paz‿ɛ̃ ʃa",
+              "say": "eel nee ah pah-zeh(n) SHAH"
+            }
+          ],
+          "en": "there’s not a soul",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Il n’y a pas un chat dans la rue.",
+              "en": "There’s not a soul in the street."
+            },
+            {
+              "fr": "Il n’y avait pas un chat au café.",
+              "en": "The café was deserted."
+            }
+          ]
+        }
+      ]
     }
   ]
 }
