@@ -147,6 +147,149 @@
           ]
         }
       ]
+    },
+    {
+      "title": "Furniture and fixtures",
+      "words": [
+        {
+          "forms": [
+            {
+              "fr": "la table",
+              "ipa": "la tabl",
+              "say": "lah TAHBL",
+              "gender": "f."
+            }
+          ],
+          "en": "the table",
+          "inDialogue": true,
+          "examples": [
+            {
+              "fr": "une table avec six chaises",
+              "en": "a table with six chairs",
+              "audio": "audio/02.13/14.mp3"
+            },
+            {
+              "fr": "Elles sont sur la table.",
+              "en": "They are on the table.",
+              "audio": "audio/02.03/03.mp3"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la chaise",
+              "ipa": "la ʃɛz",
+              "say": "lah SHEZ",
+              "gender": "f."
+            }
+          ],
+          "en": "the chair",
+          "inDialogue": true,
+          "examples": [
+            {
+              "fr": "La chaise est devant la table.",
+              "en": "The chair is in front of the table."
+            },
+            {
+              "fr": "Il y a quatre chaises.",
+              "en": "There are four chairs."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le lit",
+              "ipa": "lə li",
+              "say": "luh LEE",
+              "gender": "m."
+            }
+          ],
+          "en": "the bed",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Le lit est confortable.",
+              "en": "The bed is comfortable."
+            },
+            {
+              "fr": "Le chat est sur le lit.",
+              "en": "The cat is on the bed."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la lampe",
+              "ipa": "la lɑ̃p",
+              "say": "lah LAH(N)P",
+              "gender": "f.",
+              "audio": "audio/01.01/03.mp3"
+            }
+          ],
+          "en": "the lamp",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "une lampe bleue",
+              "en": "a blue lamp",
+              "audio": "audio/01.06/01-question.mp3"
+            },
+            {
+              "fr": "La lampe est sur la table.",
+              "en": "The lamp is on the table."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la fenêtre",
+              "ipa": "la fənɛtʁ",
+              "say": "lah fuh-NETR",
+              "gender": "f.",
+              "audio": "audio/01.01/04.mp3"
+            }
+          ],
+          "en": "the window",
+          "inDialogue": true,
+          "examples": [
+            {
+              "fr": "devant la grande fenêtre",
+              "en": "in front of the big window",
+              "audio": "audio/02.13/05.mp3"
+            },
+            {
+              "fr": "La chambre a une fenêtre.",
+              "en": "The bedroom has a window."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la porte",
+              "ipa": "la pɔʁt",
+              "say": "lah PORT",
+              "gender": "f."
+            }
+          ],
+          "en": "the door",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "La porte est blanche.",
+              "en": "The door is white."
+            },
+            {
+              "fr": "Il y a un chat devant la porte.",
+              "en": "There’s a cat in front of the door."
+            }
+          ]
+        }
+      ]
     }
   ]
 }
