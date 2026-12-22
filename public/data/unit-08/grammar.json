@@ -81,6 +81,30 @@
           "audio": "audio/11.08/03.mp3"
         }
       ]
+    },
+    {
+      "title": "3. Better and the best",
+      "body": [
+        "Bon does not take plus. “Better” is meilleur or meilleure, and “the best” is le meilleur or la meilleure.",
+        "For how someone does something, use mieux: Elle écrit mieux que lui."
+      ],
+      "examples": [
+        {
+          "fr": "Voici le meilleur plat de ce restaurant.",
+          "en": "Here’s the best dish in this restaurant.",
+          "audio": "audio/10.08/11.mp3"
+        },
+        {
+          "fr": "Elle écrit mieux que lui.",
+          "en": "She writes better than him.",
+          "audio": "audio/11.08/06.mp3"
+        },
+        {
+          "fr": "L’appartement de Nicole est le plus grand de l’immeuble.",
+          "en": "Nicole’s apartment is the biggest in the building.",
+          "audio": "audio/10.08/02.mp3"
+        }
+      ]
     }
   ],
   "expressions": []
