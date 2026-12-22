@@ -225,6 +225,30 @@
           "en": "Maybe he’ll come."
         }
       ]
+    },
+    {
+      "title": "7. Questions in careful French",
+      "body": [
+        "With a name or noun, say it first, then turn the verb and pronoun around: Marc est-il là ? In the past, turn only avoir or être."
+      ],
+      "examples": [
+        {
+          "fr": "Marc est-il arrivé ?",
+          "en": "Has Marc arrived?"
+        },
+        {
+          "fr": "Où votre frère habite-t-il ?",
+          "en": "Where does your brother live?"
+        },
+        {
+          "fr": "Pourquoi les enfants pleurent-ils ?",
+          "en": "Why are the children crying?"
+        },
+        {
+          "fr": "N’avez-vous pas compris ?",
+          "en": "Didn’t you understand?"
+        }
+      ]
     }
   ],
   "expressions": []
