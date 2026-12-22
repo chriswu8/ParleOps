@@ -96,6 +96,76 @@
           "audio": "audio/07.06/11.mp3"
         }
       ]
+    },
+    {
+      "type": "fill",
+      "title": "Fill in the blank",
+      "instructions": "Type the missing word. Missing accents are accepted, and the correct spelling is shown.",
+      "items": [
+        {
+          "fr": "Il boit du chocolat chaud tous les matins.",
+          "en": "He drinks hot chocolate every morning.",
+          "prompt": "Il boit ___ chocolat chaud tous les matins.",
+          "answer": "du",
+          "hint": "He drinks hot chocolate every morning.",
+          "audio": "audio/09.03/08.mp3"
+        },
+        {
+          "fr": "Bois de l’eau !",
+          "en": "Drink some water!",
+          "prompt": "Bois de ___ !",
+          "answer": "l’eau",
+          "hint": "Drink some water!",
+          "audio": "audio/11.13/04-question.mp3"
+        },
+        {
+          "fr": "Je ne veux pas de crème.",
+          "en": "I don’t want any cream.",
+          "prompt": "Je ne veux pas ___ crème.",
+          "answer": "de",
+          "hint": "I don’t want any cream.",
+          "audio": "audio/09.04/09.mp3"
+        },
+        {
+          "fr": "Tout le monde adore le fromage suisse.",
+          "en": "Everyone loves Swiss cheese.",
+          "prompt": "Tout le monde adore ___ fromage suisse.",
+          "answer": "le",
+          "hint": "Everyone loves Swiss cheese.",
+          "audio": "audio/09.03/03.mp3"
+        },
+        {
+          "fr": "Alex prend le bus aujourd’hui.",
+          "en": "Alex is taking the bus today.",
+          "prompt": "Alex ___ le bus aujourd’hui.",
+          "answer": "prend",
+          "hint": "Alex is taking the bus today. (prendre)",
+          "audio": "audio/09.02/03.mp3"
+        },
+        {
+          "fr": "Je bois une grande tasse de thé.",
+          "en": "I’m drinking a big cup of tea.",
+          "prompt": "Je ___ une grande tasse de thé.",
+          "answer": "bois",
+          "hint": "I’m drinking a big cup of tea. (boire)",
+          "audio": "audio/09.01/01.mp3"
+        },
+        {
+          "fr": "un kilo d’oranges",
+          "en": "a kilo of oranges",
+          "prompt": "un ___ d’oranges",
+          "answer": "kilo",
+          "hint": "a kilo of oranges",
+          "audio": "audio/09.04/03.mp3"
+        },
+        {
+          "fr": "Je voudrais un café.",
+          "en": "I’d like a coffee.",
+          "prompt": "Je ___ un café.",
+          "answer": "voudrais",
+          "hint": "I’d like a coffee."
+        }
+      ]
     }
   ]
 }
