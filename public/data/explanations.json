@@ -8198,5 +8198,390 @@
     "articles": [
       "casual-or-careful"
     ]
+  },
+  "pourquoi-pas": {
+    "headword": "pourquoi pas",
+    "words": [
+      {
+        "word": "pourquoi",
+        "en": "why"
+      },
+      {
+        "word": "pas",
+        "en": "not"
+      }
+    ],
+    "picture": {
+      "literal": "🤔",
+      "meaning": "🙂"
+    },
+    "meaning": "Why not. It can be a soft yes.",
+    "example": {
+      "fr": "Un pique-nique ? Pourquoi pas !",
+      "en": "A picnic? Why not!"
+    }
+  },
+  "sans-probleme": {
+    "headword": "sans problème",
+    "literal": "without problem",
+    "words": [
+      {
+        "word": "sans",
+        "en": "without"
+      },
+      {
+        "word": "problème",
+        "en": "problem"
+      }
+    ],
+    "picture": {
+      "literal": "👍",
+      "meaning": "😎"
+    },
+    "meaning": "No problem.",
+    "example": {
+      "fr": "Tu peux dormir ici, sans problème.",
+      "en": "You can sleep here, no problem."
+    },
+    "mistake": "French has no article here: *sans problème*, not *sans un problème*."
+  },
+  "pas-du-tout": {
+    "headword": "pas du tout",
+    "literal": "not of the all",
+    "words": [
+      {
+        "word": "pas",
+        "en": "not"
+      },
+      {
+        "word": "du",
+        "en": "of the (de + le)"
+      },
+      {
+        "word": "tout",
+        "en": "all"
+      }
+    ],
+    "picture": {
+      "literal": "🙅",
+      "meaning": "0️⃣"
+    },
+    "meaning": "Not at all.",
+    "example": {
+      "fr": "Il ne parle pas du tout anglais.",
+      "en": "He doesn’t speak English at all."
+    }
+  },
+  "pas-question": {
+    "headword": "pas question",
+    "literal": "not question",
+    "words": [
+      {
+        "word": "pas",
+        "en": "not"
+      },
+      {
+        "word": "question",
+        "en": "question"
+      }
+    ],
+    "picture": {
+      "literal": "🛑",
+      "meaning": "🙅"
+    },
+    "meaning": "No way, it’s out of the question. It is a firm no.",
+    "example": {
+      "fr": "Sortir avec cette fièvre ? Pas question !",
+      "en": "Go out with that fever? No way!"
+    },
+    "mistake": "It is strong. Say it to family and friends, not to your boss."
+  },
+  "jamais-de-la-vie": {
+    "headword": "jamais de la vie",
+    "literal": "never of the life",
+    "words": [
+      {
+        "word": "jamais",
+        "en": "never"
+      },
+      {
+        "word": "de",
+        "en": "of"
+      },
+      {
+        "word": "la",
+        "en": "the"
+      },
+      {
+        "word": "vie",
+        "en": "life"
+      }
+    ],
+    "picture": {
+      "literal": "🚫",
+      "meaning": "😤"
+    },
+    "meaning": "Never, not on your life.",
+    "example": {
+      "fr": "Vendre la maison ? Jamais de la vie !",
+      "en": "Sell the house? Never!"
+    },
+    "articles": [
+      "ne-pas"
+    ]
+  },
+  "ca-depend": {
+    "headword": "ça dépend",
+    "literal": "that depends",
+    "words": [
+      {
+        "word": "ça",
+        "en": "that"
+      },
+      {
+        "word": "dépend",
+        "en": "depends"
+      }
+    ],
+    "picture": {
+      "literal": "⚖️",
+      "meaning": "🤷"
+    },
+    "meaning": "It depends. Add *de* to say on what.",
+    "example": {
+      "fr": "Tu viens à pied ? Ça dépend de la pluie.",
+      "en": "Are you coming on foot? It depends on the rain."
+    },
+    "mistake": "Use *de*, not *sur*: *ça dépend de toi*. *Dépendre sur* comes from English."
+  },
+  "ca-m-est-egal": {
+    "headword": "ça m’est égal",
+    "literal": "that is equal to me",
+    "words": [
+      {
+        "word": "ça",
+        "en": "that"
+      },
+      {
+        "word": "m’",
+        "en": "to me"
+      },
+      {
+        "word": "est",
+        "en": "is"
+      },
+      {
+        "word": "égal",
+        "en": "equal"
+      }
+    ],
+    "picture": {
+      "literal": "⚖️",
+      "meaning": "🤷"
+    },
+    "meaning": "I don’t mind either way. Both choices weigh the same for you.",
+    "scene": {
+      "situation": "A couple chooses a restaurant.",
+      "lines": [
+        {
+          "speaker": "A",
+          "fr": "Pizza ou sushis ?",
+          "en": "Pizza or sushi?",
+          "voice": "female"
+        },
+        {
+          "speaker": "B",
+          "fr": "Ça m’est égal, choisis.",
+          "en": "I don’t mind, you choose.",
+          "voice": "male"
+        }
+      ],
+      "why": "He would be happy with either one."
+    },
+    "example": {
+      "fr": "Le prix leur est égal.",
+      "en": "They don’t care about the price."
+    },
+    "mistake": "The tone matters. Said coldly, it means “I don’t care”."
+  },
+  "aucune-idee": {
+    "headword": "aucune idée",
+    "words": [
+      {
+        "word": "aucune",
+        "en": "no, not any"
+      },
+      {
+        "word": "idée",
+        "en": "idea"
+      }
+    ],
+    "picture": {
+      "literal": "🧠",
+      "meaning": "🤷"
+    },
+    "meaning": "No idea.",
+    "example": {
+      "fr": "À quelle heure ? Aucune idée !",
+      "en": "What time? No idea!"
+    },
+    "mistake": "The full sentence is *je n’en ai aucune idée*."
+  },
+  "je-suis-desole": {
+    "headword": "je suis désolé",
+    "literal": "I am sorry",
+    "words": [
+      {
+        "word": "je",
+        "en": "I"
+      },
+      {
+        "word": "suis",
+        "en": "am"
+      },
+      {
+        "word": "désolé",
+        "en": "sorry"
+      }
+    ],
+    "picture": {
+      "literal": "🙏",
+      "meaning": "😔"
+    },
+    "meaning": "I’m sorry. It works for small and big things.",
+    "usage": "*Pardon* is for bumping into someone. *Désolé* is for an apology or bad news.",
+    "example": {
+      "fr": "Désolé, je n’ai pas compris.",
+      "en": "Sorry, I didn’t understand. (a man speaking)",
+      "voice": "male"
+    },
+    "mistake": "A woman writes *désolée*. It sounds the same."
+  },
+  "toutes-mes-excuses": {
+    "headword": "toutes mes excuses",
+    "literal": "all my excuses",
+    "words": [
+      {
+        "word": "toutes",
+        "en": "all"
+      },
+      {
+        "word": "mes",
+        "en": "my"
+      },
+      {
+        "word": "excuses",
+        "en": "excuses, apologies"
+      }
+    ],
+    "picture": {
+      "literal": "✉️",
+      "meaning": "🙇"
+    },
+    "meaning": "My apologies. It is polite and a little formal.",
+    "example": {
+      "fr": "Toutes mes excuses, madame, je me suis trompé.",
+      "en": "My apologies, ma’am, I made a mistake. (a man speaking)",
+      "voice": "male"
+    },
+    "mistake": "Do not say *je m’excuse* in formal situations. Some people feel you are forgiving yourself."
+  },
+  "ce-n-est-pas-grave": {
+    "headword": "ce n’est pas grave",
+    "literal": "it is not serious",
+    "words": [
+      {
+        "word": "ce",
+        "en": "it, that"
+      },
+      {
+        "word": "n’",
+        "en": "not (first part)"
+      },
+      {
+        "word": "est",
+        "en": "is"
+      },
+      {
+        "word": "pas",
+        "en": "not (second part)"
+      },
+      {
+        "word": "grave",
+        "en": "serious"
+      }
+    ],
+    "picture": {
+      "literal": "🩹",
+      "meaning": "🙂"
+    },
+    "meaning": "It doesn’t matter, don’t worry about it. Grave means serious.",
+    "scene": {
+      "situation": "Someone spills water.",
+      "lines": [
+        {
+          "speaker": "A",
+          "fr": "Oh, pardon !",
+          "en": "Oh, sorry!",
+          "voice": "female"
+        },
+        {
+          "speaker": "B",
+          "fr": "Ce n’est pas grave, c’est de l’eau.",
+          "en": "It doesn’t matter, it’s water.",
+          "voice": "male"
+        }
+      ],
+      "why": "It is a small accident and he is not upset."
+    },
+    "example": {
+      "fr": "Tu as cinq minutes de retard, ce n’est pas grave.",
+      "en": "You’re five minutes late, it doesn’t matter."
+    },
+    "mistake": "In casual speech you will hear *c’est pas grave*.",
+    "articles": [
+      "ne-pas"
+    ]
+  },
+  "ne-t-en-fais-pas": {
+    "headword": "ne t’en fais pas",
+    "literal": "do not make yourself any of it",
+    "words": [
+      {
+        "word": "ne",
+        "en": "not (first part)"
+      },
+      {
+        "word": "t’",
+        "en": "yourself"
+      },
+      {
+        "word": "en",
+        "en": "of it, about it"
+      },
+      {
+        "word": "fais",
+        "en": "make, do"
+      },
+      {
+        "word": "pas",
+        "en": "not (second part)"
+      }
+    ],
+    "picture": {
+      "literal": "😟",
+      "meaning": "🤗"
+    },
+    "meaning": "Don’t worry. It comes from *s’en faire*, to worry.",
+    "usage": "It is warm, for people you call *tu*. With *vous*, say *ne vous en faites pas*.",
+    "example": {
+      "fr": "Ne t’en fais pas, on a le temps.",
+      "en": "Don’t worry, we have time."
+    },
+    "mistake": "There is no logic in the separate words. Learn it as one block.",
+    "articles": [
+      "tu-or-vous",
+      "y-and-en"
+    ]
   }
 }
