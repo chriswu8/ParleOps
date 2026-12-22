@@ -2279,6 +2279,165 @@
           ]
         }
       ]
+    },
+    {
+      "title": "Useful phrases with être",
+      "extra": true,
+      "words": [
+        {
+          "forms": [
+            {
+              "fr": "être à l’heure",
+              "ipa": "ɛtʁ a lœʁ",
+              "say": "etr ah LUHR"
+            }
+          ],
+          "en": "to be on time",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Le train est à l’heure.",
+              "en": "The train is on time."
+            },
+            {
+              "fr": "Nous sommes toujours à l’heure.",
+              "en": "We’re always on time.",
+              "audio": "audio/02.07/07.mp3"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "être en avance",
+              "ipa": "ɛtʁ ɑ̃n‿avɑ̃s",
+              "say": "etr ah(n)-nah-VAH(N)SS"
+            }
+          ],
+          "en": "to be early",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Tu es en avance !",
+              "en": "You’re early!"
+            },
+            {
+              "fr": "Je suis souvent en avance.",
+              "en": "I’m often early."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "être de retour",
+              "ipa": "ɛtʁ də ʁətuʁ",
+              "say": "etr duh ruh-TOOR"
+            }
+          ],
+          "en": "to be back",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Je suis de retour !",
+              "en": "I’m back!"
+            },
+            {
+              "fr": "Marc est de retour lundi.",
+              "en": "Marc is back on Monday."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "être en vacances",
+              "ipa": "ɛtʁ ɑ̃ vakɑ̃s",
+              "say": "etr ah(n) vah-KAH(N)SS"
+            }
+          ],
+          "en": "to be on vacation",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Nous sommes en vacances.",
+              "en": "We’re on vacation."
+            },
+            {
+              "fr": "Elle est en vacances en France.",
+              "en": "She’s on vacation in France."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "être en train de",
+              "ipa": "ɛtʁ ɑ̃ tʁɛ̃ də",
+              "say": "etr ah(n) TREH(N) duh"
+            }
+          ],
+          "en": "to be in the middle of doing",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Je suis en train de manger.",
+              "en": "I’m in the middle of eating."
+            },
+            {
+              "fr": "Il est en train de travailler.",
+              "en": "He’s busy working."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "être prêt à",
+              "ipa": "ɛtʁ pʁɛ a",
+              "say": "etr PREH ah"
+            },
+            {
+              "fr": "être prête à",
+              "ipa": "ɛtʁ pʁɛt a",
+              "say": "etr PRET ah"
+            }
+          ],
+          "en": "to be ready to",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Il est prêt à partir.",
+              "en": "He’s ready to leave."
+            },
+            {
+              "fr": "Elle est prête à commencer.",
+              "en": "She’s ready to start."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "être sur le point de",
+              "ipa": "ɛtʁ syʁ lə pwɛ̃ də",
+              "say": "etr sewr luh PWEH(N) duh"
+            }
+          ],
+          "en": "to be about to",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Le film est sur le point de commencer.",
+              "en": "The movie is about to start."
+            },
+            {
+              "fr": "Nous sommes sur le point de partir.",
+              "en": "We’re about to leave."
+            }
+          ]
+        }
+      ]
     }
   ]
 }
