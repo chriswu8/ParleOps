@@ -8583,5 +8583,429 @@
       "tu-or-vous",
       "y-and-en"
     ]
+  },
+  "merci-mille-fois": {
+    "headword": "merci mille fois",
+    "literal": "thank you a thousand times",
+    "words": [
+      {
+        "word": "merci",
+        "en": "thank you"
+      },
+      {
+        "word": "mille",
+        "en": "thousand"
+      },
+      {
+        "word": "fois",
+        "en": "times"
+      }
+    ],
+    "picture": {
+      "literal": "🙏✖️1000",
+      "meaning": "😊"
+    },
+    "meaning": "Thank you so much. English says “a million”, French says “a thousand times”.",
+    "example": {
+      "fr": "Merci mille fois pour les fleurs !",
+      "en": "Thank you so much for the flowers!"
+    },
+    "mistake": "*Mille* never takes an s."
+  },
+  "c-est-gentil-de-ta-part": {
+    "headword": "c’est gentil de ta part",
+    "literal": "it is kind from your side",
+    "words": [
+      {
+        "word": "c’",
+        "en": "it, that"
+      },
+      {
+        "word": "est",
+        "en": "is"
+      },
+      {
+        "word": "gentil",
+        "en": "kind"
+      },
+      {
+        "word": "de",
+        "en": "of"
+      },
+      {
+        "word": "ta",
+        "en": "your"
+      },
+      {
+        "word": "part",
+        "en": "side, part"
+      }
+    ],
+    "picture": {
+      "literal": "🎁",
+      "meaning": "😊"
+    },
+    "meaning": "That’s kind of you.",
+    "example": {
+      "fr": "C’est gentil de votre part de m’aider.",
+      "en": "It’s kind of you to help me."
+    },
+    "mistake": "*Gentil* means kind, not “gentle”. With *vous*, say *de votre part*."
+  },
+  "je-vous-en-prie": {
+    "headword": "je vous en prie",
+    "literal": "I beg you of it",
+    "words": [
+      {
+        "word": "je",
+        "en": "I"
+      },
+      {
+        "word": "vous",
+        "en": "you"
+      },
+      {
+        "word": "en",
+        "en": "for it"
+      },
+      {
+        "word": "prie",
+        "en": "beg, pray"
+      }
+    ],
+    "picture": {
+      "literal": "🙏",
+      "meaning": "🤲"
+    },
+    "meaning": "You’re welcome, or “please, go ahead”. It is a polite answer to thanks, or an invitation.",
+    "scene": {
+      "situation": "A man holds a door open.",
+      "lines": [
+        {
+          "speaker": "A",
+          "fr": "Merci, monsieur.",
+          "en": "Thank you, sir.",
+          "voice": "female"
+        },
+        {
+          "speaker": "B",
+          "fr": "Je vous en prie.",
+          "en": "You’re welcome.",
+          "voice": "male"
+        }
+      ],
+      "why": "They do not know each other, so he uses the polite form."
+    },
+    "example": {
+      "fr": "Asseyez-vous, je vous en prie.",
+      "en": "Please, have a seat."
+    },
+    "mistake": "It is not the “please” of a request. To ask for a coffee, say *s’il vous plaît*.",
+    "articles": [
+      "y-and-en"
+    ]
+  },
+  "il-n-y-a-pas-de-quoi": {
+    "headword": "il n’y a pas de quoi",
+    "literal": "there is not of what",
+    "words": [
+      {
+        "word": "il",
+        "en": "it"
+      },
+      {
+        "word": "n’",
+        "en": "not (first part)"
+      },
+      {
+        "word": "y",
+        "en": "there"
+      },
+      {
+        "word": "a",
+        "en": "has"
+      },
+      {
+        "word": "pas",
+        "en": "not (second part)"
+      },
+      {
+        "word": "de",
+        "en": "of"
+      },
+      {
+        "word": "quoi",
+        "en": "what"
+      }
+    ],
+    "picture": {
+      "literal": "🙏",
+      "meaning": "🤗"
+    },
+    "meaning": "Don’t mention it. The idea is that there is no reason to thank me.",
+    "example": {
+      "fr": "Merci de ton aide. Il n’y a pas de quoi.",
+      "en": "Thanks for your help. Don’t mention it."
+    },
+    "mistake": "People often shorten it to *pas de quoi*.",
+    "articles": [
+      "y-and-en",
+      "ne-pas"
+    ]
+  },
+  "felicitations": {
+    "headword": "félicitations",
+    "picture": {
+      "literal": "🎓",
+      "meaning": "🎉"
+    },
+    "meaning": "Congratulations. Add *pour* + the good news.",
+    "example": {
+      "fr": "Félicitations aux jeunes mariés !",
+      "en": "Congratulations to the newlyweds!"
+    },
+    "mistake": "It is always plural as a wish."
+  },
+  "bon-courage": {
+    "headword": "bon courage",
+    "literal": "good courage",
+    "words": [
+      {
+        "word": "bon",
+        "en": "good"
+      },
+      {
+        "word": "courage",
+        "en": "courage"
+      }
+    ],
+    "picture": {
+      "literal": "💪",
+      "meaning": "🤞"
+    },
+    "meaning": "Hang in there, good luck with something hard.",
+    "usage": "Say it to someone facing work, an exam or a bad day. *Bonne chance* is for things that depend on luck.",
+    "scene": {
+      "situation": "A colleague has to stay late.",
+      "lines": [
+        {
+          "speaker": "B",
+          "fr": "J’ai encore trois heures de travail.",
+          "en": "I still have three hours of work.",
+          "voice": "male"
+        },
+        {
+          "speaker": "A",
+          "fr": "Bon courage !",
+          "en": "Hang in there!",
+          "voice": "female"
+        }
+      ],
+      "why": "He needs energy, not luck."
+    },
+    "example": {
+      "fr": "Bon courage pour ton examen !",
+      "en": "Good luck with your exam!"
+    },
+    "mistake": "Do not say it before a party or a vacation. It suggests that something will be hard."
+  },
+  "avoir-la-flemme": {
+    "headword": "avoir la flemme",
+    "literal": "to have the laziness",
+    "words": [
+      {
+        "word": "avoir",
+        "en": "to have"
+      },
+      {
+        "word": "la",
+        "en": "the"
+      },
+      {
+        "word": "flemme",
+        "en": "laziness"
+      }
+    ],
+    "picture": {
+      "literal": "🛋️",
+      "meaning": "🥱"
+    },
+    "meaning": "Not to feel like making the effort.",
+    "register": "casual",
+    "scene": {
+      "situation": "Dishes are waiting in the sink.",
+      "lines": [
+        {
+          "speaker": "A",
+          "fr": "Tu fais la vaisselle ?",
+          "en": "Are you doing the dishes?",
+          "voice": "female"
+        },
+        {
+          "speaker": "B",
+          "fr": "Plus tard, j’ai la flemme.",
+          "en": "Later, I can’t be bothered.",
+          "voice": "male"
+        }
+      ],
+      "why": "He could do them, but he does not have the energy."
+    },
+    "example": {
+      "fr": "J’avais la flemme de sortir.",
+      "en": "I couldn’t be bothered to go out."
+    },
+    "mistake": "Use it with friends. Do not say it to your boss.",
+    "articles": [
+      "casual-or-careful"
+    ]
+  },
+  "laisse-tomber": {
+    "headword": "laisse tomber",
+    "literal": "let fall",
+    "words": [
+      {
+        "word": "laisse",
+        "en": "let, leave"
+      },
+      {
+        "word": "tomber",
+        "en": "to fall"
+      }
+    ],
+    "picture": {
+      "literal": "🤲⬇️",
+      "meaning": "🤷"
+    },
+    "meaning": "Forget it, drop it.",
+    "register": "casual",
+    "example": {
+      "fr": "C’est trop compliqué, laisse tomber.",
+      "en": "It’s too complicated, forget it."
+    },
+    "mistake": "It can also mean to drop an object: *j’ai laissé tomber mon verre*.",
+    "articles": [
+      "casual-or-careful",
+      "words-built-from-words"
+    ]
+  },
+  "en-avoir-marre-de": {
+    "headword": "en avoir marre de",
+    "literal": "to have enough of it",
+    "words": [
+      {
+        "word": "en",
+        "en": "of it"
+      },
+      {
+        "word": "avoir",
+        "en": "to have"
+      },
+      {
+        "word": "marre",
+        "en": "enough"
+      },
+      {
+        "word": "de",
+        "en": "of"
+      }
+    ],
+    "picture": {
+      "literal": "😤",
+      "meaning": "✋"
+    },
+    "meaning": "To be fed up with something.",
+    "register": "casual",
+    "example": {
+      "fr": "On en a marre de ce travail.",
+      "en": "We’re fed up with this job."
+    },
+    "mistake": "*Marre* is only used in this phrase. Do not use it alone as an adjective.",
+    "articles": [
+      "y-and-en",
+      "casual-or-careful"
+    ]
+  },
+  "sans-blague": {
+    "headword": "sans blague",
+    "literal": "without joke",
+    "words": [
+      {
+        "word": "sans",
+        "en": "without"
+      },
+      {
+        "word": "blague",
+        "en": "joke"
+      }
+    ],
+    "picture": {
+      "literal": "🤡",
+      "meaning": "😲"
+    },
+    "meaning": "No kidding!",
+    "register": "casual",
+    "example": {
+      "fr": "Sans blague, tu l’as rencontrée ?",
+      "en": "No kidding, you met her?"
+    },
+    "articles": [
+      "casual-or-careful"
+    ]
+  },
+  "rien-de-special": {
+    "headword": "rien de spécial",
+    "literal": "nothing of special",
+    "words": [
+      {
+        "word": "rien",
+        "en": "nothing"
+      },
+      {
+        "word": "de",
+        "en": "of"
+      },
+      {
+        "word": "spécial",
+        "en": "special"
+      }
+    ],
+    "picture": {
+      "literal": "📅",
+      "meaning": "😐"
+    },
+    "meaning": "Nothing special.",
+    "example": {
+      "fr": "Quoi de neuf ? Rien de spécial.",
+      "en": "What’s new? Nothing special."
+    },
+    "mistake": "After *rien*, always put *de* before the adjective."
+  },
+  "a-cause-de": {
+    "headword": "à cause de",
+    "literal": "at cause of",
+    "words": [
+      {
+        "word": "à",
+        "en": "at"
+      },
+      {
+        "word": "cause",
+        "en": "cause"
+      },
+      {
+        "word": "de",
+        "en": "of"
+      }
+    ],
+    "picture": {
+      "literal": "🌧️",
+      "meaning": "😕"
+    },
+    "meaning": "Because of, usually for something bad.",
+    "example": {
+      "fr": "L’avion est en retard à cause du brouillard.",
+      "en": "The plane is late because of the fog."
+    },
+    "mistake": "*À cause de* comes before a noun, *parce que* before a sentence. For a good *cause*, use *grâce à*."
   }
 }
