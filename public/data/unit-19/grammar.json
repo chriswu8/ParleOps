@@ -113,6 +113,30 @@
           "en": "He whispers for fear of waking her."
         }
       ]
+    },
+    {
+      "title": "5. It is Marc who...: c’est... qui, c’est... que",
+      "body": [
+        "English stresses a word by saying it louder. French puts it between c’est and qui or que. Use qui if it does the action and que for everything else."
+      ],
+      "examples": [
+        {
+          "fr": "C’est Marc qui a téléphoné.",
+          "en": "It was Marc who called."
+        },
+        {
+          "fr": "C’est demain que je pars.",
+          "en": "It’s tomorrow that I’m leaving."
+        },
+        {
+          "fr": "C’est moi qui ai fait le dessert.",
+          "en": "I’m the one who made the dessert."
+        },
+        {
+          "fr": "Ce que j’aime, c’est le silence.",
+          "en": "What I like is silence."
+        }
+      ]
     }
   ],
   "expressions": []
