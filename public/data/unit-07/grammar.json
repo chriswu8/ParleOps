@@ -206,6 +206,27 @@
           "audio": "audio/06.12/09.mp3"
         }
       ]
+    },
+    {
+      "title": "6. Me, you, him, her: moi, toi, lui, elle",
+      "body": [
+        "After a preposition, or alone, use the strong forms: moi, toi, lui, elle, nous, vous, eux, elles.",
+        "Use them to stress who you mean too: Moi, je reste. With être à they show who owns something: C’est à moi."
+      ],
+      "examples": [
+        {
+          "fr": "Tu viens avec nous ?",
+          "en": "Are you coming with us?"
+        },
+        {
+          "fr": "Ce livre est à lui.",
+          "en": "This book is his."
+        },
+        {
+          "fr": "Moi, j’adore ma famille.",
+          "en": "Me, I love my family."
+        }
+      ]
     }
   ],
   "expressions": [
