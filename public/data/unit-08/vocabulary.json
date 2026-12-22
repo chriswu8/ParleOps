@@ -3254,6 +3254,222 @@
           ]
         }
       ]
+    },
+    {
+      "title": "Giving and opening",
+      "extra": true,
+      "words": [
+        {
+          "forms": [
+            {
+              "fr": "offrir",
+              "ipa": "ɔfʁiʁ",
+              "say": "oh-FREER"
+            }
+          ],
+          "en": "to offer, to give",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "J’offre un foulard à Mamie.",
+              "en": "I’m giving Grandma a scarf."
+            },
+            {
+              "fr": "Il m’offre un café.",
+              "en": "He’s buying me a coffee."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "ouvrir",
+              "ipa": "uvʁiʁ",
+              "say": "oo-VREER"
+            }
+          ],
+          "en": "to open",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Le magasin ouvre à dix heures.",
+              "en": "The store opens at ten."
+            },
+            {
+              "fr": "Ouvrez la porte.",
+              "en": "Open the door."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "couvrir",
+              "ipa": "kuvʁiʁ",
+              "say": "koo-VREER"
+            }
+          ],
+          "en": "to cover",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Je couvre la table.",
+              "en": "I’m covering the table."
+            },
+            {
+              "fr": "La neige couvre la rue.",
+              "en": "Snow covers the street."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "découvrir",
+              "ipa": "dekuvʁiʁ",
+              "say": "day-koo-VREER"
+            }
+          ],
+          "en": "to discover",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Je découvre la ville.",
+              "en": "I’m discovering the city."
+            },
+            {
+              "fr": "Elle découvre un beau magasin.",
+              "en": "She discovers a lovely store."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "souffrir",
+              "ipa": "sufʁiʁ",
+              "say": "soo-FREER"
+            }
+          ],
+          "en": "to suffer",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Je souffre du froid.",
+              "en": "I suffer from the cold."
+            },
+            {
+              "fr": "Il souffre beaucoup.",
+              "en": "He’s suffering a lot."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "montrer",
+              "ipa": "mɔ̃tʁe",
+              "say": "moh(n)-TRAY"
+            }
+          ],
+          "en": "to show",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Montrez-moi la robe.",
+              "en": "Show me the dress."
+            },
+            {
+              "fr": "Elle montre son sac à Marc.",
+              "en": "She’s showing Marc her bag."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "donner",
+              "ipa": "dɔne",
+              "say": "doh-NAY"
+            }
+          ],
+          "en": "to give",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Je donne ma vieille veste.",
+              "en": "I’m giving away my old jacket."
+            },
+            {
+              "fr": "Donnez-moi votre taille.",
+              "en": "Give me your size."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "demander",
+              "ipa": "dəmɑ̃de",
+              "say": "duh-mah(n)-DAY"
+            }
+          ],
+          "en": "to ask, to ask for",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Je demande le prix.",
+              "en": "I’m asking the price."
+            },
+            {
+              "fr": "Il demande un rabais.",
+              "en": "He’s asking for a discount."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "prêter",
+              "ipa": "pʁɛte",
+              "say": "preh-TAY"
+            }
+          ],
+          "en": "to lend",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Tu me prêtes ton parapluie ?",
+              "en": "Will you lend me your umbrella?"
+            },
+            {
+              "fr": "Je prête mon manteau à David.",
+              "en": "I’m lending David my coat."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "téléphoner à",
+              "ipa": "telefɔne a",
+              "say": "tay-lay-foh-NAY ah"
+            }
+          ],
+          "en": "to phone",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Elle téléphone à sa sœur.",
+              "en": "She’s phoning her sister."
+            },
+            {
+              "fr": "Je vous téléphone demain.",
+              "en": "I’ll phone you tomorrow."
+            }
+          ]
+        }
+      ]
     }
   ]
 }
