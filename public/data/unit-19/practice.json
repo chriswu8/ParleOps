@@ -69,6 +69,55 @@
           "answer": "He’ll probably come."
         }
       ]
+    },
+    {
+      "type": "fill",
+      "title": "Fill in the blank",
+      "instructions": "Type the missing word. Missing accents are accepted, and the correct spelling is shown.",
+      "items": [
+        {
+          "fr": "À mon avis, c’est trop cher.",
+          "en": "In my opinion, it’s too expensive.",
+          "prompt": "À mon ___, c’est trop cher.",
+          "answer": "avis",
+          "hint": "In my opinion, it’s too expensive."
+        },
+        {
+          "fr": "Bien qu’il soit tard, je travaille.",
+          "en": "Although it’s late, I’m working.",
+          "prompt": "Bien qu’il ___ tard, je travaille.",
+          "answer": "soit",
+          "hint": "Although it’s late, I’m working. (être)"
+        },
+        {
+          "fr": "On sort malgré la pluie.",
+          "en": "We’re going out in spite of the rain.",
+          "prompt": "On sort ___ la pluie.",
+          "answer": "malgré",
+          "hint": "We’re going out in spite of the rain."
+        },
+        {
+          "fr": "C’est Marc qui a téléphoné.",
+          "en": "It was Marc who called.",
+          "prompt": "C’est Marc ___ a téléphoné.",
+          "answer": "qui",
+          "hint": "It was Marc who called. (qui or que)"
+        },
+        {
+          "fr": "J’ai beau chercher, je ne trouve rien.",
+          "en": "However hard I look, I find nothing.",
+          "prompt": "J’ai ___ chercher, je ne trouve rien.",
+          "answer": "beau",
+          "hint": "However hard I look, I find nothing."
+        },
+        {
+          "fr": "Je suis d’accord avec toi.",
+          "en": "I agree with you.",
+          "prompt": "Je suis ___ avec toi.",
+          "answer": "d’accord",
+          "hint": "I agree with you."
+        }
+      ]
     }
   ]
 }
