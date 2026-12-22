@@ -331,6 +331,71 @@
           "en": "Yesterday the sea was calm."
         }
       ]
+    },
+    {
+      "title": "7. Same sound, different word",
+      "body": [
+        "Many short words sound the same. Only the spelling tells you which one it is. Replace the word to check: if avait fits, write a, not à.",
+        "Longer sets exist too: vert (green), verre (glass), vers (toward) and ver (worm) all sound like VEHR."
+      ],
+      "table": {
+        "headers": [
+          "Sound",
+          "Words"
+        ],
+        "rows": [
+          [
+            "ah",
+            "a (has), à (to)"
+          ],
+          [
+            "oo",
+            "ou (or), où (where)"
+          ],
+          [
+            "suh",
+            "ce (this), se (himself, herself)"
+          ],
+          [
+            "say",
+            "ces (these), ses (his, her), c’est (it’s)"
+          ],
+          [
+            "soh(n)",
+            "son (his, her), sont (are)"
+          ],
+          [
+            "mehr",
+            "la mer (sea), la mère (mother), le maire (mayor)"
+          ],
+          [
+            "sah(n)",
+            "sans (without), cent (hundred), le sang (blood)"
+          ],
+          [
+            "foh",
+            "il faut (must), faux (false)"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "fr": "Il a mal à la tête.",
+          "en": "He has a headache."
+        },
+        {
+          "fr": "Ils sont chez son frère.",
+          "en": "They are at his brother’s place."
+        },
+        {
+          "fr": "Ses amis disent que c’est ce soir.",
+          "en": "Her friends say it’s tonight."
+        },
+        {
+          "fr": "Le ver vert va vers le verre.",
+          "en": "The green worm goes toward the glass."
+        }
+      ]
     }
   ],
   "expressions": []
