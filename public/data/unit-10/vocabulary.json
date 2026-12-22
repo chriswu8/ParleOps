@@ -1511,6 +1511,188 @@
           ]
         }
       ]
+    },
+    {
+      "title": "Indoor sports",
+      "extra": true,
+      "words": [
+        {
+          "forms": [
+            {
+              "fr": "la gymnastique",
+              "ipa": "la ʒimnastik",
+              "say": "lah zheem-nahss-TEEK",
+              "gender": "f."
+            }
+          ],
+          "en": "gymnastics",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Elle a fait de la gymnastique.",
+              "en": "She did gymnastics."
+            },
+            {
+              "fr": "un cours de gymnastique",
+              "en": "a gymnastics class"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le yoga",
+              "ipa": "lə jɔɡa",
+              "say": "luh yoh-GAH",
+              "gender": "m."
+            }
+          ],
+          "en": "yoga",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "J’ai fait du yoga hier soir.",
+              "en": "I did yoga last night."
+            },
+            {
+              "fr": "Le yoga me calme.",
+              "en": "Yoga calms me."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le saut en hauteur",
+              "ipa": "lə so ɑ̃ otœʁ",
+              "say": "luh soh ah(n) oh-TUHR",
+              "gender": "m."
+            }
+          ],
+          "en": "the high jump",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Il a gagné le saut en hauteur.",
+              "en": "He won the high jump."
+            },
+            {
+              "fr": "un beau saut en hauteur",
+              "en": "a fine high jump"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "l’escrime",
+              "ipa": "lɛskʁim",
+              "say": "less-KREEM",
+              "gender": "f."
+            }
+          ],
+          "en": "fencing",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Ils ont fait de l’escrime.",
+              "en": "They did some fencing."
+            },
+            {
+              "fr": "L’escrime est élégante.",
+              "en": "Fencing is elegant."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "les arts martiaux",
+              "ipa": "lez‿aʁ maʁsjo",
+              "say": "lay-zar mar-SYOH",
+              "gender": "m."
+            }
+          ],
+          "en": "martial arts",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "J’ai essayé les arts martiaux.",
+              "en": "I tried martial arts."
+            },
+            {
+              "fr": "un film d’arts martiaux",
+              "en": "a martial arts movie"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le karaté",
+              "ipa": "lə kaʁate",
+              "say": "luh kah-rah-TAY",
+              "gender": "m."
+            }
+          ],
+          "en": "karate",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Elle a fait du karaté pendant dix ans.",
+              "en": "She did karate for ten years."
+            },
+            {
+              "fr": "un cours de karaté",
+              "en": "a karate class"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le jujitsu",
+              "ipa": "lə ʒyʒitsy",
+              "say": "luh zhew-zheet-SEW",
+              "gender": "m."
+            }
+          ],
+          "en": "jujitsu",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Il a appris le jujitsu au Japon.",
+              "en": "He learned jujitsu in Japan."
+            },
+            {
+              "fr": "Le jujitsu est un art martial.",
+              "en": "Jujitsu is a martial art."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le tai-chi",
+              "ipa": "lə tajʃi",
+              "say": "luh tah-ee-SHEE",
+              "gender": "m."
+            }
+          ],
+          "en": "tai chi",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Mamie a fait du tai-chi au parc.",
+              "en": "Grandma did tai chi in the park."
+            },
+            {
+              "fr": "Le tai-chi est lent.",
+              "en": "Tai chi is slow."
+            }
+          ]
+        }
+      ]
     }
   ]
 }
