@@ -2347,6 +2347,330 @@
           ]
         }
       ]
+    },
+    {
+      "title": "Jobs: science and thinking",
+      "extra": true,
+      "words": [
+        {
+          "forms": [
+            {
+              "fr": "le scientifique",
+              "ipa": "lə sjɑ̃tifik",
+              "say": "luh syah(n)-tee-FEEK",
+              "gender": "m."
+            },
+            {
+              "fr": "la scientifique",
+              "ipa": "la sjɑ̃tifik",
+              "say": "lah syah(n)-tee-FEEK",
+              "gender": "f."
+            }
+          ],
+          "en": "the scientist",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Le scientifique travaille au laboratoire.",
+              "en": "The scientist works in the laboratory."
+            },
+            {
+              "fr": "Elle est scientifique.",
+              "en": "She’s a scientist."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le chercheur",
+              "ipa": "lə ʃɛʁʃœʁ",
+              "say": "luh shehr-SHUHR",
+              "gender": "m."
+            },
+            {
+              "fr": "la chercheuse",
+              "ipa": "la ʃɛʁʃøz",
+              "say": "lah shehr-SHUHZ",
+              "gender": "f."
+            }
+          ],
+          "en": "the researcher",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Le chercheur écrit un article.",
+              "en": "The researcher is writing an article."
+            },
+            {
+              "fr": "Ma mère est chercheuse.",
+              "en": "My mother is a researcher."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "l’informaticien",
+              "ipa": "lɛ̃fɔʁmatisjɛ̃",
+              "say": "leh(n)-for-mah-tee-SYEH(N)",
+              "gender": "m."
+            },
+            {
+              "fr": "l’informaticienne",
+              "ipa": "lɛ̃fɔʁmatisjɛn",
+              "say": "leh(n)-for-mah-tee-SYEN",
+              "gender": "f."
+            }
+          ],
+          "en": "the software engineer",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Mon frère est informaticien.",
+              "en": "My brother is a software engineer."
+            },
+            {
+              "fr": "L’informaticienne aide Marc.",
+              "en": "The software engineer is helping Marc."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "l’architecte",
+              "ipa": "laʁʃitɛkt",
+              "say": "lar-shee-TEKT",
+              "gender": "m."
+            }
+          ],
+          "en": "the architect",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "L’architecte dessine une maison.",
+              "en": "The architect is drawing a house."
+            },
+            {
+              "fr": "Elle est architecte.",
+              "en": "She’s an architect."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le biologiste",
+              "ipa": "lə bjɔlɔʒist",
+              "say": "luh byoh-loh-ZHEEST",
+              "gender": "m."
+            },
+            {
+              "fr": "la biologiste",
+              "ipa": "la bjɔlɔʒist",
+              "say": "lah byoh-loh-ZHEEST",
+              "gender": "f."
+            }
+          ],
+          "en": "the biologist",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Le biologiste étudie les plantes.",
+              "en": "The biologist studies plants."
+            },
+            {
+              "fr": "Elle est biologiste.",
+              "en": "She’s a biologist."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le chimiste",
+              "ipa": "lə ʃimist",
+              "say": "luh shee-MEEST",
+              "gender": "m."
+            },
+            {
+              "fr": "la chimiste",
+              "ipa": "la ʃimist",
+              "say": "lah shee-MEEST",
+              "gender": "f."
+            }
+          ],
+          "en": "the chemist",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Le chimiste porte des lunettes.",
+              "en": "The chemist wears glasses."
+            },
+            {
+              "fr": "Sa femme est chimiste.",
+              "en": "His wife is a chemist."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le physicien",
+              "ipa": "lə fizisjɛ̃",
+              "say": "luh fee-zee-SYEH(N)",
+              "gender": "m."
+            },
+            {
+              "fr": "la physicienne",
+              "ipa": "la fizisjɛn",
+              "say": "lah fee-zee-SYEN",
+              "gender": "f."
+            }
+          ],
+          "en": "the physicist",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "C’est un physicien célèbre.",
+              "en": "He’s a famous physicist."
+            },
+            {
+              "fr": "Marie Curie était physicienne.",
+              "en": "Marie Curie was a physicist."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "l’astronome",
+              "ipa": "lastʁɔnɔm",
+              "say": "lahss-troh-NUM",
+              "gender": "m."
+            }
+          ],
+          "en": "the astronomer",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "L’astronome regarde le ciel.",
+              "en": "The astronomer is looking at the sky."
+            },
+            {
+              "fr": "Elle rêve d’être astronome.",
+              "en": "She dreams of being an astronomer."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "l’archéologue",
+              "ipa": "laʁkeɔlɔɡ",
+              "say": "lar-kay-oh-LUG",
+              "gender": "m."
+            }
+          ],
+          "en": "the archeologist",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "L’archéologue travaille en Égypte.",
+              "en": "The archeologist works in Egypt."
+            },
+            {
+              "fr": "Ma tante est archéologue.",
+              "en": "My aunt is an archeologist."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le paléontologue",
+              "ipa": "lə paleɔ̃tɔlɔɡ",
+              "say": "luh pah-lay-oh(n)-toh-LUG",
+              "gender": "m."
+            },
+            {
+              "fr": "la paléontologue",
+              "ipa": "la paleɔ̃tɔlɔɡ",
+              "say": "lah pah-lay-oh(n)-toh-LUG",
+              "gender": "f."
+            }
+          ],
+          "en": "the paleontologist",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Le paléontologue cherche des dinosaures.",
+              "en": "The paleontologist is looking for dinosaurs."
+            },
+            {
+              "fr": "Elle est paléontologue.",
+              "en": "She’s a paleontologist."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "l’historien",
+              "ipa": "listɔʁjɛ̃",
+              "say": "leess-toh-RYEH(N)",
+              "gender": "m."
+            },
+            {
+              "fr": "l’historienne",
+              "ipa": "listɔʁjɛn",
+              "say": "leess-toh-RYEN",
+              "gender": "f."
+            }
+          ],
+          "en": "the historian",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "L’historien écrit sur la guerre.",
+              "en": "The historian writes about the war."
+            },
+            {
+              "fr": "Elle est historienne.",
+              "en": "She’s a historian."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le philosophe",
+              "ipa": "lə filozɔf",
+              "say": "luh fee-loh-ZUF",
+              "gender": "m."
+            },
+            {
+              "fr": "la philosophe",
+              "ipa": "la filozɔf",
+              "say": "lah fee-loh-ZUF",
+              "gender": "f."
+            }
+          ],
+          "en": "the philosopher",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Le philosophe pose une question.",
+              "en": "The philosopher asks a question."
+            },
+            {
+              "fr": "Simone de Beauvoir était philosophe.",
+              "en": "Simone de Beauvoir was a philosopher."
+            }
+          ]
+        }
+      ]
     }
   ]
 }
