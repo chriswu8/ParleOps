@@ -624,6 +624,62 @@
       ],
       "mistake": "*Je sais* Marc. You cannot *savoir* a person. And “I can swim” is *je sais nager*, because it is a skill you learned.",
       "lesson": "unit-09/grammar/savoir-or-connaitre"
+    },
+    {
+      "slug": "four-ways-to-leave",
+      "title": "To leave: partir, sortir, quitter or laisser?",
+      "summary": "Four French verbs for one English word.",
+      "group": "Meaning behind the words",
+      "body": [
+        {
+          "text": "English “leave” does a lot of work. French splits it by what you leave, and how."
+        },
+        {
+          "table": {
+            "headers": [
+              "Verb",
+              "Use it when",
+              "Example"
+            ],
+            "rows": [
+              [
+                "partir",
+                "you go away",
+                "Je pars demain."
+              ],
+              [
+                "sortir",
+                "you go out of a place, or out for fun",
+                "Je sors de la maison."
+              ],
+              [
+                "quitter",
+                "you leave a place or a person, and name it",
+                "Je quitte la maison."
+              ],
+              [
+                "laisser",
+                "something stays behind",
+                "Je laisse mes clés ici."
+              ]
+            ]
+          }
+        },
+        {
+          "examples": [
+            {
+              "fr": "Elle quitte le bureau à six heures.",
+              "en": "She leaves the office at six."
+            },
+            {
+              "fr": "J’ai laissé mon sac dans le train.",
+              "en": "I left my bag on the train."
+            }
+          ]
+        }
+      ],
+      "mistake": "*Je quitte* alone. *Quitter* needs a place or a person after it. With nothing after, say *je pars*.",
+      "lesson": "unit-09/grammar/four-ways-to-say-leave"
     }
   ]
 }
