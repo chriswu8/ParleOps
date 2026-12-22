@@ -163,6 +163,27 @@
           "en": "I don’t think she understands."
         }
       ]
+    },
+    {
+      "title": "4. Before, so that, although",
+      "body": [
+        "Avant que, pour que, bien que, jusqu’à ce que and à condition que take the subjunctive. Après que and parce que do not.",
+        "If both actions have the same person, use the full verb with no que: Je veux partir. Mange avant de partir."
+      ],
+      "examples": [
+        {
+          "fr": "Viens avant qu’il soit trop tard.",
+          "en": "Come before it’s too late."
+        },
+        {
+          "fr": "Bien qu’elle soit fatiguée, elle sort.",
+          "en": "Although she’s tired, she’s going out."
+        },
+        {
+          "fr": "Attends ici jusqu’à ce que je revienne.",
+          "en": "Wait here until I come back."
+        }
+      ]
     }
   ],
   "expressions": []
