@@ -85,6 +85,26 @@
           "en": "She wanted to know what was going on."
         }
       ]
+    },
+    {
+      "title": "4. Passing on a request",
+      "body": [
+        "A command becomes de + the basic verb. For “not to”, use de ne pas + the verb."
+      ],
+      "examples": [
+        {
+          "fr": "Dis-lui de venir.",
+          "en": "Tell him to come."
+        },
+        {
+          "fr": "Elle m’a demandé de l’aider.",
+          "en": "She asked me to help her."
+        },
+        {
+          "fr": "Je t’ai dit de ne pas toucher !",
+          "en": "I told you not to touch!"
+        }
+      ]
     }
   ],
   "expressions": []
