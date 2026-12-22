@@ -411,6 +411,119 @@
           ]
         }
       ]
+    },
+    {
+      "title": "Getting around",
+      "words": [
+        {
+          "forms": [
+            {
+              "fr": "aller",
+              "ipa": "ale",
+              "say": "ah-LAY"
+            }
+          ],
+          "en": "to go",
+          "inDialogue": true,
+          "examples": [
+            {
+              "fr": "Nous préférons aller à pied.",
+              "en": "We prefer to go on foot.",
+              "audio": "audio/07.09/02.mp3"
+            },
+            {
+              "fr": "Je vais au parc.",
+              "en": "I’m going to the park."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "tourner",
+              "ipa": "tuʁne",
+              "say": "toor-NAY"
+            }
+          ],
+          "en": "to turn",
+          "inDialogue": true,
+          "examples": [
+            {
+              "fr": "Tournez à gauche.",
+              "en": "Turn left."
+            },
+            {
+              "fr": "Tu tournes à droite après la banque.",
+              "en": "You turn right after the bank."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "traverser",
+              "ipa": "tʁavɛʁse",
+              "say": "trah-vehr-SAY"
+            }
+          ],
+          "en": "to cross",
+          "inDialogue": true,
+          "examples": [
+            {
+              "fr": "Traversez la rue.",
+              "en": "Cross the street."
+            },
+            {
+              "fr": "Nous traversons le parc.",
+              "en": "We’re crossing the park."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "chercher",
+              "ipa": "ʃɛʁʃe",
+              "say": "shehr-SHAY"
+            }
+          ],
+          "en": "to look for",
+          "inDialogue": true,
+          "examples": [
+            {
+              "fr": "Que cherchent les enfants ?",
+              "en": "What are the children looking for?",
+              "audio": "audio/03.11/02.mp3"
+            },
+            {
+              "fr": "Je cherche la poste.",
+              "en": "I’m looking for the post office."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "à pied",
+              "ipa": "a pje",
+              "say": "ah PYAY"
+            }
+          ],
+          "en": "on foot",
+          "inDialogue": true,
+          "examples": [
+            {
+              "fr": "Nous allons à pied au supermarché ?",
+              "en": "Are we walking to the supermarket?",
+              "audio": "audio/06.09/04.mp3"
+            },
+            {
+              "fr": "C’est à dix minutes à pied.",
+              "en": "It’s ten minutes on foot."
+            }
+          ]
+        }
+      ]
     }
   ]
 }
