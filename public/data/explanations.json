@@ -9336,5 +9336,369 @@
       "y-and-en",
       "verbs-with-se"
     ]
+  },
+  "s-en-sortir": {
+    "headword": "s’en sortir",
+    "literal": "to get oneself out of it",
+    "words": [
+      {
+        "word": "s’",
+        "en": "oneself"
+      },
+      {
+        "word": "en",
+        "en": "out of it"
+      },
+      {
+        "word": "sortir",
+        "en": "to go out"
+      }
+    ],
+    "picture": {
+      "literal": "🕳️⬆️",
+      "meaning": "💪"
+    },
+    "meaning": "To manage, or to come through something hard.",
+    "example": {
+      "fr": "Avec un plan, on s’en sortira.",
+      "en": "With a plan, we’ll manage."
+    },
+    "articles": [
+      "y-and-en",
+      "verbs-with-se"
+    ]
+  },
+  "s-en-occuper": {
+    "headword": "s’en occuper",
+    "literal": "to occupy oneself with it",
+    "words": [
+      {
+        "word": "s’",
+        "en": "oneself"
+      },
+      {
+        "word": "en",
+        "en": "of it"
+      },
+      {
+        "word": "occuper",
+        "en": "to keep busy"
+      }
+    ],
+    "picture": {
+      "literal": "📋",
+      "meaning": "👌"
+    },
+    "meaning": "To take care of something. *En* stands for the task.",
+    "example": {
+      "fr": "Et les billets ? Marc s’en occupe.",
+      "en": "And the tickets? Marc’s taking care of it."
+    },
+    "mistake": "With a named thing, use *de* and no *en*: *je m’occupe des billets*.",
+    "articles": [
+      "y-and-en",
+      "verbs-with-se"
+    ]
+  },
+  "s-en-faire": {
+    "headword": "s’en faire",
+    "literal": "to make oneself some of it",
+    "words": [
+      {
+        "word": "s’",
+        "en": "oneself"
+      },
+      {
+        "word": "en",
+        "en": "about it"
+      },
+      {
+        "word": "faire",
+        "en": "to make, to do"
+      }
+    ],
+    "picture": {
+      "literal": "💭",
+      "meaning": "😟"
+    },
+    "meaning": "To worry. You will meet it most in *ne t’en fais pas*.",
+    "example": {
+      "fr": "Mes parents s’en font pour moi.",
+      "en": "My parents worry about me."
+    },
+    "articles": [
+      "y-and-en",
+      "verbs-with-se"
+    ]
+  },
+  "en-vouloir-a": {
+    "headword": "en vouloir à",
+    "literal": "to want some of it to",
+    "words": [
+      {
+        "word": "en",
+        "en": "for it"
+      },
+      {
+        "word": "vouloir",
+        "en": "to want"
+      },
+      {
+        "word": "à",
+        "en": "to, at"
+      }
+    ],
+    "picture": {
+      "literal": "😠",
+      "meaning": "👉"
+    },
+    "meaning": "To be angry with someone for something they did. The words do not show this, so learn it as a block.",
+    "scene": {
+      "situation": "Someone arrives after an argument.",
+      "lines": [
+        {
+          "speaker": "B",
+          "fr": "Tu m’en veux encore ?",
+          "en": "Are you still angry with me?",
+          "voice": "male"
+        },
+        {
+          "speaker": "A",
+          "fr": "Un peu, mais ça va passer.",
+          "en": "A little, but it will pass.",
+          "voice": "female"
+        }
+      ],
+      "why": "He knows she is upset about what he did."
+    },
+    "example": {
+      "fr": "Je lui en veux d’avoir menti.",
+      "en": "I’m angry with him for lying."
+    },
+    "mistake": "It does not mean “to want some”. For that, say *j’en veux*, with no person: *j’en veux deux*.",
+    "articles": [
+      "y-and-en"
+    ]
+  },
+  "s-y-connaitre-en": {
+    "headword": "s’y connaître en",
+    "literal": "to know oneself there in",
+    "words": [
+      {
+        "word": "s’",
+        "en": "oneself"
+      },
+      {
+        "word": "y",
+        "en": "there"
+      },
+      {
+        "word": "connaître",
+        "en": "to know"
+      },
+      {
+        "word": "en",
+        "en": "in"
+      }
+    ],
+    "picture": {
+      "literal": "🧠",
+      "meaning": "🔧"
+    },
+    "meaning": "To know a lot about a subject.",
+    "example": {
+      "fr": "Tu t’y connais en ordinateurs ?",
+      "en": "Do you know much about computers?"
+    },
+    "articles": [
+      "y-and-en",
+      "verbs-with-se"
+    ]
+  },
+  "a-tes-souhaits": {
+    "headword": "à tes souhaits",
+    "literal": "to your wishes",
+    "words": [
+      {
+        "word": "à",
+        "en": "to"
+      },
+      {
+        "word": "tes",
+        "en": "your"
+      },
+      {
+        "word": "souhaits",
+        "en": "wishes"
+      }
+    ],
+    "picture": {
+      "literal": "🤧",
+      "meaning": "🙏"
+    },
+    "meaning": "Bless you, said after a sneeze. You hope that the person’s wishes come true.",
+    "usage": "With *vous*, say *à vos souhaits*.",
+    "example": {
+      "fr": "Atchoum ! À vos souhaits, madame.",
+      "en": "Achoo! Bless you, ma’am."
+    },
+    "articles": [
+      "tu-or-vous"
+    ]
+  },
+  "avoir-du-mal-a": {
+    "headword": "avoir du mal à",
+    "literal": "to have some trouble at",
+    "words": [
+      {
+        "word": "avoir",
+        "en": "to have"
+      },
+      {
+        "word": "du",
+        "en": "some (de + le)"
+      },
+      {
+        "word": "mal",
+        "en": "trouble"
+      },
+      {
+        "word": "à",
+        "en": "to, at"
+      }
+    ],
+    "picture": {
+      "literal": "🧗",
+      "meaning": "😓"
+    },
+    "meaning": "To find something hard to do.",
+    "example": {
+      "fr": "J’ai du mal à me lever le matin.",
+      "en": "I have trouble getting up in the morning."
+    },
+    "mistake": "*Avoir mal à* is pain: *j’ai mal au bras*. The small *du* changes everything."
+  },
+  "se-faire-mal": {
+    "headword": "se faire mal",
+    "literal": "to make oneself pain",
+    "words": [
+      {
+        "word": "se",
+        "en": "oneself"
+      },
+      {
+        "word": "faire",
+        "en": "to make, to do"
+      },
+      {
+        "word": "mal",
+        "en": "pain"
+      }
+    ],
+    "picture": {
+      "literal": "🔨👍",
+      "meaning": "🤕"
+    },
+    "meaning": "To hurt yourself by accident.",
+    "example": {
+      "fr": "Attention, tu vas te faire mal !",
+      "en": "Careful, you’re going to hurt yourself!"
+    },
+    "articles": [
+      "verbs-with-se",
+      "faire-makes-and-does"
+    ]
+  },
+  "a-mon-avis": {
+    "headword": "à mon avis",
+    "literal": "at my opinion",
+    "words": [
+      {
+        "word": "à",
+        "en": "at, in"
+      },
+      {
+        "word": "mon",
+        "en": "my"
+      },
+      {
+        "word": "avis",
+        "en": "opinion"
+      }
+    ],
+    "picture": {
+      "literal": "💭",
+      "meaning": "🗣️"
+    },
+    "meaning": "In my opinion.",
+    "example": {
+      "fr": "À mon avis, il ne viendra pas.",
+      "en": "I don’t think he’ll come."
+    },
+    "mistake": "*Avis* means opinion, not “advice”. Advice is *un conseil*."
+  },
+  "malgre": {
+    "headword": "malgré",
+    "picture": {
+      "literal": "🌧️",
+      "meaning": "💪"
+    },
+    "meaning": "In spite of.",
+    "example": {
+      "fr": "Elle sourit malgré la fatigue.",
+      "en": "She smiles in spite of being tired."
+    },
+    "mistake": "A noun follows *malgré*, with no *de*."
+  },
+  "d-ailleurs": {
+    "headword": "d’ailleurs",
+    "literal": "from elsewhere",
+    "words": [
+      {
+        "word": "d’",
+        "en": "from"
+      },
+      {
+        "word": "ailleurs",
+        "en": "elsewhere"
+      }
+    ],
+    "picture": {
+      "literal": "➕",
+      "meaning": "💬"
+    },
+    "meaning": "Besides, by the way. It adds one more point.",
+    "example": {
+      "fr": "Je n’aime pas ce bar. D’ailleurs, il est trop cher.",
+      "en": "I don’t like that bar. Besides, it’s too expensive."
+    },
+    "mistake": "*Ailleurs* alone means “somewhere else”."
+  },
+  "tout-d-abord": {
+    "headword": "tout d’abord",
+    "literal": "all of first",
+    "words": [
+      {
+        "word": "tout",
+        "en": "all"
+      },
+      {
+        "word": "d’",
+        "en": "of"
+      },
+      {
+        "word": "abord",
+        "en": "start, approach"
+      }
+    ],
+    "picture": {
+      "literal": "1️⃣",
+      "meaning": "🗣️"
+    },
+    "meaning": "First of all.",
+    "example": {
+      "fr": "Tout d’abord, présentons-nous.",
+      "en": "First of all, let’s introduce ourselves."
+    }
   }
 }
