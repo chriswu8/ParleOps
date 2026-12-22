@@ -295,6 +295,79 @@
           "en": "The price changes depending on age."
         }
       ]
+    },
+    {
+      "title": "7. Every way to say no",
+      "body": [
+        "Two parts go around the verb. With the past, most go around avoir or être. Personne and nulle part go after the participle: Je n’ai vu personne.",
+        "Ni... ni drops un, une and des. You can also stack them: Il ne dit plus jamais rien."
+      ],
+      "table": {
+        "headers": [
+          "Words",
+          "Meaning"
+        ],
+        "rows": [
+          [
+            "ne... pas",
+            "not"
+          ],
+          [
+            "ne... plus",
+            "no longer"
+          ],
+          [
+            "ne... jamais",
+            "never"
+          ],
+          [
+            "ne... rien",
+            "nothing"
+          ],
+          [
+            "ne... personne",
+            "nobody"
+          ],
+          [
+            "ne... nulle part",
+            "nowhere"
+          ],
+          [
+            "ne... aucun(e)",
+            "not one"
+          ],
+          [
+            "ne... ni... ni",
+            "neither... nor"
+          ],
+          [
+            "ne... guère",
+            "hardly (careful French)"
+          ],
+          [
+            "ne... que",
+            "only"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "fr": "Je ne le vois nulle part.",
+          "en": "I don’t see him anywhere."
+        },
+        {
+          "fr": "Je n’ai ni frère ni sœur.",
+          "en": "I have neither a brother nor a sister."
+        },
+        {
+          "fr": "Il n’a aucun ami ici.",
+          "en": "He has no friends here."
+        },
+        {
+          "fr": "Elle ne dit plus jamais rien.",
+          "en": "She never says anything any more."
+        }
+      ]
     }
   ],
   "expressions": []
