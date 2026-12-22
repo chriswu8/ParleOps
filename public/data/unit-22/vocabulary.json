@@ -538,6 +538,237 @@
           ]
         }
       ]
+    },
+    {
+      "title": "Papers and settling in a country",
+      "extra": true,
+      "words": [
+        {
+          "forms": [
+            {
+              "fr": "le formulaire",
+              "ipa": "lə fɔʁmylɛʁ",
+              "say": "luh for-mew-LEHR",
+              "gender": "m."
+            }
+          ],
+          "en": "the form",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "remplir un formulaire",
+              "en": "to fill in a form"
+            },
+            {
+              "fr": "Signez le formulaire.",
+              "en": "Sign the form."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le permis de travail",
+              "ipa": "lə pɛʁmi də tʁavaj",
+              "say": "luh pehr-mee duh trah-VAH-ee",
+              "gender": "m."
+            }
+          ],
+          "en": "the work permit",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Mon permis de travail est arrivé.",
+              "en": "My work permit has arrived."
+            },
+            {
+              "fr": "demander un permis de travail",
+              "en": "to apply for a work permit"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le permis de conduire",
+              "ipa": "lə pɛʁmi də kɔ̃dɥiʁ",
+              "say": "luh pehr-mee duh koh(n)-DWEER",
+              "gender": "m."
+            }
+          ],
+          "en": "the driver’s license",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "J’ai mon permis de conduire.",
+              "en": "I have my driver’s license."
+            },
+            {
+              "fr": "Il a perdu son permis de conduire.",
+              "en": "He lost his driver’s license."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la citoyenneté",
+              "ipa": "la sitwajɛnte",
+              "say": "lah see-twah-yen-TAY",
+              "gender": "f."
+            }
+          ],
+          "en": "citizenship",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "demander la citoyenneté",
+              "en": "to apply for citizenship"
+            },
+            {
+              "fr": "la citoyenneté canadienne",
+              "en": "Canadian citizenship"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "l’immigrant",
+              "ipa": "limiɡʁɑ̃",
+              "say": "lee-mee-GRAH(N)",
+              "gender": "m."
+            },
+            {
+              "fr": "l’immigrante",
+              "ipa": "limiɡʁɑ̃t",
+              "say": "lee-mee-GRAH(N)T",
+              "gender": "f."
+            }
+          ],
+          "en": "the immigrant",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "une famille d’immigrants",
+              "en": "a family of immigrants"
+            },
+            {
+              "fr": "Elle aide les immigrants.",
+              "en": "She helps immigrants."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le dossier",
+              "ipa": "lə dɔsje",
+              "say": "luh doh-SYAY",
+              "gender": "m."
+            }
+          ],
+          "en": "the file, the application",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Votre dossier est complet.",
+              "en": "Your file is complete."
+            },
+            {
+              "fr": "ouvrir un dossier",
+              "en": "to open a file"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "l’impôt",
+              "ipa": "lɛ̃po",
+              "say": "leh(n)-POH",
+              "gender": "m."
+            }
+          ],
+          "en": "the tax",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "payer ses impôts",
+              "en": "to pay your taxes"
+            },
+            {
+              "fr": "L’impôt augmente.",
+              "en": "Tax is going up."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "l’assurance",
+              "ipa": "lasyʁɑ̃s",
+              "say": "lah-sew-RAH(N)SS",
+              "gender": "f."
+            }
+          ],
+          "en": "the insurance",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "une assurance voyage",
+              "en": "travel insurance"
+            },
+            {
+              "fr": "L’assurance paie tout.",
+              "en": "The insurance pays for everything."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le bail",
+              "ipa": "lə baj",
+              "say": "luh BAH-ee",
+              "gender": "m."
+            }
+          ],
+          "en": "the lease",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "signer un bail",
+              "en": "to sign a lease"
+            },
+            {
+              "fr": "un bail d’un an",
+              "en": "a one-year lease"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "valable",
+              "ipa": "valabl",
+              "say": "vah-LAHBL"
+            }
+          ],
+          "en": "valid",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "un passeport valable",
+              "en": "a valid passport"
+            },
+            {
+              "fr": "Ce billet n’est plus valable.",
+              "en": "This ticket is no longer valid."
+            }
+          ]
+        }
+      ]
     }
   ]
 }
