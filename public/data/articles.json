@@ -1159,6 +1159,91 @@
       ],
       "mistake": "*Beaucoup des gens* for “a lot of people”. Say *beaucoup de gens*.",
       "lesson": "unit-05/grammar/just-de-after-a-quantity-or-a-no"
+    },
+    {
+      "slug": "ne-pas",
+      "title": "Ne... pas: “not” comes in two pieces",
+      "summary": "Where the pieces go, and why you often hear only one.",
+      "group": "How French sentences work",
+      "body": [
+        {
+          "text": "To say “not”, French puts *ne* before the verb and *pas* after it, like two slices of bread around the verb."
+        },
+        {
+          "picture": {
+            "literal": "🍞🥬🍞",
+            "literalText": "ne + verb + pas",
+            "meaning": "🙅",
+            "meaningText": "not"
+          }
+        },
+        {
+          "examples": [
+            {
+              "fr": "Je ne sais pas.",
+              "en": "I don’t know.",
+              "literal": "I not know not."
+            },
+            {
+              "fr": "Elle n’est pas là.",
+              "en": "She isn’t here."
+            }
+          ]
+        },
+        {
+          "heading": "Change the second piece"
+        },
+        {
+          "table": {
+            "headers": [
+              "French",
+              "Meaning"
+            ],
+            "rows": [
+              [
+                "ne... plus",
+                "not any more"
+              ],
+              [
+                "ne... jamais",
+                "never"
+              ],
+              [
+                "ne... rien",
+                "nothing"
+              ],
+              [
+                "ne... personne",
+                "nobody"
+              ],
+              [
+                "ne... que",
+                "only"
+              ]
+            ]
+          }
+        },
+        {
+          "examples": [
+            {
+              "fr": "Je ne fume plus.",
+              "en": "I don’t smoke any more."
+            },
+            {
+              "fr": "Je ne vois personne.",
+              "en": "I don’t see anybody."
+            }
+          ]
+        },
+        {
+          "heading": "In real speech"
+        },
+        {
+          "text": "In casual talk, most people drop the *ne*: *je sais pas*, *c’est pas grave*. Write both pieces, and do not be surprised when you hear one."
+        }
+      ],
+      "mistake": "Doubling up with *pas*: *je ne vois pas personne*. *Personne*, *rien* and *jamais* replace *pas*.",
+      "lesson": "unit-02/grammar/saying-no-ne-pas"
     }
   ]
 }
