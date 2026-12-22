@@ -608,6 +608,81 @@
           ]
         }
       ]
+    },
+    {
+      "title": "Places",
+      "words": [
+        {
+          "forms": [
+            {
+              "fr": "la ville",
+              "ipa": "la vil",
+              "say": "lah VEEL",
+              "gender": "f."
+            }
+          ],
+          "en": "the city, the town",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Québec est une ville.",
+              "en": "Québec is a city."
+            },
+            {
+              "fr": "Vous êtes en ville ?",
+              "en": "Are you in town?",
+              "audio": "audio/02.01/01.mp3"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la maison",
+              "ipa": "la mɛzɔ̃",
+              "say": "lah meh-ZOH(N)",
+              "gender": "f."
+            }
+          ],
+          "en": "the house, home",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Je suis à la maison.",
+              "en": "I’m at home.",
+              "audio": "audio/02.01/02.mp3"
+            },
+            {
+              "fr": "La maison est à Montréal.",
+              "en": "The house is in Montréal."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le travail",
+              "ipa": "lə tʁavaj",
+              "say": "luh trah-VAH-ee",
+              "gender": "m.",
+              "audio": "audio/01.02/12-question.mp3"
+            }
+          ],
+          "en": "the work, the job",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Elles sont au travail.",
+              "en": "They are at work.",
+              "audio": "audio/02.01/03.mp3"
+            },
+            {
+              "fr": "Marc est au travail.",
+              "en": "Marc is at work."
+            }
+          ]
+        }
+      ]
     }
   ]
 }
