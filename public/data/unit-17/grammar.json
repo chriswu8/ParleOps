@@ -96,6 +96,27 @@
           "en": "I doubt she understood."
         }
       ]
+    },
+    {
+      "title": "3. As soon as, once, before, after",
+      "body": [
+        "Dès que, aussitôt que, une fois que, après que, tant que and pendant que take normal tenses. For the future, use a future form after them.",
+        "Avant que, jusqu’à ce que and en attendant que take the subjunctive."
+      ],
+      "examples": [
+        {
+          "fr": "Appelle-moi dès que tu arriveras.",
+          "en": "Call me as soon as you arrive."
+        },
+        {
+          "fr": "Une fois qu’on aura mangé, on sortira.",
+          "en": "Once we’ve eaten, we’ll go out."
+        },
+        {
+          "fr": "En attendant qu’il revienne, repose-toi.",
+          "en": "Until he comes back, rest."
+        }
+      ]
     }
   ],
   "expressions": []
