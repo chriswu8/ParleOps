@@ -147,6 +147,31 @@
           "en": "That’s what I dream of."
         }
       ]
+    },
+    {
+      "title": "4. Ceci, cela, ça and ce",
+      "body": [
+        "Ça is the everyday word for “that”. Cela is the same word in careful French. Ceci points to what comes next.",
+        "Ce goes only with être. Celui-ci and celui-là point to one of several things: “this one”, “that one”."
+      ],
+      "examples": [
+        {
+          "fr": "Ça va ? Ça marche ?",
+          "en": "How’s it going? Does it work?"
+        },
+        {
+          "fr": "Écoutez bien ceci.",
+          "en": "Listen carefully to this."
+        },
+        {
+          "fr": "Ceux-ci sont mûrs, ceux-là non.",
+          "en": "These are ripe, those aren’t."
+        },
+        {
+          "fr": "C’est ça !",
+          "en": "That’s it!"
+        }
+      ]
     }
   ],
   "expressions": []
