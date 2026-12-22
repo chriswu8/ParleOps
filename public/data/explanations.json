@@ -9700,5 +9700,307 @@
       "fr": "Tout d’abord, présentons-nous.",
       "en": "First of all, let’s introduce ourselves."
     }
+  },
+  "d-un-cote": {
+    "headword": "d’un côté",
+    "literal": "of one side",
+    "words": [
+      {
+        "word": "d’",
+        "en": "of"
+      },
+      {
+        "word": "un",
+        "en": "a"
+      },
+      {
+        "word": "côté",
+        "en": "side"
+      }
+    ],
+    "picture": {
+      "literal": "⬅️",
+      "meaning": "⚖️"
+    },
+    "meaning": "On one hand. The second half starts with *de l’autre*.",
+    "example": {
+      "fr": "D’un côté, j’ai envie de partir. De l’autre, j’ai peur.",
+      "en": "On one hand I want to go. On the other, I’m scared."
+    },
+    "mistake": "French uses *côté* (side), not *main* (hand)."
+  },
+  "par-contre": {
+    "headword": "par contre",
+    "literal": "by against",
+    "words": [
+      {
+        "word": "par",
+        "en": "through, by"
+      },
+      {
+        "word": "contre",
+        "en": "against"
+      }
+    ],
+    "picture": {
+      "literal": "↔️",
+      "meaning": "💬"
+    },
+    "meaning": "On the other hand, but.",
+    "example": {
+      "fr": "Le café est bon. Par contre, il est froid.",
+      "en": "The coffee is good. However, it’s cold."
+    },
+    "mistake": "It is very common in speech. In formal writing, *en revanche* is safer."
+  },
+  "au-contraire": {
+    "headword": "au contraire",
+    "literal": "at the contrary",
+    "words": [
+      {
+        "word": "au",
+        "en": "to the, at the (à + le)"
+      },
+      {
+        "word": "contraire",
+        "en": "contrary"
+      }
+    ],
+    "picture": {
+      "literal": "↔️",
+      "meaning": "🙅"
+    },
+    "meaning": "On the contrary.",
+    "example": {
+      "fr": "Tu me déranges ? Au contraire !",
+      "en": "Are you bothering me? On the contrary!"
+    },
+    "articles": [
+      "au-aux-du-des"
+    ]
+  },
+  "par-exemple": {
+    "headword": "par exemple",
+    "literal": "by example",
+    "words": [
+      {
+        "word": "par",
+        "en": "through, by"
+      },
+      {
+        "word": "exemple",
+        "en": "example"
+      }
+    ],
+    "picture": {
+      "literal": "👉",
+      "meaning": "📝"
+    },
+    "meaning": "For example.",
+    "example": {
+      "fr": "Un fruit rouge, par exemple une cerise.",
+      "en": "A red fruit, a cherry for example."
+    },
+    "mistake": "Use *par*, not *pour*. And *exemple* has an e where English has an a."
+  },
+  "c-est-a-dire": {
+    "headword": "c’est-à-dire",
+    "literal": "it is to say",
+    "words": [
+      {
+        "word": "c’",
+        "en": "it, that"
+      },
+      {
+        "word": "est",
+        "en": "is"
+      },
+      {
+        "word": "à",
+        "en": "to"
+      },
+      {
+        "word": "dire",
+        "en": "say"
+      }
+    ],
+    "picture": {
+      "literal": "💬",
+      "meaning": "💡"
+    },
+    "meaning": "That is to say, in other words. As a question, it asks someone to explain.",
+    "example": {
+      "fr": "Il est végétarien, c’est-à-dire qu’il ne mange pas de viande.",
+      "en": "He’s a vegetarian, that is, he doesn’t eat meat."
+    }
+  },
+  "autrement-dit": {
+    "headword": "autrement dit",
+    "literal": "otherwise said",
+    "words": [
+      {
+        "word": "autrement",
+        "en": "otherwise"
+      },
+      {
+        "word": "dit",
+        "en": "said"
+      }
+    ],
+    "picture": {
+      "literal": "🔁",
+      "meaning": "💡"
+    },
+    "meaning": "In other words.",
+    "example": {
+      "fr": "Il est « occupé ». Autrement dit, il ne vient pas.",
+      "en": "He’s “busy”. In other words, he’s not coming."
+    }
+  },
+  "en-conclusion": {
+    "headword": "en conclusion",
+    "words": [
+      {
+        "word": "en",
+        "en": "in"
+      },
+      {
+        "word": "conclusion",
+        "en": "conclusion"
+      }
+    ],
+    "picture": {
+      "literal": "🏁",
+      "meaning": "🗣️"
+    },
+    "meaning": "In conclusion.",
+    "usage": "It suits a talk or an essay. With friends, say *bref*.",
+    "example": {
+      "fr": "En conclusion, nous avons besoin de temps.",
+      "en": "In conclusion, we need time."
+    }
+  },
+  "le-lendemain": {
+    "headword": "le lendemain",
+    "picture": {
+      "literal": "📅➡️",
+      "meaning": "📖"
+    },
+    "meaning": "The next day, counted from a day in the past or in a story.",
+    "example": {
+      "fr": "Il est parti le lendemain matin.",
+      "en": "He left the next morning."
+    },
+    "mistake": "Counted from today, “tomorrow” is *demain*."
+  },
+  "de-bonne-humeur": {
+    "headword": "de bonne humeur",
+    "literal": "of good mood",
+    "words": [
+      {
+        "word": "de",
+        "en": "of"
+      },
+      {
+        "word": "bonne",
+        "en": "good"
+      },
+      {
+        "word": "humeur",
+        "en": "mood"
+      }
+    ],
+    "picture": {
+      "literal": "😊",
+      "meaning": "☀️"
+    },
+    "meaning": "In a good mood.",
+    "example": {
+      "fr": "Le soleil me met de bonne humeur.",
+      "en": "The sun puts me in a good mood."
+    },
+    "mistake": "Use *de*, not *dans*: *il est de bonne humeur*. Humour, with an o, is about jokes."
+  },
+  "de-mauvaise-humeur": {
+    "headword": "de mauvaise humeur",
+    "literal": "of bad mood",
+    "words": [
+      {
+        "word": "de",
+        "en": "of"
+      },
+      {
+        "word": "mauvaise",
+        "en": "bad"
+      },
+      {
+        "word": "humeur",
+        "en": "mood"
+      }
+    ],
+    "picture": {
+      "literal": "😠",
+      "meaning": "🌧️"
+    },
+    "meaning": "In a bad mood.",
+    "example": {
+      "fr": "Le matin, il est toujours de mauvaise humeur.",
+      "en": "He’s always in a bad mood in the morning."
+    }
+  },
+  "se-douter-de": {
+    "headword": "se douter de",
+    "literal": "to doubt oneself of",
+    "words": [
+      {
+        "word": "se",
+        "en": "oneself"
+      },
+      {
+        "word": "douter",
+        "en": "to doubt"
+      },
+      {
+        "word": "de",
+        "en": "of"
+      }
+    ],
+    "picture": {
+      "literal": "🤔",
+      "meaning": "💡"
+    },
+    "meaning": "To suspect, to have a feeling that something is true. It is almost the opposite of *douter* (to doubt).",
+    "example": {
+      "fr": "C’est toi ? Je m’en doutais !",
+      "en": "It’s you? I thought so!"
+    },
+    "mistake": "*Je doute* means “I doubt it”. *Je m’en doute* means “I thought as much”.",
+    "articles": [
+      "verbs-with-se"
+    ]
+  },
+  "quant-a": {
+    "headword": "quant à",
+    "literal": "as much to",
+    "words": [
+      {
+        "word": "quant",
+        "en": "as much"
+      },
+      {
+        "word": "à",
+        "en": "to, at"
+      }
+    ],
+    "picture": {
+      "literal": "👉",
+      "meaning": "💬"
+    },
+    "meaning": "As for. It turns the talk to a new person or thing.",
+    "example": {
+      "fr": "Quant à nous, nous partons demain.",
+      "en": "As for us, we’re leaving tomorrow."
+    },
+    "mistake": "*Quant* ends in t. *Quand*, with a *d*, means “when”."
   }
 }
