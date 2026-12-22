@@ -292,6 +292,232 @@
           ]
         }
       ]
+    },
+    {
+      "title": "Christmas",
+      "extra": true,
+      "words": [
+        {
+          "forms": [
+            {
+              "fr": "Noël",
+              "ipa": "nɔɛl",
+              "say": "noh-EL",
+              "gender": "m."
+            }
+          ],
+          "en": "Christmas",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Que fais-tu à Noël ?",
+              "en": "What are you doing at Christmas?"
+            },
+            {
+              "fr": "la veille de Noël",
+              "en": "Christmas Eve"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le sapin de Noël",
+              "ipa": "lə sapɛ̃ də nɔɛl",
+              "say": "luh sah-peh(n) duh noh-EL",
+              "gender": "m."
+            }
+          ],
+          "en": "the Christmas tree",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Le sapin de Noël est très grand.",
+              "en": "The Christmas tree is very big."
+            },
+            {
+              "fr": "Il y a une étoile sur le sapin de Noël.",
+              "en": "There’s a star on the Christmas tree."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le père Noël",
+              "ipa": "lə pɛʁ nɔɛl",
+              "say": "luh pehr noh-EL",
+              "gender": "m."
+            }
+          ],
+          "en": "Santa Claus",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "une lettre au père Noël",
+              "en": "a letter to Santa"
+            },
+            {
+              "fr": "Il croit au père Noël.",
+              "en": "He believes in Santa Claus."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le réveillon",
+              "ipa": "lə ʁevɛjɔ̃",
+              "say": "luh ray-veh-YOH(N)",
+              "gender": "m."
+            }
+          ],
+          "en": "the Christmas Eve or New Year’s Eve dinner",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Le réveillon commence tard.",
+              "en": "The Christmas Eve dinner starts late."
+            },
+            {
+              "fr": "On passe le réveillon en famille.",
+              "en": "We spend Christmas Eve with family."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la guirlande",
+              "ipa": "la ɡiʁlɑ̃d",
+              "say": "lah geer-LAH(N)D",
+              "gender": "f."
+            }
+          ],
+          "en": "the garland, the string of lights",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Accroche la guirlande.",
+              "en": "Hang up the garland."
+            },
+            {
+              "fr": "une guirlande lumineuse",
+              "en": "a string of lights"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la boule de Noël",
+              "ipa": "la bul də nɔɛl",
+              "say": "lah bool duh noh-EL",
+              "gender": "f."
+            }
+          ],
+          "en": "the Christmas ornament",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "une boule de Noël rouge",
+              "en": "a red Christmas ornament"
+            },
+            {
+              "fr": "J’ai cassé une boule de Noël.",
+              "en": "I broke an ornament."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la bûche de Noël",
+              "ipa": "la byʃ də nɔɛl",
+              "say": "lah bewsh duh noh-EL",
+              "gender": "f."
+            }
+          ],
+          "en": "the yule log cake",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Mamie fait une bûche de Noël.",
+              "en": "Grandma makes a yule log."
+            },
+            {
+              "fr": "une bûche de Noël au chocolat",
+              "en": "a chocolate yule log"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le renne",
+              "ipa": "lə ʁɛn",
+              "say": "luh REN",
+              "gender": "m."
+            }
+          ],
+          "en": "the reindeer",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Le renne a le nez rouge.",
+              "en": "The reindeer has a red nose."
+            },
+            {
+              "fr": "Où sont les rennes ?",
+              "en": "Where are the reindeer?"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le lutin",
+              "ipa": "lə lytɛ̃",
+              "say": "luh lew-TEH(N)",
+              "gender": "m."
+            }
+          ],
+          "en": "the elf",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "un petit lutin vert",
+              "en": "a little green elf"
+            },
+            {
+              "fr": "Les lutins font des jouets.",
+              "en": "The elves make toys."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le bonhomme de neige",
+              "ipa": "lə bɔnɔm də nɛʒ",
+              "say": "luh boh-num duh NEZH",
+              "gender": "m."
+            }
+          ],
+          "en": "the snowman",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Faisons un bonhomme de neige !",
+              "en": "Let’s build a snowman!"
+            },
+            {
+              "fr": "Le bonhomme de neige a fondu.",
+              "en": "The snowman melted."
+            }
+          ]
+        }
+      ]
     }
   ]
 }
