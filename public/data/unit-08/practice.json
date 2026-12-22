@@ -1,0 +1,102 @@
+{
+  "exercises": [
+    {
+      "type": "listen",
+      "title": "Listen and identify",
+      "instructions": "Play each sentence, then choose what you heard or what it means.",
+      "items": [
+        {
+          "fr": "ce nouvel appartement",
+          "en": "this new apartment",
+          "answer": "ce",
+          "choices": [
+            "ce",
+            "cette",
+            "ces"
+          ],
+          "audio": "audio/10.04/02.mp3"
+        },
+        {
+          "fr": "cette grosse valise",
+          "en": "this big suitcase",
+          "answer": "cette",
+          "choices": [
+            "cet arbre",
+            "cette",
+            "ces"
+          ],
+          "audio": "audio/10.04/06.mp3"
+        },
+        {
+          "fr": "ces belles fleurs",
+          "en": "these beautiful flowers",
+          "answer": "ces",
+          "choices": [
+            "ce",
+            "ses fleurs",
+            "ces"
+          ],
+          "audio": "audio/10.04/01.mp3"
+        },
+        {
+          "fr": "Les rues sont moins larges que les avenues.",
+          "en": "The streets are less wide than the avenues.",
+          "answer": "moins",
+          "choices": [
+            "plus",
+            "moins",
+            "aussi"
+          ],
+          "audio": "audio/10.07/07.mp3"
+        },
+        {
+          "fr": "des chaussures rouges",
+          "en": "red shoes",
+          "answer": "des chaussures",
+          "choices": [
+            "des chaussettes",
+            "des chaussures",
+            "des chapeaux"
+          ],
+          "audio": "audio/01.07/03.mp3"
+        },
+        {
+          "fr": "Ta maison est plus petite que mon appartement.",
+          "en": "Your house is smaller than my apartment.",
+          "answer": "My apartment is bigger than your house.",
+          "choices": [
+            "My apartment is bigger than your house.",
+            "Your house is bigger than my apartment.",
+            "They are the same size."
+          ],
+          "choiceLang": "en",
+          "audio": "audio/10.07/04.mp3"
+        },
+        {
+          "fr": "Tu paies le déjeuner.",
+          "en": "You’re paying for lunch.",
+          "answer": "You’re paying for lunch.",
+          "choices": [
+            "You’re making lunch.",
+            "I’m paying for lunch.",
+            "You’re paying for lunch."
+          ],
+          "choiceLang": "en",
+          "audio": "audio/05.08/09.mp3"
+        },
+        {
+          "fr": "Nous ne pouvons pas venir ce soir.",
+          "en": "We can’t come this evening.",
+          "answer": "We can’t come this evening.",
+          "choices": [
+            "We don’t want to come this evening.",
+            "We can’t come this evening.",
+            "We’re coming this evening."
+          ],
+          "choiceLang": "en",
+          "audio": "audio/07.06/06.mp3"
+        }
+      ]
+    }
+  ]
+}
