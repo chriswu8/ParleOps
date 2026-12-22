@@ -115,6 +115,38 @@
           "hint": "david, dot, miller, at, courriel, dot, ca (the at sign)"
         }
       ]
+    },
+    {
+      "type": "repeat",
+      "title": "Repeat after me",
+      "instructions": "You hear each sentence twice, with a pause in between for you to speak. Try 0.75x first.",
+      "items": [
+        {
+          "fr": "Ça s’écrit comment ?",
+          "en": "How is that spelled?",
+          "tip": "S’écrit is say-KREE. The t is silent."
+        },
+        {
+          "fr": "Voilà trois oiseaux.",
+          "en": "There are three birds.",
+          "tip": "Link trois and oiseaux with a z."
+        },
+        {
+          "fr": "Un bon vin blanc.",
+          "en": "A good white wine.",
+          "tip": "Four nasal vowels in a row. Keep your mouth open and your tongue down."
+        },
+        {
+          "fr": "Ma fille habite dans cette ville.",
+          "en": "My daughter lives in this city.",
+          "tip": "Fille has a y sound. Ville has an l."
+        },
+        {
+          "fr": "Cent serpents sans dents.",
+          "en": "A hundred snakes without teeth.",
+          "tip": "The same nasal vowel comes back each time."
+        }
+      ]
     }
   ]
 }
