@@ -28,6 +28,30 @@
           "audio": "audio/04.07/02-question.mp3"
         }
       ]
+    },
+    {
+      "title": "2. At what time?",
+      "body": [
+        "Use à for the time something happens: à huit heures. Ask with À quelle heure.",
+        "Add du matin, de l’après-midi or du soir to be clear. Timetables use the 24-hour clock, so vingt-deux heures is 10 PM."
+      ],
+      "examples": [
+        {
+          "fr": "Nous avons dîné à huit heures.",
+          "en": "We had dinner at eight.",
+          "audio": "audio/13.02/02.mp3"
+        },
+        {
+          "fr": "Il est dix heures du matin.",
+          "en": "It’s ten in the morning.",
+          "audio": "audio/04.08/02-answer.mp3"
+        },
+        {
+          "fr": "On projette le film à vingt-deux heures.",
+          "en": "They’re showing the movie at 10 PM.",
+          "audio": "audio/05.09/03.mp3"
+        }
+      ]
     }
   ],
   "expressions": []
