@@ -14012,5 +14012,105 @@
       "meaning": "👗"
     },
     "meaning": "Stylish. It does not change for women."
+  },
+  "ancien": {
+    "headword": "ancien",
+    "picture": {
+      "meaning": "🏛️⏪"
+    },
+    "meaning": "Old. Before the noun it means former: *mon ancien prof* is my former teacher.",
+    "articles": [
+      "describing-words"
+    ]
+  },
+  "propre": {
+    "headword": "propre",
+    "picture": {
+      "meaning": "🧽"
+    },
+    "meaning": "After the noun, clean: *une chemise propre*. Before it, own: *ma propre voiture*.",
+    "articles": [
+      "describing-words"
+    ]
+  },
+  "cher": {
+    "headword": "cher",
+    "picture": {
+      "meaning": "💶❤️"
+    },
+    "meaning": "After the noun, expensive: *un sac cher*. Before it, dear: *mon cher ami*.",
+    "articles": [
+      "describing-words"
+    ]
+  },
+  "le-reveil": {
+    "headword": "le réveil",
+    "picture": {
+      "meaning": "⏰"
+    },
+    "meaning": "An alarm clock."
+  },
+  "la-cuisine": {
+    "headword": "la cuisine",
+    "picture": {
+      "meaning": "🍳"
+    },
+    "meaning": "The kitchen, or cooking itself."
+  },
+  "la-cuisiniere": {
+    "headword": "la cuisinière",
+    "picture": {
+      "meaning": "🍳👩‍🍳"
+    },
+    "meaning": "A kitchen stove, or a woman who cooks."
+  },
+  "dejeuner": {
+    "headword": "déjeuner",
+    "picture": {
+      "meaning": "🥗"
+    },
+    "meaning": "Lunch in France. In Québec, Belgium and Switzerland it is often breakfast."
+  },
+  "marron": {
+    "headword": "marron",
+    "literal": "chestnut",
+    "picture": {
+      "meaning": "🌰🟤"
+    },
+    "meaning": "Brown. The color comes from the nut.",
+    "mistake": "It never changes: *des yeux marron*, with no s."
+  },
+  "orange": {
+    "headword": "orange",
+    "picture": {
+      "meaning": "🍊🟠"
+    },
+    "meaning": "The color or the fruit. As a color it never changes: *des chaussures orange*."
+  },
+  "chez": {
+    "headword": "chez",
+    "picture": {
+      "meaning": "🏠👤"
+    },
+    "meaning": "At or to someone’s place: *chez moi*, *chez* Marc, *chez le dentiste*.",
+    "mistake": "There is no English word for it. It goes with people, never with places: *chez le boulanger*, but *à la boulangerie*.",
+    "articles": [
+      "chez"
+    ]
+  },
+  "assez": {
+    "headword": "assez",
+    "picture": {
+      "meaning": "👌"
+    },
+    "meaning": "Enough. Before an adjective it often means “quite”: *assez grand*."
+  },
+  "plutot": {
+    "headword": "plutôt",
+    "picture": {
+      "meaning": "⚖️"
+    },
+    "meaning": "Rather, quite: *il est plutôt grand*.",
+    "mistake": "*Plus tôt*, in two words, means earlier."
   }
 }
