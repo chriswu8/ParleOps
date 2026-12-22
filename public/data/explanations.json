@@ -12457,5 +12457,233 @@
     "articles": [
       "verbs-with-se"
     ]
+  },
+  "s-appeler": {
+    "headword": "s’appeler",
+    "literal": "to call oneself",
+    "words": [
+      {
+        "word": "s’",
+        "en": "oneself"
+      },
+      {
+        "word": "appeler",
+        "en": "to call"
+      }
+    ],
+    "picture": {
+      "meaning": "📛"
+    },
+    "meaning": "To be called: *elle s’appelle* Rose, “her name is Rose”.",
+    "articles": [
+      "verbs-with-se"
+    ]
+  },
+  "s-ennuyer": {
+    "headword": "s’ennuyer",
+    "literal": "to bore oneself",
+    "words": [
+      {
+        "word": "s’",
+        "en": "oneself"
+      },
+      {
+        "word": "ennuyer",
+        "en": "to bore"
+      }
+    ],
+    "picture": {
+      "meaning": "🥱"
+    },
+    "meaning": "To be bored. Without the *se*, *ennuyer* means to bore or bother someone.",
+    "articles": [
+      "verbs-with-se"
+    ]
+  },
+  "s-amuser": {
+    "headword": "s’amuser",
+    "literal": "to amuse oneself",
+    "words": [
+      {
+        "word": "s’",
+        "en": "oneself"
+      },
+      {
+        "word": "amuser",
+        "en": "to amuse"
+      }
+    ],
+    "picture": {
+      "meaning": "🎉"
+    },
+    "meaning": "To have fun.",
+    "mistake": "Do not say *avoir du fun* in France. In Québec, *avoir du fun* is common.",
+    "articles": [
+      "verbs-with-se"
+    ]
+  },
+  "se-promener": {
+    "headword": "se promener",
+    "literal": "to walk oneself",
+    "words": [
+      {
+        "word": "se",
+        "en": "oneself"
+      },
+      {
+        "word": "promener",
+        "en": "to walk"
+      }
+    ],
+    "picture": {
+      "meaning": "🚶"
+    },
+    "meaning": "To take a walk. Without the *se*, you walk someone else: *je promène le chien*.",
+    "articles": [
+      "verbs-with-se"
+    ]
+  },
+  "se-brosser-les-dents": {
+    "headword": "se brosser les dents",
+    "literal": "to brush the teeth for oneself",
+    "words": [
+      {
+        "word": "se",
+        "en": "oneself"
+      },
+      {
+        "word": "brosser",
+        "en": "to brush"
+      },
+      {
+        "word": "les",
+        "en": "the"
+      },
+      {
+        "word": "dents",
+        "en": "teeth"
+      }
+    ],
+    "picture": {
+      "meaning": "🪥"
+    },
+    "meaning": "To brush your teeth. The *se* already says whose teeth they are, so French uses *les*, not *mes*.",
+    "articles": [
+      "verbs-with-se"
+    ]
+  },
+  "peut-etre": {
+    "headword": "peut-être",
+    "literal": "can be",
+    "words": [
+      {
+        "word": "peut",
+        "en": "can"
+      },
+      {
+        "word": "être",
+        "en": "to be"
+      }
+    ],
+    "picture": {
+      "meaning": "🤷"
+    },
+    "meaning": "Maybe. It is built like the English word: may + be.",
+    "mistake": "The hyphen matters. *Il peut être* means “he can be”."
+  },
+  "quelqu-un": {
+    "headword": "quelqu’un",
+    "literal": "some one",
+    "words": [
+      {
+        "word": "quelqu’",
+        "en": "some"
+      },
+      {
+        "word": "un",
+        "en": "one"
+      }
+    ],
+    "picture": {
+      "meaning": "👤"
+    },
+    "meaning": "Someone.",
+    "mistake": "In a “no” sentence, use *personne*: *il n’y a personne*."
+  },
+  "les-especes": {
+    "headword": "les espèces",
+    "picture": {
+      "meaning": "💵"
+    },
+    "meaning": "Cash, in *payer en espèces*. The same word also means kinds or species."
+  },
+  "le-compte-en-banque": {
+    "headword": "le compte en banque",
+    "literal": "account in bank",
+    "words": [
+      {
+        "word": "compte",
+        "en": "account"
+      },
+      {
+        "word": "en",
+        "en": "in"
+      },
+      {
+        "word": "banque",
+        "en": "bank"
+      }
+    ],
+    "picture": {
+      "meaning": "🏦"
+    },
+    "meaning": "A bank account. Do not mix up *le compte* (account), *le conte* (tale) and *le comte* (count). All three sound the same.",
+    "articles": [
+      "words-built-from-words"
+    ]
+  },
+  "le-cheque-sans-provision": {
+    "headword": "le chèque sans provision",
+    "literal": "check without supply",
+    "words": [
+      {
+        "word": "chèque",
+        "en": "check"
+      },
+      {
+        "word": "sans",
+        "en": "without"
+      },
+      {
+        "word": "provision",
+        "en": "supply, funds"
+      }
+    ],
+    "picture": {
+      "meaning": "🚫💶"
+    },
+    "meaning": "A bad check: there is not enough money in the account.",
+    "articles": [
+      "words-built-from-words"
+    ]
+  },
+  "la-monnaie": {
+    "headword": "la monnaie",
+    "picture": {
+      "meaning": "🪙"
+    },
+    "meaning": "Change, coins, or the currency of a country.",
+    "mistake": "It is not money in general. That is *l’argent*.",
+    "articles": [
+      "false-friends"
+    ]
+  },
+  "l-argent": {
+    "headword": "l’argent",
+    "picture": {
+      "meaning": "🪙💶"
+    },
+    "meaning": "Money. The same word is the metal silver, which coins were once made of.",
+    "mistake": "It is singular and uses *du*: *j’ai de l’argent*."
   }
 }
