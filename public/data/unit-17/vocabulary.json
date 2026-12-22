@@ -764,6 +764,230 @@
           ]
         }
       ]
+    },
+    {
+      "title": "Stages of life",
+      "extra": true,
+      "words": [
+        {
+          "forms": [
+            {
+              "fr": "la naissance",
+              "ipa": "la nɛsɑ̃s",
+              "say": "lah neh-SAH(N)SS",
+              "gender": "f."
+            }
+          ],
+          "en": "the birth",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "la date de naissance",
+              "en": "the date of birth"
+            },
+            {
+              "fr": "la naissance de leur fils",
+              "en": "the birth of their son"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le bébé",
+              "ipa": "lə bebe",
+              "say": "luh bay-BAY",
+              "gender": "m."
+            }
+          ],
+          "en": "the baby",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Le bébé dort.",
+              "en": "The baby is sleeping."
+            },
+            {
+              "fr": "un bébé de six mois",
+              "en": "a six-month-old baby"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "être enceinte",
+              "ipa": "ɛtʁ ɑ̃sɛ̃t",
+              "say": "etr ah(n)-SEH(N)T"
+            }
+          ],
+          "en": "to be pregnant",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Elle est enceinte de trois mois.",
+              "en": "She’s three months pregnant."
+            },
+            {
+              "fr": "Ma sœur est enceinte.",
+              "en": "My sister is pregnant."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la couche",
+              "ipa": "la kuʃ",
+              "say": "lah KOOSH",
+              "gender": "f."
+            }
+          ],
+          "en": "the diaper, the layer",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "changer une couche",
+              "en": "to change a diaper"
+            },
+            {
+              "fr": "une couche de neige",
+              "en": "a layer of snow"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la poussette",
+              "ipa": "la pusɛt",
+              "say": "lah poo-SET",
+              "gender": "f."
+            }
+          ],
+          "en": "the stroller",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Le bébé est dans la poussette.",
+              "en": "The baby is in the stroller."
+            },
+            {
+              "fr": "plier la poussette",
+              "en": "to fold the stroller"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le biberon",
+              "ipa": "lə bibʁɔ̃",
+              "say": "luh bee-BROH(N)",
+              "gender": "m."
+            }
+          ],
+          "en": "the baby bottle",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "donner le biberon",
+              "en": "to give the bottle"
+            },
+            {
+              "fr": "Le biberon est trop chaud.",
+              "en": "The bottle is too hot."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "l’adolescence",
+              "ipa": "ladɔlɛsɑ̃s",
+              "say": "lah-doh-leh-SAH(N)SS",
+              "gender": "f."
+            }
+          ],
+          "en": "the teenage years",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "pendant mon adolescence",
+              "en": "during my teens"
+            },
+            {
+              "fr": "L’adolescence est difficile.",
+              "en": "The teenage years are hard."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "l’adulte",
+              "ipa": "ladylt",
+              "say": "lah-DEWLT"
+            }
+          ],
+          "en": "the adult",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "deux adultes et un enfant",
+              "en": "two adults and a child"
+            },
+            {
+              "fr": "C’est un livre pour adultes.",
+              "en": "It’s a book for adults."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la vieillesse",
+              "ipa": "la vjɛjɛs",
+              "say": "lah vyeh-YESS",
+              "gender": "f."
+            }
+          ],
+          "en": "old age",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "une vieillesse heureuse",
+              "en": "a happy old age"
+            },
+            {
+              "fr": "la vieillesse et la jeunesse",
+              "en": "old age and youth"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la mort",
+              "ipa": "la mɔʁ",
+              "say": "lah MOR",
+              "gender": "f."
+            }
+          ],
+          "en": "death",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "la mort du roi",
+              "en": "the death of the king"
+            },
+            {
+              "fr": "une question de vie ou de mort",
+              "en": "a matter of life and death"
+            }
+          ]
+        }
+      ]
     }
   ]
 }
