@@ -4688,5 +4688,417 @@
     "articles": [
       "avoir-where-english-says-to-be"
     ]
+  },
+  "avoir-chaud": {
+    "headword": "avoir chaud",
+    "literal": "to have hot",
+    "words": [
+      {
+        "word": "avoir",
+        "en": "to have"
+      },
+      {
+        "word": "chaud",
+        "en": "hot"
+      }
+    ],
+    "picture": {
+      "literal": "🌡️☀️",
+      "meaning": "🥵"
+    },
+    "meaning": "To feel hot. It is about how a person feels.",
+    "example": {
+      "fr": "Tu as chaud ? Ouvre la fenêtre.",
+      "en": "Are you hot? Open the window."
+    },
+    "mistake": "Do not say *je suis chaud*. It can sound sexual. For weather, use *il fait chaud*. For a thing, use *être*: *la soupe est chaude*.",
+    "articles": [
+      "avoir-where-english-says-to-be"
+    ]
+  },
+  "avoir-froid": {
+    "headword": "avoir froid",
+    "literal": "to have cold",
+    "words": [
+      {
+        "word": "avoir",
+        "en": "to have"
+      },
+      {
+        "word": "froid",
+        "en": "cold"
+      }
+    ],
+    "picture": {
+      "literal": "🌡️❄️",
+      "meaning": "🥶"
+    },
+    "meaning": "To feel cold. It is about a person, not the weather.",
+    "example": {
+      "fr": "Mets un pull si tu as froid.",
+      "en": "Put on a sweater if you’re cold."
+    },
+    "mistake": "For the weather, use *il fait froid*. For “I have a cold”, say *j’ai un rhume*.",
+    "articles": [
+      "avoir-where-english-says-to-be"
+    ]
+  },
+  "avoir-sommeil": {
+    "headword": "avoir sommeil",
+    "literal": "to have sleep",
+    "words": [
+      {
+        "word": "avoir",
+        "en": "to have"
+      },
+      {
+        "word": "sommeil",
+        "en": "sleepiness"
+      }
+    ],
+    "picture": {
+      "literal": "😴",
+      "meaning": "🥱"
+    },
+    "meaning": "To feel sleepy, ready for bed.",
+    "example": {
+      "fr": "Il est minuit et je n’ai pas sommeil.",
+      "en": "It’s midnight and I’m not sleepy."
+    },
+    "mistake": "*Être fatigué* means tired, for example after sport. *Avoir sommeil* means you want to sleep.",
+    "articles": [
+      "avoir-where-english-says-to-be"
+    ]
+  },
+  "avoir-besoin-de": {
+    "headword": "avoir besoin de",
+    "literal": "to have need of",
+    "words": [
+      {
+        "word": "avoir",
+        "en": "to have"
+      },
+      {
+        "word": "besoin",
+        "en": "need"
+      },
+      {
+        "word": "de",
+        "en": "of"
+      }
+    ],
+    "picture": {
+      "literal": "🧰",
+      "meaning": "🙏"
+    },
+    "meaning": "To need something. English uses one verb, French uses “have need of”.",
+    "usage": "Put a noun or a verb after *de*: *besoin d’aide*, *besoin de dormir*.",
+    "example": {
+      "fr": "Tu as besoin de quelque chose ?",
+      "en": "Do you need anything?"
+    },
+    "mistake": "Do not drop *de*. And after it, drop *du*, *de la* and *des*: *j’ai besoin de pain*, not *de du pain*.",
+    "articles": [
+      "avoir-where-english-says-to-be"
+    ]
+  },
+  "avoir-envie-de": {
+    "headword": "avoir envie de",
+    "literal": "to have desire of",
+    "words": [
+      {
+        "word": "avoir",
+        "en": "to have"
+      },
+      {
+        "word": "envie",
+        "en": "wish, desire"
+      },
+      {
+        "word": "de",
+        "en": "of"
+      }
+    ],
+    "picture": {
+      "literal": "💭🍦",
+      "meaning": "😋"
+    },
+    "meaning": "To feel like something or feel like doing something.",
+    "usage": "It is softer than *vouloir* and very common with friends.",
+    "scene": {
+      "situation": "Two friends plan the evening.",
+      "lines": [
+        {
+          "speaker": "A",
+          "fr": "Tu as envie de sortir ?",
+          "en": "Do you feel like going out?",
+          "voice": "female"
+        },
+        {
+          "speaker": "B",
+          "fr": "Pas ce soir, j’ai envie de lire.",
+          "en": "Not tonight, I feel like reading.",
+          "voice": "male"
+        }
+      ],
+      "why": "Both talk about what they are in the mood for, not a firm plan."
+    },
+    "example": {
+      "fr": "J’ai envie d’une glace.",
+      "en": "I feel like an ice cream."
+    },
+    "mistake": "*Envie* looks like “envy”, but here it only means a wish.",
+    "articles": [
+      "avoir-where-english-says-to-be"
+    ]
+  },
+  "avoir-peur-de": {
+    "headword": "avoir peur de",
+    "literal": "to have fear of",
+    "words": [
+      {
+        "word": "avoir",
+        "en": "to have"
+      },
+      {
+        "word": "peur",
+        "en": "fear"
+      },
+      {
+        "word": "de",
+        "en": "of"
+      }
+    ],
+    "picture": {
+      "literal": "😨",
+      "meaning": "🕷️"
+    },
+    "meaning": "To be afraid. French “has” fear.",
+    "example": {
+      "fr": "Elle n’a peur de rien.",
+      "en": "She’s not afraid of anything."
+    },
+    "mistake": "Never say *je suis peur*. For “scary”, say *ça fait peur*.",
+    "articles": [
+      "avoir-where-english-says-to-be"
+    ]
+  },
+  "avoir-honte-de": {
+    "headword": "avoir honte de",
+    "literal": "to have shame of",
+    "words": [
+      {
+        "word": "avoir",
+        "en": "to have"
+      },
+      {
+        "word": "honte",
+        "en": "shame"
+      },
+      {
+        "word": "de",
+        "en": "of"
+      }
+    ],
+    "picture": {
+      "literal": "😳",
+      "meaning": "🙈"
+    },
+    "meaning": "To be ashamed or embarrassed about something.",
+    "example": {
+      "fr": "J’ai honte de ma chambre, elle est si sale !",
+      "en": "I’m ashamed of my room, it’s so dirty!"
+    },
+    "mistake": "For a small, funny embarrassment, people also say *être gêné*.",
+    "articles": [
+      "avoir-where-english-says-to-be"
+    ]
+  },
+  "avoir-mal-a": {
+    "headword": "avoir mal à",
+    "literal": "to have pain at",
+    "words": [
+      {
+        "word": "avoir",
+        "en": "to have"
+      },
+      {
+        "word": "mal",
+        "en": "pain"
+      },
+      {
+        "word": "à",
+        "en": "to, at"
+      }
+    ],
+    "picture": {
+      "literal": "🤕",
+      "meaning": "💊"
+    },
+    "meaning": "To hurt somewhere. You say where after *à*.",
+    "scene": {
+      "situation": "At the doctor’s.",
+      "lines": [
+        {
+          "speaker": "A",
+          "fr": "Où avez-vous mal ?",
+          "en": "Where does it hurt?",
+          "voice": "female"
+        },
+        {
+          "speaker": "B",
+          "fr": "J’ai mal au genou.",
+          "en": "My knee hurts.",
+          "voice": "male"
+        }
+      ],
+      "why": "*Au* is *à* + *le*, because *genou* is masculine."
+    },
+    "example": {
+      "fr": "Ma fille a mal aux dents.",
+      "en": "My daughter has a toothache."
+    },
+    "mistake": "Do not say *mon genou a mal* or *j’ai mal à mon genou*. Use *à* + the, not my.",
+    "articles": [
+      "avoir-where-english-says-to-be"
+    ]
+  },
+  "avoir-raison": {
+    "headword": "avoir raison",
+    "literal": "to have reason",
+    "words": [
+      {
+        "word": "avoir",
+        "en": "to have"
+      },
+      {
+        "word": "raison",
+        "en": "reason, being right"
+      }
+    ],
+    "picture": {
+      "literal": "🧠✅",
+      "meaning": "👍"
+    },
+    "meaning": "To be right about something.",
+    "example": {
+      "fr": "Tu avais raison, il pleut.",
+      "en": "You were right, it’s raining."
+    },
+    "mistake": "It is for people. For a correct answer, say *c’est juste*. Never say *je suis raison*.",
+    "articles": [
+      "avoir-where-english-says-to-be"
+    ]
+  },
+  "avoir-tort": {
+    "headword": "avoir tort",
+    "literal": "to have wrong",
+    "words": [
+      {
+        "word": "avoir",
+        "en": "to have"
+      },
+      {
+        "word": "tort",
+        "en": "wrong"
+      }
+    ],
+    "picture": {
+      "literal": "🧠❌",
+      "meaning": "👎"
+    },
+    "meaning": "To be wrong about something. It is the opposite of *avoir raison*.",
+    "example": {
+      "fr": "Vous avez tort de vous inquiéter.",
+      "en": "You’re wrong to worry."
+    },
+    "mistake": "It is for people and their opinions. A wrong answer is *fausse*.",
+    "articles": [
+      "avoir-where-english-says-to-be"
+    ]
+  },
+  "avoir-l-air": {
+    "headword": "avoir l’air",
+    "literal": "to have the air",
+    "words": [
+      {
+        "word": "avoir",
+        "en": "to have"
+      },
+      {
+        "word": "l’",
+        "en": "the"
+      },
+      {
+        "word": "air",
+        "en": "air, look"
+      }
+    ],
+    "picture": {
+      "literal": "🎭",
+      "meaning": "👀"
+    },
+    "meaning": "To look or seem a certain way. Air here is the look on someone.",
+    "scene": {
+      "situation": "A friend comes in with red eyes.",
+      "lines": [
+        {
+          "speaker": "A",
+          "fr": "Tu as l’air triste.",
+          "en": "You look sad.",
+          "voice": "female"
+        },
+        {
+          "speaker": "B",
+          "fr": "Non, j’ai coupé des oignons !",
+          "en": "No, I was cutting onions!",
+          "voice": "male"
+        }
+      ],
+      "why": "She is going by how he looks, and she is wrong."
+    },
+    "example": {
+      "fr": "Ce gâteau a l’air délicieux.",
+      "en": "This cake looks delicious."
+    },
+    "mistake": "Do not use *regarder* for “to look” in this sense. *Regarder* means to look at something.",
+    "articles": [
+      "avoir-where-english-says-to-be"
+    ]
+  },
+  "avoir-l-habitude-de": {
+    "headword": "avoir l’habitude de",
+    "literal": "to have the habit of",
+    "words": [
+      {
+        "word": "avoir",
+        "en": "to have"
+      },
+      {
+        "word": "l’",
+        "en": "the"
+      },
+      {
+        "word": "habitude",
+        "en": "habit"
+      },
+      {
+        "word": "de",
+        "en": "of"
+      }
+    ],
+    "picture": {
+      "literal": "🔁",
+      "meaning": "☕🌅"
+    },
+    "meaning": "To be used to something, or to do it regularly.",
+    "example": {
+      "fr": "J’ai l’habitude de me lever tôt.",
+      "en": "I’m used to getting up early."
+    },
+    "mistake": "Do not translate “used to” in “I used to live here”. That needs the imperfect: *j’habitais ici*.",
+    "articles": [
+      "avoir-where-english-says-to-be"
+    ]
   }
 }
