@@ -1,0 +1,239 @@
+{
+  "categories": [
+    {
+      "title": "Places in town",
+      "words": [
+        {
+          "forms": [
+            {
+              "fr": "la rue",
+              "ipa": "la ʁy",
+              "say": "lah REW",
+              "gender": "f."
+            }
+          ],
+          "en": "the street",
+          "inDialogue": true,
+          "examples": [
+            {
+              "fr": "La rue est belle.",
+              "en": "The street is beautiful."
+            },
+            {
+              "fr": "On ne met pas la voiture dans la rue.",
+              "en": "You don’t put the car in the street.",
+              "audio": "audio/07.04/06.mp3"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le métro",
+              "ipa": "lə metʁo",
+              "say": "luh may-TROH",
+              "gender": "m."
+            }
+          ],
+          "en": "the subway",
+          "inDialogue": true,
+          "examples": [
+            {
+              "fr": "Quand on est en retard on prend le métro.",
+              "en": "When you’re late, you take the subway.",
+              "audio": "audio/09.01/05.mp3"
+            },
+            {
+              "fr": "Où est le métro ?",
+              "en": "Where is the subway?"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la gare",
+              "ipa": "la ɡaʁ",
+              "say": "lah GAR",
+              "gender": "f."
+            }
+          ],
+          "en": "the train station",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "La gare est loin.",
+              "en": "The train station is far."
+            },
+            {
+              "fr": "Je vais à la gare.",
+              "en": "I’m going to the station."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la pharmacie",
+              "ipa": "la faʁmasi",
+              "say": "lah far-mah-SEE",
+              "gender": "f."
+            }
+          ],
+          "en": "the pharmacy",
+          "inDialogue": true,
+          "examples": [
+            {
+              "fr": "à la pharmacie",
+              "en": "at the pharmacy",
+              "audio": "audio/04.11/07-answer.mp3"
+            },
+            {
+              "fr": "Marc est là-bas, devant la pharmacie.",
+              "en": "Marc is over there, in front of the pharmacy.",
+              "audio": "audio/02.07/12.mp3"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la boulangerie",
+              "ipa": "la bulɑ̃ʒʁi",
+              "say": "lah boo-lah(n)zh-REE",
+              "gender": "f."
+            }
+          ],
+          "en": "the bakery",
+          "inDialogue": true,
+          "examples": [
+            {
+              "fr": "La boulangerie est à droite.",
+              "en": "The bakery is on the right."
+            },
+            {
+              "fr": "Il va à la boulangerie.",
+              "en": "He’s going to the bakery."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la banque",
+              "ipa": "la bɑ̃k",
+              "say": "lah BAH(N)K",
+              "gender": "f."
+            }
+          ],
+          "en": "the bank",
+          "inDialogue": true,
+          "examples": [
+            {
+              "fr": "Je vais à la banque.",
+              "en": "I’m going to the bank.",
+              "audio": "audio/09.09/01-question.mp3"
+            },
+            {
+              "fr": "La banque est fermée.",
+              "en": "The bank is closed."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la poste",
+              "ipa": "la pɔst",
+              "say": "lah PUST",
+              "gender": "f."
+            }
+          ],
+          "en": "the post office",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Tu vas trouver la poste tout près.",
+              "en": "You’ll find the post office close by.",
+              "audio": "audio/10.11/05.mp3"
+            },
+            {
+              "fr": "La poste est en face.",
+              "en": "The post office is across the street."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la librairie",
+              "ipa": "la libʁɛʁi",
+              "say": "lah lee-breh-REE",
+              "gender": "f."
+            }
+          ],
+          "en": "the bookstore",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Où est la librairie ?",
+              "en": "Where is the bookstore?",
+              "audio": "audio/03.12/08.mp3"
+            },
+            {
+              "fr": "à la librairie",
+              "en": "at the bookstore",
+              "audio": "audio/04.11/03-answer.mp3"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le parc",
+              "ipa": "lə paʁk",
+              "say": "luh PARK",
+              "gender": "m."
+            }
+          ],
+          "en": "the park",
+          "inDialogue": true,
+          "examples": [
+            {
+              "fr": "Les enfants jouent dans le parc.",
+              "en": "The children are playing in the park."
+            },
+            {
+              "fr": "Richard écoute son iPod dans le parc.",
+              "en": "Richard listens to his iPod in the park.",
+              "audio": "audio/03.07/01.mp3"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le restaurant",
+              "ipa": "lə ʁɛstoʁɑ̃",
+              "say": "luh ress-toh-RAH(N)",
+              "gender": "m."
+            }
+          ],
+          "en": "the restaurant",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Quel restaurant aimes-tu ?",
+              "en": "Which restaurant do you like?",
+              "audio": "audio/03.12/01.mp3"
+            },
+            {
+              "fr": "Le restaurant est à côté de la gare.",
+              "en": "The restaurant is next to the station."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
