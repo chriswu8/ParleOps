@@ -211,6 +211,27 @@
           "en": "I live on the sixth floor."
         }
       ]
+    },
+    {
+      "title": "7. Asking which one: quel",
+      "body": [
+        "Quel means “which” or “what” and matches the noun: quel, quelle, quels, quelles. All four sound the same.",
+        "It also makes an exclamation: Quelle belle ville !"
+      ],
+      "examples": [
+        {
+          "fr": "Quelle rue cherchez-vous ?",
+          "en": "Which street are you looking for?"
+        },
+        {
+          "fr": "Quels magasins sont ouverts ?",
+          "en": "Which stores are open?"
+        },
+        {
+          "fr": "Quel bruit !",
+          "en": "What a noise!"
+        }
+      ]
     }
   ],
   "expressions": [
