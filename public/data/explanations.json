@@ -11421,5 +11421,282 @@
       "meaning": "🕒"
     },
     "meaning": "A quarter past the hour: *trois heures et quart*."
+  },
+  "moins-le-quart": {
+    "headword": "moins le quart",
+    "literal": "minus the quarter",
+    "words": [
+      {
+        "word": "moins",
+        "en": "less, minus"
+      },
+      {
+        "word": "le",
+        "en": "the"
+      },
+      {
+        "word": "quart",
+        "en": "quarter"
+      }
+    ],
+    "picture": {
+      "meaning": "🕘"
+    },
+    "meaning": "A quarter to the hour. You name the next hour and take away a quarter: *quatre heures moins le quart* is 3:45.",
+    "mistake": "“To” needs *le*: *moins le quart*. “Past” does not: *et quart*."
+  },
+  "il-pleut": {
+    "headword": "il pleut",
+    "literal": "it rains",
+    "words": [
+      {
+        "word": "il",
+        "en": "it"
+      },
+      {
+        "word": "pleut",
+        "en": "is raining"
+      }
+    ],
+    "picture": {
+      "meaning": "🌧️"
+    },
+    "meaning": "It’s raining. *Il* is the empty “it” of the weather.",
+    "articles": [
+      "il-with-nobody"
+    ]
+  },
+  "soixante-dix": {
+    "headword": "soixante-dix",
+    "literal": "sixty-ten",
+    "words": [
+      {
+        "word": "soixante",
+        "en": "sixty"
+      },
+      {
+        "word": "dix",
+        "en": "ten"
+      }
+    ],
+    "picture": {
+      "meaning": "6️⃣0️⃣➕🔟"
+    },
+    "meaning": "Seventy. You count on from sixty: 71 is *soixante et onze*, 72 is *soixante-douze*.",
+    "mistake": "In Belgium and Switzerland, people say *septante*.",
+    "articles": [
+      "france-and-quebec"
+    ]
+  },
+  "quatre-vingts": {
+    "headword": "quatre-vingts",
+    "literal": "four twenties",
+    "words": [
+      {
+        "word": "quatre",
+        "en": "four"
+      },
+      {
+        "word": "vingts",
+        "en": "twenties"
+      }
+    ],
+    "picture": {
+      "meaning": "4️⃣✖️2️⃣0️⃣"
+    },
+    "meaning": "Eighty. Four times twenty.",
+    "mistake": "It has an s alone, but not before another number: *quatre-vingt-deux*.",
+    "articles": [
+      "france-and-quebec"
+    ]
+  },
+  "quatre-vingt-dix": {
+    "headword": "quatre-vingt-dix",
+    "literal": "four twenties ten",
+    "words": [
+      {
+        "word": "quatre",
+        "en": "four"
+      },
+      {
+        "word": "vingt",
+        "en": "twenty"
+      },
+      {
+        "word": "dix",
+        "en": "ten"
+      }
+    ],
+    "picture": {
+      "meaning": "4️⃣✖️2️⃣0️⃣➕🔟"
+    },
+    "meaning": "Ninety. Four times twenty, plus ten. So 99 is *quatre-vingt-dix-neuf*.",
+    "mistake": "In Belgium and Switzerland, people say *nonante*.",
+    "articles": [
+      "france-and-quebec"
+    ]
+  },
+  "apres-demain": {
+    "headword": "après-demain",
+    "literal": "after tomorrow",
+    "words": [
+      {
+        "word": "après",
+        "en": "after"
+      },
+      {
+        "word": "demain",
+        "en": "tomorrow"
+      }
+    ],
+    "picture": {
+      "meaning": "📅➡️➡️"
+    },
+    "meaning": "The day after tomorrow."
+  },
+  "avant-hier": {
+    "headword": "avant-hier",
+    "literal": "before yesterday",
+    "words": [
+      {
+        "word": "avant",
+        "en": "before"
+      },
+      {
+        "word": "hier",
+        "en": "yesterday"
+      }
+    ],
+    "picture": {
+      "meaning": "📅⬅️⬅️"
+    },
+    "meaning": "The day before yesterday.",
+    "mistake": "You hear the t, because it links: ah-vah(n)-TYEHR."
+  },
+  "le-lever-du-soleil": {
+    "headword": "le lever du soleil",
+    "literal": "rising of the sun",
+    "words": [
+      {
+        "word": "lever",
+        "en": "to raise, rising"
+      },
+      {
+        "word": "du",
+        "en": "of the (de + le)"
+      },
+      {
+        "word": "soleil",
+        "en": "sun"
+      }
+    ],
+    "picture": {
+      "meaning": "🌅"
+    },
+    "meaning": "Sunrise.",
+    "articles": [
+      "words-built-from-words"
+    ]
+  },
+  "le-coucher-du-soleil": {
+    "headword": "le coucher du soleil",
+    "literal": "going to bed of the sun",
+    "words": [
+      {
+        "word": "coucher",
+        "en": "to lay down, going to bed"
+      },
+      {
+        "word": "du",
+        "en": "of the (de + le)"
+      },
+      {
+        "word": "soleil",
+        "en": "sun"
+      }
+    ],
+    "picture": {
+      "meaning": "🌇"
+    },
+    "meaning": "Sunset. *Se coucher* means to go to bed, and the sun does it too.",
+    "articles": [
+      "words-built-from-words"
+    ]
+  },
+  "faire-du-sport": {
+    "headword": "faire du sport",
+    "literal": "to make some sport",
+    "words": [
+      {
+        "word": "faire",
+        "en": "to make, to do"
+      },
+      {
+        "word": "du",
+        "en": "some (de + le)"
+      },
+      {
+        "word": "sport",
+        "en": "sport"
+      }
+    ],
+    "picture": {
+      "meaning": "🏃"
+    },
+    "meaning": "To exercise. *Faire du* or *de la* + an activity is the usual pattern.",
+    "mistake": "Use *jouer à* for games with a ball or rules: *jouer au tennis*.",
+    "articles": [
+      "faire-makes-and-does"
+    ]
+  },
+  "faire-du-piano": {
+    "headword": "faire du piano",
+    "literal": "to make some piano",
+    "words": [
+      {
+        "word": "faire",
+        "en": "to make, to do"
+      },
+      {
+        "word": "du",
+        "en": "some (de + le)"
+      },
+      {
+        "word": "piano",
+        "en": "piano"
+      }
+    ],
+    "picture": {
+      "meaning": "🎹"
+    },
+    "meaning": "To play the piano, as a hobby or in lessons. *Jouer du piano* also works.",
+    "articles": [
+      "faire-makes-and-does"
+    ]
+  },
+  "faire-son-droit": {
+    "headword": "faire son droit",
+    "literal": "to make one’s law",
+    "words": [
+      {
+        "word": "faire",
+        "en": "to make, to do"
+      },
+      {
+        "word": "son",
+        "en": "one’s (his, her)"
+      },
+      {
+        "word": "droit",
+        "en": "right, straight, law"
+      }
+    ],
+    "picture": {
+      "meaning": "⚖️🎓"
+    },
+    "meaning": "To study law.",
+    "articles": [
+      "faire-makes-and-does"
+    ]
   }
 }
