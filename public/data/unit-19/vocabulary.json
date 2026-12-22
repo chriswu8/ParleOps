@@ -523,6 +523,191 @@
           ]
         }
       ]
+    },
+    {
+      "title": "Technology and social media",
+      "extra": true,
+      "words": [
+        {
+          "forms": [
+            {
+              "fr": "le réseau social",
+              "ipa": "lə ʁezo sɔsjal",
+              "say": "luh ray-zoh soh-SYAHL",
+              "gender": "m."
+            }
+          ],
+          "en": "the social network",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "les réseaux sociaux",
+              "en": "social media"
+            },
+            {
+              "fr": "C’est un réseau social pour musiciens.",
+              "en": "It’s a social network for musicians."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "l’abonné",
+              "ipa": "labɔne",
+              "say": "lah-boh-NAY",
+              "gender": "m."
+            },
+            {
+              "fr": "l’abonnée",
+              "ipa": "labɔne",
+              "say": "lah-boh-NAY",
+              "gender": "f."
+            }
+          ],
+          "en": "the follower, the subscriber",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Elle a mille abonnés.",
+              "en": "She has a thousand followers."
+            },
+            {
+              "fr": "C’est ma première abonnée.",
+              "en": "She’s my first follower."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "télécharger",
+              "ipa": "teleʃaʁʒe",
+              "say": "tay-lay-shar-ZHAY"
+            }
+          ],
+          "en": "to download",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Télécharge l’application.",
+              "en": "Download the app."
+            },
+            {
+              "fr": "J’ai téléchargé le fichier.",
+              "en": "I downloaded the file."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "l’application",
+              "ipa": "laplikasjɔ̃",
+              "say": "lah-plee-kah-SYOH(N)",
+              "gender": "f."
+            }
+          ],
+          "en": "the app",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "une application gratuite",
+              "en": "a free app"
+            },
+            {
+              "fr": "Cette application est lente.",
+              "en": "This app is slow."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "sauvegarder",
+              "ipa": "sovɡaʁde",
+              "say": "sohv-gar-DAY"
+            }
+          ],
+          "en": "to save (a file)",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "N’oublie pas de sauvegarder.",
+              "en": "Don’t forget to save."
+            },
+            {
+              "fr": "Tout est sauvegardé.",
+              "en": "Everything is saved."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "tomber en panne",
+              "ipa": "tɔ̃be ɑ̃ pan",
+              "say": "toh(n)-bay ah(n) PAHN"
+            }
+          ],
+          "en": "to break down",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "L’ordinateur est tombé en panne.",
+              "en": "The computer broke down."
+            },
+            {
+              "fr": "On est tombés en panne d’essence.",
+              "en": "We ran out of gas."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "l’intelligence artificielle",
+              "ipa": "lɛ̃tɛliʒɑ̃s aʁtifisjɛl",
+              "say": "leh(n)-teh-lee-zhah(n)ss ar-tee-fee-SYEL",
+              "gender": "f."
+            }
+          ],
+          "en": "artificial intelligence",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "un cours d’intelligence artificielle",
+              "en": "a course in artificial intelligence"
+            },
+            {
+              "fr": "L’intelligence artificielle fait peur à certains.",
+              "en": "Artificial intelligence scares some people."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le télétravail",
+              "ipa": "lə teletʁavaj",
+              "say": "luh tay-lay-trah-VAH-ee",
+              "gender": "m."
+            }
+          ],
+          "en": "working from home",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "deux jours de télétravail",
+              "en": "two days of working from home"
+            },
+            {
+              "fr": "J’aime le télétravail.",
+              "en": "I like working from home."
+            }
+          ]
+        }
+      ]
     }
   ]
 }
