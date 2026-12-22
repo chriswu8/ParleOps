@@ -1,0 +1,75 @@
+{
+  "exercises": [
+    {
+      "type": "listen",
+      "title": "Listen and identify",
+      "instructions": "Play each sentence, then choose what you heard or what it means.",
+      "items": [
+        {
+          "fr": "Elle aura fini.",
+          "en": "She will have finished.",
+          "choices": [
+            "aura",
+            "aurait",
+            "aurai"
+          ],
+          "answer": "aura"
+        },
+        {
+          "fr": "Je suis content que tu sois venu.",
+          "en": "I’m glad you came. (a man speaking)",
+          "choices": [
+            "sois",
+            "es",
+            "serais"
+          ],
+          "answer": "sois",
+          "voice": "male"
+        },
+        {
+          "fr": "J’aurais dû partir.",
+          "en": "I should have left.",
+          "choices": [
+            "I had to leave.",
+            "I should have left.",
+            "I will have to leave."
+          ],
+          "choiceLang": "en",
+          "answer": "I should have left."
+        },
+        {
+          "fr": "Après avoir mangé, il est sorti.",
+          "en": "After eating, he went out.",
+          "choices": [
+            "He ate first.",
+            "He went out first.",
+            "He didn’t eat."
+          ],
+          "choiceLang": "en",
+          "answer": "He ate first."
+        },
+        {
+          "fr": "Tant mieux !",
+          "en": "Good!",
+          "choices": [
+            "mieux",
+            "pis",
+            "peu"
+          ],
+          "answer": "mieux"
+        },
+        {
+          "fr": "Il est parti sans payer.",
+          "en": "He left without paying.",
+          "choices": [
+            "He paid.",
+            "He didn’t pay.",
+            "He’s going to pay."
+          ],
+          "choiceLang": "en",
+          "answer": "He didn’t pay."
+        }
+      ]
+    }
+  ]
+}
