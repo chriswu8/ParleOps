@@ -61,6 +61,9 @@
           "en": "She lost her keys.",
           "audio": "audio/13.02/03.mp3"
         }
+      ],
+      "articles": [
+        "past-with-etre-or-avoir"
       ]
     },
     {
@@ -112,6 +115,9 @@
           "fr": "Elle est allée au marché.",
           "en": "She went to the market."
         }
+      ],
+      "articles": [
+        "past-with-etre-or-avoir"
       ]
     },
     {
@@ -247,6 +253,9 @@
           "fr": "J’ai monté les valises.",
           "en": "I took the suitcases up."
         }
+      ],
+      "articles": [
+        "past-with-etre-or-avoir"
       ]
     },
     {
@@ -269,6 +278,9 @@
           "en": "I didn’t rest. (a woman speaking)",
           "voice": "female"
         }
+      ],
+      "articles": [
+        "verbs-with-se"
       ]
     },
     {
@@ -377,6 +389,9 @@
           "en": "Laure and Sami went there.",
           "audio": "audio/13.09/04-answer.mp3"
         }
+      ],
+      "articles": [
+        "linking-words"
       ]
     },
     {
@@ -399,6 +414,9 @@
           "en": "I went to see Grandma. (a man speaking)",
           "voice": "male"
         }
+      ],
+      "articles": [
+        "false-friends"
       ]
     }
   ]
