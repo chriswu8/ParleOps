@@ -216,5 +216,28 @@
       ]
     }
   ],
-  "expressions": []
+  "expressions": [
+    {
+      "title": "How to say plus",
+      "body": [
+        "When plus means “more” before a describing word, the s is silent: plew SHEHR. Before a vowel it links with a z: plus élégant is plew-zay-lay-GAH(N).",
+        "At the end of a phrase, many people sound the s: J’en veux plus, PLEWSS, means “I want more”."
+      ],
+      "examples": [
+        {
+          "fr": "C’est plus cher.",
+          "en": "It’s more expensive."
+        },
+        {
+          "fr": "Cette robe est plus élégante.",
+          "en": "This dress is more elegant."
+        },
+        {
+          "fr": "Je lis plus que toi.",
+          "en": "I read more than you.",
+          "audio": "audio/10.07/10.mp3"
+        }
+      ]
+    }
+  ]
 }
