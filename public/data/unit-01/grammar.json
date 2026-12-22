@@ -381,6 +381,27 @@
           "en": "The beans are green."
         }
       ]
+    },
+    {
+      "title": "Endings that tell you le or la",
+      "body": [
+        "Nouns in -age, -eau, -ment, -isme and -oir are nearly always masculine. Nouns in -tion, -té, -ette, -ure, -ie and -ence are nearly always feminine.",
+        "There are exceptions, such as une image, l’eau (f.) and le musée. Learn each noun with its le or la."
+      ],
+      "examples": [
+        {
+          "fr": "le bateau, le voyage",
+          "en": "the boat, the trip"
+        },
+        {
+          "fr": "la question, la voiture",
+          "en": "the question, the car"
+        },
+        {
+          "fr": "C’est une image.",
+          "en": "It’s a picture."
+        }
+      ]
     }
   ]
 }
