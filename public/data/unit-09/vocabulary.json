@@ -189,6 +189,148 @@
           ]
         }
       ]
+    },
+    {
+      "title": "Places in the world",
+      "words": [
+        {
+          "forms": [
+            {
+              "fr": "la France",
+              "ipa": "la fʁɑ̃s",
+              "say": "lah FRAH(N)SS",
+              "gender": "f."
+            }
+          ],
+          "en": "France",
+          "inDialogue": true,
+          "examples": [
+            {
+              "fr": "Mes parents sont originaires de France.",
+              "en": "My parents are originally from France.",
+              "audio": "audio/06.12/10.mp3"
+            },
+            {
+              "fr": "Je vais en France.",
+              "en": "I’m going to France."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le Canada",
+              "ipa": "lə kanada",
+              "say": "luh kah-nah-DAH",
+              "gender": "m."
+            }
+          ],
+          "en": "Canada",
+          "inDialogue": true,
+          "examples": [
+            {
+              "fr": "Ils arrivent du Canada.",
+              "en": "They’re arriving from Canada.",
+              "audio": "audio/06.12/09.mp3"
+            },
+            {
+              "fr": "J’habite au Canada.",
+              "en": "I live in Canada."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "les États-Unis",
+              "ipa": "lez‿etaz‿yni",
+              "say": "lay-zay-tah-zew-NEE",
+              "gender": "m."
+            }
+          ],
+          "en": "the United States",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "David vient des États-Unis.",
+              "en": "David comes from the United States."
+            },
+            {
+              "fr": "Elle travaille aux États-Unis.",
+              "en": "She works in the United States."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la mer",
+              "ipa": "la mɛʁ",
+              "say": "lah MEHR",
+              "gender": "f."
+            }
+          ],
+          "en": "the sea",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "J’adore la mer.",
+              "en": "I love the sea."
+            },
+            {
+              "fr": "L’hôtel est près de la mer.",
+              "en": "The hotel is near the sea."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la montagne",
+              "ipa": "la mɔ̃taɲ",
+              "say": "lah moh(n)-TAH-nyuh",
+              "gender": "f."
+            }
+          ],
+          "en": "the mountain",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Je ne suis pas souvent à la montagne le week-end.",
+              "en": "I’m not often in the mountains on weekends.",
+              "audio": "audio/02.10/07-answer.mp3"
+            },
+            {
+              "fr": "La montagne est belle en hiver.",
+              "en": "The mountain is beautiful in winter."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la plage",
+              "ipa": "la plaʒ",
+              "say": "lah PLAHZH",
+              "gender": "f."
+            }
+          ],
+          "en": "the beach",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Nous aimons aller à la plage en été.",
+              "en": "We like going to the beach in summer.",
+              "audio": "audio/06.04/06.mp3"
+            },
+            {
+              "fr": "Ce que je veux, c’est un week-end à la plage.",
+              "en": "What I want is a weekend at the beach.",
+              "audio": "audio/08.13/05.mp3"
+            }
+          ]
+        }
+      ]
     }
   ]
 }
