@@ -66,6 +66,82 @@
           "en": "You have to sleep."
         }
       ]
+    },
+    {
+      "title": "2. Subjunctives to learn by heart",
+      "body": [
+        "The most useful verbs are irregular. Être and avoir come up all the time.",
+        "Three more: pouvoir gives que je puisse, savoir gives que je sache, vouloir gives que je veuille."
+      ],
+      "table": {
+        "headers": [
+          "Person",
+          "être",
+          "avoir",
+          "aller",
+          "faire"
+        ],
+        "rows": [
+          [
+            "que je",
+            "sois",
+            "aie",
+            "aille",
+            "fasse"
+          ],
+          [
+            "que tu",
+            "sois",
+            "aies",
+            "ailles",
+            "fasses"
+          ],
+          [
+            "qu’il, qu’elle",
+            "soit",
+            "ait",
+            "aille",
+            "fasse"
+          ],
+          [
+            "que nous",
+            "soyons",
+            "ayons",
+            "allions",
+            "fassions"
+          ],
+          [
+            "que vous",
+            "soyez",
+            "ayez",
+            "alliez",
+            "fassiez"
+          ],
+          [
+            "qu’ils, qu’elles",
+            "soient",
+            "aient",
+            "aillent",
+            "fassent"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "fr": "Il faut que tu sois à l’heure.",
+          "en": "You have to be on time.",
+          "audio": "audio/16.02/01.mp3"
+        },
+        {
+          "fr": "Je suis content qu’il fasse beau.",
+          "en": "I’m glad the weather is nice. (a man speaking)",
+          "voice": "male"
+        },
+        {
+          "fr": "Il faut que j’aille à la banque.",
+          "en": "I have to go to the bank."
+        }
+      ]
     }
   ],
   "expressions": []
