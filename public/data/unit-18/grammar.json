@@ -224,6 +224,52 @@
           "en": "He hurt himself falling."
         }
       ]
+    },
+    {
+      "title": "8. Take and bring",
+      "body": [
+        "Use mener verbs for people and porter verbs for things. The prefix a- means “here” and em- means “away”."
+      ],
+      "table": {
+        "headers": [
+          "",
+          "bring",
+          "take away",
+          "bring back"
+        ],
+        "rows": [
+          [
+            "Things",
+            "apporter",
+            "emporter",
+            "rapporter"
+          ],
+          [
+            "People",
+            "amener",
+            "emmener",
+            "ramener"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "fr": "Apporte du pain, s’il te plaît.",
+          "en": "Bring some bread, please."
+        },
+        {
+          "fr": "J’emmène les enfants au zoo.",
+          "en": "I’m taking the children to the zoo."
+        },
+        {
+          "fr": "Une pizza à emporter !",
+          "en": "One pizza to go!"
+        },
+        {
+          "fr": "Tu peux amener ton frère.",
+          "en": "You can bring your brother."
+        }
+      ]
     }
   ],
   "expressions": []
