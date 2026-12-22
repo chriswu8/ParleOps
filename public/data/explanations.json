@@ -14112,5 +14112,118 @@
     },
     "meaning": "Rather, quite: *il est plutôt grand*.",
     "mistake": "*Plus tôt*, in two words, means earlier."
+  },
+  "quitter": {
+    "headword": "quitter",
+    "picture": {
+      "meaning": "🚪👋"
+    },
+    "meaning": "To leave a place or a person. You must say what you leave: *je quitte la maison*.",
+    "mistake": "For “I’m leaving”, with nothing after it, say *je pars*.",
+    "articles": [
+      "four-ways-to-leave"
+    ]
+  },
+  "attendre": {
+    "headword": "attendre",
+    "picture": {
+      "meaning": "⏳"
+    },
+    "meaning": "To wait for. The “for” is already inside the verb.",
+    "mistake": "Say *j’attends le bus*, not *j’attends pour le bus*. And it is not “to attend”, which is *assister à*.",
+    "articles": [
+      "false-friends",
+      "verbs-with-a-and-de"
+    ]
+  },
+  "ecouter": {
+    "headword": "écouter",
+    "picture": {
+      "meaning": "👂"
+    },
+    "meaning": "To listen to. The “to” is inside the verb: *j’écoute la radio*.",
+    "mistake": "Do not add *à* before the thing you listen to.",
+    "articles": [
+      "verbs-with-a-and-de"
+    ]
+  },
+  "regarder": {
+    "headword": "regarder",
+    "picture": {
+      "meaning": "👀"
+    },
+    "meaning": "To look at or to watch. The “at” is inside the verb: *je regarde la mer*.",
+    "articles": [
+      "verbs-with-a-and-de"
+    ]
+  },
+  "chercher": {
+    "headword": "chercher",
+    "picture": {
+      "meaning": "🔍"
+    },
+    "meaning": "To look for. The “for” is inside the verb: *je cherche mes clés*.",
+    "mistake": "Do not say *chercher pour*.",
+    "articles": [
+      "verbs-with-a-and-de"
+    ]
+  },
+  "demander": {
+    "headword": "demander",
+    "picture": {
+      "meaning": "🙋"
+    },
+    "meaning": "To ask, or to ask for: *je demande l’addition*.",
+    "mistake": "It is polite and normal. It does not mean “to demand”, which is *exiger*. And you “pose” a question: *poser une question*.",
+    "articles": [
+      "false-friends",
+      "verbs-with-a-and-de"
+    ]
+  },
+  "entendre": {
+    "headword": "entendre",
+    "picture": {
+      "meaning": "👂🔔"
+    },
+    "meaning": "To hear a sound, without trying. *Écouter* is to listen on purpose."
+  },
+  "rester": {
+    "headword": "rester",
+    "picture": {
+      "meaning": "🏠"
+    },
+    "meaning": "To stay.",
+    "mistake": "It is not “to rest”, which is *se reposer*.",
+    "articles": [
+      "false-friends"
+    ]
+  },
+  "tourner": {
+    "headword": "tourner",
+    "picture": {
+      "meaning": "↪️"
+    },
+    "meaning": "To turn. It can also mean to film a movie."
+  },
+  "reussir": {
+    "headword": "réussir",
+    "picture": {
+      "meaning": "🏆"
+    },
+    "meaning": "To succeed, or to pass an exam: *réussir un examen*."
+  },
+  "aller": {
+    "headword": "aller",
+    "picture": {
+      "meaning": "🚶"
+    },
+    "meaning": "To go. It also asks how you are (*ça va ?*) and makes the near future: *je vais manger*, “I’m going to eat”."
+  },
+  "le-pain": {
+    "headword": "le pain",
+    "picture": {
+      "meaning": "🥖"
+    },
+    "meaning": "Bread. It has nothing to do with English “pain”, which is *une douleur*."
   }
 }
