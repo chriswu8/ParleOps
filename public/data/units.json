@@ -103,7 +103,7 @@
       "number": 15,
       "title": "On m’a dit que...",
       "summary": "Pass on what people said, and say yes, no, sorry and thanks in many ways.",
-      "ready": false
+      "ready": true
     },
     {
       "id": "unit-16",
