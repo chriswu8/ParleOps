@@ -485,6 +485,142 @@
           ]
         }
       ]
+    },
+    {
+      "title": "Verbs and small words",
+      "words": [
+        {
+          "forms": [
+            {
+              "fr": "venir",
+              "ipa": "vəniʁ",
+              "say": "vuh-NEER"
+            }
+          ],
+          "en": "to come",
+          "inDialogue": true,
+          "examples": [
+            {
+              "fr": "Elles viennent plus tard.",
+              "en": "They’re coming later.",
+              "audio": "audio/07.02/03.mp3"
+            },
+            {
+              "fr": "Tu viens avec nous ?",
+              "en": "Are you coming with us?"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "mon, ma, mes",
+              "ipa": "mɔ̃ ma me",
+              "say": "moh(n), mah, may"
+            }
+          ],
+          "en": "my",
+          "inDialogue": true,
+          "examples": [
+            {
+              "fr": "ma maison",
+              "en": "my house",
+              "audio": "audio/10.01/01.mp3"
+            },
+            {
+              "fr": "mes voisines",
+              "en": "my neighbors",
+              "audio": "audio/10.01/08.mp3"
+            },
+            {
+              "fr": "Mon frère est ici.",
+              "en": "My brother is here."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "ton, ta, tes",
+              "ipa": "tɔ̃ ta te",
+              "say": "toh(n), tah, tay"
+            }
+          ],
+          "en": "your (informal)",
+          "inDialogue": true,
+          "examples": [
+            {
+              "fr": "ton jardin",
+              "en": "your garden",
+              "audio": "audio/10.01/05.mp3"
+            },
+            {
+              "fr": "tes livres",
+              "en": "your books",
+              "audio": "audio/10.01/10.mp3"
+            },
+            {
+              "fr": "Ta mère est là ?",
+              "en": "Is your mother there?"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "son, sa, ses",
+              "ipa": "sɔ̃ sa se",
+              "say": "soh(n), sah, say"
+            }
+          ],
+          "en": "his, her",
+          "inDialogue": true,
+          "examples": [
+            {
+              "fr": "son oncle",
+              "en": "his uncle, her uncle",
+              "audio": "audio/10.01/02.mp3"
+            },
+            {
+              "fr": "ses amis",
+              "en": "his friends, her friends",
+              "audio": "audio/10.01/09.mp3"
+            },
+            {
+              "fr": "Sa sœur est ici.",
+              "en": "His sister is here."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "notre, votre, leur",
+              "ipa": "nɔtʁ vɔtʁ lœʁ",
+              "say": "NUTR, VUTR, LUHR"
+            }
+          ],
+          "en": "our, your (polite or plural), their",
+          "inDialogue": true,
+          "examples": [
+            {
+              "fr": "notre appartement",
+              "en": "our apartment",
+              "audio": "audio/10.01/07.mp3"
+            },
+            {
+              "fr": "vos grands-parents",
+              "en": "your grandparents",
+              "audio": "audio/10.01/06.mp3"
+            },
+            {
+              "fr": "leur chien",
+              "en": "their dog",
+              "audio": "audio/10.01/04.mp3"
+            }
+          ]
+        }
+      ]
     }
   ]
 }
