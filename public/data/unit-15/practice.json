@@ -68,6 +68,55 @@
           "answer": "lui-même"
         }
       ]
+    },
+    {
+      "type": "fill",
+      "title": "Fill in the blank",
+      "instructions": "Type the missing word. Missing accents are accepted, and the correct spelling is shown.",
+      "items": [
+        {
+          "fr": "Elle a dit qu’elle était fatiguée.",
+          "en": "She said she was tired.",
+          "prompt": "Elle a dit qu’elle ___ fatiguée.",
+          "answer": "était",
+          "hint": "She said she was tired. (être)"
+        },
+        {
+          "fr": "Il me demande si tu viens.",
+          "en": "He’s asking me if you’re coming.",
+          "prompt": "Il me demande ___ tu viens.",
+          "answer": "si",
+          "hint": "He’s asking me if you’re coming."
+        },
+        {
+          "fr": "Dis-lui de venir.",
+          "en": "Tell him to come.",
+          "prompt": "Dis-lui ___ venir.",
+          "answer": "de",
+          "hint": "Tell him to come."
+        },
+        {
+          "fr": "J’ai mangé quelque chose de bon.",
+          "en": "I ate something good.",
+          "prompt": "J’ai mangé quelque chose ___ bon.",
+          "answer": "de",
+          "hint": "I ate something good."
+        },
+        {
+          "fr": "Il a dit qu’il viendrait le lendemain.",
+          "en": "He said he would come the next day.",
+          "prompt": "Il a dit qu’il ___ le lendemain.",
+          "answer": "viendrait",
+          "hint": "He said he would come the next day. (venir)"
+        },
+        {
+          "fr": "Dis-moi ce que tu veux.",
+          "en": "Tell me what you want.",
+          "prompt": "Dis-moi ___ que tu veux.",
+          "answer": "ce",
+          "hint": "Tell me what you want."
+        }
+      ]
     }
   ]
 }
