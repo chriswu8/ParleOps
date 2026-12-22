@@ -139,6 +139,147 @@
           ]
         }
       ]
+    },
+    {
+      "title": "In the country",
+      "words": [
+        {
+          "forms": [
+            {
+              "fr": "la campagne",
+              "ipa": "la kɑ̃paɲ",
+              "say": "lah kah(n)-PAH-nyuh",
+              "gender": "f."
+            }
+          ],
+          "en": "the country, the countryside",
+          "inDialogue": true,
+          "examples": [
+            {
+              "fr": "Je ne vis pas à la campagne.",
+              "en": "I don’t live in the country.",
+              "audio": "audio/08.07/15.mp3"
+            },
+            {
+              "fr": "Nous habitions à la campagne.",
+              "en": "We used to live in the country."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "l’arbre",
+              "ipa": "laʁbʁ",
+              "say": "LARBR",
+              "gender": "m."
+            }
+          ],
+          "en": "the tree",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "cet arbre ancien",
+              "en": "this old tree",
+              "audio": "audio/10.04/05.mp3"
+            },
+            {
+              "fr": "Il y avait un arbre devant la maison.",
+              "en": "There was a tree in front of the house."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la fleur",
+              "ipa": "la flœʁ",
+              "say": "lah FLUHR",
+              "gender": "f."
+            }
+          ],
+          "en": "the flower",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "les fleurs jaunes",
+              "en": "the yellow flowers",
+              "audio": "audio/01.05/05.mp3"
+            },
+            {
+              "fr": "Elle aimait les fleurs.",
+              "en": "She loved flowers."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "la vache",
+              "ipa": "la vaʃ",
+              "say": "lah VAHSH",
+              "gender": "f."
+            }
+          ],
+          "en": "the cow",
+          "inDialogue": true,
+          "examples": [
+            {
+              "fr": "La vache est dans le jardin !",
+              "en": "The cow is in the garden!"
+            },
+            {
+              "fr": "Il y avait des vaches.",
+              "en": "There were cows."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "le cheval",
+              "ipa": "lə ʃəval",
+              "say": "luh shuh-VAHL",
+              "gender": "m."
+            }
+          ],
+          "en": "the horse",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "Ils emmènent le cheval.",
+              "en": "They’re taking the horse away.",
+              "audio": "audio/05.05/04.mp3"
+            },
+            {
+              "fr": "Le cheval était blanc.",
+              "en": "The horse was white."
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "fr": "l’oiseau",
+              "ipa": "lwazo",
+              "say": "lwah-ZOH",
+              "gender": "m."
+            }
+          ],
+          "en": "the bird",
+          "inDialogue": false,
+          "examples": [
+            {
+              "fr": "J’écoutais les oiseaux.",
+              "en": "I used to listen to the birds."
+            },
+            {
+              "fr": "L’oiseau chante le matin.",
+              "en": "The bird sings in the morning."
+            }
+          ]
+        }
+      ]
     }
   ]
 }
