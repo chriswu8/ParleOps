@@ -292,6 +292,30 @@
           "en": "It’s for a haircut."
         }
       ]
+    },
+    {
+      "title": "Set phrases with y",
+      "body": [
+        "Learn these whole. Ça y est ! means “that’s it” or “done”. On y va ! means “let’s go”. Je n’y suis pour rien means “it’s not my fault”."
+      ],
+      "examples": [
+        {
+          "fr": "Ça y est, j’ai fini !",
+          "en": "That’s it, I’m done!"
+        },
+        {
+          "fr": "Allez, on y va !",
+          "en": "Come on, let’s go!"
+        },
+        {
+          "fr": "Vas-y, essaie !",
+          "en": "Go on, try!"
+        },
+        {
+          "fr": "Je n’y arrive pas.",
+          "en": "I can’t do it."
+        }
+      ]
     }
   ]
 }
