@@ -3,7 +3,8 @@ import { h } from './dom.js';
 import { showNotice } from './notice.js';
 import { playButton, readAloud } from './read-aloud.js';
 import { finishRecording, record } from './recorder.js';
-import { waveform } from './waveform.js';
+import { adviceFor, gainFor, toWav } from './take.js';
+import { drawWave, readSound, speechSeconds } from './waveform.js';
 
 const PRIVATE = 'Your voice stays on this device. The recording is gone when you leave the page.';
 
@@ -32,19 +33,24 @@ export function sayIt(line, { name = 'Example', open = false, note = true } = {}
   );
 
   // Only a sound file has a shape to draw. Text to speech gives the page no sound to read.
-  async function drawExample() {
-    const sound = line.clip ?? (line.voice === 'male' ? null : line.audio);
-    if (!sound || example.querySelector('.wave')) return;
-    const wave = await waveform(sound);
-    if (wave && !example.querySelector('.wave')) example.lastChild.append(wave);
+  let exampleSound;
+  async function readExample() {
+    const path = line.clip ?? (line.voice === 'male' ? null : line.audio);
+    exampleSound ??= path ? await readSound(path) : null;
+    return exampleSound;
   }
 
-  async function showRecording(sound) {
+  async function showRecording(take) {
     if (address) URL.revokeObjectURL(address);
-    address = URL.createObjectURL(sound);
+    address = URL.createObjectURL(new Blob([toWav(take, gainFor(take))], { type: 'audio/wav' }));
     const mine = { recording: address };
-    const [wave] = await Promise.all([waveform(sound), drawExample()]);
-    you.replaceChildren(row(playButton({ label: 'Play your recording', items: [mine] }), 'You', wave));
+    const sound = await readExample();
+    const seconds = Math.max(speechSeconds(take), sound ? speechSeconds(sound) : 0);
+    example.querySelector('.wave')?.remove();
+    if (sound) example.lastChild.append(drawWave(sound, seconds));
+    you.replaceChildren(
+      row(playButton({ label: 'Play your recording', items: [mine] }), 'You', drawWave(take, seconds)),
+    );
     actions.replaceChildren(
       playButton({
         label: 'Play the example, then your recording',
@@ -56,7 +62,9 @@ export function sayIt(line, { name = 'Example', open = false, note = true } = {}
     );
     rows.hidden = false;
     label.textContent = 'Record again';
-    status.textContent = 'Now listen to the two, one after the other.';
+    status.textContent =
+      adviceFor(take) ??
+      `Now listen to the two, one after the other.${sound ? ' The wider picture took longer to say.' : ''}`;
   }
 
   async function start() {
@@ -64,9 +72,9 @@ export function sayIt(line, { name = 'Example', open = false, note = true } = {}
     const before = label.textContent;
     button.disabled = true;
     status.textContent = '';
-    let sound = null;
+    let take = null;
     try {
-      sound = await record({
+      take = await record({
         onStart: () => {
           recording = true;
           button.disabled = false;
@@ -83,7 +91,7 @@ export function sayIt(line, { name = 'Example', open = false, note = true } = {}
     button.classList.remove('is-recording');
     label.textContent = before;
     status.textContent = '';
-    if (sound) await showRecording(sound);
+    if (take) await showRecording(take);
   }
 
   return h(
