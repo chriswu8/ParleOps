@@ -1,0 +1,185 @@
+{
+  "exercises": [
+    {
+      "type": "cards",
+      "ask": "gender",
+      "title": "Un or une?",
+      "instructions": "Choose the word that goes before each noun. Words you know come back after a few days, and words you miss come back sooner.",
+      "items": [
+        {
+          "fr": "un témoin",
+          "en": "witness"
+        },
+        {
+          "fr": "une enquête",
+          "en": "investigation"
+        },
+        {
+          "fr": "une loi",
+          "en": "law"
+        },
+        {
+          "fr": "une grève",
+          "en": "strike"
+        },
+        {
+          "fr": "un siècle",
+          "en": "century"
+        },
+        {
+          "fr": "un vol",
+          "en": "theft, flight"
+        },
+        {
+          "fr": "une preuve",
+          "en": "proof"
+        },
+        {
+          "fr": "un changement",
+          "en": "change"
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "ask": "phrase",
+      "title": "Say it in French",
+      "instructions": "Say or write the French before you turn the card. Then tell the app if you knew it.",
+      "items": [
+        {
+          "fr": "à cause de",
+          "en": "because of (something bad)"
+        },
+        {
+          "fr": "grâce à",
+          "en": "thanks to"
+        },
+        {
+          "fr": "c’est pourquoi",
+          "en": "that is why"
+        },
+        {
+          "fr": "il s’agit de",
+          "en": "it is about"
+        },
+        {
+          "fr": "d’ici demain",
+          "en": "by tomorrow"
+        },
+        {
+          "fr": "un coup de main",
+          "en": "a helping hand"
+        },
+        {
+          "fr": "un coup de fil",
+          "en": "a phone call"
+        },
+        {
+          "fr": "Il pleut des cordes.",
+          "en": "It’s pouring rain."
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Fill in the table",
+      "instructions": "Fill in each table from memory, without looking at the grammar notes.",
+      "items": [
+        {
+          "title": "Verb to noun",
+          "en": "write the noun with le, la or l’",
+          "rows": [
+            [
+              "changer",
+              "le changement"
+            ],
+            [
+              "partir",
+              "le départ"
+            ],
+            [
+              "arriver",
+              "l’arrivée"
+            ],
+            [
+              "ouvrir",
+              "l’ouverture"
+            ],
+            [
+              "fermer",
+              "la fermeture"
+            ],
+            [
+              "construire",
+              "la construction"
+            ]
+          ]
+        },
+        {
+          "title": "La porte, in the passive",
+          "en": "finish the sentence: La porte...",
+          "rows": [
+            [
+              "On ferme la porte.",
+              "est fermée"
+            ],
+            [
+              "On a fermé la porte.",
+              "a été fermée"
+            ],
+            [
+              "On fermait la porte.",
+              "était fermée"
+            ],
+            [
+              "On fermera la porte.",
+              "sera fermée"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "type": "fill",
+      "title": "Finish the expression",
+      "instructions": "Type the missing word of each expression.",
+      "items": [
+        {
+          "fr": "Tu me donnes un coup de main ?",
+          "en": "Will you give me a hand?",
+          "prompt": "Tu me donnes un coup de ___ ?",
+          "answer": "main",
+          "hint": "Will you give me a hand?"
+        },
+        {
+          "fr": "Passe-moi un coup de fil ce soir.",
+          "en": "Give me a call tonight.",
+          "prompt": "Passe-moi un ___ de fil ce soir.",
+          "answer": "coup",
+          "hint": "Give me a call tonight."
+        },
+        {
+          "fr": "Il est toujours dans les nuages.",
+          "en": "He always has his head in the clouds.",
+          "prompt": "Il est toujours dans les ___.",
+          "answer": "nuages",
+          "hint": "He always has his head in the clouds."
+        },
+        {
+          "fr": "Tout à coup, il a crié.",
+          "en": "All of a sudden, he shouted.",
+          "prompt": "Tout à ___, il a crié.",
+          "answer": "coup",
+          "hint": "All of a sudden, he shouted."
+        },
+        {
+          "fr": "Ça vaut le coup d’essayer.",
+          "en": "It’s worth a try.",
+          "prompt": "Ça ___ le coup d’essayer.",
+          "answer": "vaut",
+          "hint": "It’s worth a try."
+        }
+      ]
+    }
+  ]
+}
