@@ -1,0 +1,112 @@
+{
+  "exercises": [
+    {
+      "type": "copy",
+      "title": "Copy: a meal",
+      "instructions": "Copy each sentence, then write it again from memory. You can type it or use pen and paper.",
+      "items": [
+        {
+          "fr": "Je mange du pain et du fromage.",
+          "en": "I’m eating bread and cheese."
+        },
+        {
+          "fr": "Vous buvez du thé ou du café ?",
+          "en": "Do you drink tea or coffee?"
+        },
+        {
+          "fr": "Il n’y a pas de lait.",
+          "en": "There is no milk."
+        },
+        {
+          "fr": "La viande est délicieuse.",
+          "en": "The meat is delicious."
+        },
+        {
+          "fr": "Un verre d’eau, s’il vous plaît.",
+          "en": "A glass of water, please."
+        },
+        {
+          "fr": "Nous prenons des légumes.",
+          "en": "We’re having vegetables."
+        }
+      ]
+    },
+    {
+      "type": "gaps",
+      "title": "Complete the text: Sunday lunch",
+      "instructions": "Write the missing words. The hint after each gap gives the word to change, or its meaning.",
+      "items": [
+        {
+          "fr": "Le dimanche, nous mangeons chez Nadia. Je prends de la viande et des légumes. Paul ne mange pas de viande, alors il prend du poisson. Les enfants boivent un verre de lait. Après, on prend un peu de gâteau.",
+          "en": "On Sundays, we eat at Nadia’s. I have meat and vegetables. Paul doesn’t eat meat, so he has fish. The children drink a glass of milk. Afterward, we have a little cake.",
+          "prompt": "Le dimanche, nous ___ chez Nadia. Je prends ___ viande et ___ légumes. Paul ne mange pas ___ viande, alors il ___ ___ poisson. Les enfants ___ un verre ___ lait. Après, on prend un peu ___ gâteau.",
+          "answers": [
+            "mangeons",
+            "de la",
+            "des",
+            "de",
+            "prend",
+            "du",
+            "boivent",
+            "de",
+            "de"
+          ],
+          "hints": [
+            "manger",
+            "some, feminine",
+            "some, plural",
+            "after a “no”",
+            "prendre",
+            "some, masculine",
+            "boire",
+            "after a quantity",
+            "after a quantity"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "rewrite",
+      "title": "Rewrite the sentence",
+      "instructions": "Write the whole sentence again with the change. Then compare it with the answer.",
+      "items": [
+        {
+          "from": "Je mange du pain.",
+          "change": "Say no: use “ne... pas”.",
+          "fr": "Je ne mange pas de pain.",
+          "en": "I don’t eat bread."
+        },
+        {
+          "from": "Tu bois du thé.",
+          "change": "Start with “Nous”.",
+          "fr": "Nous buvons du thé.",
+          "en": "We drink tea."
+        },
+        {
+          "from": "Il prend un café.",
+          "change": "Start with “Ils”.",
+          "fr": "Ils prennent un café.",
+          "en": "They are having a coffee."
+        },
+        {
+          "from": "Je veux un thé.",
+          "change": "Make it polite, with “Je voudrais”.",
+          "fr": "Je voudrais un thé.",
+          "en": "I would like a tea."
+        },
+        {
+          "from": "J’ai de l’eau.",
+          "change": "Add “assez”.",
+          "fr": "J’ai assez d’eau.",
+          "en": "I have enough water."
+        },
+        {
+          "from": "Je prends deux pommes.",
+          "change": "Replace “pommes” with “en”.",
+          "fr": "J’en prends deux.",
+          "en": "I’ll take two of them."
+        }
+      ]
+    }
+  ]
+}
