@@ -47,8 +47,12 @@ Follow "Explain a word or expression" in the README. Skip words with nothing to 
 
 ## App
 
-- [ ] Remember which exercises are finished
-- [ ] Record your own voice and compare it with the example
+- [x] Record your own voice and compare it with the example
+- [x] Remember which steps are finished, and continue from there
+- [x] Review the cards that are due from every unit on one page
+- [ ] Remember which exercises are finished inside a step
+- [ ] Rate a recording, and bring back the lines that need more work
+- [ ] A way to report a mistake
 - [ ] Keyboard shortcuts for play and next line
 
 ## Deployment practice
