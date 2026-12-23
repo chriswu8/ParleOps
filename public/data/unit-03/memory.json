@@ -1,0 +1,223 @@
+{
+  "exercises": [
+    {
+      "type": "cards",
+      "ask": "gender",
+      "title": "Un or une?",
+      "instructions": "Choose the word that goes before each noun. Words you know come back after a few days, and words you miss come back sooner.",
+      "items": [
+        {
+          "fr": "une semaine",
+          "en": "week"
+        },
+        {
+          "fr": "un matin",
+          "en": "morning"
+        },
+        {
+          "fr": "un soir",
+          "en": "evening"
+        },
+        {
+          "fr": "une fête",
+          "en": "party"
+        },
+        {
+          "fr": "un sport",
+          "en": "sport"
+        },
+        {
+          "fr": "une question",
+          "en": "question"
+        },
+        {
+          "fr": "un mot",
+          "en": "word"
+        },
+        {
+          "fr": "un pays",
+          "en": "country"
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "ask": "phrase",
+      "title": "Say it in French",
+      "instructions": "Say or write the French before you turn the card. Then tell the app if you knew it.",
+      "items": [
+        {
+          "fr": "aimer mieux",
+          "en": "to prefer"
+        },
+        {
+          "fr": "bien sûr",
+          "en": "of course"
+        },
+        {
+          "fr": "le week-end",
+          "en": "on weekends"
+        },
+        {
+          "fr": "tous les jours",
+          "en": "every day"
+        },
+        {
+          "fr": "en ville",
+          "en": "in town"
+        },
+        {
+          "fr": "chez moi",
+          "en": "at my place"
+        },
+        {
+          "fr": "parce que",
+          "en": "because"
+        },
+        {
+          "fr": "pendant que",
+          "en": "while"
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Fill in the table",
+      "instructions": "Fill in each table from memory, without looking at the grammar notes.",
+      "items": [
+        {
+          "title": "parler",
+          "en": "to speak",
+          "rows": [
+            [
+              "je",
+              "parle"
+            ],
+            [
+              "tu",
+              "parles"
+            ],
+            [
+              "il, elle, on",
+              "parle"
+            ],
+            [
+              "nous",
+              "parlons"
+            ],
+            [
+              "vous",
+              "parlez"
+            ],
+            [
+              "ils, elles",
+              "parlent"
+            ]
+          ]
+        },
+        {
+          "title": "finir",
+          "en": "to finish",
+          "rows": [
+            [
+              "je",
+              "finis"
+            ],
+            [
+              "tu",
+              "finis"
+            ],
+            [
+              "il, elle, on",
+              "finit"
+            ],
+            [
+              "nous",
+              "finissons"
+            ],
+            [
+              "vous",
+              "finissez"
+            ],
+            [
+              "ils, elles",
+              "finissent"
+            ]
+          ]
+        },
+        {
+          "title": "attendre",
+          "en": "to wait for",
+          "rows": [
+            [
+              "j’",
+              "attends"
+            ],
+            [
+              "tu",
+              "attends"
+            ],
+            [
+              "il, elle, on",
+              "attend"
+            ],
+            [
+              "nous",
+              "attendons"
+            ],
+            [
+              "vous",
+              "attendez"
+            ],
+            [
+              "ils, elles",
+              "attendent"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "type": "fill",
+      "title": "Finish the expression",
+      "instructions": "Type the missing word of each expression.",
+      "items": [
+        {
+          "fr": "Je travaille du mardi au samedi.",
+          "en": "I work from Tuesday to Saturday.",
+          "prompt": "Je travaille du mardi ___ samedi.",
+          "answer": "au",
+          "hint": "I work from Tuesday to Saturday."
+        },
+        {
+          "fr": "Elle joue de la guitare.",
+          "en": "She plays the guitar.",
+          "prompt": "Elle joue ___ la guitare.",
+          "answer": "de",
+          "hint": "She plays the guitar."
+        },
+        {
+          "fr": "Tu joues au tennis avec Paul ?",
+          "en": "Do you play tennis with Paul?",
+          "prompt": "Tu joues ___ tennis avec Paul ?",
+          "answer": "au",
+          "hint": "Do you play tennis with Paul?"
+        },
+        {
+          "fr": "On mange chez Nadia ce soir.",
+          "en": "We’re eating at Nadia’s tonight.",
+          "prompt": "On mange ___ Nadia ce soir.",
+          "answer": "chez",
+          "hint": "We’re eating at Nadia’s tonight."
+        },
+        {
+          "fr": "Quel jour sommes-nous ?",
+          "en": "What day is it?",
+          "prompt": "Quel jour ___-nous ?",
+          "answer": "sommes",
+          "hint": "What day is it?"
+        }
+      ]
+    }
+  ]
+}
