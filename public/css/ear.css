@@ -1,0 +1,70 @@
+/* The ear drill */
+.mouths,
+.ear-speak {
+  display: grid;
+  gap: 1.5rem 3.5rem;
+  max-width: 56rem;
+}
+
+.mouths {
+  margin-top: 2rem;
+}
+
+@media (min-width: 48rem) {
+  .mouths,
+  .ear-speak {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+.mouth-word {
+  display: flex;
+  align-items: center;
+  gap: 0.9rem;
+  margin-bottom: 0.75rem;
+}
+
+.mouth-word h2 {
+  margin: 0;
+}
+
+.mouth-steps {
+  padding-left: 1.75rem;
+  list-style: decimal;
+}
+
+.mouth-steps li::marker {
+  color: var(--muted);
+}
+
+.ear-deck h2 {
+  margin: 0 0 0.5rem;
+}
+
+.ear-deck > .count {
+  margin-bottom: 0.75rem;
+}
+
+.ear-choices {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+}
+
+.ear-choice {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 0.75rem 1rem;
+  font-size: 1.5rem;
+  line-height: 1.3;
+}
+
+.ear-choice .count {
+  color: inherit;
+  font-weight: 400;
+}
+
+/* The scorer test page */
+.lab-table {
+  margin-top: 1.5rem;
+}

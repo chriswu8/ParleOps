@@ -108,6 +108,16 @@ export function renderCourse(units, sections) {
         h(
           'section',
           {},
+          h('h2', {}, 'Train your ear'),
+          h(
+            'ul',
+            { class: 'look-up' },
+            lookUp('#/ear', 'Tu or tout?', 'Two French vowels that sound alike in English'),
+          ),
+        ),
+        h(
+          'section',
+          {},
           h('h2', {}, 'Look something up'),
           h(
             'ul',

@@ -1,6 +1,6 @@
 import { prepareArticles } from './articles.js';
 import { renderAudioControls } from './audio-controls.js';
-import { loadArticles, loadExpressions, loadSection, loadUnits } from './data.js';
+import { loadArticles, loadEar, loadExpressions, loadSection, loadUnits } from './data.js';
 import { h } from './dom.js';
 import { closeTip } from './expression-tip.js';
 import { prepareExplanations } from './explanations.js';
@@ -12,8 +12,10 @@ import { slug } from './slug.js';
 import { renderArticle, renderArticleList } from './views/articles.js';
 import { renderCourse } from './views/course.js';
 import { renderDialogue } from './views/dialogue.js';
+import { renderEar } from './views/ear.js';
 import { renderExpression, renderExpressionList } from './views/expressions.js';
 import { renderGrammar } from './views/grammar.js';
+import { renderLab } from './views/lab.js';
 import { renderLanding } from './views/landing.js';
 import { renderPractice } from './views/practice.js';
 import { renderReview } from './views/review.js';
@@ -106,6 +108,10 @@ async function buildPage(hash) {
   const [page, ...rest] = hash.replace(/^#\/?/, '').split('/');
   if (page === 'articles') return buildArticlePage(rest[0]);
   if (page === 'expressions') return buildExpressionPage(rest[0]);
+  if (page === 'ear') {
+    return { title: titled('Tu or tout?'), content: renderEar(await loadEar()), hasAudio: true, nav: 'course' };
+  }
+  if (page === 'lab') return { title: titled('Scorer test'), content: renderLab(await loadEar()) };
   if (page === 'welcome' || (!page && !hasStarted())) {
     return { title: 'ParleOps: a French course you do out loud', content: renderLanding(), layout: 'landing' };
   }

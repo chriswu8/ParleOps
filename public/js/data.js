@@ -26,4 +26,5 @@ export const loadUnits = () => load('data/units.json');
 export const loadExpressions = () => load('data/expressions.json');
 export const loadExplanations = () => load('data/explanations.json');
 export const loadArticles = () => load('data/articles.json');
+export const loadEar = () => load('data/ear.json');
 export const loadSection = (unitId, section) => load(`data/${unitId}/${section}.json`);

@@ -53,6 +53,32 @@ European French, so the Canada setting does not change the clips. The voices wer
 from the [SIWIS database](https://datashare.is.ed.ac.uk/handle/10283/2353) (CC BY 4.0) and
 the [UPMC Pierre data](https://github.com/marytts/upmc-pierre-data) (CC BY-SA 4.0).
 
+## Ear drill
+
+`#/ear` plays a word and asks which of two it was, such as *tu* or *tout*. The voice
+changes with every word, because hearing many voices is what trains the ear. The pairs
+are in `public/data/ear.json` and the sounds in `public/ear`.
+
+`tools/make-ear.py` makes the sounds. It has each voice say each word 60 times, and keeps
+a take only if two separate measurements agree on the vowel. After changing a pair, run:
+
+```
+pip install "piper-tts[alignment]" scipy
+python tools/make-ear.py <folder of Piper voices>
+```
+
+It uses the two voices above, Jessica from the same UPMC set, and `fr_FR-gilles-low` (CC0).
+
+## Scorer test page
+
+`#/lab` tries to tell from a recording whether you said *tu* or *tout*. **Nothing links to
+it, and it must stay out of the lessons until it has been tested on real people.** It runs
+in the browser and sends nothing. So far it has only been tried on computer voices.
+
+To test it, record words on that page and save the files. Have someone who speaks French
+well remove the ones that were not said right. Then run
+`node tools/score-vowels.mjs <folder>` to see how often the scorer agrees.
+
 ## Voices
 
 Each dialogue lists its `speakers` as `male` or `female`. The recordings all sound
@@ -68,11 +94,18 @@ The recorder uses the browser's microphone, which only works on `localhost` or a
 `https` address. A recording stays in the page. It is never sent or saved, and it is
 gone when you leave the page.
 
+It asks the browser to leave out its call filters (echo, noise and automatic volume), and
+keeps every sample without compression, because filters and compression change the sounds
+a learner wants to compare. It says so when a take is too quiet, too loud, too noisy or
+too short. The example and the learner's voice are drawn on one time scale.
+
 ## Pages
 
 | Address | Page |
 | --- | --- |
 | `#/` | The front page, or the course once a lesson has been opened |
+| `#/ear` | The ear drill: *tu* or *tout*? |
+| `#/lab` | The scorer test page, which nothing links to |
 | `#/welcome` | Always the front page |
 | `#/course` | Where to continue, cards to review and all the units |
 | `#/review` | Memory cards that are due, from every unit |
