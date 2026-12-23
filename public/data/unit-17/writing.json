@@ -1,0 +1,113 @@
+{
+  "exercises": [
+    {
+      "type": "copy",
+      "title": "Copy: getting ready for guests",
+      "instructions": "Copy each sentence, then write it again from memory. You can type it or use pen and paper.",
+      "items": [
+        {
+          "fr": "Il décore la table avec des fleurs.",
+          "en": "He decorates the table with flowers."
+        },
+        {
+          "fr": "Les invités sont déjà partis.",
+          "en": "The guests have already left."
+        },
+        {
+          "fr": "Reste ici tant que tu veux.",
+          "en": "Stay here as long as you want."
+        },
+        {
+          "fr": "Elle a parlé au lieu d’écouter.",
+          "en": "She talked instead of listening."
+        },
+        {
+          "fr": "J’aurais dû acheter du pain.",
+          "en": "I should have bought bread."
+        },
+        {
+          "fr": "Tant mieux, il fait beau !",
+          "en": "All the better, the weather is nice!"
+        }
+      ]
+    },
+    {
+      "type": "gaps",
+      "title": "Complete the text: Before the party",
+      "instructions": "Write the missing words. The hint after each gap gives the word to change, or its meaning.",
+      "items": [
+        {
+          "fr": "Quand Emma aura fini le gâteau, elle allumera les bougies. Elle est contente que ses amis soient venus. Après avoir mangé, ils danseront. Paul est parti sans dire au revoir. C’est dommage qu’il ait oublié son cadeau. Il aurait pu rester plus longtemps. Emma l’appellera avant de dormir.",
+          "en": "When Emma has finished the cake, she will light the candles. She is glad that her friends came. After eating, they will dance. Paul left without saying goodbye. It’s too bad he forgot his present. He could have stayed longer. Emma will call him before going to sleep.",
+          "prompt": "Quand Emma ___ le gâteau, elle allumera les bougies. Elle est contente que ses amis ___. Après ___ mangé, ils danseront. Paul est parti sans ___ au revoir. C’est dommage qu’il ___ oublié son cadeau. Il aurait ___ rester plus longtemps. Emma l’appellera avant ___ dormir.",
+          "answers": [
+            "aura fini",
+            "soient venus",
+            "avoir",
+            "dire",
+            "ait",
+            "pu",
+            "de"
+          ],
+          "hints": [
+            "finir, will have",
+            "venir, that they came",
+            "after having",
+            "dire",
+            "avoir, that he forgot",
+            "pouvoir, could have",
+            "before doing"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "rewrite",
+      "title": "Rewrite the sentence",
+      "instructions": "Write the whole sentence again with the change. Then compare it with the answer.",
+      "items": [
+        {
+          "from": "Je finirai ce soir.",
+          "change": "Say you will have finished.",
+          "fr": "J’aurai fini ce soir.",
+          "en": "I will have finished tonight."
+        },
+        {
+          "from": "Je suis content que tu viennes.",
+          "change": "Say the friend already came.",
+          "fr": "Je suis content que tu sois venu.",
+          "en": "I’m glad that you came.",
+          "accept": [
+            "Je suis content que tu sois venue.",
+            "Je suis contente que tu sois venu.",
+            "Je suis contente que tu sois venue."
+          ]
+        },
+        {
+          "from": "Il mange, puis il sort.",
+          "change": "Start with “Après avoir”.",
+          "fr": "Après avoir mangé, il sort.",
+          "en": "After eating, he goes out."
+        },
+        {
+          "from": "Je me lave les mains, puis je mange.",
+          "change": "Start with “Je me lave les mains” and use “avant de”.",
+          "fr": "Je me lave les mains avant de manger.",
+          "en": "I wash my hands before eating."
+        },
+        {
+          "from": "Tu devrais appeler.",
+          "change": "Say it is too late: “should have”.",
+          "fr": "Tu aurais dû appeler.",
+          "en": "You should have called."
+        },
+        {
+          "from": "Je sais qu’il est là.",
+          "change": "Start with “Je veux que”.",
+          "fr": "Je veux qu’il soit là.",
+          "en": "I want him to be here."
+        }
+      ]
+    }
+  ]
+}
