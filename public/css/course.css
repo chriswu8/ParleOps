@@ -1,0 +1,225 @@
+/* The course page */
+.course-top {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(21rem, 100%), 1fr));
+  gap: 1.5rem;
+}
+
+.course-card {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.75rem;
+}
+
+.course-card h2 {
+  margin: 0;
+  font-size: clamp(2.25rem, 6vw, 2.75rem);
+  line-height: 1.1;
+  letter-spacing: -0.02em;
+}
+
+.course-card .lead {
+  margin-bottom: 0.75rem;
+}
+
+.course-card .button {
+  margin-top: auto;
+  padding-inline: 1.4rem;
+}
+
+.course-note {
+  margin: 0;
+  color: var(--muted);
+}
+
+.is-panel .course-note {
+  color: var(--panel-muted);
+}
+
+.course-body {
+  display: grid;
+  gap: 2.5rem 4rem;
+  margin-top: 3rem;
+}
+
+.course-body h2 {
+  margin: 0 0 1rem;
+}
+
+.course-side {
+  display: grid;
+  gap: 2.5rem;
+  align-content: start;
+}
+
+.course-side h2 {
+  margin-bottom: 0.75rem;
+  font-size: 1.4375rem;
+}
+
+.step-list {
+  border-bottom: 1px solid var(--line);
+}
+
+.step-list a {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  min-height: 3rem;
+  padding: 0.5rem 0;
+  border-top: 1px solid var(--line);
+  text-decoration: none;
+}
+
+.step-list .is-current a {
+  font-weight: 600;
+}
+
+.step-list .count {
+  font-weight: 400;
+}
+
+.look-up a {
+  font-size: 1.1875rem;
+  font-weight: 600;
+}
+
+.look-up li + li {
+  margin-top: 0.75rem;
+}
+
+.look-up p {
+  margin: 0;
+}
+
+/* The course line: one stop for each unit */
+.unit {
+  position: relative;
+}
+
+.unit:not(:last-child)::before {
+  content: '';
+  position: absolute;
+  top: 1.6rem;
+  bottom: -1.6rem;
+  left: 0.5625rem;
+  width: 0.25rem;
+  background: var(--track);
+}
+
+.unit.is-done:not(:last-child)::before {
+  background: var(--main);
+}
+
+.unit-row {
+  display: flex;
+  gap: 1.25rem;
+  padding: 0.9rem 0;
+  text-decoration: none;
+}
+
+.stop {
+  position: relative;
+  flex: none;
+  width: 1.375rem;
+  height: 1.375rem;
+  margin-top: 0.2rem;
+  border: 0.3rem solid var(--track);
+  border-radius: 50%;
+  background: var(--bg);
+}
+
+.is-done .stop {
+  border-color: var(--main);
+  background: var(--main);
+}
+
+.is-current .stop {
+  border-color: var(--main);
+  box-shadow: 0 0 0 0.3rem var(--tint);
+}
+
+.unit-title,
+.unit-summary,
+.unit-state {
+  display: block;
+}
+
+.unit-title {
+  font-family: var(--serif);
+  font-size: 1.375rem;
+  font-weight: 500;
+  line-height: 1.3;
+}
+
+.unit-number {
+  color: var(--muted);
+}
+
+.unit-summary {
+  color: var(--muted);
+  font-size: 1.0625rem;
+}
+
+.unit-state {
+  font-size: 1rem;
+  font-weight: 600;
+}
+
+@media (min-width: 60rem) {
+  .course-body {
+    grid-template-columns: minmax(0, 1fr) 23rem;
+  }
+
+  .course-side {
+    order: 1;
+  }
+}
+
+/* The full dialogue, in the bar at the bottom */
+.whole-dialogue {
+  display: flex;
+  align-items: center;
+  gap: 0.9rem;
+}
+
+.whole-dialogue .bar-title,
+.whole-dialogue .count {
+  display: block;
+  line-height: 1.35;
+}
+
+.bar-title {
+  font-weight: 600;
+}
+
+@media (max-width: 40rem) {
+  .audio-bar-inner {
+    flex-wrap: nowrap;
+    gap: 0.5rem;
+  }
+
+  .audio-controls,
+  .whole-dialogue {
+    gap: 0.5rem;
+  }
+
+  .whole-dialogue .count,
+  .audio-bar .back span {
+    display: none;
+  }
+
+  .pick span {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+  }
+
+  .pick select {
+    padding: 0 0.3rem;
+  }
+}
