@@ -24,11 +24,15 @@ function renderPoint(point) {
   return h(
     'section',
     { class: 'point', id: itemId(point.title) },
-    h('h3', {}, point.title),
-    point.body.map((text) => h('p', {}, text)),
-    point.table ? renderTable(point.table) : null,
+    h(
+      'div',
+      {},
+      h('h3', {}, point.title),
+      point.body.map((text) => h('p', {}, text)),
+      point.table ? renderTable(point.table) : null,
+      articleLinks(point.articles),
+    ),
     h('ul', { class: 'examples' }, point.examples.map(exampleLine)),
-    articleLinks(point.articles),
   );
 }
 

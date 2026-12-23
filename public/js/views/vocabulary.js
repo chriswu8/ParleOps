@@ -1,5 +1,5 @@
 import { articleLinks } from '../articles.js';
-import { h } from '../dom.js';
+import { h, tiedFrench } from '../dom.js';
 import { exampleLine } from '../example-line.js';
 import { explain, explanationFor, howItWorks, meaning } from '../explanations.js';
 import { readAloud } from '../read-aloud.js';
@@ -10,7 +10,7 @@ function wordForm(form, inDialogue) {
     'div',
     { class: 'word-form' },
     readAloud(form),
-    h('span', { lang: 'fr', class: 'fr' }, form.fr),
+    h('span', { lang: 'fr', class: 'fr' }, tiedFrench(form.fr, form.ipa)),
     inDialogue ? h('span', { class: 'star', title: 'In the dialogue' }, '*') : null,
     form.gender ? h('span', { class: 'gender' }, form.gender) : null,
     h('span', { class: 'ipa' }, `/${form.ipa}/`),
@@ -32,18 +32,14 @@ function renderWord(word, groupArticles, targetId) {
     { class: 'word', id },
     h(
       'div',
-      { class: 'word-head' },
+      {},
       word.forms.map((form) => wordForm(form, word.inDialogue)),
       meaning(word.en, explanation),
-    ),
-    h(
-      'div',
-      { class: 'explanation' },
       explain(explanation),
       howItWorks(explanation, id === targetId),
+      articleLinks(explanation.articles?.filter((slug) => !groupArticles.includes(slug))),
     ),
     h('ul', { class: 'examples' }, examples.map(exampleLine)),
-    articleLinks(explanation.articles?.filter((slug) => !groupArticles.includes(slug))),
   );
 }
 
