@@ -1,0 +1,110 @@
+{
+  "exercises": [
+    {
+      "type": "copy",
+      "title": "Copy: travel",
+      "instructions": "Copy each sentence, then write it again from memory. You can type it or use pen and paper.",
+      "items": [
+        {
+          "fr": "Nous partons en vacances demain.",
+          "en": "We’re leaving on vacation tomorrow."
+        },
+        {
+          "fr": "Mon avion arrive à minuit.",
+          "en": "My plane arrives at midnight."
+        },
+        {
+          "fr": "Je dois acheter un billet.",
+          "en": "I have to buy a ticket."
+        },
+        {
+          "fr": "La plage est près de l’hôtel.",
+          "en": "The beach is near the hotel."
+        },
+        {
+          "fr": "Ils voyagent aux États-Unis.",
+          "en": "They are traveling in the United States."
+        },
+        {
+          "fr": "Vous restez à la montagne ?",
+          "en": "Are you staying in the mountains?"
+        }
+      ]
+    },
+    {
+      "type": "gaps",
+      "title": "Complete the text: A trip to Morocco",
+      "instructions": "Write the missing words. The hint after each gap gives the word to change, or its meaning.",
+      "items": [
+        {
+          "fr": "Cet été, Hugo part au Maroc. Il doit trouver son passeport. Sa sœur habite en Espagne et elle connaît bien le Maroc. Elle y va chaque année. Hugo ne sait pas où est sa valise. Ils reviennent du Maroc en août.",
+          "en": "This summer, Hugo is leaving for Morocco. He has to find his passport. His sister lives in Spain and she knows Morocco well. She goes there every year. Hugo doesn’t know where his suitcase is. They come back from Morocco in August.",
+          "prompt": "Cet été, Hugo ___ ___ Maroc. Il ___ trouver son passeport. Sa sœur habite ___ Espagne et elle ___ bien le Maroc. Elle ___ va chaque année. Hugo ne ___ pas où est sa valise. Ils reviennent ___ Maroc en août.",
+          "answers": [
+            "part",
+            "au",
+            "doit",
+            "en",
+            "connaît",
+            "y",
+            "sait",
+            "du"
+          ],
+          "hints": [
+            "partir",
+            "to, masculine country",
+            "devoir",
+            "in, feminine country",
+            "savoir or connaître",
+            "there",
+            "savoir or connaître",
+            "from, masculine country"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "rewrite",
+      "title": "Rewrite the sentence",
+      "instructions": "Write the whole sentence again with the change. Then compare it with the answer.",
+      "items": [
+        {
+          "from": "Je vais en France.",
+          "change": "Change “France” to “Canada”.",
+          "fr": "Je vais au Canada.",
+          "en": "I’m going to Canada."
+        },
+        {
+          "from": "Je pars demain.",
+          "change": "Start with “Nous”.",
+          "fr": "Nous partons demain.",
+          "en": "We are leaving tomorrow."
+        },
+        {
+          "from": "Il va à Paris.",
+          "change": "Replace “à Paris” with a pronoun.",
+          "fr": "Il y va.",
+          "en": "He is going there."
+        },
+        {
+          "from": "Tu restes ici.",
+          "change": "Use “devoir”.",
+          "fr": "Tu dois rester ici.",
+          "en": "You have to stay here."
+        },
+        {
+          "from": "Je sais où il est.",
+          "change": "Start with “Vous”.",
+          "fr": "Vous savez où il est.",
+          "en": "You know where he is."
+        },
+        {
+          "from": "Elle arrive en Italie.",
+          "change": "Say she is coming from there.",
+          "fr": "Elle arrive d’Italie.",
+          "en": "She is arriving from Italy."
+        }
+      ]
+    }
+  ]
+}
