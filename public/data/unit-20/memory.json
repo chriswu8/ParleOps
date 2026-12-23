@@ -1,0 +1,189 @@
+{
+  "exercises": [
+    {
+      "type": "cards",
+      "ask": "gender",
+      "title": "Un or une?",
+      "instructions": "Choose the word that goes before each noun. Words you know come back after a few days, and words you miss come back sooner.",
+      "items": [
+        {
+          "fr": "un conte",
+          "en": "tale"
+        },
+        {
+          "fr": "une fée",
+          "en": "fairy"
+        },
+        {
+          "fr": "un château",
+          "en": "castle"
+        },
+        {
+          "fr": "un trésor",
+          "en": "treasure"
+        },
+        {
+          "fr": "une étoile",
+          "en": "star"
+        },
+        {
+          "fr": "une planète",
+          "en": "planet"
+        },
+        {
+          "fr": "une surprise",
+          "en": "surprise"
+        },
+        {
+          "fr": "un héros",
+          "en": "hero"
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "ask": "phrase",
+      "title": "Say it in French",
+      "instructions": "Say or write the French before you turn the card. Then tell the app if you knew it.",
+      "items": [
+        {
+          "fr": "il était une fois",
+          "en": "once upon a time"
+        },
+        {
+          "fr": "le lendemain",
+          "en": "the next day"
+        },
+        {
+          "fr": "la veille",
+          "en": "the day before"
+        },
+        {
+          "fr": "à peine",
+          "en": "hardly, scarcely"
+        },
+        {
+          "fr": "avoir la chair de poule",
+          "en": "to have goosebumps"
+        },
+        {
+          "fr": "poser un lapin à",
+          "en": "to stand someone up"
+        },
+        {
+          "fr": "tomber amoureux de",
+          "en": "to fall in love with (a man speaking)"
+        },
+        {
+          "fr": "Quelle belle histoire !",
+          "en": "What a beautiful story!"
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Fill in the table",
+      "instructions": "Fill in each table from memory, without looking at the grammar notes.",
+      "items": [
+        {
+          "title": "parler in the story past",
+          "en": "he spoke, they spoke...",
+          "rows": [
+            [
+              "je",
+              "parlai"
+            ],
+            [
+              "tu",
+              "parlas"
+            ],
+            [
+              "il, elle",
+              "parla"
+            ],
+            [
+              "ils, elles",
+              "parlèrent"
+            ]
+          ]
+        },
+        {
+          "title": "Story past, he or she",
+          "en": "write the form for “il” or “elle”",
+          "rows": [
+            [
+              "être",
+              "fut"
+            ],
+            [
+              "avoir",
+              "eut"
+            ],
+            [
+              "faire",
+              "fit"
+            ],
+            [
+              "venir",
+              "vint"
+            ],
+            [
+              "voir",
+              "vit"
+            ],
+            [
+              "prendre",
+              "prit"
+            ],
+            [
+              "dire",
+              "dit"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "type": "fill",
+      "title": "Finish the expression",
+      "instructions": "Type the missing word of each expression.",
+      "items": [
+        {
+          "fr": "J’ai la chair de poule.",
+          "en": "I have goosebumps.",
+          "prompt": "J’ai la chair de ___.",
+          "answer": "poule",
+          "hint": "I have goosebumps."
+        },
+        {
+          "fr": "Il m’a posé un lapin hier.",
+          "en": "He stood me up yesterday.",
+          "prompt": "Il m’a posé un ___ hier.",
+          "answer": "lapin",
+          "hint": "He stood me up yesterday."
+        },
+        {
+          "fr": "Quand on parle du loup !",
+          "en": "Speak of the devil!",
+          "prompt": "Quand on parle du ___ !",
+          "answer": "loup",
+          "hint": "Speak of the devil!"
+        },
+        {
+          "fr": "Elle est têtue comme une mule.",
+          "en": "She is as stubborn as a mule.",
+          "prompt": "Elle est têtue comme une ___.",
+          "answer": "mule",
+          "hint": "She is as stubborn as a mule."
+        },
+        {
+          "fr": "Loin des yeux, loin du cœur.",
+          "en": "Out of sight, out of mind.",
+          "prompt": "Loin des yeux, loin du ___.",
+          "answer": "cœur",
+          "hint": "Out of sight, out of mind."
+        }
+      ]
+    }
+  ]
+}
