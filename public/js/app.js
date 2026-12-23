@@ -19,6 +19,8 @@ const SECTIONS = {
   vocabulary: { title: 'Vocabulary', render: renderVocabulary },
   grammar: { title: 'Grammar', render: renderGrammar },
   practice: { title: 'Practice', render: renderPractice },
+  writing: { title: 'Writing', render: renderPractice },
+  memory: { title: 'Memory', render: renderPractice },
 };
 
 const view = document.querySelector('#view');

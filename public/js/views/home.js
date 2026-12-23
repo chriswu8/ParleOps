@@ -25,7 +25,7 @@ export function renderHome(units) {
     h(
       'p',
       { class: 'lead' },
-      'Each unit has a dialogue, vocabulary, grammar notes and practice. ',
+      'Each unit has a dialogue, vocabulary, grammar notes, practice, writing and memory cards. ',
       'Press any speaker button, listen, then repeat.',
     ),
     h(
