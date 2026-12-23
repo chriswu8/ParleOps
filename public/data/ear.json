@@ -1,0 +1,157 @@
+{
+  "pairs": [
+    {
+      "front": {
+        "fr": "tu",
+        "en": "you",
+        "ipa": "ty"
+      },
+      "back": {
+        "fr": "tout",
+        "en": "all",
+        "ipa": "tu"
+      },
+      "voices": [
+        "siwis",
+        "pierre"
+      ]
+    },
+    {
+      "front": {
+        "fr": "vu",
+        "en": "seen",
+        "ipa": "vy"
+      },
+      "back": {
+        "fr": "vous",
+        "en": "you",
+        "ipa": "vu"
+      },
+      "voices": [
+        "siwis",
+        "pierre"
+      ]
+    },
+    {
+      "front": {
+        "fr": "lu",
+        "en": "read",
+        "ipa": "ly"
+      },
+      "back": {
+        "fr": "loup",
+        "en": "wolf",
+        "ipa": "lu"
+      },
+      "voices": [
+        "siwis",
+        "pierre",
+        "gilles"
+      ]
+    },
+    {
+      "front": {
+        "fr": "nu",
+        "en": "naked",
+        "ipa": "ny"
+      },
+      "back": {
+        "fr": "nous",
+        "en": "we",
+        "ipa": "nu"
+      },
+      "voices": [
+        "siwis",
+        "jessica",
+        "pierre"
+      ]
+    },
+    {
+      "front": {
+        "fr": "su",
+        "en": "known",
+        "ipa": "sy"
+      },
+      "back": {
+        "fr": "sous",
+        "en": "under",
+        "ipa": "su"
+      },
+      "voices": [
+        "siwis",
+        "pierre",
+        "gilles"
+      ]
+    },
+    {
+      "front": {
+        "fr": "bu",
+        "en": "drunk (from boire)",
+        "ipa": "by"
+      },
+      "back": {
+        "fr": "bout",
+        "en": "end",
+        "ipa": "bu"
+      },
+      "voices": [
+        "siwis",
+        "pierre"
+      ]
+    },
+    {
+      "front": {
+        "fr": "rue",
+        "en": "street",
+        "ipa": "ʁy"
+      },
+      "back": {
+        "fr": "roue",
+        "en": "wheel",
+        "ipa": "ʁu"
+      },
+      "voices": [
+        "siwis",
+        "jessica",
+        "pierre",
+        "gilles"
+      ]
+    },
+    {
+      "front": {
+        "fr": "jus",
+        "en": "juice",
+        "ipa": "ʒy"
+      },
+      "back": {
+        "fr": "joue",
+        "en": "cheek",
+        "ipa": "ʒu"
+      },
+      "voices": [
+        "siwis",
+        "jessica",
+        "pierre",
+        "gilles"
+      ]
+    },
+    {
+      "front": {
+        "fr": "dessus",
+        "en": "on top",
+        "ipa": "dəsy"
+      },
+      "back": {
+        "fr": "dessous",
+        "en": "underneath",
+        "ipa": "dəsu"
+      },
+      "voices": [
+        "siwis",
+        "jessica",
+        "pierre",
+        "gilles"
+      ]
+    }
+  ]
+}
