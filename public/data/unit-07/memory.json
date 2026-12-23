@@ -1,0 +1,219 @@
+{
+  "exercises": [
+    {
+      "type": "cards",
+      "ask": "gender",
+      "title": "Un or une?",
+      "instructions": "Choose the word that goes before each noun. Words you know come back after a few days, and words you miss come back sooner.",
+      "items": [
+        {
+          "fr": "une famille",
+          "en": "family"
+        },
+        {
+          "fr": "un frère",
+          "en": "brother"
+        },
+        {
+          "fr": "une sœur",
+          "en": "sister"
+        },
+        {
+          "fr": "un fils",
+          "en": "son"
+        },
+        {
+          "fr": "une tante",
+          "en": "aunt"
+        },
+        {
+          "fr": "un neveu",
+          "en": "nephew"
+        },
+        {
+          "fr": "une nièce",
+          "en": "niece"
+        },
+        {
+          "fr": "un oncle",
+          "en": "uncle"
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "ask": "phrase",
+      "title": "Say it in French",
+      "instructions": "Say or write the French before you turn the card. Then tell the app if you knew it.",
+      "items": [
+        {
+          "fr": "être marié",
+          "en": "to be married (a man)"
+        },
+        {
+          "fr": "fils unique",
+          "en": "only child (a boy)"
+        },
+        {
+          "fr": "le petit-fils",
+          "en": "the grandson"
+        },
+        {
+          "fr": "la belle-mère",
+          "en": "the mother-in-law, the stepmother"
+        },
+        {
+          "fr": "Je viens de manger.",
+          "en": "I’ve just eaten."
+        },
+        {
+          "fr": "Quel âge as-tu ?",
+          "en": "How old are you?"
+        },
+        {
+          "fr": "C’est à moi.",
+          "en": "It’s mine."
+        },
+        {
+          "fr": "les grands-parents",
+          "en": "the grandparents"
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Fill in the table",
+      "instructions": "Fill in each table from memory, without looking at the grammar notes.",
+      "items": [
+        {
+          "title": "venir",
+          "en": "to come",
+          "rows": [
+            [
+              "je",
+              "viens"
+            ],
+            [
+              "tu",
+              "viens"
+            ],
+            [
+              "il, elle, on",
+              "vient"
+            ],
+            [
+              "nous",
+              "venons"
+            ],
+            [
+              "vous",
+              "venez"
+            ],
+            [
+              "ils, elles",
+              "viennent"
+            ]
+          ]
+        },
+        {
+          "title": "dire",
+          "en": "to say",
+          "rows": [
+            [
+              "je",
+              "dis"
+            ],
+            [
+              "tu",
+              "dis"
+            ],
+            [
+              "il, elle, on",
+              "dit"
+            ],
+            [
+              "nous",
+              "disons"
+            ],
+            [
+              "vous",
+              "dites"
+            ],
+            [
+              "ils, elles",
+              "disent"
+            ]
+          ]
+        },
+        {
+          "title": "my, your, his or her",
+          "en": "before a feminine word",
+          "rows": [
+            [
+              "my ... mère",
+              "ma"
+            ],
+            [
+              "your (tu) ... mère",
+              "ta"
+            ],
+            [
+              "his, her ... mère",
+              "sa"
+            ],
+            [
+              "my ... amie",
+              "mon"
+            ],
+            [
+              "their ... mère",
+              "leur"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "type": "fill",
+      "title": "Finish the expression",
+      "instructions": "Type the missing word of each expression.",
+      "items": [
+        {
+          "fr": "Quel âge a ta sœur ?",
+          "en": "How old is your sister?",
+          "prompt": "Quel ___ a ta sœur ?",
+          "answer": "âge",
+          "hint": "How old is your sister?"
+        },
+        {
+          "fr": "Ce vélo est à Paul.",
+          "en": "This bike belongs to Paul.",
+          "prompt": "Ce vélo est ___ Paul.",
+          "answer": "à",
+          "hint": "This bike belongs to Paul."
+        },
+        {
+          "fr": "Ils viennent d’arriver.",
+          "en": "They have just arrived.",
+          "prompt": "Ils ___ d’arriver.",
+          "answer": "viennent",
+          "hint": "They have just arrived."
+        },
+        {
+          "fr": "Elle est fille unique.",
+          "en": "She is an only child.",
+          "prompt": "Elle est ___ unique.",
+          "answer": "fille",
+          "hint": "She is an only child."
+        },
+        {
+          "fr": "Il met la table pour six.",
+          "en": "He is setting the table for six.",
+          "prompt": "Il met la ___ pour six.",
+          "answer": "table",
+          "hint": "He is setting the table for six."
+        }
+      ]
+    }
+  ]
+}
