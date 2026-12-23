@@ -91,3 +91,92 @@
 .tip {
   font-size: 0.9rem;
 }
+
+/* Writing */
+.write textarea {
+  display: block;
+  width: 100%;
+  margin-top: 0.5rem;
+  padding: 0.4rem 0.6rem;
+  border: 1px solid var(--line);
+  border-radius: 0.5rem;
+  background: var(--surface);
+  color: inherit;
+  font: inherit;
+  resize: vertical;
+}
+
+.blank {
+  max-width: 100%;
+  padding: 0.1rem 0.4rem;
+  line-height: 1.4;
+  border: 0;
+  border-bottom: 2px solid var(--accent);
+  background: var(--tint);
+}
+
+.blank.is-correct {
+  border-color: var(--good);
+  color: var(--good);
+}
+
+.blank.is-wrong {
+  border-color: var(--bad);
+  color: var(--bad);
+}
+
+.gaps {
+  line-height: 2.2;
+}
+
+.hint {
+  margin-left: 0.3rem;
+  font-size: 0.85rem;
+  color: var(--muted);
+}
+
+/* Memory */
+.blank-table {
+  width: 100%;
+  max-width: 26rem;
+  margin-top: 0.5rem;
+  table-layout: fixed;
+}
+
+.blank-table td {
+  padding-right: 0;
+}
+
+.blank-table .blank {
+  width: 100%;
+}
+
+.blank-table th {
+  font-weight: 400;
+}
+
+.deck {
+  padding: 1rem;
+  border: 1px solid var(--line);
+  border-radius: 0.5rem;
+  background: var(--surface);
+}
+
+.deck p {
+  margin: 0;
+}
+
+.deck .count {
+  font-size: 0.9rem;
+  color: var(--muted);
+}
+
+.card-front {
+  padding: 0.75rem 0;
+}
+
+.card-word {
+  display: block;
+  font-size: 1.3rem;
+  font-weight: 600;
+}
