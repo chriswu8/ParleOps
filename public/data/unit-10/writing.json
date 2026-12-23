@@ -1,0 +1,110 @@
+{
+  "exercises": [
+    {
+      "type": "copy",
+      "title": "Copy: last weekend",
+      "instructions": "Copy each sentence, then write it again from memory. You can type it or use pen and paper.",
+      "items": [
+        {
+          "fr": "Hier soir, j’ai lu un livre.",
+          "en": "Last night, I read a book."
+        },
+        {
+          "fr": "Elle est venue il y a deux jours.",
+          "en": "She came two days ago."
+        },
+        {
+          "fr": "Nous avons déjà mangé.",
+          "en": "We have already eaten."
+        },
+        {
+          "fr": "Ils ont perdu leur chat.",
+          "en": "They lost their cat."
+        },
+        {
+          "fr": "D’abord, il a mis son manteau.",
+          "en": "First, he put on his coat."
+        },
+        {
+          "fr": "Tu n’as pas bu ton café.",
+          "en": "You didn’t drink your coffee."
+        }
+      ]
+    },
+    {
+      "type": "gaps",
+      "title": "Complete the text: Emma’s Saturday",
+      "instructions": "Write the missing words. The hint after each gap gives the word to change, or its meaning.",
+      "items": [
+        {
+          "fr": "Samedi dernier, Emma a pris le bus. Elle est allée au cinéma avec Paul. Ils ont vu un film drôle et ils ont beaucoup ri. Ensuite, ils ont bu un café. Paul n’a pas mangé de gâteau. Enfin, ils sont rentrés à pied.",
+          "en": "Last Saturday, Emma took the bus. She went to the movies with Paul. They saw a funny movie and they laughed a lot. Then they had a coffee. Paul didn’t eat any cake. Finally, they walked home.",
+          "prompt": "Samedi dernier, Emma ___ le bus. Elle est ___ au cinéma avec Paul. Ils ont ___ un film drôle et ils ont beaucoup ___. Ensuite, ils ont ___ un café. Paul n’a pas ___ de gâteau. Enfin, ils ___ ___ à pied.",
+          "answers": [
+            "a pris",
+            "allée",
+            "vu",
+            "ri",
+            "bu",
+            "mangé",
+            "sont",
+            "rentrés"
+          ],
+          "hints": [
+            "prendre",
+            "aller",
+            "voir",
+            "rire",
+            "boire",
+            "manger",
+            "être or avoir",
+            "rentrer"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "rewrite",
+      "title": "Rewrite the sentence",
+      "instructions": "Write the whole sentence again with the change. Then compare it with the answer.",
+      "items": [
+        {
+          "from": "Je mange une pomme.",
+          "change": "Put it in the past, with “Hier” at the start.",
+          "fr": "Hier, j’ai mangé une pomme.",
+          "en": "Yesterday, I ate an apple."
+        },
+        {
+          "from": "Il part à midi.",
+          "change": "Put it in the past.",
+          "fr": "Il est parti à midi.",
+          "en": "He left at noon."
+        },
+        {
+          "from": "Nous faisons la cuisine.",
+          "change": "Put it in the past.",
+          "fr": "Nous avons fait la cuisine.",
+          "en": "We cooked."
+        },
+        {
+          "from": "J’ai vu Paul.",
+          "change": "Say no: use “ne... pas”.",
+          "fr": "Je n’ai pas vu Paul.",
+          "en": "I didn’t see Paul."
+        },
+        {
+          "from": "Il est sorti.",
+          "change": "Start with “Elles”.",
+          "fr": "Elles sont sorties.",
+          "en": "They went out."
+        },
+        {
+          "from": "J’ai perdu la clé.",
+          "change": "Replace “la clé” with a pronoun.",
+          "fr": "Je l’ai perdue.",
+          "en": "I lost it."
+        }
+      ]
+    }
+  ]
+}
