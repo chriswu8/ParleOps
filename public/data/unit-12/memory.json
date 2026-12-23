@@ -1,0 +1,223 @@
+{
+  "exercises": [
+    {
+      "type": "cards",
+      "ask": "gender",
+      "title": "Un or une?",
+      "instructions": "Choose the word that goes before each noun. Words you know come back after a few days, and words you miss come back sooner.",
+      "items": [
+        {
+          "fr": "un avenir",
+          "en": "future"
+        },
+        {
+          "fr": "un rêve",
+          "en": "dream"
+        },
+        {
+          "fr": "un projet",
+          "en": "plan, project"
+        },
+        {
+          "fr": "une réponse",
+          "en": "answer"
+        },
+        {
+          "fr": "un emploi",
+          "en": "job"
+        },
+        {
+          "fr": "une nouvelle",
+          "en": "piece of news"
+        },
+        {
+          "fr": "une facture",
+          "en": "bill"
+        },
+        {
+          "fr": "un chèque",
+          "en": "check"
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "ask": "phrase",
+      "title": "Say it in French",
+      "instructions": "Say or write the French before you turn the card. Then tell the app if you knew it.",
+      "items": [
+        {
+          "fr": "l’année prochaine",
+          "en": "next year"
+        },
+        {
+          "fr": "un jour",
+          "en": "one day"
+        },
+        {
+          "fr": "il faut",
+          "en": "you have to, it is necessary to"
+        },
+        {
+          "fr": "à ta place",
+          "en": "in your place, if I were you"
+        },
+        {
+          "fr": "Tu me manques.",
+          "en": "I miss you."
+        },
+        {
+          "fr": "dès que",
+          "en": "as soon as"
+        },
+        {
+          "fr": "peut-être",
+          "en": "maybe"
+        },
+        {
+          "fr": "quelque chose",
+          "en": "something"
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Fill in the table",
+      "instructions": "Fill in each table from memory, without looking at the grammar notes.",
+      "items": [
+        {
+          "title": "être in the future",
+          "en": "I will be, you will be...",
+          "rows": [
+            [
+              "je",
+              "serai"
+            ],
+            [
+              "tu",
+              "seras"
+            ],
+            [
+              "il, elle, on",
+              "sera"
+            ],
+            [
+              "nous",
+              "serons"
+            ],
+            [
+              "vous",
+              "serez"
+            ],
+            [
+              "ils, elles",
+              "seront"
+            ]
+          ]
+        },
+        {
+          "title": "aimer with “would”",
+          "en": "I would like, you would like...",
+          "rows": [
+            [
+              "j’",
+              "aimerais"
+            ],
+            [
+              "tu",
+              "aimerais"
+            ],
+            [
+              "il, elle, on",
+              "aimerait"
+            ],
+            [
+              "nous",
+              "aimerions"
+            ],
+            [
+              "vous",
+              "aimeriez"
+            ],
+            [
+              "ils, elles",
+              "aimeraient"
+            ]
+          ]
+        },
+        {
+          "title": "Futures with a new start",
+          "en": "write the form for “je” or “j’”",
+          "rows": [
+            [
+              "avoir",
+              "aurai"
+            ],
+            [
+              "aller",
+              "irai"
+            ],
+            [
+              "faire",
+              "ferai"
+            ],
+            [
+              "venir",
+              "viendrai"
+            ],
+            [
+              "pouvoir",
+              "pourrai"
+            ],
+            [
+              "voir",
+              "verrai"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "type": "fill",
+      "title": "Finish the expression",
+      "instructions": "Type the missing word of each expression.",
+      "items": [
+        {
+          "fr": "Tu me manques beaucoup.",
+          "en": "I miss you a lot.",
+          "prompt": "Tu me ___ beaucoup.",
+          "answer": "manques",
+          "hint": "I miss you a lot."
+        },
+        {
+          "fr": "À ta place, je dirais oui.",
+          "en": "If I were you, I would say yes.",
+          "prompt": "À ta ___, je dirais oui.",
+          "answer": "place",
+          "hint": "If I were you, I would say yes."
+        },
+        {
+          "fr": "Il faut dormir assez.",
+          "en": "You have to sleep enough.",
+          "prompt": "Il ___ dormir assez.",
+          "answer": "faut",
+          "hint": "You have to sleep enough."
+        },
+        {
+          "fr": "On mangera dès que Paul arrivera.",
+          "en": "We’ll eat as soon as Paul arrives.",
+          "prompt": "On mangera ___ que Paul arrivera.",
+          "answer": "dès",
+          "hint": "We’ll eat as soon as Paul arrives."
+        },
+        {
+          "fr": "Je n’ai pas encore fini.",
+          "en": "I haven’t finished yet.",
+          "prompt": "Je n’ai pas ___ fini.",
+          "answer": "encore",
+          "hint": "I haven’t finished yet."
+        }
+      ]
+    }
+  ]
+}
