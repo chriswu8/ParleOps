@@ -92,6 +92,9 @@ filled button on a page, `--panel` for feature panels and `--warn` for "Watch ou
 The fonts are Spectral, Schibsted Grotesk and Noto Sans. They are in `public/fonts`
 with their open licences, so no page asks another site for anything.
 
+The logo is `public/logo.svg`. `public/favicon.svg` has wider bars, so they stay clear
+at 32 px and below, and it turns light when the computer is in dark mode.
+
 ## Layout
 
 | Path | Contents |
