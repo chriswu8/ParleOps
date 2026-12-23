@@ -1,0 +1,223 @@
+{
+  "exercises": [
+    {
+      "type": "cards",
+      "ask": "gender",
+      "title": "Un or une?",
+      "instructions": "Choose the word that goes before each noun. Words you know come back after a few days, and words you miss come back sooner.",
+      "items": [
+        {
+          "fr": "une amitié",
+          "en": "friendship"
+        },
+        {
+          "fr": "un voisin",
+          "en": "neighbor (a man)"
+        },
+        {
+          "fr": "une étagère",
+          "en": "shelf"
+        },
+        {
+          "fr": "un marteau",
+          "en": "hammer"
+        },
+        {
+          "fr": "une échelle",
+          "en": "ladder"
+        },
+        {
+          "fr": "un balai",
+          "en": "broom"
+        },
+        {
+          "fr": "une couverture",
+          "en": "blanket"
+        },
+        {
+          "fr": "un tournevis",
+          "en": "screwdriver"
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "ask": "phrase",
+      "title": "Say it in French",
+      "instructions": "Say or write the French before you turn the card. Then tell the app if you knew it.",
+      "items": [
+        {
+          "fr": "avec plaisir",
+          "en": "with pleasure"
+        },
+        {
+          "fr": "C’est dommage.",
+          "en": "That’s too bad."
+        },
+        {
+          "fr": "il vaut mieux",
+          "en": "it is better to"
+        },
+        {
+          "fr": "se servir de",
+          "en": "to use"
+        },
+        {
+          "fr": "pendre la crémaillère",
+          "en": "to have a housewarming party"
+        },
+        {
+          "fr": "se faire des amis",
+          "en": "to make friends"
+        },
+        {
+          "fr": "je vous présente...",
+          "en": "let me introduce... (polite)"
+        },
+        {
+          "fr": "venir chercher",
+          "en": "to come and pick up"
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Fill in the table",
+      "instructions": "Fill in each table from memory, without looking at the grammar notes.",
+      "items": [
+        {
+          "title": "être after “il faut que”",
+          "en": "the subjunctive",
+          "rows": [
+            [
+              "que je",
+              "sois"
+            ],
+            [
+              "que tu",
+              "sois"
+            ],
+            [
+              "qu’il, qu’elle",
+              "soit"
+            ],
+            [
+              "que nous",
+              "soyons"
+            ],
+            [
+              "que vous",
+              "soyez"
+            ],
+            [
+              "qu’ils, qu’elles",
+              "soient"
+            ]
+          ]
+        },
+        {
+          "title": "finir after “il faut que”",
+          "en": "the subjunctive",
+          "rows": [
+            [
+              "que je",
+              "finisse"
+            ],
+            [
+              "que tu",
+              "finisses"
+            ],
+            [
+              "qu’il, qu’elle",
+              "finisse"
+            ],
+            [
+              "que nous",
+              "finissions"
+            ],
+            [
+              "que vous",
+              "finissiez"
+            ],
+            [
+              "qu’ils, qu’elles",
+              "finissent"
+            ]
+          ]
+        },
+        {
+          "title": "After “il faut que je”",
+          "en": "write the form for “je” or “j’”",
+          "rows": [
+            [
+              "avoir",
+              "aie"
+            ],
+            [
+              "aller",
+              "aille"
+            ],
+            [
+              "faire",
+              "fasse"
+            ],
+            [
+              "prendre",
+              "prenne"
+            ],
+            [
+              "venir",
+              "vienne"
+            ],
+            [
+              "pouvoir",
+              "puisse"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "type": "fill",
+      "title": "Finish the expression",
+      "instructions": "Type the missing word of each expression.",
+      "items": [
+        {
+          "fr": "Avec plaisir, j’adore danser !",
+          "en": "With pleasure, I love dancing!",
+          "prompt": "Avec ___, j’adore danser !",
+          "answer": "plaisir",
+          "hint": "With pleasure, I love dancing!"
+        },
+        {
+          "fr": "On va pendre la crémaillère samedi.",
+          "en": "We’re having a housewarming party on Saturday.",
+          "prompt": "On va pendre la ___ samedi.",
+          "answer": "crémaillère",
+          "hint": "We’re having a housewarming party on Saturday."
+        },
+        {
+          "fr": "Je me sers d’un marteau.",
+          "en": "I’m using a hammer.",
+          "prompt": "Je me ___ d’un marteau.",
+          "answer": "sers",
+          "hint": "I’m using a hammer."
+        },
+        {
+          "fr": "Viens avant qu’il parte.",
+          "en": "Come before he leaves.",
+          "prompt": "Viens ___ qu’il parte.",
+          "answer": "avant",
+          "hint": "Come before he leaves."
+        },
+        {
+          "fr": "C’est dommage qu’il pleuve.",
+          "en": "It’s too bad it’s raining.",
+          "prompt": "C’est ___ qu’il pleuve.",
+          "answer": "dommage",
+          "hint": "It’s too bad it’s raining."
+        }
+      ]
+    }
+  ]
+}
