@@ -1,0 +1,111 @@
+{
+  "exercises": [
+    {
+      "type": "copy",
+      "title": "Copy: a new home",
+      "instructions": "Copy each sentence, then write it again from memory. You can type it or use pen and paper.",
+      "items": [
+        {
+          "fr": "Mon voisin déménage samedi.",
+          "en": "My neighbor is moving on Saturday."
+        },
+        {
+          "fr": "Il vaut mieux que tu viennes.",
+          "en": "It’s better that you come."
+        },
+        {
+          "fr": "Elle répare la chaise qui est cassée.",
+          "en": "She is repairing the chair that is broken."
+        },
+        {
+          "fr": "Je suis surpris qu’il soit là.",
+          "en": "I’m surprised that he’s here. (a man speaking)"
+        },
+        {
+          "fr": "Voici l’ami dont je parle.",
+          "en": "Here is the friend I’m talking about."
+        },
+        {
+          "fr": "Bien qu’il soit tard, ils parlent.",
+          "en": "Although it’s late, they are talking."
+        }
+      ]
+    },
+    {
+      "type": "gaps",
+      "title": "Complete the text: A new neighbor",
+      "instructions": "Write the missing words. The hint after each gap gives the word to change, or its meaning.",
+      "items": [
+        {
+          "fr": "Lucas a un voisin qui joue de la guitare. Il faut que Lucas dorme, mais la musique que le voisin joue est belle. Lucas veut que son voisin vienne chez lui. Il est possible qu’ils fassent de la musique ensemble. Voilà l’ami dont Lucas avait besoin ! Bien qu’il soit timide, il l’a invité.",
+          "en": "Lucas has a neighbor who plays the guitar. Lucas needs to sleep, but the music the neighbor plays is beautiful. Lucas wants his neighbor to come over. It’s possible that they will make music together. That’s the friend Lucas needed! Although he is shy, he invited him.",
+          "prompt": "Lucas a un voisin ___ joue de la guitare. Il faut que Lucas ___, mais la musique ___ le voisin joue est belle. Lucas veut que son voisin ___ chez lui. Il est possible qu’ils ___ de la musique ensemble. Voilà l’ami ___ Lucas avait besoin ! Bien qu’il ___ timide, il l’a invité.",
+          "answers": [
+            "qui",
+            "dorme",
+            "que",
+            "vienne",
+            "fassent",
+            "dont",
+            "soit"
+          ],
+          "hints": [
+            "who, that",
+            "dormir",
+            "that",
+            "venir",
+            "faire",
+            "of whom",
+            "être"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "rewrite",
+      "title": "Rewrite the sentence",
+      "instructions": "Write the whole sentence again with the change. Then compare it with the answer.",
+      "items": [
+        {
+          "from": "Tu finis ce livre.",
+          "change": "Start with “Il faut que”.",
+          "fr": "Il faut que tu finisses ce livre.",
+          "en": "You have to finish this book."
+        },
+        {
+          "from": "Vous êtes à l’heure.",
+          "change": "Start with “Je veux que”.",
+          "fr": "Je veux que vous soyez à l’heure.",
+          "en": "I want you to be on time."
+        },
+        {
+          "from": "Il a un chien.",
+          "change": "Start with “Je suis content que”.",
+          "fr": "Je suis content qu’il ait un chien.",
+          "en": "I’m glad he has a dog.",
+          "accept": [
+            "Je suis contente qu’il ait un chien."
+          ]
+        },
+        {
+          "from": "J’ai un voisin. Il est musicien.",
+          "change": "Join them with “qui”.",
+          "fr": "J’ai un voisin qui est musicien.",
+          "en": "I have a neighbor who is a musician."
+        },
+        {
+          "from": "C’est un livre. J’aime ce livre.",
+          "change": "Join them with “que”.",
+          "fr": "C’est un livre que j’aime.",
+          "en": "It’s a book that I like."
+        },
+        {
+          "from": "Je pense qu’elle vient.",
+          "change": "Say no: use “ne... pas”.",
+          "fr": "Je ne pense pas qu’elle vienne.",
+          "en": "I don’t think she’s coming."
+        }
+      ]
+    }
+  ]
+}
