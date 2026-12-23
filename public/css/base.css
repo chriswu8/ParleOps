@@ -1,31 +1,31 @@
 /* Colours. The names say what a colour is for, never what it looks like. */
 :root {
-  color-scheme: light dark;
-  --bg: light-dark(#f4f1e4, #1b1a17);
-  --surface: light-dark(#fdfcf7, #252320);
-  --panel: light-dark(#eae1cd, #332f27);
-  --panel-muted: light-dark(#4c4838, #cfc7b3);
-  --tint: light-dark(#e9e5d3, #37332b);
-  --text: light-dark(#1d1e18, #f0ecdf);
-  --muted: light-dark(#5c5b4e, #b8b2a2);
-  --line: light-dark(#ddd9c7, #403c34);
-  --control: light-dark(#87836f, #8f8875);
-  --track: light-dark(#c9c4ae, #57523f);
+  color-scheme: only light;
+  --bg: #f4f1e4;
+  --surface: #fdfcf7;
+  --panel: #eae1cd;
+  --panel-muted: #4c4838;
+  --tint: #e9e5d3;
+  --text: #1d1e18;
+  --muted: #5c5b4e;
+  --line: #ddd9c7;
+  --control: #87836f;
+  --track: #c9c4ae;
 
   /* The one filled button on a page, and the finished part of the course line */
-  --main: light-dark(#413a3e, #eae1cd);
-  --on-main: light-dark(#ffffff, #1d1e18);
+  --main: #413a3e;
+  --on-main: #ffffff;
 
   /* Anything you hear or say */
-  --sound: light-dark(#755f6c, #cdb4c3);
-  --on-sound: light-dark(#ffffff, #241d21);
+  --sound: #755f6c;
+  --on-sound: #ffffff;
 
-  --warn: light-dark(#f2e7be, #3b3419);
-  --on-warn: light-dark(#5e4a0c, #f2e7be);
-  --good: light-dark(#0b6b57, #7fcbb2);
-  --good-bg: light-dark(#e6efe3, #1f332b);
-  --bad: light-dark(#a3302a, #f2a69b);
-  --bad-bg: light-dark(#f9e8e2, #40241f);
+  --warn: #f2e7be;
+  --on-warn: #5e4a0c;
+  --good: #0b6b57;
+  --good-bg: #e6efe3;
+  --bad: #a3302a;
+  --bad-bg: #f9e8e2;
 
   --serif: Spectral, Georgia, 'Times New Roman', serif;
   --sans: 'Schibsted Grotesk', 'Helvetica Neue', Arial, sans-serif;
