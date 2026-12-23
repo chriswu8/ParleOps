@@ -11,7 +11,12 @@ function read() {
 
 const cards = read();
 
+// A card used in two units has one id, so it is only learned once.
+export const cardId = (ask, fr) => `${ask}:${fr}`;
+
 export const getCard = (id) => cards[id];
+
+export const savedCards = () => Object.values(cards);
 
 export function saveCard(id, card) {
   cards[id] = card;

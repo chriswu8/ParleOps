@@ -1,6 +1,6 @@
-// Memory cards, one at a time. A card you miss comes back at the end of the round.
+// Memory cards, one at a time. An item can set its own `ask` when a deck mixes kinds. A card you miss comes back at the end of the round.
 import { french, h } from '../dom.js';
-import { getCard, saveCard } from '../memory-progress.js';
+import { cardId, getCard, saveCard } from '../memory-progress.js';
 import { readAloud } from '../read-aloud.js';
 import { dayNumber, isDue, nextReview } from '../schedule.js';
 
@@ -25,7 +25,10 @@ const KINDS = {
     };
   },
   phrase: ({ en }) => ({
-    front: [h('span', { class: 'card-word' }, en)],
+    front: [
+      h('span', { class: 'card-word' }, en),
+      h('span', { class: 'en' }, 'Say it out loud first.'),
+    ],
     actions: (answer) => [button('Show the French', () => answer())],
   }),
 };
@@ -33,7 +36,8 @@ const KINDS = {
 const inDays = (days) => (days === 1 ? 'tomorrow' : `in ${days} days`);
 
 export function renderCards({ ask, items }) {
-  const idOf = ({ fr }) => `${ask}:${fr}`;
+  const kindOf = (item) => item.ask ?? ask;
+  const idOf = (item) => cardId(kindOf(item), item.fr);
   const today = dayNumber();
   const deck = h('div', { class: 'deck' });
   let queue = items.filter((item) => isDue(getCard(idOf(item)), today));
@@ -93,7 +97,7 @@ export function renderCards({ ask, items }) {
       return;
     }
     const [item] = queue;
-    const { front, actions } = KINDS[ask](item);
+    const { front, actions } = KINDS[kindOf(item)](item);
     show(
       h('p', { class: 'count' }, queue.length === 1 ? 'Last card' : `${queue.length} cards left`),
       h('p', { class: 'card-front' }, front),
