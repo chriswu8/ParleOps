@@ -1,0 +1,110 @@
+{
+  "exercises": [
+    {
+      "type": "copy",
+      "title": "Copy: the week",
+      "instructions": "Copy each sentence, then write it again from memory. You can type it or use pen and paper.",
+      "items": [
+        {
+          "fr": "Le mardi, je travaille à la maison.",
+          "en": "On Tuesdays, I work at home."
+        },
+        {
+          "fr": "Nous dansons le samedi soir.",
+          "en": "We dance on Saturday nights."
+        },
+        {
+          "fr": "Elle déteste le lundi matin.",
+          "en": "She hates Monday mornings."
+        },
+        {
+          "fr": "Tu écoutes souvent la radio ?",
+          "en": "Do you often listen to the radio?"
+        },
+        {
+          "fr": "Ils habitent chez Paul.",
+          "en": "They live at Paul’s place."
+        },
+        {
+          "fr": "Aujourd’hui, on ne travaille pas.",
+          "en": "Today we’re not working."
+        }
+      ]
+    },
+    {
+      "type": "gaps",
+      "title": "Complete the text: Karim’s week",
+      "instructions": "Write the missing words. The hint after each gap gives the word to change, or its meaning.",
+      "items": [
+        {
+          "fr": "Karim étudie le français. Du lundi au jeudi, il travaille dans une boutique. Le vendredi, ses amis et lui jouent au tennis. Le soir, nous regardons un film ou nous écoutons la radio. Karim aime danser, mais il déteste le sport à la télé.",
+          "en": "Karim studies French. From Monday to Thursday, he works in a shop. On Fridays, he and his friends play tennis. In the evening, we watch a movie or listen to the radio. Karim likes dancing, but he hates sports on TV.",
+          "prompt": "Karim ___ le français. Du lundi ___ jeudi, il ___ dans une boutique. ___ vendredi, ses amis et lui ___ au tennis. Le soir, nous ___ un film ou nous ___ la radio. Karim aime ___, mais il déteste le sport à la télé.",
+          "answers": [
+            "étudie",
+            "au",
+            "travaille",
+            "Le",
+            "jouent",
+            "regardons",
+            "écoutons",
+            "danser"
+          ],
+          "hints": [
+            "étudier",
+            "to the",
+            "travailler",
+            "every Friday",
+            "jouer",
+            "regarder",
+            "écouter",
+            "danser"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "rewrite",
+      "title": "Rewrite the sentence",
+      "instructions": "Write the whole sentence again with the change. Then compare it with the answer.",
+      "items": [
+        {
+          "from": "Je parle français.",
+          "change": "Start with “Vous”.",
+          "fr": "Vous parlez français.",
+          "en": "You speak French."
+        },
+        {
+          "from": "Tu habites en ville.",
+          "change": "Ask it with “est-ce que”.",
+          "fr": "Est-ce que tu habites en ville ?",
+          "en": "Do you live in town?"
+        },
+        {
+          "from": "Il étudie le soir.",
+          "change": "Start with “Nous”.",
+          "fr": "Nous étudions le soir.",
+          "en": "We study in the evening."
+        },
+        {
+          "from": "J’aime la musique.",
+          "change": "Say no: use “ne... pas”.",
+          "fr": "Je n’aime pas la musique.",
+          "en": "I don’t like music."
+        },
+        {
+          "from": "Je travaille samedi.",
+          "change": "Make it every Saturday.",
+          "fr": "Je travaille le samedi.",
+          "en": "I work on Saturdays."
+        },
+        {
+          "from": "Je finis à midi.",
+          "change": "Start with “Ils”.",
+          "fr": "Ils finissent à midi.",
+          "en": "They finish at noon."
+        }
+      ]
+    }
+  ]
+}
