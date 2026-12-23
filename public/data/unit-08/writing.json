@@ -1,0 +1,110 @@
+{
+  "exercises": [
+    {
+      "type": "copy",
+      "title": "Copy: clothes and prices",
+      "instructions": "Copy each sentence, then write it again from memory. You can type it or use pen and paper.",
+      "items": [
+        {
+          "fr": "Cette robe rouge est trop chère.",
+          "en": "This red dress is too expensive."
+        },
+        {
+          "fr": "Je porte un chapeau en été.",
+          "en": "I wear a hat in summer."
+        },
+        {
+          "fr": "Ces chaussures sont en solde.",
+          "en": "These shoes are on sale."
+        },
+        {
+          "fr": "Combien coûte cette chemise ?",
+          "en": "How much does this shirt cost?"
+        },
+        {
+          "fr": "Elle achète une jupe noire.",
+          "en": "She is buying a black skirt."
+        },
+        {
+          "fr": "Mes lunettes sont dans mon sac.",
+          "en": "My glasses are in my bag."
+        }
+      ]
+    },
+    {
+      "type": "gaps",
+      "title": "Complete the text: At the store",
+      "instructions": "Write the missing words. The hint after each gap gives the word to change, or its meaning.",
+      "items": [
+        {
+          "fr": "Emma cherche une robe. Cette robe verte est jolie, mais elle est plus chère que la bleue. Emma essaie aussi ces chaussures. Elles sont belles, alors elle les prend. Son ami achète un pantalon. Ils peuvent payer par carte.",
+          "en": "Emma is looking for a dress. This green dress is pretty, but it is more expensive than the blue one. Emma also tries on these shoes. They are beautiful, so she takes them. Her friend buys some pants. They can pay by card.",
+          "prompt": "Emma cherche une robe. ___ robe verte est jolie, mais elle est ___ chère ___ la bleue. Emma ___ aussi ___ chaussures. Elles sont belles, alors elle ___ prend. Son ami ___ un pantalon. Ils ___ payer par carte.",
+          "answers": [
+            "Cette",
+            "plus",
+            "que",
+            "essaie",
+            "ces",
+            "les",
+            "achète",
+            "peuvent"
+          ],
+          "hints": [
+            "this",
+            "more",
+            "than",
+            "essayer",
+            "these",
+            "them",
+            "acheter",
+            "pouvoir"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "rewrite",
+      "title": "Rewrite the sentence",
+      "instructions": "Write the whole sentence again with the change. Then compare it with the answer.",
+      "items": [
+        {
+          "from": "Ce manteau est beau.",
+          "change": "Change “manteau” to “robe”.",
+          "fr": "Cette robe est belle.",
+          "en": "This dress is beautiful."
+        },
+        {
+          "from": "J’achète la jupe.",
+          "change": "Replace “la jupe” with a pronoun.",
+          "fr": "Je l’achète.",
+          "en": "I’m buying it."
+        },
+        {
+          "from": "Je peux payer.",
+          "change": "Start with “Nous”.",
+          "fr": "Nous pouvons payer.",
+          "en": "We can pay."
+        },
+        {
+          "from": "Le sac est moins cher que la veste.",
+          "change": "Start with “La veste” and use “plus”.",
+          "fr": "La veste est plus chère que le sac.",
+          "en": "The jacket is more expensive than the bag."
+        },
+        {
+          "from": "Je parle à la vendeuse.",
+          "change": "Replace “à la vendeuse” with a pronoun.",
+          "fr": "Je lui parle.",
+          "en": "I’m talking to her."
+        },
+        {
+          "from": "Tu mets ton chapeau.",
+          "change": "Start with “Ils” and use “leur”.",
+          "fr": "Ils mettent leur chapeau.",
+          "en": "They put on their hats."
+        }
+      ]
+    }
+  ]
+}
