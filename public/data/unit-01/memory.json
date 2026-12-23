@@ -1,0 +1,165 @@
+{
+  "exercises": [
+    {
+      "type": "cards",
+      "ask": "gender",
+      "title": "Un or une?",
+      "instructions": "Choose the word that goes before each noun. Words you know come back after a few days, and words you miss come back sooner.",
+      "items": [
+        {
+          "fr": "une ville",
+          "en": "city"
+        },
+        {
+          "fr": "un homme",
+          "en": "man"
+        },
+        {
+          "fr": "une femme",
+          "en": "woman"
+        },
+        {
+          "fr": "une maison",
+          "en": "house"
+        },
+        {
+          "fr": "un travail",
+          "en": "job"
+        },
+        {
+          "fr": "un médecin",
+          "en": "doctor"
+        },
+        {
+          "fr": "une langue",
+          "en": "language"
+        },
+        {
+          "fr": "une forêt",
+          "en": "forest"
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "ask": "phrase",
+      "title": "Say it in French",
+      "instructions": "Say or write the French before you turn the card. Then tell the app if you knew it.",
+      "items": [
+        {
+          "fr": "à bientôt",
+          "en": "see you soon"
+        },
+        {
+          "fr": "enchanté",
+          "en": "pleased to meet you (a man speaking)"
+        },
+        {
+          "fr": "de rien",
+          "en": "you’re welcome (informal)"
+        },
+        {
+          "fr": "bonne nuit",
+          "en": "good night (at bedtime)"
+        },
+        {
+          "fr": "pas mal",
+          "en": "not bad"
+        },
+        {
+          "fr": "Comment vous appelez-vous ?",
+          "en": "What is your name? (polite)",
+          "audio": "audio/05.07/01.mp3"
+        },
+        {
+          "fr": "ça va mal",
+          "en": "things are going badly"
+        },
+        {
+          "fr": "à la maison",
+          "en": "at home"
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Fill in the table",
+      "instructions": "Fill in each table from memory, without looking at the grammar notes.",
+      "items": [
+        {
+          "title": "être",
+          "en": "to be",
+          "rows": [
+            [
+              "je",
+              "suis"
+            ],
+            [
+              "tu",
+              "es"
+            ],
+            [
+              "il, elle, on",
+              "est"
+            ],
+            [
+              "nous",
+              "sommes"
+            ],
+            [
+              "vous",
+              "êtes"
+            ],
+            [
+              "ils, elles",
+              "sont"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "type": "fill",
+      "title": "Finish the expression",
+      "instructions": "Type the missing word of each expression.",
+      "items": [
+        {
+          "fr": "Au revoir, madame.",
+          "en": "Goodbye, ma’am.",
+          "prompt": "Au ___, madame.",
+          "answer": "revoir",
+          "hint": "Goodbye, ma’am."
+        },
+        {
+          "fr": "Elle est en retard.",
+          "en": "She is late.",
+          "prompt": "Elle est en ___.",
+          "answer": "retard",
+          "hint": "She is late."
+        },
+        {
+          "fr": "Je vais bien, merci.",
+          "en": "I’m doing well, thank you.",
+          "prompt": "Je vais ___, merci.",
+          "answer": "bien",
+          "hint": "I’m doing well, thank you.",
+          "audio": "audio/03.13/01-answer.mp3"
+        },
+        {
+          "fr": "Comment allez-vous, monsieur ?",
+          "en": "How are you, sir?",
+          "prompt": "Comment ___-vous, monsieur ?",
+          "answer": "allez",
+          "hint": "How are you, sir?"
+        },
+        {
+          "fr": "Bonne nuit, Paul !",
+          "en": "Good night, Paul!",
+          "prompt": "___ nuit, Paul !",
+          "answer": "Bonne",
+          "hint": "Good night, Paul!"
+        }
+      ]
+    }
+  ]
+}
