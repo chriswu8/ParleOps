@@ -1,0 +1,185 @@
+{
+  "exercises": [
+    {
+      "type": "cards",
+      "ask": "gender",
+      "title": "Un or une?",
+      "instructions": "Choose the word that goes before each noun. Words you know come back after a few days, and words you miss come back sooner.",
+      "items": [
+        {
+          "fr": "un lit",
+          "en": "bed"
+        },
+        {
+          "fr": "une chaise",
+          "en": "chair"
+        },
+        {
+          "fr": "une fenêtre",
+          "en": "window"
+        },
+        {
+          "fr": "un jardin",
+          "en": "garden"
+        },
+        {
+          "fr": "une cuisine",
+          "en": "kitchen"
+        },
+        {
+          "fr": "un ordinateur",
+          "en": "computer"
+        },
+        {
+          "fr": "une voiture",
+          "en": "car"
+        },
+        {
+          "fr": "un livre",
+          "en": "book"
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "ask": "phrase",
+      "title": "Say it in French",
+      "instructions": "Say or write the French before you turn the card. Then tell the app if you knew it.",
+      "items": [
+        {
+          "fr": "avoir faim",
+          "en": "to be hungry"
+        },
+        {
+          "fr": "avoir soif",
+          "en": "to be thirsty"
+        },
+        {
+          "fr": "avoir sommeil",
+          "en": "to be sleepy"
+        },
+        {
+          "fr": "avoir besoin de",
+          "en": "to need"
+        },
+        {
+          "fr": "avoir raison",
+          "en": "to be right"
+        },
+        {
+          "fr": "avoir tort",
+          "en": "to be wrong"
+        },
+        {
+          "fr": "être à l’heure",
+          "en": "to be on time"
+        },
+        {
+          "fr": "être en vacances",
+          "en": "to be on vacation"
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Fill in the table",
+      "instructions": "Fill in each table from memory, without looking at the grammar notes.",
+      "items": [
+        {
+          "title": "avoir",
+          "en": "to have",
+          "rows": [
+            [
+              "j’",
+              "ai"
+            ],
+            [
+              "tu",
+              "as"
+            ],
+            [
+              "il, elle, on",
+              "a"
+            ],
+            [
+              "nous",
+              "avons"
+            ],
+            [
+              "vous",
+              "avez"
+            ],
+            [
+              "ils, elles",
+              "ont"
+            ]
+          ]
+        },
+        {
+          "title": "beau, before four nouns",
+          "en": "beautiful",
+          "rows": [
+            [
+              "un ... jardin",
+              "beau"
+            ],
+            [
+              "un ... appartement",
+              "bel"
+            ],
+            [
+              "une ... maison",
+              "belle"
+            ],
+            [
+              "de ... lampes",
+              "belles"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "type": "fill",
+      "title": "Finish the expression",
+      "instructions": "Type the missing word of each expression.",
+      "items": [
+        {
+          "fr": "J’ai besoin d’une lampe.",
+          "en": "I need a lamp.",
+          "prompt": "J’ai ___ d’une lampe.",
+          "answer": "besoin",
+          "hint": "I need a lamp."
+        },
+        {
+          "fr": "Tu as raison, c’est ici.",
+          "en": "You’re right, it’s here.",
+          "prompt": "Tu as ___, c’est ici.",
+          "answer": "raison",
+          "hint": "You’re right, it’s here."
+        },
+        {
+          "fr": "Il a peur du chien.",
+          "en": "He is afraid of the dog.",
+          "prompt": "Il a ___ du chien.",
+          "answer": "peur",
+          "hint": "He is afraid of the dog."
+        },
+        {
+          "fr": "Nous sommes prêts à manger.",
+          "en": "We are ready to eat. (a group with men)",
+          "prompt": "Nous sommes ___ à manger.",
+          "answer": "prêts",
+          "hint": "We are ready to eat. (a group with men)"
+        },
+        {
+          "fr": "Elle a dix ans.",
+          "en": "She is ten years old.",
+          "prompt": "Elle a dix ___.",
+          "answer": "ans",
+          "hint": "She is ten years old."
+        }
+      ]
+    }
+  ]
+}
