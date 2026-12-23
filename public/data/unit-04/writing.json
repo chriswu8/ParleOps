@@ -1,0 +1,110 @@
+{
+  "exercises": [
+    {
+      "type": "copy",
+      "title": "Copy: finding your way",
+      "instructions": "Copy each sentence, then write it again from memory. You can type it or use pen and paper.",
+      "items": [
+        {
+          "fr": "La poste est en face de la gare.",
+          "en": "The post office is across from the train station."
+        },
+        {
+          "fr": "Le parc est près d’ici.",
+          "en": "The park is near here."
+        },
+        {
+          "fr": "Je cherche une pharmacie.",
+          "en": "I’m looking for a pharmacy."
+        },
+        {
+          "fr": "Prenez la première rue à droite.",
+          "en": "Take the first street on the right."
+        },
+        {
+          "fr": "Pourquoi est-ce que tu vas à la banque ?",
+          "en": "Why are you going to the bank?"
+        },
+        {
+          "fr": "Nous allons au restaurant à pied.",
+          "en": "We’re walking to the restaurant."
+        }
+      ]
+    },
+    {
+      "type": "gaps",
+      "title": "Complete the text: Around the train station",
+      "instructions": "Write the missing words. The hint after each gap gives the word to change, or its meaning.",
+      "items": [
+        {
+          "fr": "La gare est loin du parc. Pour aller à la poste, traversez la rue et tournez à droite. La librairie est à côté de la banque. Le samedi, les enfants vont au parc et moi, je vais aux magasins.",
+          "en": "The train station is far from the park. To go to the post office, cross the street and turn right. The bookstore is next to the bank. On Saturdays, the children go to the park and I go to the stores.",
+          "prompt": "La gare est loin ___ parc. Pour aller ___ poste, ___ la rue et ___ à droite. La librairie est à côté ___ banque. Le samedi, les enfants ___ ___ parc et moi, je ___ aux magasins.",
+          "answers": [
+            "du",
+            "à la",
+            "traversez",
+            "tournez",
+            "de la",
+            "vont",
+            "au",
+            "vais"
+          ],
+          "hints": [
+            "de + le",
+            "à + la",
+            "traverser, polite command",
+            "tourner, polite command",
+            "de + la",
+            "aller",
+            "à + le",
+            "aller"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "rewrite",
+      "title": "Rewrite the sentence",
+      "instructions": "Write the whole sentence again with the change. Then compare it with the answer.",
+      "items": [
+        {
+          "from": "Je vais à la gare.",
+          "change": "Change “gare” to “parc”.",
+          "fr": "Je vais au parc.",
+          "en": "I’m going to the park."
+        },
+        {
+          "from": "Tu vas à la banque.",
+          "change": "Start with “Ils”.",
+          "fr": "Ils vont à la banque.",
+          "en": "They are going to the bank."
+        },
+        {
+          "from": "Vous tournez à gauche.",
+          "change": "Make it a command.",
+          "fr": "Tournez à gauche.",
+          "en": "Turn left."
+        },
+        {
+          "from": "Tu traverses la rue.",
+          "change": "Make it a command.",
+          "fr": "Traverse la rue.",
+          "en": "Cross the street."
+        },
+        {
+          "from": "C’est près de la gare.",
+          "change": "Change “gare” to “restaurant”.",
+          "fr": "C’est près du restaurant.",
+          "en": "It’s near the restaurant."
+        },
+        {
+          "from": "Tu vas où ?",
+          "change": "Ask it with “Où est-ce que”.",
+          "fr": "Où est-ce que tu vas ?",
+          "en": "Where are you going?"
+        }
+      ]
+    }
+  ]
+}
