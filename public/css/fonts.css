@@ -1,0 +1,53 @@
+/* The fonts are served from here, so no page asks another site for anything. */
+@font-face {
+  font-family: Spectral;
+  font-weight: 500;
+  font-display: swap;
+  src: url('../fonts/spectral-latin-500-normal.woff2') format('woff2');
+}
+
+@font-face {
+  font-family: Spectral;
+  font-weight: 500;
+  font-style: italic;
+  font-display: swap;
+  src: url('../fonts/spectral-latin-500-italic.woff2') format('woff2');
+}
+
+@font-face {
+  font-family: Spectral;
+  font-weight: 600;
+  font-display: swap;
+  src: url('../fonts/spectral-latin-600-normal.woff2') format('woff2');
+}
+
+@font-face {
+  font-family: 'Schibsted Grotesk';
+  font-weight: 400 900;
+  font-display: swap;
+  src: url('../fonts/schibsted-grotesk-latin-wght-normal.woff2') format('woff2');
+}
+
+@font-face {
+  font-family: 'Schibsted Grotesk';
+  font-weight: 400 900;
+  font-style: italic;
+  font-display: swap;
+  src: url('../fonts/schibsted-grotesk-latin-wght-italic.woff2') format('woff2');
+}
+
+@font-face {
+  font-family: 'Noto Sans';
+  font-weight: 100 900;
+  font-display: swap;
+  src: url('../fonts/noto-sans-latin-wght-normal.woff2') format('woff2');
+}
+
+/* Only the letters that phonetic spelling needs */
+@font-face {
+  font-family: 'Noto Sans';
+  font-weight: 100 900;
+  font-display: swap;
+  src: url('../fonts/noto-sans-phonetic-wght-normal.woff2') format('woff2');
+  unicode-range: U+0100-036F;
+}
