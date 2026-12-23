@@ -1,0 +1,113 @@
+{
+  "exercises": [
+    {
+      "type": "copy",
+      "title": "Copy: accents and sounds",
+      "instructions": "Copy each sentence, then write it again from memory. You can type it or use pen and paper.",
+      "items": [
+        {
+          "fr": "Zoé a posé la clé sur le canapé.",
+          "en": "Zoé put the key on the sofa."
+        },
+        {
+          "fr": "Ma grand-mère préfère la crème.",
+          "en": "My grandmother prefers cream."
+        },
+        {
+          "fr": "La fenêtre de l’hôtel est fermée.",
+          "en": "The hotel window is closed."
+        },
+        {
+          "fr": "François a reçu un garçon français.",
+          "en": "François had a French boy over."
+        },
+        {
+          "fr": "Où est-ce qu’on achète du maïs ?",
+          "en": "Where do you buy corn?"
+        },
+        {
+          "fr": "Quel est votre mot de passe ?",
+          "en": "What is your password?"
+        }
+      ]
+    },
+    {
+      "type": "gaps",
+      "title": "Complete the text: Words that sound the same",
+      "instructions": "Write the missing words. The hint after each gap gives the word to change, or its meaning.",
+      "items": [
+        {
+          "fr": "Chaque matin, Zoé va à l’école avec son frère. Ils sont toujours en retard. Leur école est près de la mer. Le maître a dit : « Où sont ces enfants ? »",
+          "en": "Every morning, Zoé goes to school with her brother. They are always late. Their school is near the sea. The teacher said: “Where are those children?”",
+          "prompt": "Chaque matin, Zoé va ___ l’école avec ___ frère. Ils ___ toujours en retard. Leur école ___ près de la ___. Le maître ___ dit : « ___ sont ___ enfants ? »",
+          "answers": [
+            "à",
+            "son",
+            "sont",
+            "est",
+            "mer",
+            "a",
+            "Où",
+            "ces"
+          ],
+          "hints": [
+            "a or à",
+            "son or sont",
+            "son or sont",
+            "et or est",
+            "mer or mère",
+            "a or à",
+            "ou or où",
+            "ces or c’est"
+          ],
+          "accents": true
+        }
+      ]
+    },
+    {
+      "type": "rewrite",
+      "title": "Rewrite the sentence",
+      "instructions": "Write the whole sentence again with the change. Then compare it with the answer.",
+      "items": [
+        {
+          "from": "Leo mange du mais a Noel.",
+          "change": "Add the four missing accent marks.",
+          "fr": "Léo mange du maïs à Noël.",
+          "en": "Léo eats corn at Christmas.",
+          "accents": true
+        },
+        {
+          "from": "Je vois le garcon a l’hotel.",
+          "change": "Add the three missing accent marks.",
+          "fr": "Je vois le garçon à l’hôtel.",
+          "en": "I see the boy at the hotel.",
+          "accents": true
+        },
+        {
+          "from": "Cet hôtel est à eux.",
+          "change": "Replace “eux” with “lui”.",
+          "fr": "Cet hôtel est à lui.",
+          "en": "This hotel is his."
+        },
+        {
+          "from": "Le mot a un accent.",
+          "change": "Make “accent” plural, with “des”.",
+          "fr": "Le mot a des accents.",
+          "en": "The word has accents."
+        },
+        {
+          "from": "Votre nom s’écrit comment ?",
+          "change": "Say it to a friend, with “ton”.",
+          "fr": "Ton nom s’écrit comment ?",
+          "en": "How do you spell your name?"
+        },
+        {
+          "from": "Il parle à sa mère.",
+          "change": "Start with “Ils” and use “leur”.",
+          "fr": "Ils parlent à leur mère.",
+          "en": "They are talking to their mother."
+        }
+      ]
+    }
+  ]
+}
