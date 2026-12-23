@@ -1,0 +1,110 @@
+{
+  "exercises": [
+    {
+      "type": "copy",
+      "title": "Copy: in the news",
+      "instructions": "Copy each sentence, then write it again from memory. You can type it or use pen and paper.",
+      "items": [
+        {
+          "fr": "Le témoin a tout vu.",
+          "en": "The witness saw everything."
+        },
+        {
+          "fr": "Il y a beaucoup de dégâts.",
+          "en": "There is a lot of damage."
+        },
+        {
+          "fr": "Deux personnes ont été blessées.",
+          "en": "Two people were injured."
+        },
+        {
+          "fr": "Grâce à toi, j’ai trouvé un emploi.",
+          "en": "Thanks to you, I found a job."
+        },
+        {
+          "fr": "Faute de temps, nous mangeons ici.",
+          "en": "For lack of time, we’re eating here."
+        },
+        {
+          "fr": "Il manque un verre sur la table.",
+          "en": "There is a glass missing on the table."
+        }
+      ]
+    },
+    {
+      "type": "gaps",
+      "title": "Complete the text: A robbery on the news",
+      "instructions": "Write the missing words. The hint after each gap gives the word to change, or its meaning.",
+      "items": [
+        {
+          "fr": "Hier, un vélo a été volé devant la gare. Le voleur a été vu par deux témoins. Il courait si vite qu’il est tombé. À cause de la pluie, la rue était mouillée. Grâce aux témoins, le vélo sera rendu demain. La gare est ouverte à partir de six heures.",
+          "en": "Yesterday, a bike was stolen in front of the train station. The thief was seen by two witnesses. He was running so fast that he fell. Because of the rain, the street was wet. Thanks to the witnesses, the bike will be returned tomorrow. The station is open from six o’clock.",
+          "prompt": "Hier, un vélo a été ___ devant la gare. Le voleur a été ___ ___ deux témoins. Il courait si vite ___ est tombé. ___ la pluie, la rue était mouillée. ___ témoins, le vélo sera ___ demain. La gare est ___ à partir de six heures.",
+          "answers": [
+            "volé",
+            "vu",
+            "par",
+            "qu’il",
+            "À cause de",
+            "Grâce aux",
+            "rendu",
+            "ouverte"
+          ],
+          "hints": [
+            "voler",
+            "voir",
+            "by",
+            "that he",
+            "because of, something bad",
+            "thanks to the",
+            "rendre",
+            "ouvrir"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "rewrite",
+      "title": "Rewrite the sentence",
+      "instructions": "Write the whole sentence again with the change. Then compare it with the answer.",
+      "items": [
+        {
+          "from": "Marie écrit la lettre.",
+          "change": "Start with “La lettre”.",
+          "fr": "La lettre est écrite par Marie.",
+          "en": "The letter is written by Marie."
+        },
+        {
+          "from": "Le vent a arraché l’arbre.",
+          "change": "Start with “L’arbre”.",
+          "fr": "L’arbre a été arraché par le vent.",
+          "en": "The tree was torn up by the wind."
+        },
+        {
+          "from": "On fermera les écoles.",
+          "change": "Start with “Les écoles”.",
+          "fr": "Les écoles seront fermées.",
+          "en": "The schools will be closed."
+        },
+        {
+          "from": "Il pleut, donc nous restons ici.",
+          "change": "Start with “Nous restons ici” and use “parce que”.",
+          "fr": "Nous restons ici parce qu’il pleut.",
+          "en": "We’re staying here because it’s raining."
+        },
+        {
+          "from": "Il est très fatigué. Il dort.",
+          "change": "Join them with “si... que”.",
+          "fr": "Il est si fatigué qu’il dort.",
+          "en": "He is so tired that he is sleeping."
+        },
+        {
+          "from": "Le train arrive à midi.",
+          "change": "Turn the verb into a noun: “L’arrivée...”.",
+          "fr": "L’arrivée du train est à midi.",
+          "en": "The train’s arrival is at noon."
+        }
+      ]
+    }
+  ]
+}
