@@ -1,0 +1,113 @@
+{
+  "exercises": [
+    {
+      "type": "copy",
+      "title": "Copy: plans",
+      "instructions": "Copy each sentence, then write it again from memory. You can type it or use pen and paper.",
+      "items": [
+        {
+          "fr": "Un jour, j’aurai une grande maison.",
+          "en": "One day, I will have a big house."
+        },
+        {
+          "fr": "Nous choisirons ensemble.",
+          "en": "We will choose together."
+        },
+        {
+          "fr": "Si tu veux, on ira au cinéma.",
+          "en": "If you want, we’ll go to the movies."
+        },
+        {
+          "fr": "Elle espère gagner plus d’argent.",
+          "en": "She hopes to earn more money."
+        },
+        {
+          "fr": "Quelqu’un a oublié son sac.",
+          "en": "Someone forgot their bag."
+        },
+        {
+          "fr": "Tu devrais chercher un autre emploi.",
+          "en": "You should look for another job."
+        }
+      ]
+    },
+    {
+      "type": "gaps",
+      "title": "Complete the text: Hugo’s plans",
+      "instructions": "Write the missing words. The hint after each gap gives the word to change, or its meaning.",
+      "items": [
+        {
+          "fr": "L’année prochaine, Hugo aura vingt ans. Il cherchera un emploi et il gagnera un peu d’argent. S’il a assez d’argent, il voyagera en Asie. Ses amis viendront avec lui. Moi, si j’avais le temps, j’irais aussi. Quand ils seront là-bas, ils m’écriront.",
+          "en": "Next year, Hugo will be twenty. He will look for a job and he will earn a little money. If he has enough money, he will travel in Asia. His friends will come with him. As for me, if I had the time, I would go too. When they are there, they will write to me.",
+          "prompt": "L’année prochaine, Hugo ___ vingt ans. Il ___ un emploi et il ___ un peu d’argent. S’il a assez d’argent, il ___ en Asie. Ses amis ___ avec lui. Moi, si j’___ le temps, j’___ aussi. Quand ils ___ là-bas, ils m’écriront.",
+          "answers": [
+            "aura",
+            "cherchera",
+            "gagnera",
+            "voyagera",
+            "viendront",
+            "avais",
+            "irais",
+            "seront"
+          ],
+          "hints": [
+            "avoir, future",
+            "chercher, future",
+            "gagner, future",
+            "voyager, future",
+            "venir, future",
+            "avoir, imagined",
+            "aller, would",
+            "être, future"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "rewrite",
+      "title": "Rewrite the sentence",
+      "instructions": "Write the whole sentence again with the change. Then compare it with the answer.",
+      "items": [
+        {
+          "from": "Je travaille à Paris.",
+          "change": "Put it in the future.",
+          "fr": "Je travaillerai à Paris.",
+          "en": "I will work in Paris."
+        },
+        {
+          "from": "Il vient demain.",
+          "change": "Put it in the future.",
+          "fr": "Il viendra demain.",
+          "en": "He will come tomorrow."
+        },
+        {
+          "from": "Nous sommes ensemble.",
+          "change": "Put it in the future.",
+          "fr": "Nous serons ensemble.",
+          "en": "We will be together."
+        },
+        {
+          "from": "Je veux un autre emploi.",
+          "change": "Make it polite: “would like”, with “aimer”.",
+          "fr": "J’aimerais un autre emploi.",
+          "en": "I would like another job."
+        },
+        {
+          "from": "Si j’ai le temps, je viendrai.",
+          "change": "Imagine it: start with “Si j’avais”.",
+          "fr": "Si j’avais le temps, je viendrais.",
+          "en": "If I had the time, I would come."
+        },
+        {
+          "from": "Tu manges mieux.",
+          "change": "Give advice with “devoir”.",
+          "fr": "Tu devrais manger mieux.",
+          "en": "You should eat better.",
+          "accept": [
+            "Tu devrais mieux manger."
+          ]
+        }
+      ]
+    }
+  ]
+}
