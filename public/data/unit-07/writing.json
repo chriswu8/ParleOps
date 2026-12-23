@@ -1,0 +1,110 @@
+{
+  "exercises": [
+    {
+      "type": "copy",
+      "title": "Copy: the family",
+      "instructions": "Copy each sentence, then write it again from memory. You can type it or use pen and paper.",
+      "items": [
+        {
+          "fr": "Mon oncle est très drôle.",
+          "en": "My uncle is very funny."
+        },
+        {
+          "fr": "Sa tante habite à Paris.",
+          "en": "His aunt lives in Paris."
+        },
+        {
+          "fr": "Nos cousins viennent ce soir.",
+          "en": "Our cousins are coming tonight."
+        },
+        {
+          "fr": "Leur grand-père a un vieux chien.",
+          "en": "Their grandfather has an old dog."
+        },
+        {
+          "fr": "Votre fille est gentille.",
+          "en": "Your daughter is kind."
+        },
+        {
+          "fr": "C’est le mari de ma sœur.",
+          "en": "He is my sister’s husband."
+        }
+      ]
+    },
+    {
+      "type": "gaps",
+      "title": "Complete the text: Léa’s family",
+      "instructions": "Write the missing words. The hint after each gap gives the word to change, or its meaning.",
+      "items": [
+        {
+          "fr": "Je m’appelle Léa et voici ma famille. Mon père est médecin et ma mère écrit des livres. J’ai deux frères. Leurs chambres sont petites. Mon amie Zoé vient souvent chez nous avec son chien. Ses parents viennent de déménager. Leur nouvelle maison est belle.",
+          "en": "My name is Léa and here is my family. My father is a doctor and my mother writes books. I have two brothers. Their bedrooms are small. My friend Zoé often comes to our place with her dog. Her parents have just moved. Their new house is beautiful.",
+          "prompt": "Je m’appelle Léa et voici ___ famille. ___ père est médecin et ___ mère écrit des livres. J’ai deux frères. ___ chambres sont petites. Mon amie Zoé ___ souvent chez nous avec ___ chien. Ses parents viennent ___ déménager. ___ nouvelle maison est belle.",
+          "answers": [
+            "ma",
+            "Mon",
+            "ma",
+            "Leurs",
+            "vient",
+            "son",
+            "de",
+            "Leur"
+          ],
+          "hints": [
+            "my",
+            "my",
+            "my",
+            "their",
+            "venir",
+            "her",
+            "just did",
+            "their"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "rewrite",
+      "title": "Rewrite the sentence",
+      "instructions": "Write the whole sentence again with the change. Then compare it with the answer.",
+      "items": [
+        {
+          "from": "C’est mon frère.",
+          "change": "Change “frère” to “sœur”.",
+          "fr": "C’est ma sœur.",
+          "en": "This is my sister."
+        },
+        {
+          "from": "Voici ton livre.",
+          "change": "Make “livre” plural.",
+          "fr": "Voici tes livres.",
+          "en": "Here are your books."
+        },
+        {
+          "from": "Je viens de Paris.",
+          "change": "Start with “Elles”.",
+          "fr": "Elles viennent de Paris.",
+          "en": "They come from Paris."
+        },
+        {
+          "from": "Il mange.",
+          "change": "Say he has just done it: use “venir de”.",
+          "fr": "Il vient de manger.",
+          "en": "He has just eaten."
+        },
+        {
+          "from": "Je lis le journal.",
+          "change": "Start with “Vous”.",
+          "fr": "Vous lisez le journal.",
+          "en": "You read the newspaper."
+        },
+        {
+          "from": "Mon cousin est gentil.",
+          "change": "Start with “Ma cousine”.",
+          "fr": "Ma cousine est gentille.",
+          "en": "My cousin is kind."
+        }
+      ]
+    }
+  ]
+}
