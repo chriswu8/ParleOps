@@ -59,39 +59,61 @@ export function meaning(natural, { literal, picture, register }) {
   );
 }
 
-function wordByWord(words) {
-  return [
-    h('h4', {}, 'Each word'),
-    h(
-      'ul',
-      { class: 'words' },
-      words.map(({ word, en }) =>
-        h('li', {}, french(word, 'words-fr'), h('span', { class: 'words-en' }, en)),
-      ),
+export const wordByWord = (words) =>
+  h(
+    'ul',
+    { class: 'words' },
+    words.map(({ word, en }) =>
+      h('li', {}, french(word, 'words-fr'), h('span', { class: 'words-en' }, en)),
     ),
-  ];
-}
+  );
 
 function bubble({ speaker, ...line }) {
   return h(
     'li',
-    { class: `bubble is-${speaker.toLowerCase()}` },
+    { class: 'bubble' },
     h('span', { class: 'bubble-speaker' }, speaker),
-    h('ul', { class: 'bubble-text' }, exampleRow(line)),
+    h('ul', {}, exampleRow(line)),
   );
 }
 
-function scene({ situation, lines, why }) {
+export function scene({ situation, lines, why }) {
   return [
-    h('h4', {}, 'In real life'),
     h('p', {}, situation),
     h('ol', { class: 'bubbles' }, lines.map(bubble)),
     why ? h('p', {}, h('strong', {}, 'Why it fits: '), withFrench(why)) : null,
   ];
 }
 
+const SVG = 'http://www.w3.org/2000/svg';
+
+function warningSign() {
+  const svg = document.createElementNS(SVG, 'svg');
+  const attributes = {
+    viewBox: '0 0 22 22',
+    width: 21,
+    height: 21,
+    fill: 'none',
+    stroke: 'currentColor',
+    'stroke-width': 1.9,
+    'stroke-linecap': 'round',
+    'stroke-linejoin': 'round',
+    'aria-hidden': 'true',
+  };
+  for (const [name, value] of Object.entries(attributes)) svg.setAttribute(name, value);
+  const path = document.createElementNS(SVG, 'path');
+  path.setAttribute('d', 'M11 2.6 20.2 18.8H1.8ZM11 8.4V13M11 16v.1');
+  svg.append(path);
+  return svg;
+}
+
 export const mistake = (text) =>
-  h('p', { class: 'mistake' }, h('strong', {}, 'Watch out: '), withFrench(text));
+  h(
+    'div',
+    { class: 'mistake' },
+    h('p', { class: 'mistake-title' }, warningSign(), 'Watch out'),
+    h('p', {}, withFrench(text)),
+  );
 
 // What the word means in plain English, and what to be careful about.
 export function explain({ meaning: text, mistake: warning }) {
@@ -105,8 +127,8 @@ export function howItWorks({ words, usage, scene: story }, open = false) {
     'details',
     { class: 'how', open },
     h('summary', {}, story ? 'How it works, and a real-life scene' : 'How it works'),
-    words ? wordByWord(words) : null,
+    words ? [h('h4', {}, 'Each word'), wordByWord(words)] : null,
     usage ? [h('h4', {}, 'When to use it'), h('p', {}, withFrench(usage))] : null,
-    story ? scene(story) : null,
+    story ? [h('h4', {}, 'In real life'), scene(story)] : null,
   );
 }
