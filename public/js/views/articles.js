@@ -31,7 +31,7 @@ export function renderArticleList(articles) {
         'section',
         {},
         h('h2', {}, group),
-        h('ul', {}, articles.filter((item) => item.group === group).map(articleLink)),
+        h('ul', { class: 'article-list' }, articles.filter((item) => item.group === group).map(articleLink)),
       ),
     ),
   ];
@@ -84,6 +84,6 @@ export function renderArticle(article, articles) {
     mistake(article.mistake),
     lessonLink(article.lesson),
     h('h2', {}, `More in “${article.group}”`),
-    h('ul', {}, related.map(articleLink)),
+    h('ul', { class: 'article-list' }, related.map(articleLink)),
   ];
 }
