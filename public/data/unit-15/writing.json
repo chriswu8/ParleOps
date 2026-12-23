@@ -1,0 +1,108 @@
+{
+  "exercises": [
+    {
+      "type": "copy",
+      "title": "Copy: passing on news",
+      "instructions": "Copy each sentence, then write it again from memory. You can type it or use pen and paper.",
+      "items": [
+        {
+          "fr": "Quelqu’un d’autre a pris mon sac.",
+          "en": "Someone else took my bag."
+        },
+        {
+          "fr": "Il raconte n’importe quoi.",
+          "en": "He is talking nonsense."
+        },
+        {
+          "fr": "Elle a avoué qu’elle avait menti.",
+          "en": "She admitted that she had lied."
+        },
+        {
+          "fr": "Préviens-moi si tu es en retard.",
+          "en": "Let me know if you’re late."
+        },
+        {
+          "fr": "Personne ne croit cette rumeur.",
+          "en": "Nobody believes this rumor."
+        },
+        {
+          "fr": "Ils ont tout réparé eux-mêmes.",
+          "en": "They repaired everything themselves."
+        }
+      ]
+    },
+    {
+      "type": "gaps",
+      "title": "Complete the text: What Nadia said",
+      "instructions": "Write the missing words. The hint after each gap gives the word to change, or its meaning.",
+      "items": [
+        {
+          "fr": "Nadia m’a dit qu’elle était malade. Elle a dit qu’elle avait mangé trop de gâteau. Je lui ai demandé si elle voulait du thé. Elle m’a demandé de venir. Puis elle a voulu savoir ce que j’apportais. J’ai trouvé quelque chose de bon. J’ai fait la soupe moi-même.",
+          "en": "Nadia told me she was sick. She said she had eaten too much cake. I asked her if she wanted some tea. She asked me to come. Then she wanted to know what I was bringing. I found something good. I made the soup myself.",
+          "prompt": "Nadia m’a dit qu’elle ___ malade. Elle a dit qu’elle ___ trop de gâteau. Je lui ai demandé ___ elle voulait du thé. Elle m’a demandé ___ venir. Puis elle a voulu savoir ce ___ j’apportais. J’ai trouvé quelque chose ___ bon. J’ai fait la soupe ___.",
+          "answers": [
+            "était",
+            "avait mangé",
+            "si",
+            "de",
+            "que",
+            "de",
+            "moi-même"
+          ],
+          "hints": [
+            "être, present in her words",
+            "manger, past in her words",
+            "if, whether",
+            "to do something",
+            "what",
+            "something good",
+            "myself"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "rewrite",
+      "title": "Rewrite the sentence",
+      "instructions": "Write the whole sentence again with the change. Then compare it with the answer.",
+      "items": [
+        {
+          "from": "Il dit : « Je suis prêt. »",
+          "change": "Start with “Il dit que”.",
+          "fr": "Il dit qu’il est prêt.",
+          "en": "He says that he is ready."
+        },
+        {
+          "from": "Elle a dit : « J’ai faim. »",
+          "change": "Start with “Elle a dit que”.",
+          "fr": "Elle a dit qu’elle avait faim.",
+          "en": "She said that she was hungry."
+        },
+        {
+          "from": "Il a dit : « Je viendrai. »",
+          "change": "Start with “Il a dit que”.",
+          "fr": "Il a dit qu’il viendrait.",
+          "en": "He said that he would come."
+        },
+        {
+          "from": "Elle me demande : « Tu viens ? »",
+          "change": "Start with “Elle me demande si”.",
+          "fr": "Elle me demande si je viens.",
+          "en": "She asks me if I’m coming."
+        },
+        {
+          "from": "Je lui dis : « Entre ! »",
+          "change": "Start with “Je lui dis de”.",
+          "fr": "Je lui dis d’entrer.",
+          "en": "I tell him to come in."
+        },
+        {
+          "from": "Quelqu’un a téléphoné.",
+          "change": "Say that nobody did.",
+          "fr": "Personne n’a téléphoné.",
+          "en": "Nobody called."
+        }
+      ]
+    }
+  ]
+}
