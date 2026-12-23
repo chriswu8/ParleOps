@@ -3,27 +3,43 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="Practice French pronunciation one short unit at a time.">
+    <meta name="description" content="A French course you do out loud. Hear a line, say it back, then listen to the two side by side.">
     <title>ParleOps</title>
     <link rel="icon" href="favicon.svg" type="image/svg+xml">
+    <link rel="preload" href="fonts/schibsted-grotesk-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="fonts/spectral-latin-500-normal.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="css/fonts.css">
     <link rel="stylesheet" href="css/base.css">
     <link rel="stylesheet" href="css/lesson.css">
     <link rel="stylesheet" href="css/practice.css">
+    <link rel="stylesheet" href="css/say-it.css">
     <link rel="stylesheet" href="css/expressions.css">
     <link rel="stylesheet" href="css/explanations.css">
     <link rel="stylesheet" href="css/articles.css">
+    <link rel="stylesheet" href="css/course.css">
+    <link rel="stylesheet" href="css/landing.css">
     <script type="module" src="js/app.js"></script>
   </head>
   <body>
     <header class="site-header">
       <div class="site-nav">
-        <a class="brand" href="#/">ParleOps</a>
-        <a id="back" class="button back" href="#/" hidden>← All units</a>
-        <a href="#/articles">Articles</a>
+        <a class="brand" href="#/" aria-label="ParleOps">Parl<span class="tie">eO</span>ps</a>
+        <nav id="site-links" class="site-links" aria-label="Main">
+          <a href="#/course">Course</a>
+          <a href="#/review">Review</a>
+          <a href="#/expressions">Expressions</a>
+          <a href="#/articles">Articles</a>
+        </nav>
       </div>
-      <div id="audio-controls" class="audio-controls"></div>
     </header>
     <main id="view"></main>
+    <div id="audio-bar" class="audio-bar" hidden>
+      <div class="audio-bar-inner">
+        <a class="back" href="#/course" aria-label="All units">←<span>All units</span></a>
+        <div id="audio-slot" class="audio-slot"></div>
+        <div id="audio-controls" class="audio-controls"></div>
+      </div>
+    </div>
     <p id="notice" class="notice" role="status" hidden></p>
     <noscript>ParleOps needs JavaScript to play audio and run the exercises.</noscript>
   </body>
