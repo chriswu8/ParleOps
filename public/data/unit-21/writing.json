@@ -1,0 +1,110 @@
+{
+  "exercises": [
+    {
+      "type": "copy",
+      "title": "Copy: tricky words",
+      "instructions": "Copy each sentence, then write it again from memory. You can type it or use pen and paper.",
+      "items": [
+        {
+          "fr": "J’emprunte un livre à la bibliothèque.",
+          "en": "I’m borrowing a book from the library."
+        },
+        {
+          "fr": "Elle est sensible, mais très raisonnable.",
+          "en": "She is sensitive, but very sensible."
+        },
+        {
+          "fr": "Méfie-toi de ce chien.",
+          "en": "Be wary of that dog."
+        },
+        {
+          "fr": "Il confond toujours les deux sœurs.",
+          "en": "He always mixes up the two sisters."
+        },
+        {
+          "fr": "Actuellement, je travaille à Lyon.",
+          "en": "I’m currently working in Lyon."
+        },
+        {
+          "fr": "Nous rendons visite à notre tante.",
+          "en": "We’re visiting our aunt."
+        }
+      ]
+    },
+    {
+      "type": "gaps",
+      "title": "Complete the text: A day of mix-ups",
+      "instructions": "Write the missing words. The hint after each gap gives the word to change, or its meaning.",
+      "items": [
+        {
+          "fr": "Ce matin, j’ai visité un musée et j’ai rendu visite à ma tante. Elle a trois chevaux et de beaux yeux. Elle m’a prêté un livre. Il est impossible à lire sans lunettes ! J’ai passé une bonne journée. Je lui dirai merci la prochaine fois.",
+          "en": "This morning, I visited a museum and I visited my aunt. She has three horses and beautiful eyes. She lent me a book. It’s impossible to read without glasses! I had a good day. I’ll thank her next time.",
+          "prompt": "Ce matin, j’ai ___ un musée et j’ai ___ visite à ma tante. Elle a trois ___ et de beaux ___. Elle m’a ___ un livre. Il est ___ à lire sans lunettes ! J’ai passé une bonne ___. Je lui dirai merci la prochaine ___.",
+          "answers": [
+            "visité",
+            "rendu",
+            "chevaux",
+            "yeux",
+            "prêté",
+            "impossible",
+            "journée",
+            "fois"
+          ],
+          "hints": [
+            "visiter, a place",
+            "rendre, visit a person",
+            "cheval, plural",
+            "œil, plural",
+            "lent",
+            "not possible",
+            "jour or journée",
+            "fois or temps"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "rewrite",
+      "title": "Rewrite the sentence",
+      "instructions": "Write the whole sentence again with the change. Then compare it with the answer.",
+      "items": [
+        {
+          "from": "Le cheval est dans le jardin.",
+          "change": "Make “cheval” plural.",
+          "fr": "Les chevaux sont dans le jardin.",
+          "en": "The horses are in the garden."
+        },
+        {
+          "from": "C’est possible.",
+          "change": "Say the opposite with one word, using a prefix.",
+          "fr": "C’est impossible.",
+          "en": "It’s impossible."
+        },
+        {
+          "from": "Il fait encore ses devoirs.",
+          "change": "Use “refaire” instead of “faire encore”.",
+          "fr": "Il refait ses devoirs.",
+          "en": "He is redoing his homework."
+        },
+        {
+          "from": "Je prête un vélo à Paul.",
+          "change": "Start with “Paul m’” and use “emprunter”.",
+          "fr": "Paul m’emprunte un vélo.",
+          "en": "Paul borrows a bike from me."
+        },
+        {
+          "from": "C’est un quartier très vieux.",
+          "change": "Use “ancien” for “very old”.",
+          "fr": "C’est un quartier ancien.",
+          "en": "It’s a very old neighborhood."
+        },
+        {
+          "from": "Elle est heureuse.",
+          "change": "Say the opposite with one word, using a prefix.",
+          "fr": "Elle est malheureuse.",
+          "en": "She is unhappy."
+        }
+      ]
+    }
+  ]
+}
