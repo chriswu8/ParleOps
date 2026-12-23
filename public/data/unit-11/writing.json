@@ -1,0 +1,110 @@
+{
+  "exercises": [
+    {
+      "type": "copy",
+      "title": "Copy: childhood and routine",
+      "instructions": "Copy each sentence, then write it again from memory. You can type it or use pen and paper.",
+      "items": [
+        {
+          "fr": "Quand j’étais petit, j’avais un cheval.",
+          "en": "When I was little, I had a horse. (a man speaking)"
+        },
+        {
+          "fr": "Il se lève tous les jours à six heures.",
+          "en": "He gets up at six every day."
+        },
+        {
+          "fr": "Les oiseaux chantaient dans l’arbre.",
+          "en": "The birds were singing in the tree."
+        },
+        {
+          "fr": "Autrefois, nous habitions à la campagne.",
+          "en": "Long ago, we lived in the country."
+        },
+        {
+          "fr": "Elle ne regarde jamais la télé.",
+          "en": "She never watches TV."
+        },
+        {
+          "fr": "Je me couche tard le samedi.",
+          "en": "I go to bed late on Saturdays."
+        }
+      ]
+    },
+    {
+      "type": "gaps",
+      "title": "Complete the text: Paul as a child",
+      "instructions": "Write the missing words. The hint after each gap gives the word to change, or its meaning.",
+      "items": [
+        {
+          "fr": "Quand Paul était petit, il habitait près de la mer. Tous les jours, il se levait tôt et il allait à la plage. Il y avait beaucoup d’oiseaux. Ses sœurs jouaient avec le chien. Un matin, Paul a trouvé un vieux bateau. Il ne l’a jamais oublié.",
+          "en": "When Paul was little, he lived near the sea. Every day, he got up early and went to the beach. There were many birds. His sisters played with the dog. One morning, Paul found an old boat. He has never forgotten it.",
+          "prompt": "Quand Paul ___ petit, il ___ près de la mer. Tous les jours, il ___ levait tôt et il ___ à la plage. Il y ___ beaucoup d’oiseaux. Ses sœurs ___ avec le chien. Un matin, Paul ___ un vieux bateau. Il ne l’a ___ oublié.",
+          "answers": [
+            "était",
+            "habitait",
+            "se",
+            "allait",
+            "avait",
+            "jouaient",
+            "a trouvé",
+            "jamais"
+          ],
+          "hints": [
+            "être",
+            "habiter",
+            "himself",
+            "aller",
+            "avoir",
+            "jouer",
+            "trouver, one event",
+            "never"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "rewrite",
+      "title": "Rewrite the sentence",
+      "instructions": "Write the whole sentence again with the change. Then compare it with the answer.",
+      "items": [
+        {
+          "from": "Je joue dans le jardin.",
+          "change": "Say how things used to be, starting with “Autrefois”.",
+          "fr": "Autrefois, je jouais dans le jardin.",
+          "en": "Long ago, I used to play in the garden."
+        },
+        {
+          "from": "Il y a un arbre ici.",
+          "change": "Say how things used to be.",
+          "fr": "Il y avait un arbre ici.",
+          "en": "There was a tree here."
+        },
+        {
+          "from": "Je me lave.",
+          "change": "Start with “Nous”.",
+          "fr": "Nous nous lavons.",
+          "en": "We wash."
+        },
+        {
+          "from": "Tu te lèves tôt.",
+          "change": "Start with “Vous”.",
+          "fr": "Vous vous levez tôt.",
+          "en": "You get up early."
+        },
+        {
+          "from": "Je mange de la viande.",
+          "change": "Say you never do it.",
+          "fr": "Je ne mange jamais de viande.",
+          "en": "I never eat meat."
+        },
+        {
+          "from": "Elle voit quelqu’un.",
+          "change": "Say she sees nobody.",
+          "fr": "Elle ne voit personne.",
+          "en": "She doesn’t see anyone."
+        }
+      ]
+    }
+  ]
+}
