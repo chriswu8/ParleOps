@@ -1,0 +1,215 @@
+{
+  "exercises": [
+    {
+      "type": "cards",
+      "ask": "gender",
+      "title": "Un or une?",
+      "instructions": "Choose the word that goes before each noun. Words you know come back after a few days, and words you miss come back sooner.",
+      "items": [
+        {
+          "fr": "un manteau",
+          "en": "coat"
+        },
+        {
+          "fr": "une chemise",
+          "en": "shirt"
+        },
+        {
+          "fr": "un pantalon",
+          "en": "pair of pants"
+        },
+        {
+          "fr": "une robe",
+          "en": "dress"
+        },
+        {
+          "fr": "un chapeau",
+          "en": "hat"
+        },
+        {
+          "fr": "une taille",
+          "en": "size"
+        },
+        {
+          "fr": "une ceinture",
+          "en": "belt"
+        },
+        {
+          "fr": "un parapluie",
+          "en": "umbrella"
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "ask": "phrase",
+      "title": "Say it in French",
+      "instructions": "Say or write the French before you turn the card. Then tell the app if you knew it.",
+      "items": [
+        {
+          "fr": "en solde",
+          "en": "on sale"
+        },
+        {
+          "fr": "Ça coûte combien ?",
+          "en": "How much does it cost?"
+        },
+        {
+          "fr": "payer par carte",
+          "en": "to pay by card"
+        },
+        {
+          "fr": "Je peux vous aider ?",
+          "en": "Can I help you?"
+        },
+        {
+          "fr": "Ça te va bien.",
+          "en": "It looks good on you."
+        },
+        {
+          "fr": "moins cher que",
+          "en": "cheaper than"
+        },
+        {
+          "fr": "le meilleur",
+          "en": "the best (one, masculine)"
+        },
+        {
+          "fr": "autant de",
+          "en": "as much, as many"
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Fill in the table",
+      "instructions": "Fill in each table from memory, without looking at the grammar notes.",
+      "items": [
+        {
+          "title": "pouvoir",
+          "en": "can, to be able to",
+          "rows": [
+            [
+              "je",
+              "peux"
+            ],
+            [
+              "tu",
+              "peux"
+            ],
+            [
+              "il, elle, on",
+              "peut"
+            ],
+            [
+              "nous",
+              "pouvons"
+            ],
+            [
+              "vous",
+              "pouvez"
+            ],
+            [
+              "ils, elles",
+              "peuvent"
+            ]
+          ]
+        },
+        {
+          "title": "acheter",
+          "en": "to buy",
+          "rows": [
+            [
+              "j’",
+              "achète"
+            ],
+            [
+              "tu",
+              "achètes"
+            ],
+            [
+              "il, elle, on",
+              "achète"
+            ],
+            [
+              "nous",
+              "achetons"
+            ],
+            [
+              "vous",
+              "achetez"
+            ],
+            [
+              "ils, elles",
+              "achètent"
+            ]
+          ]
+        },
+        {
+          "title": "this, these",
+          "en": "before each noun",
+          "rows": [
+            [
+              "... sac (m.)",
+              "ce"
+            ],
+            [
+              "... arbre (m., vowel)",
+              "cet"
+            ],
+            [
+              "... veste (f.)",
+              "cette"
+            ],
+            [
+              "... gants (plural)",
+              "ces"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "type": "fill",
+      "title": "Finish the expression",
+      "instructions": "Type the missing word of each expression.",
+      "items": [
+        {
+          "fr": "Cette veste est en solde.",
+          "en": "This jacket is on sale.",
+          "prompt": "Cette veste est en ___.",
+          "answer": "solde",
+          "hint": "This jacket is on sale."
+        },
+        {
+          "fr": "Ce chapeau te va bien.",
+          "en": "That hat looks good on you.",
+          "prompt": "Ce chapeau te ___ bien.",
+          "answer": "va",
+          "hint": "That hat looks good on you."
+        },
+        {
+          "fr": "Elle chante mieux que moi.",
+          "en": "She sings better than I do.",
+          "prompt": "Elle chante ___ que moi.",
+          "answer": "mieux",
+          "hint": "She sings better than I do."
+        },
+        {
+          "fr": "Je préfère celle-ci.",
+          "en": "I prefer this one.",
+          "prompt": "Je préfère celle-___.",
+          "answer": "ci",
+          "hint": "I prefer this one."
+        },
+        {
+          "fr": "Il a autant de livres que toi.",
+          "en": "He has as many books as you.",
+          "prompt": "Il a ___ de livres que toi.",
+          "answer": "autant",
+          "hint": "He has as many books as you."
+        }
+      ]
+    }
+  ]
+}
