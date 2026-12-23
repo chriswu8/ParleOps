@@ -161,11 +161,13 @@ button {
 }
 
 .brand {
-  padding: 0.4rem 0;
-  font-family: var(--serif);
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+  min-height: 3rem;
   font-size: 1.625rem;
-  font-weight: 600;
-  letter-spacing: -0.02em;
+  font-weight: 650;
+  letter-spacing: -0.035em;
   text-decoration: none;
 }
 
