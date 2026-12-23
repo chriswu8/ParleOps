@@ -1,0 +1,193 @@
+{
+  "exercises": [
+    {
+      "type": "cards",
+      "ask": "gender",
+      "title": "Un or une?",
+      "instructions": "Choose the word that goes before each noun. Words you know come back after a few days, and words you miss come back sooner.",
+      "items": [
+        {
+          "fr": "un cadeau",
+          "en": "present"
+        },
+        {
+          "fr": "une bougie",
+          "en": "candle"
+        },
+        {
+          "fr": "une guirlande",
+          "en": "garland"
+        },
+        {
+          "fr": "un sapin",
+          "en": "fir tree"
+        },
+        {
+          "fr": "une naissance",
+          "en": "birth"
+        },
+        {
+          "fr": "une sorcière",
+          "en": "witch"
+        },
+        {
+          "fr": "un fantôme",
+          "en": "ghost"
+        },
+        {
+          "fr": "un défilé",
+          "en": "parade"
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "ask": "phrase",
+      "title": "Say it in French",
+      "instructions": "Say or write the French before you turn the card. Then tell the app if you knew it.",
+      "items": [
+        {
+          "fr": "mettre la table",
+          "en": "to set the table"
+        },
+        {
+          "fr": "tant pis",
+          "en": "too bad, oh well"
+        },
+        {
+          "fr": "tant mieux",
+          "en": "good, all the better"
+        },
+        {
+          "fr": "au lieu de",
+          "en": "instead of"
+        },
+        {
+          "fr": "faire la grasse matinée",
+          "en": "to sleep in"
+        },
+        {
+          "fr": "passer une nuit blanche",
+          "en": "to stay up all night"
+        },
+        {
+          "fr": "une fois que",
+          "en": "once (as soon as)"
+        },
+        {
+          "fr": "Bonne année !",
+          "en": "Happy New Year!"
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Fill in the table",
+      "instructions": "Fill in each table from memory, without looking at the grammar notes.",
+      "items": [
+        {
+          "title": "finir, will have done",
+          "en": "I will have finished...",
+          "rows": [
+            [
+              "j’",
+              "aurai fini"
+            ],
+            [
+              "tu",
+              "auras fini"
+            ],
+            [
+              "il, elle, on",
+              "aura fini"
+            ],
+            [
+              "nous",
+              "aurons fini"
+            ],
+            [
+              "vous",
+              "aurez fini"
+            ],
+            [
+              "ils, elles",
+              "auront fini"
+            ]
+          ]
+        },
+        {
+          "title": "Which form comes next?",
+          "en": "complete with “est” or “soit”",
+          "rows": [
+            [
+              "je sais qu’il ... là",
+              "est"
+            ],
+            [
+              "je veux qu’il ... là",
+              "soit"
+            ],
+            [
+              "bien qu’il ... là",
+              "soit"
+            ],
+            [
+              "parce qu’il ... là",
+              "est"
+            ],
+            [
+              "j’espère qu’il ... là",
+              "est"
+            ],
+            [
+              "avant qu’il ... là",
+              "soit"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "type": "fill",
+      "title": "Finish the expression",
+      "instructions": "Type the missing word of each expression.",
+      "items": [
+        {
+          "fr": "Dimanche, on fera la grasse matinée.",
+          "en": "On Sunday, we’ll sleep in.",
+          "prompt": "Dimanche, on fera la grasse ___.",
+          "answer": "matinée",
+          "hint": "On Sunday, we’ll sleep in."
+        },
+        {
+          "fr": "J’ai passé une nuit blanche.",
+          "en": "I stayed up all night.",
+          "prompt": "J’ai passé une nuit ___.",
+          "answer": "blanche",
+          "hint": "I stayed up all night."
+        },
+        {
+          "fr": "Tant pis, on mangera du pain.",
+          "en": "Too bad, we’ll eat bread.",
+          "prompt": "Tant ___, on mangera du pain.",
+          "answer": "pis",
+          "hint": "Too bad, we’ll eat bread."
+        },
+        {
+          "fr": "La nuit porte conseil.",
+          "en": "Sleep on it. (night brings advice)",
+          "prompt": "La nuit porte ___.",
+          "answer": "conseil",
+          "hint": "Sleep on it. (night brings advice)"
+        },
+        {
+          "fr": "Mieux vaut tard que jamais.",
+          "en": "Better late than never.",
+          "prompt": "Mieux vaut ___ que jamais.",
+          "answer": "tard",
+          "hint": "Better late than never."
+        }
+      ]
+    }
+  ]
+}
