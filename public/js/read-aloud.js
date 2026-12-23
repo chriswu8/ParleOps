@@ -33,7 +33,7 @@ export function readAloud(item) {
   return playButton({
     label: `Read aloud: ${item.fr}`,
     items: [item],
-    className: item.audio ? 'has-recording' : '',
+    className: item.clip || item.audio ? 'has-recording' : '',
   });
 }
 

@@ -1,6 +1,7 @@
-// Plays one French item at a time: its recording if there is one, otherwise
-// text to speech. An item can ask for a "male" or "female" voice, or be the learner's
-// own `recording`. Starting something new always stops what was playing.
+// Plays one French item at a time. A `clip` comes first: it was made for a line that needs
+// a liaison, so the liaison is certain. Then comes its recording if there is one, and
+// last text to speech. An item can ask for a "male" or "female" voice, or be the
+// learner's own `recording`. Starting something new always stops what was playing.
 import { settings } from './settings.js';
 import { hasFrenchVoice, speakText, stopSpeech } from './speech.js';
 
@@ -52,6 +53,8 @@ async function playItem(item, isCancelled) {
     if (!(await playRecording(item.recording, 1))) throw new Error('Your recording could not be played.');
     return;
   }
+  if (item.clip && (await playRecording(item.clip))) return;
+  if (isCancelled()) return;
   const useRecording = item.audio && !(item.voice === 'male' && (await hasFrenchVoice()));
   if (isCancelled()) return;
   if (useRecording && (await playRecording(item.audio))) return;

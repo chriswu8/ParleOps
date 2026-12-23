@@ -31,10 +31,11 @@ export function sayIt(line, { name = 'Example', open = false, note = true } = {}
     row(h('span', { class: 'voice-empty', 'aria-hidden': 'true' }), 'You', h('span', { class: 'count' }, 'Your voice goes here')),
   );
 
-  // Only a real recording has a shape to draw. Text to speech gives the page no sound to read.
+  // Only a sound file has a shape to draw. Text to speech gives the page no sound to read.
   async function drawExample() {
-    if (!line.audio || line.voice === 'male' || example.querySelector('.wave')) return;
-    const wave = await waveform(line.audio);
+    const sound = line.clip ?? (line.voice === 'male' ? null : line.audio);
+    if (!sound || example.querySelector('.wave')) return;
+    const wave = await waveform(sound);
     if (wave && !example.querySelector('.wave')) example.lastChild.append(wave);
   }
 

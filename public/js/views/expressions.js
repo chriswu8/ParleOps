@@ -51,9 +51,9 @@ export function renderExpressionList(expressions) {
 const part = (title, ...content) => h('section', {}, h('h2', {}, title), content);
 
 // form is the entry in the word list, when there is one. It has the pronunciation.
-export function renderExpression({ fr, en, audio, examples, lesson }, form) {
+export function renderExpression({ fr, en, clip, audio, examples, lesson }, form) {
   const about = explanationFor(fr);
-  const line = { fr, audio: audio ?? form?.audio };
+  const line = { fr, clip: clip ?? form?.clip, audio: audio ?? form?.audio };
   const play = readAloud(line);
   play.classList.add('is-strong', 'is-large');
   const sentences = about.example ? [...examples, about.example] : examples;

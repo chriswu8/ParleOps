@@ -8,6 +8,7 @@ const FIRST_LINE = {
   fr: 'Comment allez-vous ?',
   ipa: 'kɔmɑ̃t‿alevu',
   say: 'koh-mah(n)-tah-lay-VOO',
+  clip: 'clips/2095fe40845b.mp3',
   audio: 'audio/03.12/06.mp3',
   voice: 'female',
 };
