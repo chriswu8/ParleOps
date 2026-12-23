@@ -1,0 +1,110 @@
+{
+  "exercises": [
+    {
+      "type": "copy",
+      "title": "Copy: a tale",
+      "instructions": "Copy each sentence, then write it again from memory. You can type it or use pen and paper.",
+      "items": [
+        {
+          "fr": "Le héros vivait dans un château.",
+          "en": "The hero lived in a castle."
+        },
+        {
+          "fr": "Soudain, la lune brilla.",
+          "en": "Suddenly, the moon shone."
+        },
+        {
+          "fr": "Le lendemain, elle partit seule.",
+          "en": "The next day, she left alone."
+        },
+        {
+          "fr": "Il entra sans frapper.",
+          "en": "He came in without knocking."
+        },
+        {
+          "fr": "La princesse eut très peur.",
+          "en": "The princess was very frightened."
+        },
+        {
+          "fr": "Ils trouvèrent un trésor.",
+          "en": "They found a treasure."
+        }
+      ]
+    },
+    {
+      "type": "gaps",
+      "title": "Complete the text: The prince and the fairy",
+      "instructions": "Write the missing words. The hint after each gap gives the word to change, or its meaning.",
+      "items": [
+        {
+          "fr": "Il était une fois un prince triste. Un soir, une fée entra dans le château. Elle tenait une rose. « Pourquoi pleurez-vous ? » demanda-t-elle. Le prince prit la rose et il fut heureux. Ils dansèrent jusqu’au matin. La fée partit en chantant.",
+          "en": "Once upon a time there was a sad prince. One evening, a fairy entered the castle. She was holding a rose. “Why are you crying?” she asked. The prince took the rose and he was happy. They danced until morning. The fairy left singing.",
+          "prompt": "Il ___ une fois un prince triste. Un soir, une fée ___ dans le château. Elle ___ une rose. « Pourquoi pleurez-vous ? » ___-t-elle. Le prince ___ la rose et il ___ heureux. Ils ___ jusqu’au matin. La fée partit en ___.",
+          "answers": [
+            "était",
+            "entra",
+            "tenait",
+            "demanda",
+            "prit",
+            "fut",
+            "dansèrent",
+            "chantant"
+          ],
+          "hints": [
+            "être, sets the scene",
+            "entrer, story past",
+            "tenir, sets the scene",
+            "demander, story past",
+            "prendre, story past",
+            "être, story past",
+            "danser, story past",
+            "chanter, while doing"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "rewrite",
+      "title": "Rewrite the sentence",
+      "instructions": "Write the whole sentence again with the change. Then compare it with the answer.",
+      "items": [
+        {
+          "from": "Le roi a parlé.",
+          "change": "Use the story past.",
+          "fr": "Le roi parla.",
+          "en": "The king spoke."
+        },
+        {
+          "from": "Ils ont fini le pain.",
+          "change": "Use the story past.",
+          "fr": "Ils finirent le pain.",
+          "en": "They finished the bread."
+        },
+        {
+          "from": "Elle a vu une étoile.",
+          "change": "Use the story past.",
+          "fr": "Elle vit une étoile.",
+          "en": "She saw a star."
+        },
+        {
+          "from": "Il fit un beau rêve.",
+          "change": "Say it in everyday French.",
+          "fr": "Il a fait un beau rêve.",
+          "en": "He had a beautiful dream."
+        },
+        {
+          "from": "Marc arrive ce soir ?",
+          "change": "Ask it in careful French: keep “Marc” first and add “-t-il”.",
+          "fr": "Marc arrive-t-il ce soir ?",
+          "en": "Is Marc arriving tonight?"
+        },
+        {
+          "from": "Peut-être qu’il dort.",
+          "change": "Say it without “que”.",
+          "fr": "Peut-être dort-il.",
+          "en": "Perhaps he is sleeping."
+        }
+      ]
+    }
+  ]
+}
