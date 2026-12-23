@@ -1,0 +1,87 @@
+/* The example and the learner's voice, one above the other */
+.say-it {
+  display: flex;
+  flex-direction: column;
+  gap: 0.9rem;
+}
+
+.say-it p {
+  margin: 0;
+}
+
+.voice-rows {
+  display: grid;
+  gap: 1.1rem;
+}
+
+.voice-row {
+  display: flex;
+  align-items: center;
+  gap: 0.9rem;
+}
+
+.voice-row > div {
+  flex: 1;
+  min-width: 0;
+}
+
+.voice-name {
+  display: block;
+  color: var(--muted);
+  font-size: 1rem;
+}
+
+.voice-empty {
+  flex: none;
+  width: 3rem;
+  height: 3rem;
+  border: 2px dashed var(--track);
+  border-radius: 50%;
+}
+
+.wave {
+  display: block;
+  width: 100%;
+  max-width: 20rem;
+  height: auto;
+  fill: var(--text);
+}
+
+.voice-you .wave {
+  fill: var(--sound);
+}
+
+.voice-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+.record-icon {
+  flex: none;
+  width: 0.85rem;
+  height: 0.85rem;
+  border-radius: 50%;
+  background: var(--sound);
+}
+
+.record.is-recording,
+.record.is-recording:hover:enabled {
+  border-color: var(--sound);
+  background: var(--sound);
+  color: var(--on-sound);
+}
+
+.is-recording .record-icon {
+  border-radius: 0.15rem;
+  background: currentColor;
+}
+
+.voice-status:empty {
+  display: none;
+}
+
+.voice-note {
+  color: var(--muted);
+  font-size: 1rem;
+}
