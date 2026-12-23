@@ -1,0 +1,108 @@
+{
+  "exercises": [
+    {
+      "type": "copy",
+      "title": "Copy: opinions",
+      "instructions": "Copy each sentence, then write it again from memory. You can type it or use pen and paper.",
+      "items": [
+        {
+          "fr": "Selon lui, le film est trop long.",
+          "en": "According to him, the movie is too long."
+        },
+        {
+          "fr": "Malgré la pluie, ils sont sortis.",
+          "en": "In spite of the rain, they went out."
+        },
+        {
+          "fr": "Chaque point de vue est intéressant.",
+          "en": "Every point of view is interesting."
+        },
+        {
+          "fr": "Le seul inconvénient, c’est le prix.",
+          "en": "The only drawback is the price."
+        },
+        {
+          "fr": "Il apprend le français afin de travailler ici.",
+          "en": "He is learning French in order to work here."
+        },
+        {
+          "fr": "C’est toi qui as raison.",
+          "en": "You’re the one who is right."
+        }
+      ]
+    },
+    {
+      "type": "gaps",
+      "title": "Complete the text: City or country?",
+      "instructions": "Write the missing words. The hint after each gap gives the word to change, or its meaning.",
+      "items": [
+        {
+          "fr": "Tout d’abord, la campagne est calme. De plus, la vie y est moins chère. Cependant, il faut une voiture. Bien que la ville soit bruyante, j’y ai mes amis. Même si le métro est plein, il est rapide. Mon frère, lui, a beau chercher, il ne trouve pas d’appartement. Bref, chacun son choix !",
+          "en": "First of all, the country is quiet. What is more, life is cheaper there. However, you need a car. Although the city is noisy, my friends are there. Even if the subway is full, it is fast. As for my brother, hard as he looks, he can’t find an apartment. In short, to each their own!",
+          "prompt": "___, la campagne est calme. ___, la vie y est moins chère. ___, il faut une voiture. Bien que la ville ___ bruyante, j’y ai mes amis. ___ si le métro est plein, il est rapide. Mon frère, lui, a ___ chercher, il ne trouve pas d’appartement. ___, chacun son choix !",
+          "answers": [
+            "Tout d’abord",
+            "De plus",
+            "Cependant",
+            "soit",
+            "Même",
+            "beau",
+            "Bref"
+          ],
+          "hints": [
+            "first of all",
+            "what is more",
+            "however, starts with C",
+            "être",
+            "even if",
+            "in vain",
+            "in short"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "rewrite",
+      "title": "Rewrite the sentence",
+      "instructions": "Write the whole sentence again with the change. Then compare it with the answer.",
+      "items": [
+        {
+          "from": "Marie a gagné.",
+          "change": "Stress “Marie”: use “C’est... qui”.",
+          "fr": "C’est Marie qui a gagné.",
+          "en": "It’s Marie who won."
+        },
+        {
+          "from": "Je pars lundi.",
+          "change": "Stress “lundi”: use “C’est... que”.",
+          "fr": "C’est lundi que je pars.",
+          "en": "It’s on Monday that I’m leaving."
+        },
+        {
+          "from": "Même s’il fait froid, je sors.",
+          "change": "Start with “Bien que”.",
+          "fr": "Bien qu’il fasse froid, je sors.",
+          "en": "Although it’s cold, I’m going out."
+        },
+        {
+          "from": "Il cherche, mais il ne trouve rien.",
+          "change": "Start with “Il a beau”.",
+          "fr": "Il a beau chercher, il ne trouve rien.",
+          "en": "Hard as he looks, he finds nothing."
+        },
+        {
+          "from": "Je suis sûr qu’il viendra.",
+          "change": "Start with “Il se peut que”.",
+          "fr": "Il se peut qu’il vienne.",
+          "en": "He might come."
+        },
+        {
+          "from": "Il pleut, mais elle court.",
+          "change": "Join them with “pourtant”.",
+          "fr": "Il pleut, pourtant elle court.",
+          "en": "It’s raining, and yet she is running."
+        }
+      ]
+    }
+  ]
+}
