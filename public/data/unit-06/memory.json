@@ -1,0 +1,220 @@
+{
+  "exercises": [
+    {
+      "type": "cards",
+      "ask": "gender",
+      "title": "Un or une?",
+      "instructions": "Choose the word that goes before each noun. Words you know come back after a few days, and words you miss come back sooner.",
+      "items": [
+        {
+          "fr": "une heure",
+          "en": "hour"
+        },
+        {
+          "fr": "un été",
+          "en": "summer"
+        },
+        {
+          "fr": "un hiver",
+          "en": "winter"
+        },
+        {
+          "fr": "un nuage",
+          "en": "cloud"
+        },
+        {
+          "fr": "une étoile",
+          "en": "star"
+        },
+        {
+          "fr": "un lac",
+          "en": "lake"
+        },
+        {
+          "fr": "une rivière",
+          "en": "river"
+        },
+        {
+          "fr": "un orage",
+          "en": "thunderstorm"
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "ask": "phrase",
+      "title": "Say it in French",
+      "instructions": "Say or write the French before you turn the card. Then tell the app if you knew it.",
+      "items": [
+        {
+          "fr": "Quelle heure est-il ?",
+          "en": "What time is it?"
+        },
+        {
+          "fr": "Quel temps fait-il ?",
+          "en": "What is the weather like?"
+        },
+        {
+          "fr": "tout de suite",
+          "en": "right away"
+        },
+        {
+          "fr": "après-demain",
+          "en": "the day after tomorrow"
+        },
+        {
+          "fr": "faire les courses",
+          "en": "to do the shopping"
+        },
+        {
+          "fr": "faire la sieste",
+          "en": "to take a nap"
+        },
+        {
+          "fr": "faire attention à",
+          "en": "to pay attention to"
+        },
+        {
+          "fr": "faire la vaisselle",
+          "en": "to do the dishes"
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Fill in the table",
+      "instructions": "Fill in each table from memory, without looking at the grammar notes.",
+      "items": [
+        {
+          "title": "faire",
+          "en": "to do, to make",
+          "rows": [
+            [
+              "je",
+              "fais"
+            ],
+            [
+              "tu",
+              "fais"
+            ],
+            [
+              "il, elle, on",
+              "fait"
+            ],
+            [
+              "nous",
+              "faisons"
+            ],
+            [
+              "vous",
+              "faites"
+            ],
+            [
+              "ils, elles",
+              "font"
+            ]
+          ]
+        },
+        {
+          "title": "vouloir",
+          "en": "to want",
+          "rows": [
+            [
+              "je",
+              "veux"
+            ],
+            [
+              "tu",
+              "veux"
+            ],
+            [
+              "il, elle, on",
+              "veut"
+            ],
+            [
+              "nous",
+              "voulons"
+            ],
+            [
+              "vous",
+              "voulez"
+            ],
+            [
+              "ils, elles",
+              "veulent"
+            ]
+          ]
+        },
+        {
+          "title": "Big numbers",
+          "en": "write them in words",
+          "rows": [
+            [
+              "70",
+              "soixante-dix"
+            ],
+            [
+              "80",
+              "quatre-vingts"
+            ],
+            [
+              "90",
+              "quatre-vingt-dix"
+            ],
+            [
+              "100",
+              "cent"
+            ],
+            [
+              "1 000",
+              "mille"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "type": "fill",
+      "title": "Finish the expression",
+      "instructions": "Type the missing word of each expression.",
+      "items": [
+        {
+          "fr": "Il est midi et demi.",
+          "en": "It’s half past twelve.",
+          "prompt": "Il est midi et ___.",
+          "answer": "demi",
+          "hint": "It’s half past twelve.",
+          "audio": "audio/04.07/03-answer.mp3"
+        },
+        {
+          "fr": "J’habite ici depuis deux ans.",
+          "en": "I’ve lived here for two years.",
+          "prompt": "J’habite ici ___ deux ans.",
+          "answer": "depuis",
+          "hint": "I’ve lived here for two years."
+        },
+        {
+          "fr": "On va faire une promenade ?",
+          "en": "Shall we go for a walk?",
+          "prompt": "On va faire une ___ ?",
+          "answer": "promenade",
+          "hint": "Shall we go for a walk?"
+        },
+        {
+          "fr": "À tout à l’heure !",
+          "en": "See you later!",
+          "prompt": "À tout à l’___ !",
+          "answer": "heure",
+          "hint": "See you later!"
+        },
+        {
+          "fr": "Je pars dans dix minutes.",
+          "en": "I’m leaving in ten minutes.",
+          "prompt": "Je pars ___ dix minutes.",
+          "answer": "dans",
+          "hint": "I’m leaving in ten minutes."
+        }
+      ]
+    }
+  ]
+}
