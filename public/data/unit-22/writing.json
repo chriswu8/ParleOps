@@ -1,0 +1,110 @@
+{
+  "exercises": [
+    {
+      "type": "copy",
+      "title": "Copy: looking for work",
+      "instructions": "Copy each sentence, then write it again from memory. You can type it or use pen and paper.",
+      "items": [
+        {
+          "fr": "Je serai disponible en septembre.",
+          "en": "I will be available in September."
+        },
+        {
+          "fr": "Elle a beaucoup d’expérience.",
+          "en": "She has a lot of experience."
+        },
+        {
+          "fr": "L’entreprise embauche trois personnes.",
+          "en": "The company is hiring three people."
+        },
+        {
+          "fr": "Il a signé son contrat hier.",
+          "en": "He signed his contract yesterday."
+        },
+        {
+          "fr": "Quant à moi, je préfère attendre.",
+          "en": "As for me, I prefer to wait."
+        },
+        {
+          "fr": "Cela dépend du salaire.",
+          "en": "That depends on the salary."
+        }
+      ]
+    },
+    {
+      "type": "gaps",
+      "title": "Complete the text: Nadia’s first interview",
+      "instructions": "Write the missing words. The hint after each gap gives the word to change, or its meaning.",
+      "items": [
+        {
+          "fr": "Nadia a un entretien auquel elle pense depuis lundi. L’entreprise dans laquelle elle veut travailler est près du parc. Le poste dont on lui a parlé est intéressant. Elle n’a aucune expérience, mais elle n’a peur de rien. C’est une amie qui l’aide. Nadia lui a posé toutes ses questions au cours de la soirée.",
+          "en": "Nadia has an interview that she has been thinking about since Monday. The company she wants to work in is near the park. The position they told her about is interesting. She has no experience, but she is not afraid of anything. It’s a friend who is helping her. Nadia asked her all her questions during the evening.",
+          "prompt": "Nadia a un entretien ___ elle pense depuis lundi. L’entreprise dans ___ elle veut travailler est près du parc. Le poste ___ on lui a parlé est intéressant. Elle n’a ___ expérience, mais elle n’a peur de ___. C’est une amie ___ l’aide. Nadia lui a posé ___ ses questions au cours ___ la soirée.",
+          "answers": [
+            "auquel",
+            "laquelle",
+            "dont",
+            "aucune",
+            "rien",
+            "qui",
+            "toutes",
+            "de"
+          ],
+          "hints": [
+            "à + lequel",
+            "lequel, feminine",
+            "about which",
+            "not one, feminine",
+            "nothing",
+            "who",
+            "tout, feminine plural",
+            "during"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "rewrite",
+      "title": "Rewrite the sentence",
+      "instructions": "Write the whole sentence again with the change. Then compare it with the answer.",
+      "items": [
+        {
+          "from": "Je pense à ce projet.",
+          "change": "Start with “C’est le projet” and use “auquel”.",
+          "fr": "C’est le projet auquel je pense.",
+          "en": "It’s the project I’m thinking about."
+        },
+        {
+          "from": "J’ai répondu à cette lettre.",
+          "change": "Start with “C’est la lettre” and use “à laquelle”.",
+          "fr": "C’est la lettre à laquelle j’ai répondu.",
+          "en": "It’s the letter I answered."
+        },
+        {
+          "from": "J’ai besoin de ce contrat.",
+          "change": "Start with “C’est le contrat” and use “dont”.",
+          "fr": "C’est le contrat dont j’ai besoin.",
+          "en": "It’s the contract I need."
+        },
+        {
+          "from": "Elle a un frère et une sœur.",
+          "change": "Say she has neither: use “ni... ni”.",
+          "fr": "Elle n’a ni frère ni sœur.",
+          "en": "She has neither a brother nor a sister."
+        },
+        {
+          "from": "Je bois du café.",
+          "change": "Say no: use “ne... pas”.",
+          "fr": "Je ne bois pas de café.",
+          "en": "I don’t drink coffee."
+        },
+        {
+          "from": "Il a seulement deux jours.",
+          "change": "Use “ne... que” instead of “seulement”.",
+          "fr": "Il n’a que deux jours.",
+          "en": "He has only two days."
+        }
+      ]
+    }
+  ]
+}
