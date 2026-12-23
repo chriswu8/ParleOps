@@ -1,0 +1,185 @@
+{
+  "exercises": [
+    {
+      "type": "cards",
+      "ask": "gender",
+      "title": "Un or une?",
+      "instructions": "Choose the word that goes before each noun. Words you know come back after a few days, and words you miss come back sooner.",
+      "items": [
+        {
+          "fr": "une bêtise",
+          "en": "silly thing"
+        },
+        {
+          "fr": "un rhume",
+          "en": "cold (illness)"
+        },
+        {
+          "fr": "une fièvre",
+          "en": "fever"
+        },
+        {
+          "fr": "une ordonnance",
+          "en": "prescription"
+        },
+        {
+          "fr": "une tente",
+          "en": "tent"
+        },
+        {
+          "fr": "un sentier",
+          "en": "path"
+        },
+        {
+          "fr": "un casque",
+          "en": "helmet"
+        },
+        {
+          "fr": "une roue",
+          "en": "wheel"
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "ask": "phrase",
+      "title": "Say it in French",
+      "instructions": "Say or write the French before you turn the card. Then tell the app if you knew it.",
+      "items": [
+        {
+          "fr": "avoir mal à",
+          "en": "to have a pain in"
+        },
+        {
+          "fr": "avoir du mal à",
+          "en": "to have trouble doing"
+        },
+        {
+          "fr": "se faire mal",
+          "en": "to hurt yourself"
+        },
+        {
+          "fr": "s’en aller",
+          "en": "to go away, to leave"
+        },
+        {
+          "fr": "en vouloir à",
+          "en": "to be angry with"
+        },
+        {
+          "fr": "tomber malade",
+          "en": "to get sick"
+        },
+        {
+          "fr": "À tes souhaits !",
+          "en": "Bless you! (to a friend who sneezes)"
+        },
+        {
+          "fr": "casser les pieds à",
+          "en": "to annoy (someone)"
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Fill in the table",
+      "instructions": "Fill in each table from memory, without looking at the grammar notes.",
+      "items": [
+        {
+          "title": "s’en aller",
+          "en": "to go away",
+          "rows": [
+            [
+              "je",
+              "m’en vais"
+            ],
+            [
+              "tu",
+              "t’en vas"
+            ],
+            [
+              "il, elle, on",
+              "s’en va"
+            ],
+            [
+              "nous",
+              "nous en allons"
+            ],
+            [
+              "vous",
+              "vous en allez"
+            ],
+            [
+              "ils, elles",
+              "s’en vont"
+            ]
+          ]
+        },
+        {
+          "title": "Take and bring",
+          "en": "write the verb",
+          "rows": [
+            [
+              "bring a thing here",
+              "apporter"
+            ],
+            [
+              "take a thing away",
+              "emporter"
+            ],
+            [
+              "bring a person here",
+              "amener"
+            ],
+            [
+              "take a person along",
+              "emmener"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "type": "fill",
+      "title": "Finish the expression",
+      "instructions": "Type the missing word of each expression.",
+      "items": [
+        {
+          "fr": "Ce sac coûte les yeux de la tête.",
+          "en": "This bag costs an arm and a leg.",
+          "prompt": "Ce sac coûte les yeux de la ___.",
+          "answer": "tête",
+          "hint": "This bag costs an arm and a leg."
+        },
+        {
+          "fr": "Je donne ma langue au chat.",
+          "en": "I give up guessing.",
+          "prompt": "Je donne ma langue au ___.",
+          "answer": "chat",
+          "hint": "I give up guessing."
+        },
+        {
+          "fr": "Tu me casses les pieds !",
+          "en": "You’re getting on my nerves!",
+          "prompt": "Tu me casses les ___ !",
+          "answer": "pieds",
+          "hint": "You’re getting on my nerves!"
+        },
+        {
+          "fr": "Je n’en peux plus, je rentre.",
+          "en": "I can’t take any more, I’m going home.",
+          "prompt": "Je n’en peux ___, je rentre.",
+          "answer": "plus",
+          "hint": "I can’t take any more, I’m going home."
+        },
+        {
+          "fr": "J’ai un chat dans la gorge.",
+          "en": "I have a frog in my throat.",
+          "prompt": "J’ai un ___ dans la gorge.",
+          "answer": "chat",
+          "hint": "I have a frog in my throat."
+        }
+      ]
+    }
+  ]
+}
