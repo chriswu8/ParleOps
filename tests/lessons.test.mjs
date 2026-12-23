@@ -7,9 +7,9 @@ const files = await readLessonFiles();
 const byName = new Map(files.map(({ name, data }) => [name.replaceAll('\\', '/'), data]));
 const readyUnits = byName.get('units.json').units.filter(({ ready }) => ready);
 
-test('every ready unit has its four sections', () => {
+test('every ready unit has all its sections', () => {
   for (const { id } of readyUnits) {
-    for (const section of ['dialogue', 'vocabulary', 'grammar', 'practice']) {
+    for (const section of ['dialogue', 'vocabulary', 'grammar', 'practice', 'writing', 'memory']) {
       assert.ok(byName.has(`${id}/${section}.json`), `${id}/${section}.json is missing`);
     }
   }
@@ -47,6 +47,33 @@ for (const { id } of readyUnits) {
         if (type === 'fill') {
           assert.equal(item.prompt.replace('___', item.answer), item.fr);
         }
+      }
+    }
+  });
+
+  test(`${id}: every writing exercise can be answered and is new`, () => {
+    const spoken = new Set(byName.get(`${id}/dialogue.json`).lines.map(({ fr }) => fr));
+    for (const { type, items } of byName.get(`${id}/writing.json`).exercises) {
+      for (const item of items) {
+        assert.ok(item.fr && item.en, item.fr);
+        assert.ok(!spoken.has(item.fr), `${item.fr} is in the dialogue`);
+        if (type === 'rewrite') assert.ok(item.change && item.from !== item.fr, item.fr);
+        if (type === 'gaps') {
+          assert.equal(item.hints.length, item.answers.length);
+          const filled = item.answers.reduce((text, word) => text.replace('___', word), item.prompt);
+          assert.equal(filled, item.fr);
+        }
+      }
+    }
+  });
+
+  test(`${id}: every memory exercise can be answered`, () => {
+    for (const { type, ask, items } of byName.get(`${id}/memory.json`).exercises) {
+      for (const item of items) {
+        assert.ok(item.en, item.title ?? item.fr);
+        if (ask === 'gender') assert.match(item.fr, /^une? /);
+        if (type === 'table') assert.ok(item.rows.every((row) => row.length === 2 && row[1]));
+        if (type === 'fill') assert.equal(item.prompt.replace('___', item.answer), item.fr);
       }
     }
   });
