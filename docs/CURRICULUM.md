@@ -1,7 +1,8 @@
 # Curriculum plan
 
 Each unit follows the same order as a Genki I lesson: dialogue, vocabulary,
-grammar with expression notes, then practice. The dialogues, explanations and
+grammar with expression notes, then practice. Two more pages follow: writing
+(copy, complete a text, rewrite) and memory (cards, tables, expressions). The dialogues, explanations and
 exercises are written for this course. The textbook decides which grammar comes
 when, and its recordings are used where a sentence matches.
 

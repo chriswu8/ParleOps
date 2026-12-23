@@ -54,7 +54,8 @@ An example can also set `"voice": "male"` when the sentence is said by a man.
 ## Add a unit
 
 1. Create `public/data/unit-NN/` with `dialogue.json`, `vocabulary.json`,
-   `grammar.json` and `practice.json`. Use Unit 1 as the model.
+   `grammar.json`, `practice.json`, `writing.json` and `memory.json`. Use Unit 1 as
+   the model.
    Set `"extra": true` on a vocabulary group to put it under "More words", where
    it stays closed until someone opens it.
 2. Link sentences to recordings with
@@ -63,6 +64,27 @@ An example can also set `"voice": "male"` when the sentence is said by a man.
 3. Run `sync-audio.mjs` again to copy the new recordings.
 4. Set `"ready": true` for the unit in `units.json`.
 5. Run `npm test`.
+
+## Add writing and memory exercises
+
+`practice.json`, `writing.json` and `memory.json` share one format: a list of
+exercises with a `type`, a `title`, `instructions` and `items`. Any type works on
+any of the three pages. Keep the sentences different from the dialogue.
+
+| Type | Page | An item has |
+| --- | --- | --- |
+| `copy` | Writing | `fr` to copy, then to write again from `en` |
+| `gaps` | Writing | A `prompt` with several `___`, and one `answers` and one `hints` entry for each |
+| `rewrite` | Writing | The sentence `from`, the `change` to make, and the answer in `fr` |
+| `cards` | Memory | `fr` and `en`. Set `ask` on the exercise to `gender` (`fr` starts with un or une) or `phrase` |
+| `table` | Memory | A `title`, `en`, and `rows` of a label and its answer |
+| `fill` | Memory | One `___` in the `prompt`, its `answer` and a `hint` |
+
+- `accept` on a rewrite lists other right answers, such as a feminine form.
+- `"accents": true` makes a missing accent count as a mistake. Without it, the
+  answer is accepted and the correct spelling is shown.
+- Cards you know come back after 1, 3, 7, 14 and 30 days. The dates stay in the
+  browser, and a card used in two units is only learned once.
 
 ## Add a fixed expression
 

@@ -27,6 +27,13 @@ Work from the top. Each item should land as several small commits.
 - [x] Unit 21: Le mot juste
 - [x] Unit 22: Le poste auquel je pense
 
+## Writing and memory
+
+- [x] Writing exercises for Units 1 to 22
+- [x] Memory cards and tables for Units 1 to 22
+- [ ] Ask a French speaker to check the answers
+- [ ] Free writing about your own life, once the basics are solid
+
 ## Explanations
 
 Follow "Explain a word or expression" in the README. Skip words with nothing to explain.
