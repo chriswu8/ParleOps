@@ -1,0 +1,108 @@
+{
+  "exercises": [
+    {
+      "type": "copy",
+      "title": "Copy: greetings and people",
+      "instructions": "Copy each sentence, then write it again from memory. You can type it or use pen and paper.",
+      "items": [
+        {
+          "fr": "Bonsoir, madame.",
+          "en": "Good evening, ma’am."
+        },
+        {
+          "fr": "Enchantée, je m’appelle Emma.",
+          "en": "Pleased to meet you, my name is Emma. (a woman speaking)"
+        },
+        {
+          "fr": "L’homme est médecin.",
+          "en": "The man is a doctor."
+        },
+        {
+          "fr": "La femme est artiste.",
+          "en": "The woman is an artist."
+        },
+        {
+          "fr": "Nous sommes à la maison.",
+          "en": "We are at home."
+        },
+        {
+          "fr": "La ville est très jolie.",
+          "en": "The city is very pretty."
+        }
+      ]
+    },
+    {
+      "type": "gaps",
+      "title": "Complete the text: Sofia at the university",
+      "instructions": "Write the missing words. The hint after each gap gives the word to change, or its meaning.",
+      "items": [
+        {
+          "fr": "Bonjour ! Je m’appelle Sofia. Je suis mexicaine et je suis étudiante. Voilà Paul. Il est français. C’est un ami. Paul et Lucas sont à la maison. Et vous, vous êtes du Canada ?",
+          "en": "Hello! My name is Sofia. I’m Mexican and I’m a student. There is Paul. He is French. He’s a friend. Paul and Lucas are at home. And you, are you from Canada?",
+          "prompt": "Bonjour ! Je ___ Sofia. Je ___ mexicaine et je suis ___. Voilà Paul. Il ___ français. C’est ___ ami. Paul et Lucas ___ à la maison. Et vous, vous ___ du Canada ?",
+          "answers": [
+            "m’appelle",
+            "suis",
+            "étudiante",
+            "est",
+            "un",
+            "sont",
+            "êtes"
+          ],
+          "hints": [
+            "to be called",
+            "être",
+            "student, a woman",
+            "être",
+            "un or une",
+            "être",
+            "être"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "rewrite",
+      "title": "Rewrite the sentence",
+      "instructions": "Write the whole sentence again with the change. Then compare it with the answer.",
+      "items": [
+        {
+          "from": "Paul est américain.",
+          "change": "Start with “Emma”.",
+          "fr": "Emma est américaine.",
+          "en": "Emma is American."
+        },
+        {
+          "from": "Je suis en retard.",
+          "change": "Start with “Nous”.",
+          "fr": "Nous sommes en retard.",
+          "en": "We are late."
+        },
+        {
+          "from": "Comment vas-tu, Paul ?",
+          "change": "Say it to “monsieur”, politely.",
+          "fr": "Comment allez-vous, monsieur ?",
+          "en": "How are you, sir?"
+        },
+        {
+          "from": "L’étudiant est anglais.",
+          "change": "Make it a woman.",
+          "fr": "L’étudiante est anglaise.",
+          "en": "The student is English."
+        },
+        {
+          "from": "Vous êtes de Paris.",
+          "change": "Ask it as a question that starts with the verb.",
+          "fr": "Êtes-vous de Paris ?",
+          "en": "Are you from Paris?"
+        },
+        {
+          "from": "Il est à la maison.",
+          "change": "Start with “Elles”.",
+          "fr": "Elles sont à la maison.",
+          "en": "They are at home."
+        }
+      ]
+    }
+  ]
+}
