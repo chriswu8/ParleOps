@@ -1,0 +1,207 @@
+{
+  "exercises": [
+    {
+      "type": "cards",
+      "ask": "gender",
+      "title": "Un or une?",
+      "instructions": "Choose the word that goes before each noun. Words you know come back after a few days, and words you miss come back sooner.",
+      "items": [
+        {
+          "fr": "une rue",
+          "en": "street"
+        },
+        {
+          "fr": "un parc",
+          "en": "park"
+        },
+        {
+          "fr": "une gare",
+          "en": "train station"
+        },
+        {
+          "fr": "une banque",
+          "en": "bank"
+        },
+        {
+          "fr": "un métro",
+          "en": "subway"
+        },
+        {
+          "fr": "un magasin",
+          "en": "store"
+        },
+        {
+          "fr": "une boulangerie",
+          "en": "bakery"
+        },
+        {
+          "fr": "un restaurant",
+          "en": "restaurant"
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "ask": "phrase",
+      "title": "Say it in French",
+      "instructions": "Say or write the French before you turn the card. Then tell the app if you knew it.",
+      "items": [
+        {
+          "fr": "à gauche",
+          "en": "on the left"
+        },
+        {
+          "fr": "à droite",
+          "en": "on the right"
+        },
+        {
+          "fr": "tout droit",
+          "en": "straight ahead"
+        },
+        {
+          "fr": "à côté de",
+          "en": "next to"
+        },
+        {
+          "fr": "en face de",
+          "en": "across from"
+        },
+        {
+          "fr": "près de",
+          "en": "near"
+        },
+        {
+          "fr": "loin de",
+          "en": "far from"
+        },
+        {
+          "fr": "à pied",
+          "en": "on foot"
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Fill in the table",
+      "instructions": "Fill in each table from memory, without looking at the grammar notes.",
+      "items": [
+        {
+          "title": "aller",
+          "en": "to go",
+          "rows": [
+            [
+              "je",
+              "vais"
+            ],
+            [
+              "tu",
+              "vas"
+            ],
+            [
+              "il, elle, on",
+              "va"
+            ],
+            [
+              "nous",
+              "allons"
+            ],
+            [
+              "vous",
+              "allez"
+            ],
+            [
+              "ils, elles",
+              "vont"
+            ]
+          ]
+        },
+        {
+          "title": "à + the",
+          "en": "to the, at the",
+          "rows": [
+            [
+              "... parc (m.)",
+              "au"
+            ],
+            [
+              "... gare (f.)",
+              "à la"
+            ],
+            [
+              "... hôtel (vowel sound)",
+              "à l’"
+            ],
+            [
+              "... magasins (plural)",
+              "aux"
+            ]
+          ]
+        },
+        {
+          "title": "quel",
+          "en": "which",
+          "rows": [
+            [
+              "... restaurant",
+              "quel"
+            ],
+            [
+              "... rue",
+              "quelle"
+            ],
+            [
+              "... magasins",
+              "quels"
+            ],
+            [
+              "... rues (plural)",
+              "quelles"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "type": "fill",
+      "title": "Finish the expression",
+      "instructions": "Type the missing word of each expression.",
+      "items": [
+        {
+          "fr": "Je vous en prie, madame.",
+          "en": "You’re welcome, ma’am.",
+          "prompt": "Je vous en ___, madame.",
+          "answer": "prie",
+          "hint": "You’re welcome, ma’am."
+        },
+        {
+          "fr": "Elle va au travail en métro.",
+          "en": "She goes to work by subway.",
+          "prompt": "Elle va au travail ___ métro.",
+          "answer": "en",
+          "hint": "She goes to work by subway."
+        },
+        {
+          "fr": "Ils vont à l’école à pied.",
+          "en": "They walk to school.",
+          "prompt": "Ils vont à l’école ___ pied.",
+          "answer": "à",
+          "hint": "They walk to school."
+        },
+        {
+          "fr": "C’est la deuxième rue à gauche.",
+          "en": "It’s the second street on the left.",
+          "prompt": "C’est la deuxième rue à ___.",
+          "answer": "gauche",
+          "hint": "It’s the second street on the left."
+        },
+        {
+          "fr": "Je vais chez le médecin.",
+          "en": "I’m going to the doctor’s.",
+          "prompt": "Je vais ___ le médecin.",
+          "answer": "chez",
+          "hint": "I’m going to the doctor’s."
+        }
+      ]
+    }
+  ]
+}
