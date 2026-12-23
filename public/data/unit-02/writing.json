@@ -1,0 +1,110 @@
+{
+  "exercises": [
+    {
+      "type": "copy",
+      "title": "Copy: rooms and things",
+      "instructions": "Copy each sentence, then write it again from memory. You can type it or use pen and paper.",
+      "items": [
+        {
+          "fr": "La chambre est petite.",
+          "en": "The bedroom is small."
+        },
+        {
+          "fr": "Il y a un lit et une lampe.",
+          "en": "There is a bed and a lamp."
+        },
+        {
+          "fr": "La porte est blanche.",
+          "en": "The door is white."
+        },
+        {
+          "fr": "J’ai un vieux livre.",
+          "en": "I have an old book."
+        },
+        {
+          "fr": "Le chien est dans le jardin.",
+          "en": "The dog is in the garden."
+        },
+        {
+          "fr": "Nous avons une voiture bleue.",
+          "en": "We have a blue car."
+        }
+      ]
+    },
+    {
+      "type": "gaps",
+      "title": "Complete the text: Nadia’s house",
+      "instructions": "Write the missing words. The hint after each gap gives the word to change, or its meaning.",
+      "items": [
+        {
+          "fr": "Nadia a une grande maison. Il y a trois chambres et une belle cuisine. Dans le salon, il y a une table ronde et des chaises rouges. Nadia n’a pas de chien, mais elle a deux chats noirs. Les chats ont toujours faim.",
+          "en": "Nadia has a big house. There are three bedrooms and a beautiful kitchen. In the living room, there is a round table and red chairs. Nadia doesn’t have a dog, but she has two black cats. The cats are always hungry.",
+          "prompt": "Nadia ___ une grande maison. Il y ___ trois chambres et une ___ cuisine. Dans le salon, il y a une table ___ et des chaises ___. Nadia n’a pas ___ chien, mais elle a deux chats ___. Les chats ___ toujours faim.",
+          "answers": [
+            "a",
+            "a",
+            "belle",
+            "ronde",
+            "rouges",
+            "de",
+            "noirs",
+            "ont"
+          ],
+          "hints": [
+            "avoir",
+            "avoir",
+            "beau",
+            "rond",
+            "rouge",
+            "un or de",
+            "noir",
+            "avoir"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "rewrite",
+      "title": "Rewrite the sentence",
+      "instructions": "Write the whole sentence again with the change. Then compare it with the answer.",
+      "items": [
+        {
+          "from": "J’ai un chien.",
+          "change": "Say no: use “ne... pas”.",
+          "fr": "Je n’ai pas de chien.",
+          "en": "I don’t have a dog."
+        },
+        {
+          "from": "Le vélo est bleu.",
+          "change": "Start with “La voiture”.",
+          "fr": "La voiture est bleue.",
+          "en": "The car is blue."
+        },
+        {
+          "from": "Tu as froid.",
+          "change": "Start with “Nous”.",
+          "fr": "Nous avons froid.",
+          "en": "We are cold."
+        },
+        {
+          "from": "C’est un nouveau jardin.",
+          "change": "Change “jardin” to “maison”.",
+          "fr": "C’est une nouvelle maison.",
+          "en": "It’s a new house."
+        },
+        {
+          "from": "Le chat est gris.",
+          "change": "Make it plural.",
+          "fr": "Les chats sont gris.",
+          "en": "The cats are gray."
+        },
+        {
+          "from": "Il y a une lampe ici.",
+          "change": "Say no: use “ne... pas”.",
+          "fr": "Il n’y a pas de lampe ici.",
+          "en": "There is no lamp here."
+        }
+      ]
+    }
+  ]
+}
