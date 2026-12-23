@@ -1,0 +1,185 @@
+{
+  "exercises": [
+    {
+      "type": "cards",
+      "ask": "gender",
+      "title": "Un or une?",
+      "instructions": "Choose the word that goes before each noun. Words you know come back after a few days, and words you miss come back sooner.",
+      "items": [
+        {
+          "fr": "un avis",
+          "en": "opinion"
+        },
+        {
+          "fr": "un avantage",
+          "en": "advantage"
+        },
+        {
+          "fr": "un choix",
+          "en": "choice"
+        },
+        {
+          "fr": "une application",
+          "en": "app"
+        },
+        {
+          "fr": "un réseau",
+          "en": "network"
+        },
+        {
+          "fr": "un défi",
+          "en": "challenge"
+        },
+        {
+          "fr": "une idée",
+          "en": "idea"
+        },
+        {
+          "fr": "un droit",
+          "en": "right"
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "ask": "phrase",
+      "title": "Say it in French",
+      "instructions": "Say or write the French before you turn the card. Then tell the app if you knew it.",
+      "items": [
+        {
+          "fr": "à mon avis",
+          "en": "in my opinion"
+        },
+        {
+          "fr": "être d’accord",
+          "en": "to agree"
+        },
+        {
+          "fr": "d’un côté",
+          "en": "on the one hand"
+        },
+        {
+          "fr": "par contre",
+          "en": "on the other hand"
+        },
+        {
+          "fr": "par exemple",
+          "en": "for example"
+        },
+        {
+          "fr": "au contraire",
+          "en": "on the contrary"
+        },
+        {
+          "fr": "d’ailleurs",
+          "en": "besides, by the way"
+        },
+        {
+          "fr": "c’est-à-dire",
+          "en": "that is to say"
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Fill in the table",
+      "instructions": "Fill in each table from memory, without looking at the grammar notes.",
+      "items": [
+        {
+          "title": "Joining words",
+          "en": "write the French word",
+          "rows": [
+            [
+              "and yet",
+              "pourtant"
+            ],
+            [
+              "however",
+              "cependant"
+            ],
+            [
+              "in spite of",
+              "malgré"
+            ],
+            [
+              "even if",
+              "même si"
+            ],
+            [
+              "although",
+              "bien que"
+            ],
+            [
+              "in short",
+              "bref"
+            ]
+          ]
+        },
+        {
+          "title": "After each phrase",
+          "en": "complete with “vient” or “vienne”",
+          "rows": [
+            [
+              "je suis sûr qu’il ...",
+              "vient"
+            ],
+            [
+              "il se peut qu’il ...",
+              "vienne"
+            ],
+            [
+              "ça m’étonnerait qu’il ...",
+              "vienne"
+            ],
+            [
+              "il est évident qu’il ...",
+              "vient"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "type": "fill",
+      "title": "Finish the expression",
+      "instructions": "Type the missing word of each expression.",
+      "items": [
+        {
+          "fr": "Il est tombé dans les pommes.",
+          "en": "He fainted.",
+          "prompt": "Il est tombé dans les ___.",
+          "answer": "pommes",
+          "hint": "He fainted."
+        },
+        {
+          "fr": "C’est la cerise sur le gâteau.",
+          "en": "It’s the icing on the cake.",
+          "prompt": "C’est la ___ sur le gâteau.",
+          "answer": "cerise",
+          "hint": "It’s the icing on the cake."
+        },
+        {
+          "fr": "J’ai du pain sur la planche.",
+          "en": "I have a lot on my plate.",
+          "prompt": "J’ai du pain sur la ___.",
+          "answer": "planche",
+          "hint": "I have a lot on my plate."
+        },
+        {
+          "fr": "Ce n’est pas la mer à boire.",
+          "en": "It’s not that hard.",
+          "prompt": "Ce n’est pas la ___ à boire.",
+          "answer": "mer",
+          "hint": "It’s not that hard."
+        },
+        {
+          "fr": "Il en fait tout un fromage.",
+          "en": "He’s making a big fuss about it.",
+          "prompt": "Il en fait tout un ___.",
+          "answer": "fromage",
+          "hint": "He’s making a big fuss about it."
+        }
+      ]
+    }
+  ]
+}
