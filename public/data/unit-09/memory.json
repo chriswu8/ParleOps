@@ -1,0 +1,245 @@
+{
+  "exercises": [
+    {
+      "type": "cards",
+      "ask": "gender",
+      "title": "Un or une?",
+      "instructions": "Choose the word that goes before each noun. Words you know come back after a few days, and words you miss come back sooner.",
+      "items": [
+        {
+          "fr": "un voyage",
+          "en": "trip"
+        },
+        {
+          "fr": "un billet",
+          "en": "ticket"
+        },
+        {
+          "fr": "une valise",
+          "en": "suitcase"
+        },
+        {
+          "fr": "une plage",
+          "en": "beach"
+        },
+        {
+          "fr": "un avion",
+          "en": "plane"
+        },
+        {
+          "fr": "une montagne",
+          "en": "mountain"
+        },
+        {
+          "fr": "un quai",
+          "en": "platform"
+        },
+        {
+          "fr": "une clé",
+          "en": "key"
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "ask": "phrase",
+      "title": "Say it in French",
+      "instructions": "Say or write the French before you turn the card. Then tell the app if you knew it.",
+      "items": [
+        {
+          "fr": "un aller simple",
+          "en": "a one-way ticket"
+        },
+        {
+          "fr": "un aller-retour",
+          "en": "a round-trip ticket"
+        },
+        {
+          "fr": "Bon voyage !",
+          "en": "Have a good trip!"
+        },
+        {
+          "fr": "On y va !",
+          "en": "Let’s go!"
+        },
+        {
+          "fr": "à l’étranger",
+          "en": "abroad"
+        },
+        {
+          "fr": "la semaine prochaine",
+          "en": "next week"
+        },
+        {
+          "fr": "la salle d’attente",
+          "en": "the waiting room"
+        },
+        {
+          "fr": "changer de train",
+          "en": "to change trains"
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Fill in the table",
+      "instructions": "Fill in each table from memory, without looking at the grammar notes.",
+      "items": [
+        {
+          "title": "partir",
+          "en": "to leave",
+          "rows": [
+            [
+              "je",
+              "pars"
+            ],
+            [
+              "tu",
+              "pars"
+            ],
+            [
+              "il, elle, on",
+              "part"
+            ],
+            [
+              "nous",
+              "partons"
+            ],
+            [
+              "vous",
+              "partez"
+            ],
+            [
+              "ils, elles",
+              "partent"
+            ]
+          ]
+        },
+        {
+          "title": "devoir",
+          "en": "must, to have to",
+          "rows": [
+            [
+              "je",
+              "dois"
+            ],
+            [
+              "tu",
+              "dois"
+            ],
+            [
+              "il, elle, on",
+              "doit"
+            ],
+            [
+              "nous",
+              "devons"
+            ],
+            [
+              "vous",
+              "devez"
+            ],
+            [
+              "ils, elles",
+              "doivent"
+            ]
+          ]
+        },
+        {
+          "title": "savoir",
+          "en": "to know (a fact)",
+          "rows": [
+            [
+              "je",
+              "sais"
+            ],
+            [
+              "tu",
+              "sais"
+            ],
+            [
+              "il, elle, on",
+              "sait"
+            ],
+            [
+              "nous",
+              "savons"
+            ],
+            [
+              "vous",
+              "savez"
+            ],
+            [
+              "ils, elles",
+              "savent"
+            ]
+          ]
+        },
+        {
+          "title": "to or in a place",
+          "en": "the word before each place",
+          "rows": [
+            [
+              "... Montréal",
+              "à"
+            ],
+            [
+              "... France (f.)",
+              "en"
+            ],
+            [
+              "... Canada (m.)",
+              "au"
+            ],
+            [
+              "... États-Unis (plural)",
+              "aux"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "type": "fill",
+      "title": "Finish the expression",
+      "instructions": "Type the missing word of each expression.",
+      "items": [
+        {
+          "fr": "Un aller-retour pour Lyon, s’il vous plaît.",
+          "en": "A round trip to Lyon, please.",
+          "prompt": "Un aller-___ pour Lyon, s’il vous plaît.",
+          "answer": "retour",
+          "hint": "A round trip to Lyon, please."
+        },
+        {
+          "fr": "Bon voyage, Emma !",
+          "en": "Have a good trip, Emma!",
+          "prompt": "___ voyage, Emma !",
+          "answer": "Bon",
+          "hint": "Have a good trip, Emma!"
+        },
+        {
+          "fr": "Il oublie toujours de fermer la porte.",
+          "en": "He always forgets to close the door.",
+          "prompt": "Il oublie toujours ___ fermer la porte.",
+          "answer": "de",
+          "hint": "He always forgets to close the door."
+        },
+        {
+          "fr": "Elle commence à parler français.",
+          "en": "She is starting to speak French.",
+          "prompt": "Elle commence ___ parler français.",
+          "answer": "à",
+          "hint": "She is starting to speak French."
+        },
+        {
+          "fr": "Allons-y, le train arrive !",
+          "en": "Let’s go, the train is coming!",
+          "prompt": "Allons-___, le train arrive !",
+          "answer": "y",
+          "hint": "Let’s go, the train is coming!"
+        }
+      ]
+    }
+  ]
+}
