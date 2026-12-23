@@ -1,0 +1,215 @@
+{
+  "exercises": [
+    {
+      "type": "cards",
+      "ask": "gender",
+      "title": "Un or une?",
+      "instructions": "Choose the word that goes before each noun. Words you know come back after a few days, and words you miss come back sooner.",
+      "items": [
+        {
+          "fr": "une école",
+          "en": "school"
+        },
+        {
+          "fr": "un souvenir",
+          "en": "memory"
+        },
+        {
+          "fr": "une fleur",
+          "en": "flower"
+        },
+        {
+          "fr": "un arbre",
+          "en": "tree"
+        },
+        {
+          "fr": "une vache",
+          "en": "cow"
+        },
+        {
+          "fr": "un cheval",
+          "en": "horse"
+        },
+        {
+          "fr": "un oiseau",
+          "en": "bird"
+        },
+        {
+          "fr": "une main",
+          "en": "hand"
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "ask": "phrase",
+      "title": "Say it in French",
+      "instructions": "Say or write the French before you turn the card. Then tell the app if you knew it.",
+      "items": [
+        {
+          "fr": "d’habitude",
+          "en": "usually"
+        },
+        {
+          "fr": "tous les jours",
+          "en": "every day"
+        },
+        {
+          "fr": "de temps en temps",
+          "en": "from time to time"
+        },
+        {
+          "fr": "se souvenir de",
+          "en": "to remember"
+        },
+        {
+          "fr": "se dépêcher",
+          "en": "to hurry"
+        },
+        {
+          "fr": "s’entendre avec",
+          "en": "to get along with"
+        },
+        {
+          "fr": "de bonne heure",
+          "en": "early"
+        },
+        {
+          "fr": "Moi non plus.",
+          "en": "Me neither."
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Fill in the table",
+      "instructions": "Fill in each table from memory, without looking at the grammar notes.",
+      "items": [
+        {
+          "title": "être, how things were",
+          "en": "I was, you were...",
+          "rows": [
+            [
+              "j’",
+              "étais"
+            ],
+            [
+              "tu",
+              "étais"
+            ],
+            [
+              "il, elle, on",
+              "était"
+            ],
+            [
+              "nous",
+              "étions"
+            ],
+            [
+              "vous",
+              "étiez"
+            ],
+            [
+              "ils, elles",
+              "étaient"
+            ]
+          ]
+        },
+        {
+          "title": "se laver",
+          "en": "to wash (yourself)",
+          "rows": [
+            [
+              "je",
+              "me lave"
+            ],
+            [
+              "tu",
+              "te laves"
+            ],
+            [
+              "il, elle, on",
+              "se lave"
+            ],
+            [
+              "nous",
+              "nous lavons"
+            ],
+            [
+              "vous",
+              "vous lavez"
+            ],
+            [
+              "ils, elles",
+              "se lavent"
+            ]
+          ]
+        },
+        {
+          "title": "No words",
+          "en": "write the French word after “ne”",
+          "rows": [
+            [
+              "never",
+              "jamais"
+            ],
+            [
+              "nothing",
+              "rien"
+            ],
+            [
+              "nobody",
+              "personne"
+            ],
+            [
+              "no longer",
+              "plus"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "type": "fill",
+      "title": "Finish the expression",
+      "instructions": "Type the missing word of each expression.",
+      "items": [
+        {
+          "fr": "Il ne dit rien.",
+          "en": "He says nothing.",
+          "prompt": "Il ne dit ___.",
+          "answer": "rien",
+          "hint": "He says nothing."
+        },
+        {
+          "fr": "Elle ne fume plus.",
+          "en": "She doesn’t smoke anymore.",
+          "prompt": "Elle ne fume ___.",
+          "answer": "plus",
+          "hint": "She doesn’t smoke anymore."
+        },
+        {
+          "fr": "Tu te souviens de moi ?",
+          "en": "Do you remember me?",
+          "prompt": "Tu te ___ de moi ?",
+          "answer": "souviens",
+          "hint": "Do you remember me?"
+        },
+        {
+          "fr": "Dépêche-toi, on est en retard !",
+          "en": "Hurry up, we’re late!",
+          "prompt": "Dépêche-___, on est en retard !",
+          "answer": "toi",
+          "hint": "Hurry up, we’re late!"
+        },
+        {
+          "fr": "Il chante en travaillant.",
+          "en": "He sings while working.",
+          "prompt": "Il chante ___ travaillant.",
+          "answer": "en",
+          "hint": "He sings while working."
+        }
+      ]
+    }
+  ]
+}
