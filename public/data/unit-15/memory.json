@@ -1,0 +1,181 @@
+{
+  "exercises": [
+    {
+      "type": "cards",
+      "ask": "gender",
+      "title": "Un or une?",
+      "instructions": "Choose the word that goes before each noun. Words you know come back after a few days, and words you miss come back sooner.",
+      "items": [
+        {
+          "fr": "une rumeur",
+          "en": "rumor"
+        },
+        {
+          "fr": "une blague",
+          "en": "joke"
+        },
+        {
+          "fr": "une excuse",
+          "en": "excuse"
+        },
+        {
+          "fr": "un secret",
+          "en": "secret"
+        },
+        {
+          "fr": "un bouquin",
+          "en": "book (casual)"
+        },
+        {
+          "fr": "une bagnole",
+          "en": "car (casual)"
+        },
+        {
+          "fr": "un truc",
+          "en": "thing (casual)"
+        },
+        {
+          "fr": "un boulot",
+          "en": "job (casual)"
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "ask": "phrase",
+      "title": "Say it in French",
+      "instructions": "Say or write the French before you turn the card. Then tell the app if you knew it.",
+      "items": [
+        {
+          "fr": "sans blague",
+          "en": "no kidding"
+        },
+        {
+          "fr": "rien de spécial",
+          "en": "nothing special"
+        },
+        {
+          "fr": "n’importe qui",
+          "en": "anyone at all"
+        },
+        {
+          "fr": "n’importe où",
+          "en": "anywhere"
+        },
+        {
+          "fr": "ça m’est égal",
+          "en": "I don’t mind, it’s all the same to me"
+        },
+        {
+          "fr": "Ne t’en fais pas.",
+          "en": "Don’t worry. (informal)"
+        },
+        {
+          "fr": "Ça marche !",
+          "en": "That works, deal!"
+        },
+        {
+          "fr": "avoir la flemme",
+          "en": "to not feel like doing anything (casual)"
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Fill in the table",
+      "instructions": "Fill in each table from memory, without looking at the grammar notes.",
+      "items": [
+        {
+          "title": "What they said, one step back",
+          "en": "finish the sentence: Il a dit qu’...",
+          "rows": [
+            [
+              "Je suis là.",
+              "il était là"
+            ],
+            [
+              "J’ai fini.",
+              "il avait fini"
+            ],
+            [
+              "Je viendrai.",
+              "il viendrait"
+            ],
+            [
+              "J’ai froid.",
+              "il avait froid"
+            ]
+          ]
+        },
+        {
+          "title": "-self",
+          "en": "write the French word",
+          "rows": [
+            [
+              "myself",
+              "moi-même"
+            ],
+            [
+              "yourself (tu)",
+              "toi-même"
+            ],
+            [
+              "himself",
+              "lui-même"
+            ],
+            [
+              "herself",
+              "elle-même"
+            ],
+            [
+              "themselves (m.)",
+              "eux-mêmes"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "type": "fill",
+      "title": "Finish the expression",
+      "instructions": "Type the missing word of each expression.",
+      "items": [
+        {
+          "fr": "Laisse tomber, ce n’est pas grave.",
+          "en": "Forget it, it’s no big deal.",
+          "prompt": "Laisse ___, ce n’est pas grave.",
+          "answer": "tomber",
+          "hint": "Forget it, it’s no big deal."
+        },
+        {
+          "fr": "Ça dépend du prix.",
+          "en": "It depends on the price.",
+          "prompt": "Ça ___ du prix.",
+          "answer": "dépend",
+          "hint": "It depends on the price."
+        },
+        {
+          "fr": "J’en ai marre de la pluie.",
+          "en": "I’m sick of the rain.",
+          "prompt": "J’en ai ___ de la pluie.",
+          "answer": "marre",
+          "hint": "I’m sick of the rain."
+        },
+        {
+          "fr": "Il n’y a pas de quoi, monsieur.",
+          "en": "Don’t mention it, sir.",
+          "prompt": "Il n’y a pas de ___, monsieur.",
+          "answer": "quoi",
+          "hint": "Don’t mention it, sir."
+        },
+        {
+          "fr": "Je n’en ai aucune idée.",
+          "en": "I have no idea.",
+          "prompt": "Je n’en ai aucune ___.",
+          "answer": "idée",
+          "hint": "I have no idea."
+        }
+      ]
+    }
+  ]
+}
