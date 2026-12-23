@@ -1,0 +1,190 @@
+{
+  "exercises": [
+    {
+      "type": "cards",
+      "ask": "gender",
+      "title": "Un or une?",
+      "instructions": "Choose the word that goes before each noun. Words you know come back after a few days, and words you miss come back sooner.",
+      "items": [
+        {
+          "fr": "un accent",
+          "en": "accent mark"
+        },
+        {
+          "fr": "une majuscule",
+          "en": "capital letter"
+        },
+        {
+          "fr": "un point",
+          "en": "period, point"
+        },
+        {
+          "fr": "une virgule",
+          "en": "comma"
+        },
+        {
+          "fr": "une cédille",
+          "en": "cedilla"
+        },
+        {
+          "fr": "un crayon",
+          "en": "pencil"
+        },
+        {
+          "fr": "une gomme",
+          "en": "eraser"
+        },
+        {
+          "fr": "un tiret",
+          "en": "dash"
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "ask": "phrase",
+      "title": "Say it in French",
+      "instructions": "Say or write the French before you turn the card. Then tell the app if you knew it.",
+      "items": [
+        {
+          "fr": "Ça s’écrit comment ?",
+          "en": "How do you spell that?"
+        },
+        {
+          "fr": "en minuscules",
+          "en": "in lowercase"
+        },
+        {
+          "fr": "le mot de passe",
+          "en": "the password"
+        },
+        {
+          "fr": "un accent aigu",
+          "en": "an acute accent"
+        },
+        {
+          "fr": "le point d’interrogation",
+          "en": "the question mark"
+        },
+        {
+          "fr": "donner du fil à retordre à",
+          "en": "to give someone a hard time"
+        },
+        {
+          "fr": "la moitié",
+          "en": "half"
+        },
+        {
+          "fr": "un quart d’heure",
+          "en": "a quarter of an hour"
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Fill in the table",
+      "instructions": "Fill in each table from memory, without looking at the grammar notes.",
+      "items": [
+        {
+          "title": "Words that sound the same",
+          "en": "write the French word",
+          "rows": [
+            [
+              "to, at (sounds like “a”)",
+              "à"
+            ],
+            [
+              "where (sounds like “ou”)",
+              "où"
+            ],
+            [
+              "his, her (sounds like “sont”)",
+              "son"
+            ],
+            [
+              "they are (sounds like “son”)",
+              "sont"
+            ],
+            [
+              "the sea (sounds like “mère”)",
+              "mer"
+            ],
+            [
+              "the mother (sounds like “mer”)",
+              "mère"
+            ]
+          ],
+          "accents": true
+        },
+        {
+          "title": "Name the mark",
+          "en": "write its French name",
+          "rows": [
+            [
+              "é",
+              "accent aigu"
+            ],
+            [
+              "è",
+              "accent grave"
+            ],
+            [
+              "ê",
+              "accent circonflexe"
+            ],
+            [
+              "ë",
+              "tréma"
+            ],
+            [
+              "ç",
+              "cédille"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "type": "fill",
+      "title": "Finish the expression",
+      "instructions": "Type the missing word of each expression.",
+      "items": [
+        {
+          "fr": "Mon prénom s’écrit avec un accent aigu.",
+          "en": "My first name is spelled with an acute accent.",
+          "prompt": "Mon prénom s’écrit avec un accent ___.",
+          "answer": "aigu",
+          "hint": "My first name is spelled with an acute accent."
+        },
+        {
+          "fr": "Le mot « ça » prend une cédille.",
+          "en": "The word “ça” takes a cedilla.",
+          "prompt": "Le mot « ça » prend une ___.",
+          "answer": "cédille",
+          "hint": "The word “ça” takes a cedilla."
+        },
+        {
+          "fr": "Ça me donne du fil à retordre.",
+          "en": "It’s giving me a hard time.",
+          "prompt": "Ça me donne du ___ à retordre.",
+          "answer": "fil",
+          "hint": "It’s giving me a hard time."
+        },
+        {
+          "fr": "Mon mot de passe est trop court.",
+          "en": "My password is too short.",
+          "prompt": "Mon mot de ___ est trop court.",
+          "answer": "passe",
+          "hint": "My password is too short."
+        },
+        {
+          "fr": "Paris commence par une majuscule.",
+          "en": "“Paris” starts with a capital letter.",
+          "prompt": "Paris commence par une ___.",
+          "answer": "majuscule",
+          "hint": "“Paris” starts with a capital letter."
+        }
+      ]
+    }
+  ]
+}
