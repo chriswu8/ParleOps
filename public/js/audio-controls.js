@@ -1,34 +1,23 @@
-// The speed and accent toggles in the header.
+// The speed and voice menus in the bar at the bottom.
 import { h } from './dom.js';
 import { saveSetting, settings } from './settings.js';
 
-function toggleGroup(label, name, choices) {
-  const buttons = choices.map(([value, text]) =>
-    h(
-      'button',
-      {
-        type: 'button',
-        'aria-pressed': String(settings[name] === value),
-        onclick: (event) => {
-          saveSetting(name, value);
-          for (const button of buttons) button.setAttribute('aria-pressed', 'false');
-          event.currentTarget.setAttribute('aria-pressed', 'true');
-        },
-      },
-      text,
-    ),
+function pick(label, name, choices) {
+  const options = choices.map(([value, text]) =>
+    h('option', { value, selected: settings[name] === value }, text),
   );
-  return h('div', { class: 'toggle', role: 'group', 'aria-label': label }, buttons);
+  const onchange = (event) => saveSetting(name, choices[event.target.selectedIndex][0]);
+  return h('label', { class: 'pick' }, h('span', {}, label), h('select', { onchange }, options));
 }
 
 export function renderAudioControls(container) {
   container.replaceChildren(
-    toggleGroup('Speed', 'rate', [
+    pick('Speed', 'rate', [
       [1, '1.0x'],
       [0.75, '0.75x'],
       [0.5, '0.5x'],
     ]),
-    toggleGroup('Text to speech accent', 'lang', [
+    pick('Voice', 'lang', [
       ['fr-FR', 'France'],
       ['fr-CA', 'Canada'],
     ]),
