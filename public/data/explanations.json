@@ -4687,7 +4687,25 @@
     "mistake": "Say the final f: SWAHF. Do not say *je suis soif*.",
     "articles": [
       "avoir-where-english-says-to-be"
-    ]
+    ],
+    "scene": {
+      "situation": "Two friends come in from a hot walk.",
+      "lines": [
+        {
+          "speaker": "A",
+          "fr": "Tu veux de l’eau ?",
+          "en": "Do you want some water?",
+          "voice": "female"
+        },
+        {
+          "speaker": "B",
+          "fr": "Oui, j’ai très soif !",
+          "en": "Yes, I’m very thirsty!",
+          "voice": "male"
+        }
+      ],
+      "why": "She asks because the walk was long and hot, so water is the obvious answer."
+    }
   },
   "avoir-chaud": {
     "headword": "avoir chaud",
@@ -4741,7 +4759,25 @@
     "mistake": "For the weather, use *il fait froid*. For “I have a cold”, say *j’ai un rhume*.",
     "articles": [
       "avoir-where-english-says-to-be"
-    ]
+    ],
+    "scene": {
+      "situation": "A friend arrives at a café in January with no hat.",
+      "lines": [
+        {
+          "speaker": "A",
+          "fr": "Tu as froid ?",
+          "en": "Are you cold?",
+          "voice": "female"
+        },
+        {
+          "speaker": "B",
+          "fr": "Oui, j’ai froid. Je prends un chocolat chaud.",
+          "en": "Yes, I’m cold. I’ll have a hot chocolate.",
+          "voice": "male"
+        }
+      ],
+      "why": "Cold is a feeling a person has, so French uses avoir. The weather is a different sentence, il fait froid."
+    }
   },
   "avoir-sommeil": {
     "headword": "avoir sommeil",
@@ -4768,7 +4804,25 @@
     "mistake": "*Être fatigué* means tired, for example after sport. *Avoir sommeil* means you want to sleep.",
     "articles": [
       "avoir-where-english-says-to-be"
-    ]
+    ],
+    "scene": {
+      "situation": "It is past eleven, and a child is rubbing their eyes.",
+      "lines": [
+        {
+          "speaker": "A",
+          "fr": "Tu as sommeil ?",
+          "en": "Are you sleepy?",
+          "voice": "female"
+        },
+        {
+          "speaker": "B",
+          "fr": "Oui, j’ai sommeil. Je vais me coucher.",
+          "en": "Yes, I’m sleepy. I’m going to bed.",
+          "voice": "male"
+        }
+      ],
+      "why": "The feeling of wanting to sleep is something you have, so the verb is avoir."
+    }
   },
   "avoir-besoin-de": {
     "headword": "avoir besoin de",
@@ -4881,7 +4935,25 @@
     "mistake": "Never say *je suis peur*. For “scary”, say *ça fait peur*.",
     "articles": [
       "avoir-where-english-says-to-be"
-    ]
+    ],
+    "scene": {
+      "situation": "A cat is sitting on the windowsill, and a child is hiding behind the sofa.",
+      "lines": [
+        {
+          "speaker": "A",
+          "fr": "Tu as peur de quoi ?",
+          "en": "What are you scared of?",
+          "voice": "female"
+        },
+        {
+          "speaker": "B",
+          "fr": "J’ai peur du chat ! Il me regarde.",
+          "en": "I’m scared of the cat! It’s looking at me.",
+          "voice": "male"
+        }
+      ],
+      "why": "Fear is a feeling you have, and the thing that frightens you comes after de."
+    }
   },
   "avoir-honte-de": {
     "headword": "avoir honte de",
@@ -4988,7 +5060,25 @@
     "mistake": "It is for people. For a correct answer, say *c’est juste*. Never say *je suis raison*.",
     "articles": [
       "avoir-where-english-says-to-be"
-    ]
+    ],
+    "scene": {
+      "situation": "Two friends argue about the way to the station.",
+      "lines": [
+        {
+          "speaker": "A",
+          "fr": "C’est par ici, je te dis !",
+          "en": "It’s this way, I’m telling you!",
+          "voice": "female"
+        },
+        {
+          "speaker": "B",
+          "fr": "Tu as raison. Allons-y.",
+          "en": "You’re right. Let’s go.",
+          "voice": "male"
+        }
+      ],
+      "why": "The person who is correct has raison, and the other person admits it with a short reply."
+    }
   },
   "avoir-tort": {
     "headword": "avoir tort",
@@ -5536,7 +5626,25 @@
     "mistake": "*Rencontrer* also works. *Connaître* means to know someone already.",
     "articles": [
       "faire-makes-and-does"
-    ]
+    ],
+    "scene": {
+      "situation": "A woman at a party meets her friend’s brother for the first time.",
+      "lines": [
+        {
+          "speaker": "A",
+          "fr": "Je te présente mon frère, Paul.",
+          "en": "Let me introduce you to my brother, Paul.",
+          "voice": "female"
+        },
+        {
+          "speaker": "B",
+          "fr": "Enchanté ! Je suis ravi de faire votre connaissance.",
+          "en": "Nice to meet you! I’m delighted to make your acquaintance.",
+          "voice": "male"
+        }
+      ],
+      "why": "The phrase is the polite way to say you are meeting someone for the first time, so it fits a first introduction."
+    }
   },
   "faire-partie-de": {
     "headword": "faire partie de",
@@ -5819,7 +5927,25 @@
     "mistake": "*La course*, in the singular, is a race or a run.",
     "articles": [
       "faire-makes-and-does"
-    ]
+    ],
+    "scene": {
+      "situation": "Two roommates plan the Saturday shopping.",
+      "lines": [
+        {
+          "speaker": "A",
+          "fr": "Tu fais les courses ce matin ?",
+          "en": "Are you doing the shopping this morning?",
+          "voice": "female"
+        },
+        {
+          "speaker": "B",
+          "fr": "Oui, j’ai une liste. Il nous faut du lait et des pommes.",
+          "en": "Yes, I have a list. We need milk and apples.",
+          "voice": "male"
+        }
+      ],
+      "why": "Food and household things are courses, so a trip to the grocery store is faire les courses."
+    }
   },
   "faire-des-achats": {
     "headword": "faire des achats",
@@ -5943,7 +6069,25 @@
     "mistake": "*Vaisselle* is singular in French, though “dishes” is plural.",
     "articles": [
       "faire-makes-and-does"
-    ]
+    ],
+    "scene": {
+      "situation": "After a dinner with friends, the kitchen is full of plates.",
+      "lines": [
+        {
+          "speaker": "A",
+          "fr": "Qui fait la vaisselle ?",
+          "en": "Who’s doing the dishes?",
+          "voice": "female"
+        },
+        {
+          "speaker": "B",
+          "fr": "Je la fais, toi tu sèches.",
+          "en": "I’ll do them, you dry.",
+          "voice": "male"
+        }
+      ],
+      "why": "It is the everyday chore of washing up, and faire is the verb for it."
+    }
   },
   "faire-le-menage": {
     "headword": "faire le ménage",
@@ -6126,7 +6270,25 @@
     "mistake": "You can add *d’essence* (of gas), but nobody needs it.",
     "articles": [
       "faire-makes-and-does"
-    ]
+    ],
+    "scene": {
+      "situation": "A driver is about to leave on a long trip.",
+      "lines": [
+        {
+          "speaker": "A",
+          "fr": "Tu as assez d’essence ?",
+          "en": "Do you have enough gas?",
+          "voice": "female"
+        },
+        {
+          "speaker": "B",
+          "fr": "Non, il faut faire le plein avant l’autoroute.",
+          "en": "No, we need to fill up before the highway.",
+          "voice": "male"
+        }
+      ],
+      "why": "Filling a tank is a task you do, so faire fits, and le plein means the full one."
+    }
   },
   "faire-des-economies": {
     "headword": "faire des économies",
@@ -6157,7 +6319,25 @@
     "mistake": "*Sauver* means to rescue. Never say *sauver de l’argent* for “save money”.",
     "articles": [
       "faire-makes-and-does"
-    ]
+    ],
+    "scene": {
+      "situation": "A young woman has a plan for a summer trip.",
+      "lines": [
+        {
+          "speaker": "A",
+          "fr": "Tu pars encore en voyage ?",
+          "en": "Are you going on a trip again?",
+          "voice": "female"
+        },
+        {
+          "speaker": "B",
+          "fr": "Oui, mais je fais des économies depuis six mois.",
+          "en": "Yes, but I’ve been saving money for six months.",
+          "voice": "male"
+        }
+      ],
+      "why": "Saving money is building up a little each month, and économies are the savings that result."
+    }
   },
   "faire-une-promenade": {
     "headword": "faire une promenade",
