@@ -1,0 +1,111 @@
+{
+  "exercises": [
+    {
+      "type": "copy",
+      "title": "Copy: time and weather",
+      "instructions": "Copy each sentence, then write it again from memory. You can type it or use pen and paper.",
+      "items": [
+        {
+          "fr": "Il est midi et quart.",
+          "en": "It’s a quarter past twelve."
+        },
+        {
+          "fr": "En été, il fait chaud.",
+          "en": "In summer, it’s hot."
+        },
+        {
+          "fr": "Il pleut depuis lundi.",
+          "en": "It has been raining since Monday."
+        },
+        {
+          "fr": "Le train arrive à sept heures moins le quart.",
+          "en": "The train arrives at a quarter to seven."
+        },
+        {
+          "fr": "Nous allons faire une promenade.",
+          "en": "We’re going to take a walk."
+        },
+        {
+          "fr": "Je veux être libre demain.",
+          "en": "I want to be free tomorrow."
+        }
+      ]
+    },
+    {
+      "type": "gaps",
+      "title": "Complete the text: A rainy Saturday",
+      "instructions": "Write the missing words. The hint after each gap gives the word to change, or its meaning.",
+      "items": [
+        {
+          "fr": "Aujourd’hui, il fait mauvais et il pleut. Il est dix heures du matin. Paul fait la cuisine et les enfants font leurs devoirs. Ils veulent sortir. Demain, il va faire beau et nous allons faire du vélo.",
+          "en": "Today the weather is bad and it’s raining. It’s ten in the morning. Paul is cooking and the children are doing their homework. They want to go out. Tomorrow the weather is going to be nice and we’re going to go cycling.",
+          "prompt": "Aujourd’hui, il ___ mauvais et il ___. Il est dix ___ du matin. Paul ___ la cuisine et les enfants ___ leurs devoirs. Ils ___ sortir. Demain, il va ___ beau et nous ___ faire du vélo.",
+          "answers": [
+            "fait",
+            "pleut",
+            "heures",
+            "fait",
+            "font",
+            "veulent",
+            "faire",
+            "allons"
+          ],
+          "hints": [
+            "faire",
+            "pleuvoir",
+            "o’clock",
+            "faire",
+            "faire",
+            "vouloir",
+            "faire",
+            "aller"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "rewrite",
+      "title": "Rewrite the sentence",
+      "instructions": "Write the whole sentence again with the change. Then compare it with the answer.",
+      "items": [
+        {
+          "from": "Je travaille demain.",
+          "change": "Use “aller” + verb.",
+          "fr": "Je vais travailler demain.",
+          "en": "I’m going to work tomorrow."
+        },
+        {
+          "from": "Il fait beau.",
+          "change": "Use “aller” + verb.",
+          "fr": "Il va faire beau.",
+          "en": "The weather is going to be nice."
+        },
+        {
+          "from": "Tu veux du café ?",
+          "change": "Start with “Vous”.",
+          "fr": "Vous voulez du café ?",
+          "en": "Do you want some coffee?"
+        },
+        {
+          "from": "Je fais la vaisselle.",
+          "change": "Start with “Ils”.",
+          "fr": "Ils font la vaisselle.",
+          "en": "They are doing the dishes."
+        },
+        {
+          "from": "Il est six heures et quart.",
+          "change": "Make it fifteen minutes before six.",
+          "fr": "Il est six heures moins le quart.",
+          "en": "It’s a quarter to six.",
+          "audio": "audio/04.07/01-answer.mp3"
+        },
+        {
+          "from": "Elle va partir ce soir.",
+          "change": "Say no: use “ne... pas”.",
+          "fr": "Elle ne va pas partir ce soir.",
+          "en": "She is not going to leave tonight."
+        }
+      ]
+    }
+  ]
+}
