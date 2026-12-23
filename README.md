@@ -28,10 +28,35 @@ node tools/sync-audio.mjs "C:\path\to\Voice Recordings"
 
 Without them, the app reads everything with the browser's French voice.
 
+## Liaison clips
+
+Text to speech guesses the liaisons and gets some wrong. One of them was the t in
+*Comment allez-vous*, which the course recording leaves out too. So every line that
+needs a liaison plays a clip from `public/clips` instead, and git keeps those.
+
+`tools/liaison-rules.mjs` finds the liaisons a line needs. `tools/make-clips.py` writes
+the sounds of the line with every one of them, gives the sounds to a voice, and measures
+the result, because a voice can swallow a consonant it was given. `tools/clips.json`
+lists each clip with its sounds. `npm test` fails when a line needs a clip and has none.
+
+After adding or changing French text, run:
+
+```
+pip install "piper-tts[alignment]"
+python tools/make-clips.py <folder of Piper voices>
+node tools/link-clips.mjs
+```
+
+You also need ffmpeg and two [Piper](https://github.com/OHF-Voice/piper1-gpl) voices,
+`fr_FR-siwis-medium` for women and `fr_FR-upmc-medium` (Pierre) for men. They speak
+European French, so the Canada setting does not change the clips. The voices were made
+from the [SIWIS database](https://datashare.is.ed.ac.uk/handle/10283/2353) (CC BY 4.0) and
+the [UPMC Pierre data](https://github.com/marytts/upmc-pierre-data) (CC BY-SA 4.0).
+
 ## Voices
 
 Each dialogue lists its `speakers` as `male` or `female`. The recordings all sound
-like women, so men's lines use the browser's male French voice instead.
+like women, so men's lines without a clip use the browser's male French voice instead.
 Microsoft Edge comes with male and female French voices. If a browser only has a
 female one, the app lowers its pitch for men.
 
@@ -76,7 +101,8 @@ with their open licences, so no page asks another site for anything.
 | `public/data/expressions.json` | Fixed expressions that open a tip when clicked |
 | `public/data/explanations.json` | What words and expressions really mean |
 | `public/data/articles.json` | The supporting articles |
-| `public/js/player.js` | Plays a recording, or falls back to text to speech |
+| `public/clips/` | Sound files for the lines that need a liaison |
+| `public/js/player.js` | Plays a clip or a recording, or falls back to text to speech |
 | `public/js/recorder.js`, `say-it.js` | Record a line and compare it |
 | `public/js/progress.js` | Remembers finished steps and where you stopped |
 | `public/js/liaison.js` | Finds the letters that join two words |
@@ -97,7 +123,8 @@ with their open licences, so no page asks another site for anything.
    exact sentence in `Transcript.txt`.
 3. Run `sync-audio.mjs` again to copy the new recordings.
 4. Set `"ready": true` for the unit in `units.json`.
-5. Run `npm test`.
+5. Make the liaison clips, as described under Liaison clips.
+6. Run `npm test`.
 
 ## Add writing and memory exercises
 
