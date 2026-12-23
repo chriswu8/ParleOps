@@ -1,10 +1,16 @@
 // Plays one French item at a time: its recording if there is one, otherwise
-// text to speech. An item can ask for a "male" or "female" voice. Starting something new always stops what was playing.
+// text to speech. An item can ask for a "male" or "female" voice, or be the learner's
+// own `recording`. Starting something new always stops what was playing.
 import { settings } from './settings.js';
 import { hasFrenchVoice, speakText, stopSpeech } from './speech.js';
 
 let session = 0;
 let stopCurrent = null;
+let beforePlay = () => {};
+
+export const onPlay = (listener) => {
+  beforePlay = listener;
+};
 
 export function stop() {
   session += 1;
@@ -14,12 +20,12 @@ export function stop() {
 }
 
 // Resolves true when the recording finished, false when it could not be played.
-function playRecording(path) {
+function playRecording(path, rate = settings.rate) {
   return new Promise((resolve) => {
     const audio = new Audio(path);
     audio.preservesPitch = true;
-    audio.defaultPlaybackRate = settings.rate;
-    audio.playbackRate = settings.rate;
+    audio.defaultPlaybackRate = rate;
+    audio.playbackRate = rate;
     stopCurrent = () => {
       audio.pause();
       resolve(true);
@@ -42,6 +48,10 @@ function wait(ms) {
 
 // The course recordings are all women, so men's lines use text to speech.
 async function playItem(item, isCancelled) {
+  if (item.recording) {
+    if (!(await playRecording(item.recording, 1))) throw new Error('Your recording could not be played.');
+    return;
+  }
   const useRecording = item.audio && !(item.voice === 'male' && (await hasFrenchVoice()));
   if (isCancelled()) return;
   if (useRecording && (await playRecording(item.audio))) return;
@@ -52,6 +62,7 @@ async function playItem(item, isCancelled) {
 // Plays items in order. onItem(index) runs before each one starts.
 // Resolves true if it reached the end, false if it was stopped.
 export async function play(items, { gap = 350, onItem } = {}) {
+  beforePlay();
   stop();
   const mine = session;
   const isCancelled = () => mine !== session;
