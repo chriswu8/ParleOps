@@ -170,7 +170,8 @@
         },
         {
           "fr": "Voilà trois oiseaux.",
-          "en": "There are three birds."
+          "en": "There are three birds.",
+          "clip": "clips/32d7a57edd2b.mp3"
         },
         {
           "fr": "Ma sœur a deux neveux.",
@@ -225,11 +226,13 @@
       "examples": [
         {
           "fr": "Mon oncle a faim.",
-          "en": "My uncle is hungry."
+          "en": "My uncle is hungry.",
+          "clip": "clips/84545d922d70.mp3"
         },
         {
           "fr": "Cent enfants chantent ensemble.",
-          "en": "A hundred children are singing together."
+          "en": "A hundred children are singing together.",
+          "clip": "clips/6a4b40c8d5b4.mp3"
         },
         {
           "fr": "Les musiciens viennent de loin.",
@@ -395,7 +398,8 @@
         },
         {
           "fr": "Ses amis disent que c’est ce soir.",
-          "en": "Her friends say it’s tonight."
+          "en": "Her friends say it’s tonight.",
+          "clip": "clips/8190e7150a6c.mp3"
         },
         {
           "fr": "Le ver vert va vers le verre.",
@@ -416,7 +420,8 @@
         },
         {
           "fr": "Ça coûte deux euros cinquante.",
-          "en": "It costs two euros fifty."
+          "en": "It costs two euros fifty.",
+          "clip": "clips/30b848e42654.mp3"
         },
         {
           "fr": "Je parle français le mardi.",
@@ -434,7 +439,8 @@
       "examples": [
         {
           "fr": "Mon adresse, c’est marc, tiret, roy, arobase, courriel, point, ca.",
-          "en": "My address is marc, hyphen, roy, at, courriel, dot, ca."
+          "en": "My address is marc, hyphen, roy, at, courriel, dot, ca.",
+          "clip": "clips/6636cdac7feb.mp3"
         },
         {
           "fr": "Ça s’écrit comme ça se prononce.",

@@ -18,11 +18,13 @@
             {
               "fr": "Nous avons besoin d’un nouvel appartement.",
               "en": "We need a new apartment.",
-              "audio": "audio/02.11/03.mp3"
+              "audio": "audio/02.11/03.mp3",
+              "clip": "clips/1eae6715b8b4.mp3"
             },
             {
               "fr": "C’est un appartement agréable.",
-              "en": "It’s a pleasant apartment."
+              "en": "It’s a pleasant apartment.",
+              "clip": "clips/8777e36552a4.mp3"
             },
             {
               "fr": "le bel appartement",
@@ -490,7 +492,8 @@
             {
               "fr": "un grand homme",
               "en": "a great man",
-              "audio": "audio/01.05/07.mp3"
+              "audio": "audio/01.05/07.mp3",
+              "clip": "clips/b3acce06e703.mp3"
             },
             {
               "fr": "La cuisine est grande.",
@@ -773,7 +776,8 @@
             {
               "fr": "Nous avons faim ! Nous avons envie de déjeuner.",
               "en": "We’re hungry! We feel like having lunch.",
-              "audio": "audio/02.11/05.mp3"
+              "audio": "audio/02.11/05.mp3",
+              "clip": "clips/179e918042de.mp3"
             },
             {
               "fr": "Tu as faim ?",
@@ -795,7 +799,8 @@
             {
               "fr": "Les enfants ont soif.",
               "en": "The children are thirsty.",
-              "audio": "audio/02.11/07.mp3"
+              "audio": "audio/02.11/07.mp3",
+              "clip": "clips/c5a5b2098dda.mp3"
             },
             {
               "fr": "J’ai soif.",
@@ -864,7 +869,8 @@
             },
             {
               "fr": "un appartement avec un jardin",
-              "en": "an apartment with a garden"
+              "en": "an apartment with a garden",
+              "clip": "clips/798504e937e7.mp3"
             }
           ]
         },
@@ -881,7 +887,8 @@
           "examples": [
             {
               "fr": "Il est petit, mais agréable.",
-              "en": "It’s small but pleasant."
+              "en": "It’s small but pleasant.",
+              "clip": "clips/5a85a06f3b30.mp3"
             },
             {
               "fr": "J’ai un chat, mais je n’ai pas de chien.",
@@ -980,7 +987,8 @@
             },
             {
               "fr": "J’ai les yeux marron.",
-              "en": "I have brown eyes."
+              "en": "I have brown eyes.",
+              "clip": "clips/68d6a65be000.mp3"
             }
           ]
         },
@@ -1348,7 +1356,8 @@
             },
             {
               "fr": "C’est un vieux tapis.",
-              "en": "It’s an old rug."
+              "en": "It’s an old rug.",
+              "clip": "clips/d40ba9b9886d.mp3"
             }
           ]
         },
@@ -1392,7 +1401,8 @@
             },
             {
               "fr": "Nous avons un canapé gris.",
-              "en": "We have a gray sofa."
+              "en": "We have a gray sofa.",
+              "clip": "clips/ffb52d7e760c.mp3"
             }
           ]
         },
@@ -1542,7 +1552,8 @@
           "examples": [
             {
               "fr": "Le réveil sonne à six heures.",
-              "en": "The alarm clock rings at six."
+              "en": "The alarm clock rings at six.",
+              "clip": "clips/c4ba3b6f019d.mp3"
             },
             {
               "fr": "Je n’ai pas de réveil.",
@@ -1634,7 +1645,8 @@
             },
             {
               "fr": "Nous avons du bois pour la cheminée.",
-              "en": "We have wood for the fireplace."
+              "en": "We have wood for the fireplace.",
+              "clip": "clips/edc85d0dc5de.mp3"
             }
           ]
         },
@@ -1728,7 +1740,8 @@
           "examples": [
             {
               "fr": "un appartement ancien",
-              "en": "an old apartment"
+              "en": "an old apartment",
+              "clip": "clips/476522c03eae.mp3"
             },
             {
               "fr": "une maison ancienne",
@@ -1922,7 +1935,8 @@
           "examples": [
             {
               "fr": "un escalier intérieur",
-              "en": "an inside staircase"
+              "en": "an inside staircase",
+              "clip": "clips/e9b4a6340fe5.mp3"
             },
             {
               "fr": "une cour intérieure",
@@ -2059,7 +2073,8 @@
           "examples": [
             {
               "fr": "C’est assez grand.",
-              "en": "It’s big enough."
+              "en": "It’s big enough.",
+              "clip": "clips/95b0a2e4ef36.mp3"
             },
             {
               "fr": "Il est assez timide.",
@@ -2314,7 +2329,8 @@
             {
               "fr": "être en avance",
               "ipa": "ɛtʁ ɑ̃n‿avɑ̃s",
-              "say": "etr ah(n)-nah-VAH(N)SS"
+              "say": "etr ah(n)-nah-VAH(N)SS",
+              "clip": "clips/534034cd0094.mp3"
             }
           ],
           "en": "to be early",
@@ -2322,11 +2338,13 @@
           "examples": [
             {
               "fr": "Tu es en avance !",
-              "en": "You’re early!"
+              "en": "You’re early!",
+              "clip": "clips/7a6bcb98980e.mp3"
             },
             {
               "fr": "Je suis souvent en avance.",
-              "en": "I’m often early."
+              "en": "I’m often early.",
+              "clip": "clips/78cd22e0b408.mp3"
             }
           ]
         },
@@ -2508,7 +2526,8 @@
             },
             {
               "fr": "Les enfants ont sommeil.",
-              "en": "The children are sleepy."
+              "en": "The children are sleepy.",
+              "clip": "clips/d8afb1f87246.mp3"
             }
           ]
         },
@@ -2655,7 +2674,8 @@
             },
             {
               "fr": "Ils ont tort.",
-              "en": "They’re wrong."
+              "en": "They’re wrong.",
+              "clip": "clips/13681f10a834.mp3"
             }
           ]
         },
@@ -2718,7 +2738,8 @@
             },
             {
               "fr": "Nous avons de la chance.",
-              "en": "We’re lucky."
+              "en": "We’re lucky.",
+              "clip": "clips/e7a2f520f51e.mp3"
             }
           ]
         },

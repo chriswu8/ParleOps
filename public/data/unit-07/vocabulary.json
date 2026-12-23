@@ -161,7 +161,8 @@
           "examples": [
             {
               "fr": "Leur fils a dix ans.",
-              "en": "Their son is ten."
+              "en": "Their son is ten.",
+              "clip": "clips/273df2f85dfb.mp3"
             },
             {
               "fr": "La fille de ma fille est ma petite-fille.",
@@ -185,11 +186,13 @@
             {
               "fr": "Les enfants sont un peu fatigués.",
               "en": "The children are a little tired.",
-              "audio": "audio/02.07/11.mp3"
+              "audio": "audio/02.07/11.mp3",
+              "clip": "clips/c4eae7960461.mp3"
             },
             {
               "fr": "Vous avez des enfants ?",
-              "en": "Do you have children?"
+              "en": "Do you have children?",
+              "clip": "clips/7f1960119d8b.mp3"
             }
           ]
         }
@@ -279,7 +282,8 @@
             {
               "fr": "Le frère de ma mère est mon oncle.",
               "en": "My mother’s brother is my uncle.",
-              "audio": "audio/10.12/01.mp3"
+              "audio": "audio/10.12/01.mp3",
+              "clip": "clips/6de771e0bf88.mp3"
             },
             {
               "fr": "Ma tante habite à Dakar.",
@@ -376,7 +380,8 @@
             {
               "fr": "Mon voisin est gentil. C’est un voisin super sympathique.",
               "en": "My neighbor is kind. He’s a really nice neighbor.",
-              "audio": "audio/02.04/04.mp3"
+              "audio": "audio/02.04/04.mp3",
+              "clip": "clips/b5db9708a289.mp3"
             }
           ]
         },
@@ -402,7 +407,8 @@
               "fr": "Je suis quelquefois très heureuse.",
               "en": "I’m sometimes very happy. (a woman speaking)",
               "voice": "female",
-              "audio": "audio/02.07/01.mp3"
+              "audio": "audio/02.07/01.mp3",
+              "clip": "clips/c202717470a3.mp3"
             },
             {
               "fr": "Léon, lui, est heureux.",
@@ -425,11 +431,13 @@
             {
               "fr": "Georges et Marilyn, vous êtes drôles !",
               "en": "Georges and Marilyn, you’re funny!",
-              "audio": "audio/02.01/09.mp3"
+              "audio": "audio/02.01/09.mp3",
+              "clip": "clips/968a2a2be2c2.mp3"
             },
             {
               "fr": "Mon oncle est très drôle.",
-              "en": "My uncle is very funny."
+              "en": "My uncle is very funny.",
+              "clip": "clips/372ebd693888.mp3"
             }
           ]
         },
@@ -480,7 +488,8 @@
             },
             {
               "fr": "Il est très élégant ce soir.",
-              "en": "He’s very elegant this evening."
+              "en": "He’s very elegant this evening.",
+              "clip": "clips/002031007eb7.mp3"
             }
           ]
         }
@@ -579,12 +588,14 @@
             {
               "fr": "son oncle",
               "en": "his uncle, her uncle",
-              "audio": "audio/10.01/02.mp3"
+              "audio": "audio/10.01/02.mp3",
+              "clip": "clips/2785f607729a.mp3"
             },
             {
               "fr": "ses amis",
               "en": "his friends, her friends",
-              "audio": "audio/10.01/09.mp3"
+              "audio": "audio/10.01/09.mp3",
+              "clip": "clips/89b1f0b39846.mp3"
             },
             {
               "fr": "Sa sœur est ici.",
@@ -646,11 +657,13 @@
           "examples": [
             {
               "fr": "Son époux est médecin.",
-              "en": "Her husband is a doctor."
+              "en": "Her husband is a doctor.",
+              "clip": "clips/78319efeb420.mp3"
             },
             {
               "fr": "Il arrive avec son épouse.",
-              "en": "He’s arriving with his wife."
+              "en": "He’s arriving with his wife.",
+              "clip": "clips/aa628fdda2b3.mp3"
             }
           ]
         },
@@ -696,11 +709,13 @@
           "examples": [
             {
               "fr": "Mon arrière-grand-père est né en 1900.",
-              "en": "My great-grandfather was born in 1900."
+              "en": "My great-grandfather was born in 1900.",
+              "clip": "clips/764d33942d3d.mp3"
             },
             {
               "fr": "C’est une photo de mon arrière-grand-mère.",
-              "en": "It’s a photo of my great-grandmother."
+              "en": "It’s a photo of my great-grandmother.",
+              "clip": "clips/3604f754b913.mp3"
             }
           ]
         },
@@ -864,7 +879,8 @@
           "examples": [
             {
               "fr": "C’est un parent de Marc.",
-              "en": "He’s a relative of Marc’s."
+              "en": "He’s a relative of Marc’s.",
+              "clip": "clips/aee90523b3fa.mp3"
             },
             {
               "fr": "une parente éloignée",
@@ -920,7 +936,8 @@
           "examples": [
             {
               "fr": "Mon filleul a deux ans.",
-              "en": "My godson is two."
+              "en": "My godson is two.",
+              "clip": "clips/2d5934e4a923.mp3"
             },
             {
               "fr": "C’est l’anniversaire de ma filleule.",
@@ -1034,7 +1051,8 @@
           "examples": [
             {
               "fr": "Mon oncle est psychologue.",
-              "en": "My uncle is a psychologist."
+              "en": "My uncle is a psychologist.",
+              "clip": "clips/044a65a2bbbd.mp3"
             },
             {
               "fr": "La psychologue écoute bien.",
@@ -1184,7 +1202,8 @@
           "examples": [
             {
               "fr": "Son grand-père est un ancien soldat.",
-              "en": "Her grandfather is a former soldier."
+              "en": "Her grandfather is a former soldier.",
+              "clip": "clips/e581caa39dbc.mp3"
             },
             {
               "fr": "Le soldat rentre chez lui.",
@@ -1288,7 +1307,8 @@
             },
             {
               "fr": "Son oncle est magistrat.",
-              "en": "His uncle is a judge."
+              "en": "His uncle is a judge.",
+              "clip": "clips/bee0a475cac8.mp3"
             }
           ]
         },
@@ -1334,7 +1354,8 @@
           "examples": [
             {
               "fr": "C’est un homme politique connu.",
-              "en": "He’s a well-known politician."
+              "en": "He’s a well-known politician.",
+              "clip": "clips/765525a56c0f.mp3"
             },
             {
               "fr": "Elle est femme politique.",
@@ -1384,7 +1405,8 @@
           "examples": [
             {
               "fr": "Elle est cadre dans une banque.",
-              "en": "She’s a manager at a bank."
+              "en": "She’s a manager at a bank.",
+              "clip": "clips/fab0cef21a10.mp3"
             },
             {
               "fr": "Les cadres travaillent tard.",
@@ -1506,7 +1528,8 @@
           "examples": [
             {
               "fr": "C’est un jeune entrepreneur.",
-              "en": "He’s a young entrepreneur."
+              "en": "He’s a young entrepreneur.",
+              "clip": "clips/de66e8604189.mp3"
             },
             {
               "fr": "Son mari est entrepreneur.",
@@ -1624,7 +1647,8 @@
           "examples": [
             {
               "fr": "Le commerçant ouvre à neuf heures.",
-              "en": "The shopkeeper opens at nine."
+              "en": "The shopkeeper opens at nine.",
+              "clip": "clips/4105d9e63453.mp3"
             },
             {
               "fr": "Sa mère est commerçante.",
@@ -1858,11 +1882,13 @@
           "examples": [
             {
               "fr": "Le plombier arrive à dix heures.",
-              "en": "The plumber is coming at ten."
+              "en": "The plumber is coming at ten.",
+              "clip": "clips/b46f1a0cd583.mp3"
             },
             {
               "fr": "Mon oncle est plombier.",
-              "en": "My uncle is a plumber."
+              "en": "My uncle is a plumber.",
+              "clip": "clips/838061221447.mp3"
             }
           ]
         },
@@ -2082,7 +2108,8 @@
           "examples": [
             {
               "fr": "C’est mon acteur préféré.",
-              "en": "He’s my favorite actor."
+              "en": "He’s my favorite actor.",
+              "clip": "clips/eb927ef84030.mp3"
             },
             {
               "fr": "Elle veut être actrice.",
@@ -2266,11 +2293,13 @@
           "examples": [
             {
               "fr": "C’est un grand écrivain.",
-              "en": "He’s a great writer."
+              "en": "He’s a great writer.",
+              "clip": "clips/33e97c85de16.mp3"
             },
             {
               "fr": "Mon oncle est écrivain.",
-              "en": "My uncle is a writer."
+              "en": "My uncle is a writer.",
+              "clip": "clips/2f81da6a2e56.mp3"
             }
           ]
         },
@@ -2400,7 +2429,8 @@
           "examples": [
             {
               "fr": "Le chercheur écrit un article.",
-              "en": "The researcher is writing an article."
+              "en": "The researcher is writing an article.",
+              "clip": "clips/97a35fc98825.mp3"
             },
             {
               "fr": "Ma mère est chercheuse.",
@@ -2534,7 +2564,8 @@
           "examples": [
             {
               "fr": "C’est un physicien célèbre.",
-              "en": "He’s a famous physicist."
+              "en": "He’s a famous physicist.",
+              "clip": "clips/42ff62e3e35a.mp3"
             },
             {
               "fr": "Marie Curie était physicienne.",
@@ -2578,7 +2609,8 @@
           "examples": [
             {
               "fr": "L’archéologue travaille en Égypte.",
-              "en": "The archeologist works in Egypt."
+              "en": "The archeologist works in Egypt.",
+              "clip": "clips/3a996bc4ea71.mp3"
             },
             {
               "fr": "Ma tante est archéologue.",
@@ -2752,7 +2784,8 @@
           "examples": [
             {
               "fr": "Elle obtient un bon emploi.",
-              "en": "She’s getting a good job."
+              "en": "She’s getting a good job.",
+              "clip": "clips/5ed3a18dd761.mp3"
             },
             {
               "fr": "J’obtiens une réponse.",
@@ -2819,7 +2852,8 @@
             },
             {
               "fr": "Permettez-moi de vous aider.",
-              "en": "Allow me to help you."
+              "en": "Allow me to help you.",
+              "clip": "clips/25111fbac190.mp3"
             }
           ]
         },
@@ -2930,7 +2964,8 @@
             },
             {
               "fr": "Les enfants lisent bien.",
-              "en": "The children read well."
+              "en": "The children read well.",
+              "clip": "clips/f24b6e14ffd3.mp3"
             }
           ]
         },
@@ -2951,7 +2986,8 @@
             },
             {
               "fr": "Nous écrivons souvent.",
-              "en": "We write often."
+              "en": "We write often.",
+              "clip": "clips/b8eb9a27fb31.mp3"
             }
           ]
         },
@@ -2993,7 +3029,8 @@
             },
             {
               "fr": "C’est interdit !",
-              "en": "It’s forbidden!"
+              "en": "It’s forbidden!",
+              "clip": "clips/95dd67670636.mp3"
             }
           ]
         },
@@ -3031,7 +3068,8 @@
           "examples": [
             {
               "fr": "Je vois mes cousins en été.",
-              "en": "I see my cousins in summer."
+              "en": "I see my cousins in summer.",
+              "clip": "clips/4c6bb088b333.mp3"
             },
             {
               "fr": "Tu vois ?",

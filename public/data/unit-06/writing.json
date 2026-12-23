@@ -11,7 +11,8 @@
         },
         {
           "fr": "En été, il fait chaud.",
-          "en": "In summer, it’s hot."
+          "en": "In summer, it’s hot.",
+          "clip": "clips/c9b1baba4c69.mp3"
         },
         {
           "fr": "Il pleut depuis lundi.",
@@ -23,7 +24,8 @@
         },
         {
           "fr": "Nous allons faire une promenade.",
-          "en": "We’re going to take a walk."
+          "en": "We’re going to take a walk.",
+          "clip": "clips/7e14fbed183d.mp3"
         },
         {
           "fr": "Je veux être libre demain.",
@@ -59,7 +61,8 @@
             "vouloir",
             "faire",
             "aller"
-          ]
+          ],
+          "clip": "clips/ece2f418a6a6.mp3"
         }
       ]
     },
@@ -97,7 +100,8 @@
           "change": "Make it fifteen minutes before six.",
           "fr": "Il est six heures moins le quart.",
           "en": "It’s a quarter to six.",
-          "audio": "audio/04.07/01-answer.mp3"
+          "audio": "audio/04.07/01-answer.mp3",
+          "clip": "clips/5c933309a36c.mp3"
         },
         {
           "from": "Elle va partir ce soir.",

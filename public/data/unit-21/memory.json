@@ -48,7 +48,8 @@
       "items": [
         {
           "fr": "un faux ami",
-          "en": "a false friend"
+          "en": "a false friend",
+          "clip": "clips/97d06ee7da4a.mp3"
         },
         {
           "fr": "se tromper",
@@ -178,7 +179,8 @@
           "en": "I’m scared to death of spiders.",
           "prompt": "J’ai une peur ___ des araignées.",
           "answer": "bleue",
-          "hint": "I’m scared to death of spiders."
+          "hint": "I’m scared to death of spiders.",
+          "clip": "clips/5fdb1a70923e.mp3"
         },
         {
           "fr": "Il est vert de jalousie.",

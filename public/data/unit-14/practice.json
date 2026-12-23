@@ -105,7 +105,8 @@
           "en": "“École” takes an acute accent.",
           "prompt": "« École » prend un accent ___.",
           "answer": "aigu",
-          "hint": "“École” takes an acute accent."
+          "hint": "“École” takes an acute accent.",
+          "clip": "clips/40838fa5e7e2.mp3"
         },
         {
           "fr": "david, point, miller, arobase, courriel, point, ca",
@@ -129,7 +130,8 @@
         {
           "fr": "Voilà trois oiseaux.",
           "en": "There are three birds.",
-          "tip": "Link trois and oiseaux with a z."
+          "tip": "Link trois and oiseaux with a z.",
+          "clip": "clips/32d7a57edd2b.mp3"
         },
         {
           "fr": "Un bon vin blanc.",

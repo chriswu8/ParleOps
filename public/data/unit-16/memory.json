@@ -170,7 +170,8 @@
           "en": "All of a sudden, he shouted.",
           "prompt": "Tout à ___, il a crié.",
           "answer": "coup",
-          "hint": "All of a sudden, he shouted."
+          "hint": "All of a sudden, he shouted.",
+          "clip": "clips/8039f715b2a1.mp3"
         },
         {
           "fr": "Ça vaut le coup d’essayer.",

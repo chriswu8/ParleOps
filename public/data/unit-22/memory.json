@@ -48,11 +48,13 @@
       "items": [
         {
           "fr": "un entretien d’embauche",
-          "en": "a job interview"
+          "en": "a job interview",
+          "clip": "clips/7299a1c1824c.mp3"
         },
         {
           "fr": "quant à",
-          "en": "as for"
+          "en": "as for",
+          "clip": "clips/19942b7f99bb.mp3"
         },
         {
           "fr": "en tant que",
@@ -68,7 +70,8 @@
         },
         {
           "fr": "les heures supplémentaires",
-          "en": "overtime"
+          "en": "overtime",
+          "clip": "clips/51c8e45f37fb.mp3"
         },
         {
           "fr": "la date limite",
@@ -76,7 +79,8 @@
         },
         {
           "fr": "être aux anges",
-          "en": "to be over the moon"
+          "en": "to be over the moon",
+          "clip": "clips/714f677c266e.mp3"
         }
       ]
     },

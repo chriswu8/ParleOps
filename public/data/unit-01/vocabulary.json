@@ -24,7 +24,8 @@
             },
             {
               "fr": "Bonjour, comment allez-vous ?",
-              "en": "Hello, how are you?"
+              "en": "Hello, how are you?",
+              "clip": "clips/bc9da13f6f0c.mp3"
             }
           ]
         },
@@ -277,7 +278,8 @@
           "examples": [
             {
               "fr": "C’est un ami.",
-              "en": "He’s a friend."
+              "en": "He’s a friend.",
+              "clip": "clips/4c0928b5b1af.mp3"
             },
             {
               "fr": "Nadia est une amie.",
@@ -286,7 +288,8 @@
             {
               "fr": "Nous sommes les amis de Robert.",
               "en": "We are Robert’s friends.",
-              "audio": "audio/02.02/06.mp3"
+              "audio": "audio/02.02/06.mp3",
+              "clip": "clips/6804132ce2b9.mp3"
             }
           ]
         },
@@ -309,7 +312,8 @@
             },
             {
               "fr": "C’est un homme sympathique.",
-              "en": "He’s a nice man."
+              "en": "He’s a nice man.",
+              "clip": "clips/3248c0994d34.mp3"
             }
           ]
         },
@@ -332,7 +336,8 @@
             },
             {
               "fr": "C’est une femme sympathique.",
-              "en": "She’s a nice woman."
+              "en": "She’s a nice woman.",
+              "clip": "clips/0cf32170d0b6.mp3"
             }
           ]
         }
@@ -458,7 +463,8 @@
               "fr": "un artiste",
               "ipa": "ɛ̃n‿aʁtist",
               "say": "eh(n)-nar-TEEST",
-              "gender": "m."
+              "gender": "m.",
+              "clip": "clips/b1d098249537.mp3"
             },
             {
               "fr": "une artiste",
@@ -477,7 +483,8 @@
             },
             {
               "fr": "C’est un artiste canadien.",
-              "en": "He’s a Canadian artist."
+              "en": "He’s a Canadian artist.",
+              "clip": "clips/299178d85d33.mp3"
             }
           ]
         }
@@ -637,7 +644,8 @@
             {
               "fr": "Vous êtes en ville ?",
               "en": "Are you in town?",
-              "audio": "audio/02.01/01.mp3"
+              "audio": "audio/02.01/01.mp3",
+              "clip": "clips/5e0c5a3a884d.mp3"
             }
           ]
         },
@@ -830,7 +838,8 @@
             {
               "fr": "Vous êtes du Canada ?",
               "en": "Are you from Canada? (de + le becomes du)",
-              "audio": "audio/02.03/08.mp3"
+              "audio": "audio/02.03/08.mp3",
+              "clip": "clips/ab12328c558d.mp3"
             }
           ]
         },
@@ -944,7 +953,8 @@
             },
             {
               "fr": "C’est une jeune fille polie.",
-              "en": "She’s a polite girl."
+              "en": "She’s a polite girl.",
+              "clip": "clips/63a5b4a132f9.mp3"
             }
           ]
         },
@@ -1010,7 +1020,8 @@
             },
             {
               "fr": "C’est une petite boutique.",
-              "en": "It’s a small shop."
+              "en": "It’s a small shop.",
+              "clip": "clips/1744348ba59c.mp3"
             }
           ]
         },
@@ -1196,7 +1207,8 @@
             },
             {
               "fr": "Mon amie est intelligente.",
-              "en": "My friend is intelligent."
+              "en": "My friend is intelligent.",
+              "clip": "clips/52ba67a1c156.mp3"
             }
           ]
         },
@@ -1276,11 +1288,13 @@
           "examples": [
             {
               "fr": "C’est un ami sincère.",
-              "en": "He’s a sincere friend."
+              "en": "He’s a sincere friend.",
+              "clip": "clips/9441bef4aa1e.mp3"
             },
             {
               "fr": "Vous êtes sincère ?",
-              "en": "Are you sincere?"
+              "en": "Are you sincere?",
+              "clip": "clips/f7df7f36883e.mp3"
             }
           ]
         },
@@ -1327,7 +1341,8 @@
             },
             {
               "fr": "C’est un film triste.",
-              "en": "It’s a sad movie."
+              "en": "It’s a sad movie.",
+              "clip": "clips/ae499b5c936e.mp3"
             }
           ]
         },
@@ -1448,7 +1463,8 @@
           "examples": [
             {
               "fr": "C’est un gros chat.",
-              "en": "It’s a fat cat."
+              "en": "It’s a fat cat.",
+              "clip": "clips/2c89fc292414.mp3"
             },
             {
               "fr": "une grosse valise",
@@ -1490,7 +1506,8 @@
           "examples": [
             {
               "fr": "C’est un pays pauvre.",
-              "en": "It’s a poor country."
+              "en": "It’s a poor country.",
+              "clip": "clips/2e503e6e1455.mp3"
             },
             {
               "fr": "Pauvre David !",
@@ -1532,7 +1549,8 @@
           "examples": [
             {
               "fr": "Les étudiants sont idéalistes.",
-              "en": "The students are idealistic."
+              "en": "The students are idealistic.",
+              "clip": "clips/32deb3926cef.mp3"
             },
             {
               "fr": "Elle est idéaliste.",
@@ -1564,11 +1582,13 @@
           "examples": [
             {
               "fr": "C’est un bon restaurant.",
-              "en": "It’s a good restaurant."
+              "en": "It’s a good restaurant.",
+              "clip": "clips/e426637bc6c5.mp3"
             },
             {
               "fr": "C’est une bonne idée !",
-              "en": "That’s a good idea!"
+              "en": "That’s a good idea!",
+              "clip": "clips/3e41ea303f8b.mp3"
             }
           ]
         },
@@ -1594,7 +1614,8 @@
             },
             {
               "fr": "C’est une mauvaise idée.",
-              "en": "That’s a bad idea."
+              "en": "That’s a bad idea.",
+              "clip": "clips/9cb23c918ecd.mp3"
             }
           ]
         },
@@ -1616,7 +1637,8 @@
           "examples": [
             {
               "fr": "C’est un joli jardin.",
-              "en": "It’s a pretty garden."
+              "en": "It’s a pretty garden.",
+              "clip": "clips/615f177a6ace.mp3"
             },
             {
               "fr": "Ta maison est jolie.",
@@ -1667,7 +1689,8 @@
             },
             {
               "fr": "un exercice facile",
-              "en": "an easy exercise"
+              "en": "an easy exercise",
+              "clip": "clips/0cd5f534fcde.mp3"
             }
           ]
         },
@@ -1688,7 +1711,8 @@
             },
             {
               "fr": "C’est une langue difficile ?",
-              "en": "Is it a difficult language?"
+              "en": "Is it a difficult language?",
+              "clip": "clips/9ca3527a403e.mp3"
             }
           ]
         },
@@ -1705,7 +1729,8 @@
           "examples": [
             {
               "fr": "C’est une ville agréable.",
-              "en": "It’s a pleasant city."
+              "en": "It’s a pleasant city.",
+              "clip": "clips/fb7bc6b4bfce.mp3"
             },
             {
               "fr": "une soirée agréable",
@@ -1761,7 +1786,8 @@
             },
             {
               "fr": "C’est une excellente idée.",
-              "en": "It’s an excellent idea."
+              "en": "It’s an excellent idea.",
+              "clip": "clips/d373aa7b13af.mp3"
             }
           ]
         },
@@ -1820,7 +1846,8 @@
           "examples": [
             {
               "fr": "C’est un café typique.",
-              "en": "It’s a typical café."
+              "en": "It’s a typical café.",
+              "clip": "clips/3e5f67e003a5.mp3"
             },
             {
               "fr": "un plat typique",
@@ -1997,7 +2024,8 @@
             },
             {
               "fr": "Mon amie est chinoise.",
-              "en": "My friend is Chinese."
+              "en": "My friend is Chinese.",
+              "clip": "clips/1dcc9433a61c.mp3"
             }
           ]
         },
@@ -2071,7 +2099,8 @@
           "examples": [
             {
               "fr": "un écrivain israélien",
-              "en": "an Israeli writer"
+              "en": "an Israeli writer",
+              "clip": "clips/47b7156e188a.mp3"
             },
             {
               "fr": "Elle est israélienne.",
@@ -2441,7 +2470,8 @@
               "fr": "Comment vous appelez-vous ?",
               "ipa": "kɔmɑ̃ vuz‿aple vu",
               "say": "koh-mah(n) voo-zah-play VOO",
-              "audio": "audio/05.07/01.mp3"
+              "audio": "audio/05.07/01.mp3",
+              "clip": "clips/dc5757d8294b.mp3"
             }
           ],
           "en": "What is your name? (formal)",
@@ -2449,11 +2479,13 @@
           "examples": [
             {
               "fr": "Bonjour, comment vous appelez-vous ?",
-              "en": "Hello, what is your name?"
+              "en": "Hello, what is your name?",
+              "clip": "clips/f96e5fdf6ee0.mp3"
             },
             {
               "fr": "Et vous, comment vous appelez-vous ?",
-              "en": "And you, what is your name?"
+              "en": "And you, what is your name?",
+              "clip": "clips/b4f680ef5de0.mp3"
             }
           ]
         }
@@ -2622,7 +2654,8 @@
           "examples": [
             {
               "fr": "un étudiant travailleur",
-              "en": "a hardworking student"
+              "en": "a hardworking student",
+              "clip": "clips/13cb46bc38b5.mp3"
             },
             {
               "fr": "Elle est travailleuse.",
@@ -2752,7 +2785,8 @@
           "examples": [
             {
               "fr": "un accueil chaleureux",
-              "en": "a warm welcome"
+              "en": "a warm welcome",
+              "clip": "clips/1d945a309dc6.mp3"
             },
             {
               "fr": "une famille chaleureuse",

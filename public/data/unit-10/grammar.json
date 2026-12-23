@@ -54,7 +54,8 @@
         {
           "fr": "Nous avons dîné à huit heures.",
           "en": "We had dinner at eight.",
-          "audio": "audio/13.02/02.mp3"
+          "audio": "audio/13.02/02.mp3",
+          "clip": "clips/5dea7316a638.mp3"
         },
         {
           "fr": "Elle a perdu ses clés.",
@@ -76,7 +77,8 @@
         {
           "fr": "Nous avons fait le ménage.",
           "en": "We did the housework.",
-          "audio": "audio/13.03/01.mp3"
+          "audio": "audio/13.03/01.mp3",
+          "clip": "clips/38b1734c518b.mp3"
         },
         {
           "fr": "Isabelle a écrit une lettre.",
@@ -86,7 +88,8 @@
         {
           "fr": "Ils ont appris la nouvelle.",
           "en": "They heard the news.",
-          "audio": "audio/13.03/03.mp3"
+          "audio": "audio/13.03/03.mp3",
+          "clip": "clips/1fe3aea3cc9e.mp3"
         },
         {
           "fr": "J’ai eu froid.",
@@ -109,7 +112,8 @@
         {
           "fr": "Il y a un instant le vase est tombé dans l’escalier.",
           "en": "A moment ago the vase fell down the stairs.",
-          "audio": "audio/13.07/06.mp3"
+          "audio": "audio/13.07/06.mp3",
+          "clip": "clips/0bfc3b1c264e.mp3"
         },
         {
           "fr": "Elle est allée au marché.",
@@ -130,7 +134,8 @@
         {
           "fr": "Non, je n’ai pas vu mes amis.",
           "en": "No, I didn’t see my friends.",
-          "audio": "audio/13.05/02-answer.mp3"
+          "audio": "audio/13.05/02-answer.mp3",
+          "clip": "clips/ec2bf9d50e43.mp3"
         },
         {
           "fr": "Non, je n’ai pas lu de roman.",
@@ -153,12 +158,14 @@
         {
           "fr": "D’abord, vous avez déjeuné.",
           "en": "First, you had lunch.",
-          "audio": "audio/13.06/01.mp3"
+          "audio": "audio/13.06/01.mp3",
+          "clip": "clips/e1ff4840e6c5.mp3"
         },
         {
           "fr": "Puis, nous avons fait la vaisselle.",
           "en": "Then we did the dishes.",
-          "audio": "audio/13.06/02.mp3"
+          "audio": "audio/13.06/02.mp3",
+          "clip": "clips/55f4c73e7932.mp3"
         },
         {
           "fr": "Finalement, j’ai quitté la maison.",
@@ -168,7 +175,8 @@
         {
           "fr": "Ils se sont connus il y a un an.",
           "en": "They met a year ago.",
-          "audio": "audio/13.10/08.mp3"
+          "audio": "audio/13.10/08.mp3",
+          "clip": "clips/6ee1b0d4c04e.mp3"
         }
       ]
     },
@@ -210,7 +218,8 @@
         },
         {
           "fr": "On a beaucoup ri hier.",
-          "en": "We laughed a lot yesterday."
+          "en": "We laughed a lot yesterday.",
+          "clip": "clips/f15637f64350.mp3"
         }
       ]
     },
@@ -223,7 +232,8 @@
       "examples": [
         {
           "fr": "Mes clés ? Je les ai perdues.",
-          "en": "My keys? I lost them."
+          "en": "My keys? I lost them.",
+          "clip": "clips/7b5e081d1e8c.mp3"
         },
         {
           "fr": "La photo ? Il l’a prise hier.",
@@ -295,7 +305,8 @@
         },
         {
           "fr": "On a dansé pendant trois heures.",
-          "en": "We danced for three hours."
+          "en": "We danced for three hours.",
+          "clip": "clips/b7d486545a06.mp3"
         },
         {
           "fr": "Il y a longtemps, j’ai joué au foot.",
@@ -319,7 +330,8 @@
         },
         {
           "fr": "Où est-elle allée ?",
-          "en": "Where did she go?"
+          "en": "Where did she go?",
+          "clip": "clips/8de2b7c73bd1.mp3"
         }
       ]
     }
@@ -356,7 +368,8 @@
       "examples": [
         {
           "fr": "Vous avez vu le film ?",
-          "en": "Did you see the movie?"
+          "en": "Did you see the movie?",
+          "clip": "clips/7dc8f465f5b0.mp3"
         },
         {
           "fr": "Tu as bu un thé.",

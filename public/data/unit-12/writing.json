@@ -15,7 +15,8 @@
         },
         {
           "fr": "Si tu veux, on ira au cinéma.",
-          "en": "If you want, we’ll go to the movies."
+          "en": "If you want, we’ll go to the movies.",
+          "clip": "clips/13f0fba255e8.mp3"
         },
         {
           "fr": "Elle espère gagner plus d’argent.",
@@ -27,7 +28,8 @@
         },
         {
           "fr": "Tu devrais chercher un autre emploi.",
-          "en": "You should look for another job."
+          "en": "You should look for another job.",
+          "clip": "clips/a95f336fe5d4.mp3"
         }
       ]
     },
@@ -59,7 +61,8 @@
             "avoir, imagined",
             "aller, would",
             "être, future"
-          ]
+          ],
+          "clip": "clips/73439769ccb5.mp3"
         }
       ]
     },
@@ -90,7 +93,8 @@
           "from": "Je veux un autre emploi.",
           "change": "Make it polite: “would like”, with “aimer”.",
           "fr": "J’aimerais un autre emploi.",
-          "en": "I would like another job."
+          "en": "I would like another job.",
+          "clip": "clips/1727a73ad2e8.mp3"
         },
         {
           "from": "Si j’ai le temps, je viendrai.",

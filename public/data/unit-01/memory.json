@@ -12,7 +12,8 @@
         },
         {
           "fr": "un homme",
-          "en": "man"
+          "en": "man",
+          "clip": "clips/44c365d094d6.mp3"
         },
         {
           "fr": "une femme",
@@ -69,7 +70,8 @@
         {
           "fr": "Comment vous appelez-vous ?",
           "en": "What is your name? (polite)",
-          "audio": "audio/05.07/01.mp3"
+          "audio": "audio/05.07/01.mp3",
+          "clip": "clips/dc5757d8294b.mp3"
         },
         {
           "fr": "ça va mal",
@@ -150,7 +152,8 @@
           "en": "How are you, sir?",
           "prompt": "Comment ___-vous, monsieur ?",
           "answer": "allez",
-          "hint": "How are you, sir?"
+          "hint": "How are you, sir?",
+          "clip": "clips/dac092c58fea.mp3"
         },
         {
           "fr": "Bonne nuit, Paul !",

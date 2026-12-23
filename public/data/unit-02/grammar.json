@@ -117,7 +117,8 @@
         },
         {
           "fr": "Ce n’est pas un chat.",
-          "en": "That’s not a cat."
+          "en": "That’s not a cat.",
+          "clip": "clips/daa93b4b19a3.mp3"
         }
       ],
       "articles": [
@@ -236,7 +237,8 @@
         {
           "fr": "Les enfants ont soif.",
           "en": "The children are thirsty.",
-          "audio": "audio/02.11/07.mp3"
+          "audio": "audio/02.11/07.mp3",
+          "clip": "clips/c5a5b2098dda.mp3"
         },
         {
           "fr": "Il a vingt-cinq ans.",
@@ -293,7 +295,8 @@
         },
         {
           "fr": "Elle a peur des araignées.",
-          "en": "She’s afraid of spiders."
+          "en": "She’s afraid of spiders.",
+          "clip": "clips/ec42f0bc359e.mp3"
         }
       ],
       "articles": [
@@ -337,7 +340,8 @@
         },
         {
           "fr": "J’ai trois animaux.",
-          "en": "I have three animals."
+          "en": "I have three animals.",
+          "clip": "clips/6ac8c5e67b07.mp3"
         },
         {
           "fr": "Les nez sont rouges.",
@@ -416,7 +420,8 @@
       "examples": [
         {
           "fr": "Ils ont un chien.",
-          "en": "They have a dog."
+          "en": "They have a dog.",
+          "clip": "clips/ee93aebeadb0.mp3"
         },
         {
           "fr": "Ils sont français.",
@@ -426,7 +431,8 @@
         {
           "fr": "Elles ont des idées concrètes.",
           "en": "They have concrete ideas.",
-          "audio": "audio/02.10/08-answer.mp3"
+          "audio": "audio/02.10/08-answer.mp3",
+          "clip": "clips/1c1c69e92cec.mp3"
         }
       ],
       "articles": [

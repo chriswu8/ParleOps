@@ -8,7 +8,8 @@
       "items": [
         {
           "fr": "un accent",
-          "en": "accent mark"
+          "en": "accent mark",
+          "clip": "clips/c6ffaa8c2f1d.mp3"
         },
         {
           "fr": "une majuscule",
@@ -60,7 +61,8 @@
         },
         {
           "fr": "un accent aigu",
-          "en": "an acute accent"
+          "en": "an acute accent",
+          "clip": "clips/fbdd77eb2056.mp3"
         },
         {
           "fr": "le point d’interrogation",
@@ -154,7 +156,8 @@
           "en": "My first name is spelled with an acute accent.",
           "prompt": "Mon prénom s’écrit avec un accent ___.",
           "answer": "aigu",
-          "hint": "My first name is spelled with an acute accent."
+          "hint": "My first name is spelled with an acute accent.",
+          "clip": "clips/8187f0aea8e3.mp3"
         },
         {
           "fr": "Le mot « ça » prend une cédille.",

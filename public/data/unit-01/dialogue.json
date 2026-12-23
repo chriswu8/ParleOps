@@ -46,7 +46,8 @@
           "say": "koh-mah(n)-tah-lay-VOO"
         }
       ],
-      "audio": "audio/03.12/06.mp3"
+      "audio": "audio/03.12/06.mp3",
+      "clip": "clips/2095fe40845b.mp3"
     },
     {
       "speaker": "David",
@@ -136,7 +137,8 @@
           "say": "voo-ZET"
         }
       ],
-      "audio": "audio/02.03/08.mp3"
+      "audio": "audio/02.03/08.mp3",
+      "clip": "clips/ab12328c558d.mp3"
     },
     {
       "speaker": "David",
@@ -239,7 +241,8 @@
           "ipa": "sɛt‿ɛ̃n‿ami",
           "say": "seh-teh(n)-nah-MEE"
         }
-      ]
+      ],
+      "clip": "clips/abf37448ff7f.mp3"
     },
     {
       "speaker": "Marc",

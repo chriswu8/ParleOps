@@ -44,7 +44,8 @@
       "examples": [
         {
           "fr": "On a parlé de la pluie et du beau temps.",
-          "en": "We made small talk."
+          "en": "We made small talk.",
+          "clip": "clips/7cc920128750.mp3"
         },
         {
           "fr": "Ils parlent de la pluie et du beau temps.",
@@ -120,7 +121,8 @@
         },
         {
           "fr": "Ici, c’est elle qui fait la pluie et le beau temps.",
-          "en": "Here, she’s the one who calls the shots."
+          "en": "Here, she’s the one who calls the shots.",
+          "clip": "clips/3609bcc16ff1.mp3"
         }
       ],
       "lesson": "unit-16/vocabulary/faire-la-pluie-et-le-beau-temps"
@@ -138,7 +140,8 @@
         },
         {
           "fr": "On a d’autres chats à fouetter.",
-          "en": "We have better things to do."
+          "en": "We have better things to do.",
+          "clip": "clips/e20ee8435a3e.mp3"
         }
       ],
       "lesson": "unit-20/vocabulary/avoir-d-autres-chats-a-fouetter"
@@ -206,14 +209,17 @@
       "examples": [
         {
           "fr": "Elle a la tête dans les étoiles.",
-          "en": "She’s a dreamer."
+          "en": "She’s a dreamer.",
+          "clip": "clips/b3e7aa015706.mp3"
         },
         {
           "fr": "J’avais la tête dans les étoiles.",
-          "en": "I was in a dream."
+          "en": "I was in a dream.",
+          "clip": "clips/a8d6fa3c0c39.mp3"
         }
       ],
-      "lesson": "unit-18/vocabulary/avoir-la-tete-dans-les-etoiles"
+      "lesson": "unit-18/vocabulary/avoir-la-tete-dans-les-etoiles",
+      "clip": "clips/b32d049bf2b6.mp3"
     },
     {
       "fr": "Que faites-vous dans la vie ?",
@@ -319,7 +325,8 @@
         },
         {
           "fr": "On a du pain sur la planche ce mois-ci.",
-          "en": "We have our work cut out this month."
+          "en": "We have our work cut out this month.",
+          "clip": "clips/16df90eb9d07.mp3"
         }
       ],
       "lesson": "unit-19/vocabulary/avoir-du-pain-sur-la-planche"
@@ -369,14 +376,17 @@
       "examples": [
         {
           "fr": "Loin des yeux, loin du cœur, dit-on.",
-          "en": "Out of sight, out of mind, they say."
+          "en": "Out of sight, out of mind, they say.",
+          "clip": "clips/bc5cd21478db.mp3"
         },
         {
           "fr": "C’est triste : loin des yeux, loin du cœur.",
-          "en": "It’s sad: out of sight, out of mind."
+          "en": "It’s sad: out of sight, out of mind.",
+          "clip": "clips/d46d8d5b9a40.mp3"
         }
       ],
-      "lesson": "unit-20/vocabulary/loin-des-yeux-loin-du-coeur"
+      "lesson": "unit-20/vocabulary/loin-des-yeux-loin-du-coeur",
+      "clip": "clips/e099fd7112f0.mp3"
     },
     {
       "fr": "mettre les points sur les i",
@@ -387,14 +397,17 @@
       "examples": [
         {
           "fr": "Je vais mettre les points sur les i.",
-          "en": "I’m going to spell it out."
+          "en": "I’m going to spell it out.",
+          "clip": "clips/45fc492870ad.mp3"
         },
         {
           "fr": "Il a mis les points sur les i.",
-          "en": "He made things very clear."
+          "en": "He made things very clear.",
+          "clip": "clips/5cf702c5b3b1.mp3"
         }
       ],
-      "lesson": "unit-22/vocabulary/mettre-les-points-sur-les-i"
+      "lesson": "unit-22/vocabulary/mettre-les-points-sur-les-i",
+      "clip": "clips/a0d5ba88e9d9.mp3"
     },
     {
       "fr": "il fait un froid de canard",
@@ -441,14 +454,17 @@
       "examples": [
         {
           "fr": "Ça coûte les yeux de la tête !",
-          "en": "It costs an arm and a leg!"
+          "en": "It costs an arm and a leg!",
+          "clip": "clips/97089cdab012.mp3"
         },
         {
           "fr": "Son sac a coûté les yeux de la tête.",
-          "en": "Her bag cost a fortune."
+          "en": "Her bag cost a fortune.",
+          "clip": "clips/17fa4c21b0ef.mp3"
         }
       ],
-      "lesson": "unit-18/vocabulary/couter-les-yeux-de-la-tete"
+      "lesson": "unit-18/vocabulary/couter-les-yeux-de-la-tete",
+      "clip": "clips/9c9a96d42254.mp3"
     },
     {
       "fr": "chaque chose en son temps",
@@ -481,7 +497,8 @@
         },
         {
           "fr": "C’est un peu tiré par les cheveux.",
-          "en": "It’s a bit far-fetched."
+          "en": "It’s a bit far-fetched.",
+          "clip": "clips/9f2f4dfc974e.mp3"
         }
       ],
       "lesson": "unit-18/vocabulary/etre-tire-par-les-cheveux"
@@ -570,14 +587,17 @@
       "examples": [
         {
           "fr": "N’en fais pas tout un fromage !",
-          "en": "Don’t make a big deal of it!"
+          "en": "Don’t make a big deal of it!",
+          "clip": "clips/f5087247bae9.mp3"
         },
         {
           "fr": "Il en a fait tout un fromage.",
-          "en": "He made a big fuss about it."
+          "en": "He made a big fuss about it.",
+          "clip": "clips/d355a44e1b88.mp3"
         }
       ],
-      "lesson": "unit-19/vocabulary/en-faire-tout-un-fromage"
+      "lesson": "unit-19/vocabulary/en-faire-tout-un-fromage",
+      "clip": "clips/86cfe8ac1680.mp3"
     },
     {
       "fr": "être têtu comme une mule",
@@ -768,7 +788,8 @@
       "examples": [
         {
           "fr": "J’ai une peur bleue des araignées.",
-          "en": "I’m terrified of spiders."
+          "en": "I’m terrified of spiders.",
+          "clip": "clips/5fdb1a70923e.mp3"
         },
         {
           "fr": "Elle a une peur bleue de l’avion.",
@@ -840,14 +861,17 @@
       "examples": [
         {
           "fr": "Tiens, quand on parle du loup !",
-          "en": "Look, speak of the devil!"
+          "en": "Look, speak of the devil!",
+          "clip": "clips/3c4bbc7173c8.mp3"
         },
         {
           "fr": "Quand on parle du loup... bonjour Marc !",
-          "en": "Speak of the devil... hello Marc!"
+          "en": "Speak of the devil... hello Marc!",
+          "clip": "clips/8ddb55e9a0ac.mp3"
         }
       ],
-      "lesson": "unit-20/vocabulary/quand-on-parle-du-loup"
+      "lesson": "unit-20/vocabulary/quand-on-parle-du-loup",
+      "clip": "clips/eba548272b6b.mp3"
     },
     {
       "fr": "rouge comme une tomate",
@@ -912,14 +936,17 @@
       "examples": [
         {
           "fr": "J’en ai plein le dos !",
-          "en": "I’m fed up!"
+          "en": "I’m fed up!",
+          "clip": "clips/817f32200318.mp3"
         },
         {
           "fr": "Elle en a plein le dos de ce travail.",
-          "en": "She’s fed up with this job."
+          "en": "She’s fed up with this job.",
+          "clip": "clips/e42645d0e304.mp3"
         }
       ],
-      "lesson": "unit-18/vocabulary/en-avoir-plein-le-dos"
+      "lesson": "unit-18/vocabulary/en-avoir-plein-le-dos",
+      "clip": "clips/7540e651f67a.mp3"
     },
     {
       "fr": "revenir à ses moutons",
@@ -1091,14 +1118,17 @@
       "examples": [
         {
           "fr": "Il n’y a pas un chat dans la rue.",
-          "en": "There’s not a soul in the street."
+          "en": "There’s not a soul in the street.",
+          "clip": "clips/275c3538248e.mp3"
         },
         {
           "fr": "Il n’y avait pas un chat au café.",
-          "en": "The café was deserted."
+          "en": "The café was deserted.",
+          "clip": "clips/b4cc261f37f1.mp3"
         }
       ],
-      "lesson": "unit-20/vocabulary/il-n-y-a-pas-un-chat"
+      "lesson": "unit-20/vocabulary/il-n-y-a-pas-un-chat",
+      "clip": "clips/b3f80528e141.mp3"
     },
     {
       "fr": "avoir un faible pour",
@@ -1145,14 +1175,17 @@
       "examples": [
         {
           "fr": "Je fais des économies.",
-          "en": "I’m saving money."
+          "en": "I’m saving money.",
+          "clip": "clips/a444de7625be.mp3"
         },
         {
           "fr": "Nous faisons des économies pour le voyage.",
-          "en": "We’re saving money for the trip."
+          "en": "We’re saving money for the trip.",
+          "clip": "clips/4216e6841481.mp3"
         }
       ],
-      "lesson": "unit-06/vocabulary/faire-des-economies"
+      "lesson": "unit-06/vocabulary/faire-des-economies",
+      "clip": "clips/90eceec45d72.mp3"
     },
     {
       "fr": "faire une promenade",
@@ -1253,7 +1286,8 @@
       "examples": [
         {
           "fr": "On est dans le pétrin !",
-          "en": "We’re in a jam!"
+          "en": "We’re in a jam!",
+          "clip": "clips/55335bb5bcca.mp3"
         },
         {
           "fr": "Il est encore dans le pétrin.",
@@ -1329,7 +1363,8 @@
         },
         {
           "fr": "Nous avons de la chance.",
-          "en": "We’re lucky."
+          "en": "We’re lucky.",
+          "clip": "clips/e7a2f520f51e.mp3"
         }
       ],
       "lesson": "unit-02/vocabulary/avoir-de-la-chance"
@@ -1379,14 +1414,17 @@
       "examples": [
         {
           "fr": "Toutes mes excuses pour ce retard.",
-          "en": "My apologies for this delay."
+          "en": "My apologies for this delay.",
+          "clip": "clips/0c5927e707bf.mp3"
         },
         {
           "fr": "Je vous présente toutes mes excuses.",
-          "en": "I offer you my apologies."
+          "en": "I offer you my apologies.",
+          "clip": "clips/6c7da4f45f01.mp3"
         }
       ],
-      "lesson": "unit-15/vocabulary/toutes-mes-excuses"
+      "lesson": "unit-15/vocabulary/toutes-mes-excuses",
+      "clip": "clips/caca7c18555b.mp3"
     },
     {
       "fr": "ce n’est pas grave",
@@ -1415,7 +1453,8 @@
       "examples": [
         {
           "fr": "Son oncle a le bras long.",
-          "en": "Her uncle has connections."
+          "en": "Her uncle has connections.",
+          "clip": "clips/f87ec08ee106.mp3"
         },
         {
           "fr": "Il faut avoir le bras long.",
@@ -1487,14 +1526,17 @@
       "examples": [
         {
           "fr": "Comment allez-vous ce matin ?",
-          "en": "How are you this morning?"
+          "en": "How are you this morning?",
+          "clip": "clips/df51a281dc11.mp3"
         },
         {
           "fr": "Bonjour, madame, comment allez-vous ?",
-          "en": "Hello, how are you?"
+          "en": "Hello, how are you?",
+          "clip": "clips/4151d033731a.mp3"
         }
       ],
-      "lesson": "unit-01/vocabulary/comment-vous-appelez-vous"
+      "lesson": "unit-01/vocabulary/comment-vous-appelez-vous",
+      "clip": "clips/b651235267ec.mp3"
     },
     {
       "fr": "ne plus en pouvoir",
@@ -1631,14 +1673,17 @@
       "examples": [
         {
           "fr": "De temps en temps, on allait à la mer.",
-          "en": "From time to time, we went to the sea."
+          "en": "From time to time, we went to the sea.",
+          "clip": "clips/b08562f7a912.mp3"
         },
         {
           "fr": "Je le vois de temps en temps.",
-          "en": "I see him from time to time."
+          "en": "I see him from time to time.",
+          "clip": "clips/f288ecfbe2f9.mp3"
         }
       ],
-      "lesson": "unit-11/vocabulary/de-temps-en-temps"
+      "lesson": "unit-11/vocabulary/de-temps-en-temps",
+      "clip": "clips/a80a6e8c922f.mp3"
     },
     {
       "fr": "à cette époque-là",
@@ -1667,14 +1712,17 @@
       "examples": [
         {
           "fr": "David se fait des amis facilement.",
-          "en": "David makes friends easily."
+          "en": "David makes friends easily.",
+          "clip": "clips/035d37c6104e.mp3"
         },
         {
           "fr": "Comment se faire des amis ici ?",
-          "en": "How do you make friends here?"
+          "en": "How do you make friends here?",
+          "clip": "clips/2323fee4c2bc.mp3"
         }
       ],
-      "lesson": "unit-13/vocabulary/se-faire-des-amis"
+      "lesson": "unit-13/vocabulary/se-faire-des-amis",
+      "clip": "clips/21f859eafb23.mp3"
     },
     {
       "fr": "il vaut mieux que",
@@ -1721,14 +1769,17 @@
       "examples": [
         {
           "fr": "J’en ai marre de la pluie.",
-          "en": "I’m fed up with the rain."
+          "en": "I’m fed up with the rain.",
+          "clip": "clips/b38afc4f4f50.mp3"
         },
         {
           "fr": "Elle en a marre d’attendre.",
-          "en": "She’s fed up with waiting."
+          "en": "She’s fed up with waiting.",
+          "clip": "clips/ea17255b99da.mp3"
         }
       ],
-      "lesson": "unit-15/vocabulary/en-avoir-marre-de"
+      "lesson": "unit-15/vocabulary/en-avoir-marre-de",
+      "clip": "clips/8f2f68482332.mp3"
     },
     {
       "fr": "un coup de foudre",
@@ -1883,14 +1934,17 @@
       "examples": [
         {
           "fr": "Elle fait des achats en ville.",
-          "en": "She’s shopping in town."
+          "en": "She’s shopping in town.",
+          "clip": "clips/0d97b5a47727.mp3"
         },
         {
           "fr": "J’ai des achats à faire.",
-          "en": "I have some shopping to do."
+          "en": "I have some shopping to do.",
+          "clip": "clips/e98de0537177.mp3"
         }
       ],
-      "lesson": "unit-06/vocabulary/faire-des-achats"
+      "lesson": "unit-06/vocabulary/faire-des-achats",
+      "clip": "clips/1c80ddc038b5.mp3"
     },
     {
       "fr": "faire la cuisine",
@@ -1992,7 +2046,8 @@
       "examples": [
         {
           "fr": "Merci mille fois pour ton aide.",
-          "en": "Thanks a million for your help."
+          "en": "Thanks a million for your help.",
+          "clip": "clips/0b28b8f7b9ff.mp3"
         },
         {
           "fr": "Merci mille fois !",
@@ -2032,7 +2087,8 @@
         },
         {
           "fr": "Les enfants ont une faim de loup.",
-          "en": "The children are starving."
+          "en": "The children are starving.",
+          "clip": "clips/77175fdf162b.mp3"
         }
       ],
       "lesson": "unit-19/vocabulary/une-faim-de-loup"
@@ -2086,7 +2142,8 @@
         },
         {
           "fr": "Nous rendons visite à nos amis.",
-          "en": "We’re visiting our friends."
+          "en": "We’re visiting our friends.",
+          "clip": "clips/2d2461f7703f.mp3"
         }
       ],
       "lesson": "unit-03/vocabulary/rendre-visite-a"
@@ -2192,11 +2249,13 @@
       "examples": [
         {
           "fr": "Nous allons faire un voyage.",
-          "en": "We’re going to take a trip."
+          "en": "We’re going to take a trip.",
+          "clip": "clips/b8919e263fea.mp3"
         },
         {
           "fr": "Ils font un voyage en Italie.",
-          "en": "They’re taking a trip to Italy."
+          "en": "They’re taking a trip to Italy.",
+          "clip": "clips/fcb460d0db45.mp3"
         }
       ],
       "lesson": "unit-06/vocabulary/faire-un-voyage"
@@ -2318,7 +2377,8 @@
       "examples": [
         {
           "fr": "On a perdu du temps.",
-          "en": "We wasted time."
+          "en": "We wasted time.",
+          "clip": "clips/83d56ecbf67d.mp3"
         },
         {
           "fr": "Ne perds pas de temps !",
@@ -2336,14 +2396,17 @@
       "examples": [
         {
           "fr": "Merci ! Je vous en prie.",
-          "en": "Thank you! You’re welcome."
+          "en": "Thank you! You’re welcome.",
+          "clip": "clips/d37653adb6b7.mp3"
         },
         {
           "fr": "Entrez, je vous en prie.",
-          "en": "Please, come in."
+          "en": "Please, come in.",
+          "clip": "clips/9f509c14da68.mp3"
         }
       ],
-      "lesson": "unit-15/vocabulary/je-vous-en-prie"
+      "lesson": "unit-15/vocabulary/je-vous-en-prie",
+      "clip": "clips/1c033b33e465.mp3"
     },
     {
       "fr": "avoir la flemme",
@@ -2448,7 +2511,8 @@
         },
         {
           "fr": "On est tombés en panne d’essence.",
-          "en": "We ran out of gas."
+          "en": "We ran out of gas.",
+          "clip": "clips/ffea73661645.mp3"
         }
       ],
       "lesson": "unit-19/vocabulary/tomber-en-panne"
@@ -2484,7 +2548,8 @@
         },
         {
           "fr": "Elle a le cafard quand il pleut.",
-          "en": "She feels down when it rains."
+          "en": "She feels down when it rains.",
+          "clip": "clips/40ddaf152543.mp3"
         }
       ],
       "lesson": "unit-20/vocabulary/avoir-le-cafard"
@@ -2589,14 +2654,17 @@
       "examples": [
         {
           "fr": "Tu es en avance !",
-          "en": "You’re early!"
+          "en": "You’re early!",
+          "clip": "clips/7a6bcb98980e.mp3"
         },
         {
           "fr": "Je suis souvent en avance.",
-          "en": "I’m often early."
+          "en": "I’m often early.",
+          "clip": "clips/78cd22e0b408.mp3"
         }
       ],
-      "lesson": "unit-02/vocabulary/etre-en-avance"
+      "lesson": "unit-02/vocabulary/etre-en-avance",
+      "clip": "clips/534034cd0094.mp3"
     },
     {
       "fr": "être de retour",
@@ -2625,14 +2693,17 @@
       "examples": [
         {
           "fr": "Je vais sortir tout à l’heure.",
-          "en": "I’m going out in a little while."
+          "en": "I’m going out in a little while.",
+          "clip": "clips/b46fc760f745.mp3"
         },
         {
           "fr": "À tout à l’heure !",
-          "en": "See you later!"
+          "en": "See you later!",
+          "clip": "clips/76a2ff42da4f.mp3"
         }
       ],
-      "lesson": "unit-06/vocabulary/tout-a-l-heure"
+      "lesson": "unit-06/vocabulary/tout-a-l-heure",
+      "clip": "clips/bbda2018f31b.mp3"
     },
     {
       "fr": "faire le plein",
@@ -2881,14 +2952,17 @@
       "examples": [
         {
           "fr": "Elle est aux anges !",
-          "en": "She’s over the moon!"
+          "en": "She’s over the moon!",
+          "clip": "clips/3f97e797631e.mp3"
         },
         {
           "fr": "J’étais aux anges.",
-          "en": "I was over the moon."
+          "en": "I was over the moon.",
+          "clip": "clips/9887e5df3094.mp3"
         }
       ],
-      "lesson": "unit-22/vocabulary/etre-aux-anges"
+      "lesson": "unit-22/vocabulary/etre-aux-anges",
+      "clip": "clips/714f677c266e.mp3"
     },
     {
       "fr": "en avoir assez",
@@ -2899,14 +2973,17 @@
       "examples": [
         {
           "fr": "J’en ai assez !",
-          "en": "I’ve had enough!"
+          "en": "I’ve had enough!",
+          "clip": "clips/aabaf89bba60.mp3"
         },
         {
           "fr": "Il en a assez de ce travail.",
-          "en": "He’s had enough of this job."
+          "en": "He’s had enough of this job.",
+          "clip": "clips/f95ecd7e0cfd.mp3"
         }
       ],
-      "lesson": "unit-18/grammar/set-phrases-with-en"
+      "lesson": "unit-18/grammar/set-phrases-with-en",
+      "clip": "clips/722b86f1d08c.mp3"
     },
     {
       "fr": "avoir sommeil",
@@ -2921,7 +2998,8 @@
         },
         {
           "fr": "Les enfants ont sommeil.",
-          "en": "The children are sleepy."
+          "en": "The children are sleepy.",
+          "clip": "clips/d8afb1f87246.mp3"
         }
       ],
       "lesson": "unit-02/vocabulary/avoir-sommeil"
@@ -2972,11 +3050,13 @@
         {
           "fr": "Il fait froid. Je couvre les enfants.",
           "en": "It’s cold. I’m covering the children.",
-          "audio": "audio/08.05/14.mp3"
+          "audio": "audio/08.05/14.mp3",
+          "clip": "clips/2830edbe03fa.mp3"
         },
         {
           "fr": "Il fait froid en hiver.",
-          "en": "It’s cold in winter."
+          "en": "It’s cold in winter.",
+          "clip": "clips/367983343008.mp3"
         }
       ],
       "lesson": "unit-06/vocabulary/il-fait-froid"
@@ -2991,11 +3071,13 @@
         {
           "fr": "Quels vêtements portez-vous quand il fait chaud ?",
           "en": "What clothes do you wear when it’s hot?",
-          "audio": "audio/06.14/04-question.mp3"
+          "audio": "audio/06.14/04-question.mp3",
+          "clip": "clips/2cd85c3d7f4e.mp3"
         },
         {
           "fr": "Il fait chaud en été.",
-          "en": "It’s hot in summer."
+          "en": "It’s hot in summer.",
+          "clip": "clips/9ec932fcc49d.mp3"
         }
       ],
       "lesson": "unit-06/vocabulary/il-fait-chaud"
@@ -3100,14 +3182,16 @@
       "examples": [
         {
           "fr": "Rouge ou bleu, ça m’est égal.",
-          "en": "Red or blue, I don’t mind."
+          "en": "Red or blue, I don’t mind.",
+          "clip": "clips/dc097d82584c.mp3"
         },
         {
           "fr": "Ça m’est complètement égal.",
           "en": "I don’t care at all."
         }
       ],
-      "lesson": "unit-15/vocabulary/ca-m-est-egal"
+      "lesson": "unit-15/vocabulary/ca-m-est-egal",
+      "clip": "clips/93ff6156ed6f.mp3"
     },
     {
       "fr": "félicitations",
@@ -3118,7 +3202,8 @@
       "examples": [
         {
           "fr": "Félicitations pour ton examen !",
-          "en": "Congratulations on your exam!"
+          "en": "Congratulations on your exam!",
+          "clip": "clips/2dbb2d4577a4.mp3"
         },
         {
           "fr": "Toutes nos félicitations !",
@@ -3534,14 +3619,17 @@
       "examples": [
         {
           "fr": "Je m’en occupe.",
-          "en": "I’ll take care of it."
+          "en": "I’ll take care of it.",
+          "clip": "clips/fe1c652385aa.mp3"
         },
         {
           "fr": "Qui s’en occupe ?",
-          "en": "Who’s taking care of it?"
+          "en": "Who’s taking care of it?",
+          "clip": "clips/9bf0953e93e2.mp3"
         }
       ],
-      "lesson": "unit-18/vocabulary/s-en-occuper"
+      "lesson": "unit-18/vocabulary/s-en-occuper",
+      "clip": "clips/04ebb6467d0b.mp3"
     },
     {
       "fr": "en vouloir à",
@@ -3627,14 +3715,17 @@
       "examples": [
         {
           "fr": "demain, c’est-à-dire lundi",
-          "en": "tomorrow, that is to say Monday"
+          "en": "tomorrow, that is to say Monday",
+          "clip": "clips/f7b8fbdcb12d.mp3"
         },
         {
           "fr": "C’est-à-dire ?",
-          "en": "Meaning?"
+          "en": "Meaning?",
+          "clip": "clips/2ed05fae8975.mp3"
         }
       ],
-      "lesson": "unit-19/vocabulary/c-est-a-dire"
+      "lesson": "unit-19/vocabulary/c-est-a-dire",
+      "clip": "clips/a7c9adc064b9.mp3"
     },
     {
       "fr": "le lendemain",
@@ -3703,7 +3794,8 @@
         },
         {
           "fr": "De quoi s’agit-il ? Il s’agit de ton frère.",
-          "en": "What’s it about? It’s about your brother."
+          "en": "What’s it about? It’s about your brother.",
+          "clip": "clips/d2fd65e4c801.mp3"
         }
       ],
       "lesson": "unit-16/grammar/il-with-no-one-behind-it"
@@ -3916,14 +4008,17 @@
       "examples": [
         {
           "fr": "Vous avez tout à fait raison.",
-          "en": "You’re absolutely right."
+          "en": "You’re absolutely right.",
+          "clip": "clips/2cebbf3d53cd.mp3"
         },
         {
           "fr": "Tout à fait !",
-          "en": "Absolutely!"
+          "en": "Absolutely!",
+          "clip": "clips/d8ce3045a1d9.mp3"
         }
       ],
-      "lesson": "unit-15/vocabulary/tout-a-fait"
+      "lesson": "unit-15/vocabulary/tout-a-fait",
+      "clip": "clips/f2d3892ae83e.mp3"
     },
     {
       "fr": "pas du tout",
@@ -3953,11 +4048,13 @@
       "examples": [
         {
           "fr": "Où est-il ? Aucune idée.",
-          "en": "Where is he? No idea."
+          "en": "Where is he? No idea.",
+          "clip": "clips/19d2a229b495.mp3"
         },
         {
           "fr": "Je n’en ai aucune idée.",
-          "en": "I have no idea."
+          "en": "I have no idea.",
+          "clip": "clips/87ba062847bd.mp3"
         }
       ],
       "lesson": "unit-15/vocabulary/aucune-idee"
@@ -4007,14 +4104,17 @@
       "examples": [
         {
           "fr": "Tout à coup, il s’est levé.",
-          "en": "Suddenly he stood up."
+          "en": "Suddenly he stood up.",
+          "clip": "clips/4764447df160.mp3"
         },
         {
           "fr": "Tout à coup, la lumière s’est éteinte.",
-          "en": "Suddenly the light went out."
+          "en": "Suddenly the light went out.",
+          "clip": "clips/0bb5fe43382a.mp3"
         }
       ],
-      "lesson": "unit-16/vocabulary/tout-a-coup"
+      "lesson": "unit-16/vocabulary/tout-a-coup",
+      "clip": "clips/49e63bd922cc.mp3"
     },
     {
       "fr": "faire venir",
@@ -4025,7 +4125,8 @@
       "examples": [
         {
           "fr": "On a fait venir un médecin.",
-          "en": "We sent for a doctor."
+          "en": "We sent for a doctor.",
+          "clip": "clips/5471dcf0ce53.mp3"
         },
         {
           "fr": "Fais venir le plombier.",
@@ -4154,7 +4255,8 @@
       "examples": [
         {
           "fr": "Le musée ouvre à partir de dix heures.",
-          "en": "The museum opens from ten on."
+          "en": "The museum opens from ten on.",
+          "clip": "clips/f4141155b59e.mp3"
         },
         {
           "fr": "à partir de demain",
@@ -4191,7 +4293,8 @@
         {
           "fr": "Nous avons faim ! Nous avons envie de déjeuner.",
           "en": "We’re hungry! We feel like having lunch.",
-          "audio": "audio/02.11/05.mp3"
+          "audio": "audio/02.11/05.mp3",
+          "clip": "clips/179e918042de.mp3"
         },
         {
           "fr": "Tu as faim ?",
@@ -4210,7 +4313,8 @@
         {
           "fr": "Les enfants ont soif.",
           "en": "The children are thirsty.",
-          "audio": "audio/02.11/07.mp3"
+          "audio": "audio/02.11/07.mp3",
+          "clip": "clips/c5a5b2098dda.mp3"
         },
         {
           "fr": "J’ai soif.",
@@ -4232,7 +4336,8 @@
         },
         {
           "fr": "Ils ont tort.",
-          "en": "They’re wrong."
+          "en": "They’re wrong.",
+          "clip": "clips/13681f10a834.mp3"
         }
       ],
       "lesson": "unit-02/vocabulary/avoir-tort"
@@ -4301,11 +4406,13 @@
       "examples": [
         {
           "fr": "On est en retard à cause de la neige.",
-          "en": "We’re late because of the snow."
+          "en": "We’re late because of the snow.",
+          "clip": "clips/5d59edc5fcd5.mp3"
         },
         {
           "fr": "C’est à cause de toi !",
-          "en": "It’s because of you!"
+          "en": "It’s because of you!",
+          "clip": "clips/6bed0ed42f0b.mp3"
         }
       ],
       "lesson": "unit-16/vocabulary/a-cause-de"
@@ -4365,7 +4472,8 @@
           "en": "Go away!"
         }
       ],
-      "lesson": "unit-18/vocabulary/s-en-aller"
+      "lesson": "unit-18/vocabulary/s-en-aller",
+      "clip": "clips/8c1ab9d2ce25.mp3"
     },
     {
       "fr": "s’en faire",
@@ -4394,14 +4502,17 @@
       "examples": [
         {
           "fr": "À mon avis, il a tort.",
-          "en": "In my opinion, he’s wrong."
+          "en": "In my opinion, he’s wrong.",
+          "clip": "clips/a9f2e53d86b6.mp3"
         },
         {
           "fr": "À mon avis, c’est trop cher.",
-          "en": "In my opinion, it’s too expensive."
+          "en": "In my opinion, it’s too expensive.",
+          "clip": "clips/21b497c3ecbe.mp3"
         }
       ],
-      "lesson": "unit-19/vocabulary/a-mon-avis"
+      "lesson": "unit-19/vocabulary/a-mon-avis",
+      "clip": "clips/b0a324437e07.mp3"
     },
     {
       "fr": "d’ailleurs",
@@ -4742,7 +4853,8 @@
         },
         {
           "fr": "Tant qu’il pleut, on attend.",
-          "en": "As long as it’s raining, we wait."
+          "en": "As long as it’s raining, we wait.",
+          "clip": "clips/13c278eb85e2.mp3"
         }
       ],
       "lesson": "unit-17/vocabulary/tant-que"
@@ -4887,7 +4999,8 @@
         },
         {
           "fr": "Grâce au train, on arrive tôt.",
-          "en": "Thanks to the train, we get in early."
+          "en": "Thanks to the train, we get in early.",
+          "clip": "clips/6d3c228da126.mp3"
         }
       ],
       "lesson": "unit-16/vocabulary/grace-a"
@@ -4919,14 +5032,17 @@
       "examples": [
         {
           "fr": "Quant à moi, je reste.",
-          "en": "As for me, I’m staying."
+          "en": "As for me, I’m staying.",
+          "clip": "clips/2e624d085749.mp3"
         },
         {
           "fr": "Quant au prix, on verra.",
-          "en": "As for the price, we’ll see."
+          "en": "As for the price, we’ll see.",
+          "clip": "clips/354a8fa544f5.mp3"
         }
       ],
-      "lesson": "unit-22/vocabulary/quant-a"
+      "lesson": "unit-22/vocabulary/quant-a",
+      "clip": "clips/19942b7f99bb.mp3"
     },
     {
       "fr": "il faut",
@@ -4955,14 +5071,17 @@
       "examples": [
         {
           "fr": "Tu es prêt ? On y va !",
-          "en": "Ready? Let’s go!"
+          "en": "Ready? Let’s go!",
+          "clip": "clips/eb62834cd80c.mp3"
         },
         {
           "fr": "On y va à pied.",
-          "en": "We’re walking there."
+          "en": "We’re walking there.",
+          "clip": "clips/ef3a5f6c9bc2.mp3"
         }
       ],
-      "lesson": "unit-18/grammar/set-phrases-with-y"
+      "lesson": "unit-18/grammar/set-phrases-with-y",
+      "clip": "clips/6a7327f23c14.mp3"
     },
     {
       "fr": "en fait",
@@ -5080,15 +5199,18 @@
       "examples": [
         {
           "fr": "Vas-y, essaie !",
-          "en": "Go on, try!"
+          "en": "Go on, try!",
+          "clip": "clips/4c153a01eed2.mp3"
         },
         {
           "fr": "Vas-y, je t’écoute.",
-          "en": "Go ahead, I’m listening."
+          "en": "Go ahead, I’m listening.",
+          "clip": "clips/764c7e99297f.mp3"
         }
       ],
       "lesson": "unit-18/grammar/set-phrases-with-y",
-      "audio": "audio/11.12/07-question.mp3"
+      "audio": "audio/11.12/07-question.mp3",
+      "clip": "clips/a34275326943.mp3"
     },
     {
       "fr": "d’ici",

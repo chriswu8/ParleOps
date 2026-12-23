@@ -8,7 +8,8 @@
       "items": [
         {
           "fr": "un avenir",
-          "en": "future"
+          "en": "future",
+          "clip": "clips/dbfac7bb8fc9.mp3"
         },
         {
           "fr": "un rêve",
@@ -24,7 +25,8 @@
         },
         {
           "fr": "un emploi",
-          "en": "job"
+          "en": "job",
+          "clip": "clips/46522b3be14a.mp3"
         },
         {
           "fr": "une nouvelle",
@@ -72,7 +74,8 @@
         },
         {
           "fr": "peut-être",
-          "en": "maybe"
+          "en": "maybe",
+          "clip": "clips/102a53a0d334.mp3"
         },
         {
           "fr": "quelque chose",
@@ -215,7 +218,8 @@
           "en": "I haven’t finished yet.",
           "prompt": "Je n’ai pas ___ fini.",
           "answer": "encore",
-          "hint": "I haven’t finished yet."
+          "hint": "I haven’t finished yet.",
+          "clip": "clips/9494a1b72e9c.mp3"
         }
       ]
     }

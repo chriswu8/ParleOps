@@ -25,7 +25,8 @@
             "5:45",
             "6:45"
           ],
-          "audio": "audio/04.07/01-answer.mp3"
+          "audio": "audio/04.07/01-answer.mp3",
+          "clip": "clips/5c933309a36c.mp3"
         },
         {
           "fr": "Il est neuf heures vingt.",
@@ -36,7 +37,8 @@
             "8:40",
             "9:20"
           ],
-          "audio": "audio/04.07/06-question.mp3"
+          "audio": "audio/04.07/06-question.mp3",
+          "clip": "clips/a839db751575.mp3"
         },
         {
           "fr": "Il est midi et demi.",
@@ -58,7 +60,8 @@
             "9:50",
             "10:50"
           ],
-          "audio": "audio/04.07/06-answer.mp3"
+          "audio": "audio/04.07/06-answer.mp3",
+          "clip": "clips/010215eaf6f7.mp3"
         },
         {
           "fr": "Il va faire mauvais demain.",
@@ -94,7 +97,8 @@
             "We drive slowly when it snows."
           ],
           "choiceLang": "en",
-          "audio": "audio/08.06/06.mp3"
+          "audio": "audio/08.06/06.mp3",
+          "clip": "clips/211a94901573.mp3"
         }
       ]
     },
@@ -125,21 +129,24 @@
           "prompt": "Il est six heures ___ le quart.",
           "answer": "moins",
           "hint": "It’s quarter to six.",
-          "audio": "audio/04.07/01-answer.mp3"
+          "audio": "audio/04.07/01-answer.mp3",
+          "clip": "clips/5c933309a36c.mp3"
         },
         {
           "fr": "Quelle heure est-il ?",
           "en": "What time is it?",
           "prompt": "Quelle ___ est-il ?",
           "answer": "heure",
-          "hint": "What time is it?"
+          "hint": "What time is it?",
+          "clip": "clips/8ed039f5a37e.mp3"
         },
         {
           "fr": "Il fait froid en hiver.",
           "en": "It’s cold in winter.",
           "prompt": "Il ___ froid en hiver.",
           "answer": "fait",
-          "hint": "It’s cold in winter."
+          "hint": "It’s cold in winter.",
+          "clip": "clips/367983343008.mp3"
         },
         {
           "fr": "Je vais arriver cet après-midi.",
@@ -163,7 +170,8 @@
           "prompt": "Que mettez-vous quand il ___ ?",
           "answer": "pleut",
           "hint": "What do you wear when it rains?",
-          "audio": "audio/07.04/04.mp3"
+          "audio": "audio/07.04/04.mp3",
+          "clip": "clips/d7617156fbb9.mp3"
         }
       ]
     },
@@ -176,19 +184,22 @@
           "fr": "Il est deux heures.",
           "en": "It’s two o’clock.",
           "tip": "Link with a z: duh-ZUHR.",
-          "audio": "audio/04.07/04-answer.mp3"
+          "audio": "audio/04.07/04-answer.mp3",
+          "clip": "clips/5df04f4771c3.mp3"
         },
         {
           "fr": "Il est neuf heures vingt.",
           "en": "It’s twenty past nine.",
           "tip": "The f becomes a v: nuh-VUHR.",
-          "audio": "audio/04.07/06-question.mp3"
+          "audio": "audio/04.07/06-question.mp3",
+          "clip": "clips/a839db751575.mp3"
         },
         {
           "fr": "Quel temps fait-il aujourd’hui ?",
           "en": "What’s the weather like today?",
           "tip": "Temps is just TAH(N).",
-          "audio": "audio/06.14/03-question.mp3"
+          "audio": "audio/06.14/03-question.mp3",
+          "clip": "clips/b99e3c29af53.mp3"
         },
         {
           "fr": "Aujourd’hui, il fait beau, mais il fait frais.",
@@ -212,7 +223,8 @@
           "fr": "Nous conduisons lentement quand il neige.",
           "en": "We drive slowly when it snows.",
           "tip": "Link quand and il with a t sound: kah(n)-TEEL.",
-          "audio": "audio/08.06/06.mp3"
+          "audio": "audio/08.06/06.mp3",
+          "clip": "clips/211a94901573.mp3"
         },
         {
           "fr": "Tu veux faire une promenade avec nous ?",

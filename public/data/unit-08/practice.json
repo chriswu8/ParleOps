@@ -47,7 +47,8 @@
             "moins",
             "aussi"
           ],
-          "audio": "audio/10.07/07.mp3"
+          "audio": "audio/10.07/07.mp3",
+          "clip": "clips/517a82486cd7.mp3"
         },
         {
           "fr": "des chaussures rouges",
@@ -70,7 +71,8 @@
             "They are the same size."
           ],
           "choiceLang": "en",
-          "audio": "audio/10.07/04.mp3"
+          "audio": "audio/10.07/04.mp3",
+          "clip": "clips/2be96ff64879.mp3"
         },
         {
           "fr": "Tu paies le déjeuner.",
@@ -195,13 +197,15 @@
           "fr": "Je pense que Monique est plus âgée que Martine.",
           "en": "I think Monique is older than Martine.",
           "tip": "Link plus and âgée with a z: plew-zah-ZHAY.",
-          "audio": "audio/10.07/12.mp3"
+          "audio": "audio/10.07/12.mp3",
+          "clip": "clips/cf01d1e4eb7b.mp3"
         },
         {
           "fr": "Les rues sont moins larges que les avenues.",
           "en": "The streets are less wide than the avenues.",
           "tip": "Rues has the French u. Moins is MWEH(N).",
-          "audio": "audio/10.07/07.mp3"
+          "audio": "audio/10.07/07.mp3",
+          "clip": "clips/517a82486cd7.mp3"
         },
         {
           "fr": "Qu’achètes-tu ?",

@@ -27,7 +27,8 @@
         },
         {
           "fr": "Nous avons fait venir le médecin.",
-          "en": "We sent for the doctor."
+          "en": "We sent for the doctor.",
+          "clip": "clips/6e713ef2e4d3.mp3"
         }
       ]
     },
@@ -59,7 +60,8 @@
             "take (a person) along",
             "let, a command to a friend",
             "don’t worry"
-          ]
+          ],
+          "clip": "clips/560fc33599af.mp3"
         }
       ]
     },
@@ -96,7 +98,8 @@
           "from": "Je m’en vais.",
           "change": "Start with “Nous”.",
           "fr": "Nous nous en allons.",
-          "en": "We are leaving."
+          "en": "We are leaving.",
+          "clip": "clips/c5a685b5b8ea.mp3"
         },
         {
           "from": "Je fais entrer les invités.",

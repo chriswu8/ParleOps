@@ -346,7 +346,8 @@
             {
               "fr": "Combien de petits pains veulent-elles ?",
               "en": "How many rolls do they want?",
-              "audio": "audio/09.04/12.mp3"
+              "audio": "audio/09.04/12.mp3",
+              "clip": "clips/beb980581560.mp3"
             },
             {
               "fr": "C’est combien ?",
@@ -368,7 +369,8 @@
             {
               "fr": "une paire de chaussures : cent dix euros",
               "en": "a pair of shoes: a hundred and ten euros",
-              "audio": "audio/04.03/04.mp3"
+              "audio": "audio/04.03/04.mp3",
+              "clip": "clips/20c4dca75801.mp3"
             },
             {
               "fr": "Ça coûte cent dollars.",
@@ -461,7 +463,8 @@
           "examples": [
             {
               "fr": "Je porte un manteau en hiver.",
-              "en": "I wear a coat in winter."
+              "en": "I wear a coat in winter.",
+              "clip": "clips/c0c83d459064.mp3"
             },
             {
               "fr": "Elle porte des lunettes.",
@@ -483,7 +486,8 @@
             {
               "fr": "Que mettez-vous quand il pleut ?",
               "en": "What do you put on when it rains?",
-              "audio": "audio/07.04/04.mp3"
+              "audio": "audio/07.04/04.mp3",
+              "clip": "clips/d7617156fbb9.mp3"
             },
             {
               "fr": "Je mets mon chapeau.",
@@ -533,7 +537,8 @@
             {
               "fr": "Je pense que Monique est plus âgée que Martine.",
               "en": "I think Monique is older than Martine.",
-              "audio": "audio/10.07/12.mp3"
+              "audio": "audio/10.07/12.mp3",
+              "clip": "clips/cf01d1e4eb7b.mp3"
             },
             {
               "fr": "C’est plus cher.",
@@ -555,7 +560,8 @@
             {
               "fr": "Les rues sont moins larges que les avenues.",
               "en": "The streets are less wide than the avenues.",
-              "audio": "audio/10.07/07.mp3"
+              "audio": "audio/10.07/07.mp3",
+              "clip": "clips/517a82486cd7.mp3"
             },
             {
               "fr": "C’est moins cher.",
@@ -752,7 +758,8 @@
           "examples": [
             {
               "fr": "Il porte un short en hiver !",
-              "en": "He wears shorts in winter!"
+              "en": "He wears shorts in winter!",
+              "clip": "clips/a90e5d25cf10.mp3"
             },
             {
               "fr": "un short bleu",
@@ -1220,7 +1227,8 @@
           "examples": [
             {
               "fr": "un bracelet en or",
-              "en": "a gold bracelet"
+              "en": "a gold bracelet",
+              "clip": "clips/10225728c1c3.mp3"
             },
             {
               "fr": "Ce bracelet coûte cher.",
@@ -1264,11 +1272,13 @@
           "examples": [
             {
               "fr": "Mon appareil-photo est vieux.",
-              "en": "My camera is old."
+              "en": "My camera is old.",
+              "clip": "clips/d7171d71d4f8.mp3"
             },
             {
               "fr": "un appareil-photo japonais",
-              "en": "a Japanese camera"
+              "en": "a Japanese camera",
+              "clip": "clips/462c3cc49d62.mp3"
             }
           ]
         },
@@ -1780,7 +1790,8 @@
             },
             {
               "fr": "J’achète deux éponges.",
-              "en": "I’m buying two sponges."
+              "en": "I’m buying two sponges.",
+              "clip": "clips/ce5c15208e8e.mp3"
             }
           ]
         },
@@ -1868,7 +1879,8 @@
             },
             {
               "fr": "Vous avez des tampons ?",
-              "en": "Do you have tampons?"
+              "en": "Do you have tampons?",
+              "clip": "clips/aa19ff063301.mp3"
             }
           ]
         },
@@ -1960,7 +1972,8 @@
             },
             {
               "fr": "Nous annonçons la nouvelle.",
-              "en": "We’re announcing the news."
+              "en": "We’re announcing the news.",
+              "clip": "clips/f5a10593da0b.mp3"
             }
           ]
         },
@@ -1981,7 +1994,8 @@
             },
             {
               "fr": "Nous avançons lentement.",
-              "en": "We’re moving forward slowly."
+              "en": "We’re moving forward slowly.",
+              "clip": "clips/79f177a4d2cb.mp3"
             }
           ]
         },
@@ -2233,7 +2247,8 @@
             },
             {
               "fr": "Nous échangeons nos numéros.",
-              "en": "We’re exchanging numbers."
+              "en": "We’re exchanging numbers.",
+              "clip": "clips/f56fc9af065e.mp3"
             }
           ]
         },
@@ -2423,7 +2438,8 @@
             },
             {
               "fr": "Nous engageons deux personnes.",
-              "en": "We’re hiring two people."
+              "en": "We’re hiring two people.",
+              "clip": "clips/7e9e7a99418a.mp3"
             }
           ]
         },
@@ -2465,7 +2481,8 @@
             },
             {
               "fr": "Le professeur interroge les élèves.",
-              "en": "The teacher quizzes the pupils."
+              "en": "The teacher quizzes the pupils.",
+              "clip": "clips/c1886ed64c78.mp3"
             }
           ]
         },
@@ -2619,7 +2636,8 @@
             },
             {
               "fr": "Il amène ses enfants.",
-              "en": "He’s bringing his children."
+              "en": "He’s bringing his children.",
+              "clip": "clips/57b1444ce67a.mp3"
             }
           ]
         },
@@ -2720,11 +2738,13 @@
           "examples": [
             {
               "fr": "Elle élève trois enfants.",
-              "en": "She’s raising three children."
+              "en": "She’s raising three children.",
+              "clip": "clips/2da22b6d6787.mp3"
             },
             {
               "fr": "Ils élèvent des chevaux.",
-              "en": "They raise horses."
+              "en": "They raise horses.",
+              "clip": "clips/97f2a867c5a7.mp3"
             }
           ]
         },
@@ -2829,7 +2849,8 @@
             },
             {
               "fr": "Le lac gèle en hiver.",
-              "en": "The lake freezes in winter."
+              "en": "The lake freezes in winter.",
+              "clip": "clips/196e77fe0595.mp3"
             }
           ]
         },
@@ -2850,7 +2871,8 @@
             },
             {
               "fr": "Nous appelons la vendeuse.",
-              "en": "We’re calling the saleswoman."
+              "en": "We’re calling the saleswoman.",
+              "clip": "clips/33ddccc895f3.mp3"
             }
           ]
         },
@@ -2909,7 +2931,8 @@
           "examples": [
             {
               "fr": "On célèbre son anniversaire.",
-              "en": "We’re celebrating his birthday."
+              "en": "We’re celebrating his birthday.",
+              "clip": "clips/285503d53cbc.mp3"
             },
             {
               "fr": "Ils célèbrent la victoire.",
@@ -3123,7 +3146,8 @@
             },
             {
               "fr": "Vous envoyez le paquet ?",
-              "en": "Are you sending the package?"
+              "en": "Are you sending the package?",
+              "clip": "clips/c99e195ee5b0.mp3"
             }
           ]
         },
@@ -3293,7 +3317,8 @@
           "examples": [
             {
               "fr": "Le magasin ouvre à dix heures.",
-              "en": "The store opens at ten."
+              "en": "The store opens at ten.",
+              "clip": "clips/032431b9587f.mp3"
             },
             {
               "fr": "Ouvrez la porte.",
@@ -3552,7 +3577,8 @@
           "examples": [
             {
               "fr": "Il rejette mon idée.",
-              "en": "He’s rejecting my idea."
+              "en": "He’s rejecting my idea.",
+              "clip": "clips/4f5955c16bcf.mp3"
             },
             {
               "fr": "Nous rejetons cette offre.",

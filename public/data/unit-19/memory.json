@@ -8,11 +8,13 @@
       "items": [
         {
           "fr": "un avis",
-          "en": "opinion"
+          "en": "opinion",
+          "clip": "clips/fa7360f2d005.mp3"
         },
         {
           "fr": "un avantage",
-          "en": "advantage"
+          "en": "advantage",
+          "clip": "clips/e2618608fe05.mp3"
         },
         {
           "fr": "un choix",
@@ -48,7 +50,8 @@
       "items": [
         {
           "fr": "à mon avis",
-          "en": "in my opinion"
+          "en": "in my opinion",
+          "clip": "clips/b0a324437e07.mp3"
         },
         {
           "fr": "être d’accord",
@@ -76,7 +79,8 @@
         },
         {
           "fr": "c’est-à-dire",
-          "en": "that is to say"
+          "en": "that is to say",
+          "clip": "clips/a7c9adc064b9.mp3"
         }
       ]
     },
@@ -177,7 +181,8 @@
           "en": "He’s making a big fuss about it.",
           "prompt": "Il en fait tout un ___.",
           "answer": "fromage",
-          "hint": "He’s making a big fuss about it."
+          "hint": "He’s making a big fuss about it.",
+          "clip": "clips/b9ff83cd49d5.mp3"
         }
       ]
     }

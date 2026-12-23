@@ -7,7 +7,8 @@
       "items": [
         {
           "fr": "Le héros vivait dans un château.",
-          "en": "The hero lived in a castle."
+          "en": "The hero lived in a castle.",
+          "clip": "clips/a656ff2fea3c.mp3"
         },
         {
           "fr": "Soudain, la lune brilla.",
@@ -102,7 +103,8 @@
           "from": "Peut-être qu’il dort.",
           "change": "Say it without “que”.",
           "fr": "Peut-être dort-il.",
-          "en": "Perhaps he is sleeping."
+          "en": "Perhaps he is sleeping.",
+          "clip": "clips/0c1a416fb79d.mp3"
         }
       ]
     }

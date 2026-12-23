@@ -146,7 +146,8 @@
               "fr": "l’accent aigu",
               "ipa": "laksɑ̃ ɛɡy",
               "say": "lahk-sah(n) eh-GEW",
-              "gender": "m."
+              "gender": "m.",
+              "clip": "clips/139153fd7003.mp3"
             }
           ],
           "en": "the acute accent (é)",
@@ -154,11 +155,13 @@
           "examples": [
             {
               "fr": "« École » prend un accent aigu.",
-              "en": "“École” takes an acute accent."
+              "en": "“École” takes an acute accent.",
+              "clip": "clips/40838fa5e7e2.mp3"
             },
             {
               "fr": "un « e » accent aigu",
-              "en": "an “e” with an acute accent"
+              "en": "an “e” with an acute accent",
+              "clip": "clips/b0c40a78b315.mp3"
             }
           ]
         },
@@ -176,7 +179,8 @@
           "examples": [
             {
               "fr": "« Mère » prend un accent grave.",
-              "en": "“Mère” takes a grave accent."
+              "en": "“Mère” takes a grave accent.",
+              "clip": "clips/5381a06018ab.mp3"
             },
             {
               "fr": "un « a » accent grave",
@@ -198,7 +202,8 @@
           "examples": [
             {
               "fr": "« Fenêtre » prend un accent circonflexe.",
-              "en": "“Fenêtre” takes a circumflex."
+              "en": "“Fenêtre” takes a circumflex.",
+              "clip": "clips/3c72e264725d.mp3"
             },
             {
               "fr": "On dirait un petit chapeau.",
@@ -402,7 +407,8 @@
           "examples": [
             {
               "fr": "On utilise peu le point-virgule.",
-              "en": "People don’t use the semicolon much."
+              "en": "People don’t use the semicolon much.",
+              "clip": "clips/88dae603f583.mp3"
             },
             {
               "fr": "un point-virgule entre deux phrases",
@@ -1031,7 +1037,8 @@
             },
             {
               "fr": "à la hauteur des yeux",
-              "en": "at eye level"
+              "en": "at eye level",
+              "clip": "clips/45fba1307bf3.mp3"
             }
           ]
         },
@@ -1136,7 +1143,8 @@
           "examples": [
             {
               "fr": "dans un quart d’heure",
-              "en": "in a quarter of an hour"
+              "en": "in a quarter of an hour",
+              "clip": "clips/0f0d6b9249c6.mp3"
             },
             {
               "fr": "un quart d’heure de marche",

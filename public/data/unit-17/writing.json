@@ -11,7 +11,8 @@
         },
         {
           "fr": "Les invités sont déjà partis.",
-          "en": "The guests have already left."
+          "en": "The guests have already left.",
+          "clip": "clips/f1d5d1437612.mp3"
         },
         {
           "fr": "Reste ici tant que tu veux.",
@@ -57,7 +58,8 @@
             "avoir, that he forgot",
             "pouvoir, could have",
             "before doing"
-          ]
+          ],
+          "clip": "clips/f3d25846f7e7.mp3"
         }
       ]
     },

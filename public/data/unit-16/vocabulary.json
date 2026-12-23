@@ -135,11 +135,13 @@
           "examples": [
             {
               "fr": "On est en retard à cause de la neige.",
-              "en": "We’re late because of the snow."
+              "en": "We’re late because of the snow.",
+              "clip": "clips/5d59edc5fcd5.mp3"
             },
             {
               "fr": "C’est à cause de toi !",
-              "en": "It’s because of you!"
+              "en": "It’s because of you!",
+              "clip": "clips/6bed0ed42f0b.mp3"
             }
           ]
         },
@@ -160,7 +162,8 @@
             },
             {
               "fr": "Grâce au train, on arrive tôt.",
-              "en": "Thanks to the train, we get in early."
+              "en": "Thanks to the train, we get in early.",
+              "clip": "clips/6d3c228da126.mp3"
             }
           ]
         },
@@ -240,7 +243,8 @@
           "examples": [
             {
               "fr": "La glace provoque des accidents.",
-              "en": "Ice causes accidents."
+              "en": "Ice causes accidents.",
+              "clip": "clips/1f7b9d7baae1.mp3"
             },
             {
               "fr": "Le vent a provoqué une panne.",
@@ -344,7 +348,8 @@
             },
             {
               "fr": "Ils aident les victimes.",
-              "en": "They help the victims."
+              "en": "They help the victims.",
+              "clip": "clips/8cc7b8c4e529.mp3"
             }
           ]
         },
@@ -525,7 +530,8 @@
           "examples": [
             {
               "fr": "une amende de cent euros",
-              "en": "a hundred-euro fine"
+              "en": "a hundred-euro fine",
+              "clip": "clips/f48744c6294e.mp3"
             },
             {
               "fr": "J’ai eu une amende.",
@@ -551,7 +557,8 @@
             },
             {
               "fr": "deux ans de prison",
-              "en": "two years in prison"
+              "en": "two years in prison",
+              "clip": "clips/c30b38e04639.mp3"
             }
           ]
         },
@@ -618,7 +625,8 @@
           "examples": [
             {
               "fr": "les élections de mai",
-              "en": "the May elections"
+              "en": "the May elections",
+              "clip": "clips/7b8a747199e0.mp3"
             },
             {
               "fr": "gagner une élection",
@@ -775,7 +783,8 @@
               "fr": "le Moyen Âge",
               "ipa": "lə mwajɛn‿aʒ",
               "say": "luh mwah-yeh-NAHZH",
-              "gender": "m."
+              "gender": "m.",
+              "clip": "clips/0f77e31365f8.mp3"
             }
           ],
           "en": "the Middle Ages",
@@ -783,11 +792,13 @@
           "examples": [
             {
               "fr": "une ville du Moyen Âge",
-              "en": "a medieval town"
+              "en": "a medieval town",
+              "clip": "clips/6cbbc1200467.mp3"
             },
             {
               "fr": "la vie au Moyen Âge",
-              "en": "life in the Middle Ages"
+              "en": "life in the Middle Ages",
+              "clip": "clips/095817f359c1.mp3"
             }
           ]
         },
@@ -924,7 +935,8 @@
             },
             {
               "fr": "Ici, c’est elle qui fait la pluie et le beau temps.",
-              "en": "Here, she’s the one who calls the shots."
+              "en": "Here, she’s the one who calls the shots.",
+              "clip": "clips/3609bcc16ff1.mp3"
             }
           ]
         },
@@ -941,7 +953,8 @@
           "examples": [
             {
               "fr": "On a parlé de la pluie et du beau temps.",
-              "en": "We made small talk."
+              "en": "We made small talk.",
+              "clip": "clips/7cc920128750.mp3"
             },
             {
               "fr": "Ils parlent de la pluie et du beau temps.",
@@ -1094,7 +1107,8 @@
             {
               "fr": "tout à coup",
               "ipa": "tut‿a ku",
-              "say": "too-tah KOO"
+              "say": "too-tah KOO",
+              "clip": "clips/49e63bd922cc.mp3"
             }
           ],
           "en": "suddenly",
@@ -1102,11 +1116,13 @@
           "examples": [
             {
               "fr": "Tout à coup, il s’est levé.",
-              "en": "Suddenly he stood up."
+              "en": "Suddenly he stood up.",
+              "clip": "clips/4764447df160.mp3"
             },
             {
               "fr": "Tout à coup, la lumière s’est éteinte.",
-              "en": "Suddenly the light went out."
+              "en": "Suddenly the light went out.",
+              "clip": "clips/0bb5fe43382a.mp3"
             }
           ]
         },

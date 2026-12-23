@@ -17,11 +17,13 @@
           "examples": [
             {
               "fr": "J’ai un entretien d’embauche demain.",
-              "en": "I have a job interview tomorrow."
+              "en": "I have a job interview tomorrow.",
+              "clip": "clips/836c8f1c6ef9.mp3"
             },
             {
               "fr": "préparer un entretien d’embauche",
-              "en": "to prepare for a job interview"
+              "en": "to prepare for a job interview",
+              "clip": "clips/9aa3b1a2b4ba.mp3"
             }
           ]
         },
@@ -129,7 +131,8 @@
             },
             {
               "fr": "un contrat d’un an",
-              "en": "a one-year contract"
+              "en": "a one-year contract",
+              "clip": "clips/8c7de68db964.mp3"
             }
           ]
         }
@@ -143,7 +146,8 @@
             {
               "fr": "quant à",
               "ipa": "kɑ̃t‿a",
-              "say": "kah(n)-TAH"
+              "say": "kah(n)-TAH",
+              "clip": "clips/19942b7f99bb.mp3"
             }
           ],
           "en": "as for",
@@ -151,11 +155,13 @@
           "examples": [
             {
               "fr": "Quant à moi, je reste.",
-              "en": "As for me, I’m staying."
+              "en": "As for me, I’m staying.",
+              "clip": "clips/2e624d085749.mp3"
             },
             {
               "fr": "Quant au prix, on verra.",
-              "en": "As for the price, we’ll see."
+              "en": "As for the price, we’ll see.",
+              "clip": "clips/354a8fa544f5.mp3"
             }
           ]
         },
@@ -215,7 +221,8 @@
           "examples": [
             {
               "fr": "parmi mes amis",
-              "en": "among my friends"
+              "en": "among my friends",
+              "clip": "clips/463d2c90130e.mp3"
             },
             {
               "fr": "Choisis parmi ces livres.",
@@ -240,7 +247,8 @@
             },
             {
               "fr": "la loi selon laquelle c’est interdit",
-              "en": "the law under which it’s forbidden"
+              "en": "the law under which it’s forbidden",
+              "clip": "clips/2ec0baae8e92.mp3"
             }
           ]
         },
@@ -328,7 +336,8 @@
           "examples": [
             {
               "fr": "La réunion est à dix heures.",
-              "en": "The meeting is at ten."
+              "en": "The meeting is at ten.",
+              "clip": "clips/a33386dfecc6.mp3"
             },
             {
               "fr": "Je suis en réunion.",
@@ -467,7 +476,8 @@
             },
             {
               "fr": "un emploi à temps partiel",
-              "en": "a part-time job"
+              "en": "a part-time job",
+              "clip": "clips/13ab614a82e8.mp3"
             }
           ]
         },
@@ -477,7 +487,8 @@
               "fr": "les heures supplémentaires",
               "ipa": "lez‿œʁ syplemɑ̃tɛʁ",
               "say": "lay-zuhr sew-play-mah(n)-TEHR",
-              "gender": "f."
+              "gender": "f.",
+              "clip": "clips/51c8e45f37fb.mp3"
             }
           ],
           "en": "overtime",
@@ -485,11 +496,13 @@
           "examples": [
             {
               "fr": "faire des heures supplémentaires",
-              "en": "to work overtime"
+              "en": "to work overtime",
+              "clip": "clips/ed71e489e0c6.mp3"
             },
             {
               "fr": "Mes heures supplémentaires sont payées.",
-              "en": "My overtime is paid."
+              "en": "My overtime is paid.",
+              "clip": "clips/e19933a4aa9a.mp3"
             }
           ]
         },
@@ -655,7 +668,8 @@
             },
             {
               "fr": "Elle aide les immigrants.",
-              "en": "She helps immigrants."
+              "en": "She helps immigrants.",
+              "clip": "clips/9e5ab2a94ae7.mp3"
             }
           ]
         },
@@ -695,7 +709,8 @@
           "examples": [
             {
               "fr": "payer ses impôts",
-              "en": "to pay your taxes"
+              "en": "to pay your taxes",
+              "clip": "clips/7639cf103217.mp3"
             },
             {
               "fr": "L’impôt augmente.",
@@ -743,7 +758,8 @@
             },
             {
               "fr": "un bail d’un an",
-              "en": "a one-year lease"
+              "en": "a one-year lease",
+              "clip": "clips/146a96898c24.mp3"
             }
           ]
         },
@@ -832,7 +848,8 @@
           "examples": [
             {
               "fr": "C’est un sens interdit !",
-              "en": "It’s no entry!"
+              "en": "It’s no entry!",
+              "clip": "clips/1760b96d5508.mp3"
             },
             {
               "fr": "un panneau de sens interdit",
@@ -1029,7 +1046,8 @@
             {
               "fr": "être aux anges",
               "ipa": "ɛtʁ oz‿ɑ̃ʒ",
-              "say": "etr oh-ZAH(N)ZH"
+              "say": "etr oh-ZAH(N)ZH",
+              "clip": "clips/714f677c266e.mp3"
             }
           ],
           "en": "to be over the moon",
@@ -1037,11 +1055,13 @@
           "examples": [
             {
               "fr": "Elle est aux anges !",
-              "en": "She’s over the moon!"
+              "en": "She’s over the moon!",
+              "clip": "clips/3f97e797631e.mp3"
             },
             {
               "fr": "J’étais aux anges.",
-              "en": "I was over the moon."
+              "en": "I was over the moon.",
+              "clip": "clips/9887e5df3094.mp3"
             }
           ]
         },
@@ -1245,7 +1265,8 @@
             {
               "fr": "mettre les points sur les i",
               "ipa": "mɛtʁ le pwɛ̃ syʁ le i",
-              "say": "metr lay pweh(n) sewr lay EE"
+              "say": "metr lay pweh(n) sewr lay EE",
+              "clip": "clips/a0d5ba88e9d9.mp3"
             }
           ],
           "en": "to spell things out",
@@ -1253,11 +1274,13 @@
           "examples": [
             {
               "fr": "Je vais mettre les points sur les i.",
-              "en": "I’m going to spell it out."
+              "en": "I’m going to spell it out.",
+              "clip": "clips/45fc492870ad.mp3"
             },
             {
               "fr": "Il a mis les points sur les i.",
-              "en": "He made things very clear."
+              "en": "He made things very clear.",
+              "clip": "clips/5cf702c5b3b1.mp3"
             }
           ]
         },

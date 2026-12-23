@@ -59,7 +59,8 @@
             "not possible",
             "jour or journée",
             "fois or temps"
-          ]
+          ],
+          "clip": "clips/a5b017e747b2.mp3"
         }
       ]
     },
@@ -78,7 +79,8 @@
           "from": "C’est possible.",
           "change": "Say the opposite with one word, using a prefix.",
           "fr": "C’est impossible.",
-          "en": "It’s impossible."
+          "en": "It’s impossible.",
+          "clip": "clips/3268d8ad2fbf.mp3"
         },
         {
           "from": "Il fait encore ses devoirs.",
@@ -96,7 +98,8 @@
           "from": "C’est un quartier très vieux.",
           "change": "Use “ancien” for “very old”.",
           "fr": "C’est un quartier ancien.",
-          "en": "It’s a very old neighborhood."
+          "en": "It’s a very old neighborhood.",
+          "clip": "clips/43b405a60c2a.mp3"
         },
         {
           "from": "Elle est heureuse.",

@@ -11,7 +11,8 @@
         },
         {
           "fr": "Je porte un chapeau en été.",
-          "en": "I wear a hat in summer."
+          "en": "I wear a hat in summer.",
+          "clip": "clips/1675c265214a.mp3"
         },
         {
           "fr": "Ces chaussures sont en solde.",
@@ -59,7 +60,8 @@
             "them",
             "acheter",
             "pouvoir"
-          ]
+          ],
+          "clip": "clips/d956d0b633f9.mp3"
         }
       ]
     },

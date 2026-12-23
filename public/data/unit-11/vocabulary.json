@@ -17,11 +17,13 @@
           "examples": [
             {
               "fr": "J’ai de bons souvenirs de mon enfance.",
-              "en": "I have good memories of my childhood."
+              "en": "I have good memories of my childhood.",
+              "clip": "clips/a8b75786f07c.mp3"
             },
             {
               "fr": "Son enfance était heureuse.",
-              "en": "Her childhood was happy."
+              "en": "Her childhood was happy.",
+              "clip": "clips/ef5bdd7a28e2.mp3"
             }
           ]
         },
@@ -39,7 +41,8 @@
           "examples": [
             {
               "fr": "C’est un beau souvenir.",
-              "en": "It’s a lovely memory."
+              "en": "It’s a lovely memory.",
+              "clip": "clips/3459e2251772.mp3"
             },
             {
               "fr": "Nous nous souvenons de notre ancienne école.",
@@ -86,11 +89,13 @@
             {
               "fr": "Montrent-elles la photo à Martine ?",
               "en": "Are they showing Martine the photo?",
-              "audio": "audio/09.11/12-question.mp3"
+              "audio": "audio/09.11/12-question.mp3",
+              "clip": "clips/d252f6d88077.mp3"
             },
             {
               "fr": "C’est une vieille photo.",
-              "en": "It’s an old photo."
+              "en": "It’s an old photo.",
+              "clip": "clips/4d6e49ddf240.mp3"
             }
           ]
         },
@@ -112,7 +117,8 @@
             },
             {
               "fr": "J’aime les histoires de Mamie.",
-              "en": "I like Grandma’s stories."
+              "en": "I like Grandma’s stories.",
+              "clip": "clips/3c1067fb5939.mp3"
             }
           ]
         },
@@ -130,7 +136,8 @@
             {
               "fr": "Les enfants jouent-ils dehors le soir en été ?",
               "en": "Do the children play outside on summer evenings?",
-              "audio": "audio/10.11/14.mp3"
+              "audio": "audio/10.11/14.mp3",
+              "clip": "clips/ba6cc4960e29.mp3"
             },
             {
               "fr": "Je jouais dans le jardin.",
@@ -162,7 +169,8 @@
             },
             {
               "fr": "Nous habitions à la campagne.",
-              "en": "We used to live in the country."
+              "en": "We used to live in the country.",
+              "clip": "clips/cbd794065f5e.mp3"
             }
           ]
         },
@@ -185,7 +193,8 @@
             },
             {
               "fr": "Il y avait un arbre devant la maison.",
-              "en": "There was a tree in front of the house."
+              "en": "There was a tree in front of the house.",
+              "clip": "clips/ba1e7da1ae4c.mp3"
             }
           ]
         },
@@ -249,7 +258,8 @@
             {
               "fr": "Ils emmènent le cheval.",
               "en": "They’re taking the horse away.",
-              "audio": "audio/05.05/04.mp3"
+              "audio": "audio/05.05/04.mp3",
+              "clip": "clips/75b0adfed39c.mp3"
             },
             {
               "fr": "Le cheval était blanc.",
@@ -271,7 +281,8 @@
           "examples": [
             {
               "fr": "J’écoutais les oiseaux.",
-              "en": "I used to listen to the birds."
+              "en": "I used to listen to the birds.",
+              "clip": "clips/cb3c8d77b5bf.mp3"
             },
             {
               "fr": "L’oiseau chante le matin.",
@@ -412,7 +423,8 @@
             {
               "fr": "Les enfants s’amusent après les cours.",
               "en": "The children have fun after class.",
-              "audio": "audio/12.01/08.mp3"
+              "audio": "audio/12.01/08.mp3",
+              "clip": "clips/93fab0bfaf33.mp3"
             },
             {
               "fr": "Amuse-toi !",
@@ -505,7 +517,8 @@
             {
               "fr": "Je ne regarde jamais les actualités.",
               "en": "I never watch the news.",
-              "audio": "audio/11.02/04-answer.mp3"
+              "audio": "audio/11.02/04-answer.mp3",
+              "clip": "clips/6b0fd28c81bc.mp3"
             },
             {
               "fr": "Je ne sors jamais danser.",
@@ -621,7 +634,8 @@
           "examples": [
             {
               "fr": "un petit agneau blanc",
-              "en": "a little white lamb"
+              "en": "a little white lamb",
+              "clip": "clips/f85c34539cb7.mp3"
             },
             {
               "fr": "L’agneau suivait sa mère.",
@@ -669,7 +683,8 @@
             },
             {
               "fr": "un âne gris",
-              "en": "a gray donkey"
+              "en": "a gray donkey",
+              "clip": "clips/aedddc12a6f2.mp3"
             }
           ]
         },
@@ -709,7 +724,8 @@
           "examples": [
             {
               "fr": "La poule avait dix œufs.",
-              "en": "The hen had ten eggs."
+              "en": "The hen had ten eggs.",
+              "clip": "clips/d9bbf53752de.mp3"
             },
             {
               "fr": "une poule rousse",
@@ -873,7 +889,8 @@
             },
             {
               "fr": "On entendait les loups.",
-              "en": "You could hear the wolves."
+              "en": "You could hear the wolves.",
+              "clip": "clips/9e5c39562945.mp3"
             }
           ]
         },
@@ -913,11 +930,13 @@
           "examples": [
             {
               "fr": "L’ours dort en hiver.",
-              "en": "The bear sleeps in winter."
+              "en": "The bear sleeps in winter.",
+              "clip": "clips/68ca3953b9d3.mp3"
             },
             {
               "fr": "un ours noir",
-              "en": "a black bear"
+              "en": "a black bear",
+              "clip": "clips/8a2acae620e4.mp3"
             }
           ]
         },
@@ -961,7 +980,8 @@
             },
             {
               "fr": "un écureuil gris",
-              "en": "a gray squirrel"
+              "en": "a gray squirrel",
+              "clip": "clips/a721b95a3671.mp3"
             }
           ]
         },
@@ -1231,7 +1251,8 @@
             },
             {
               "fr": "On écoutait le hibou.",
-              "en": "We listened to the owl."
+              "en": "We listened to the owl.",
+              "clip": "clips/690aca40ff05.mp3"
             }
           ]
         },
@@ -1679,11 +1700,13 @@
           "examples": [
             {
               "fr": "Il y avait un orme devant l’école.",
-              "en": "There was an elm in front of the school."
+              "en": "There was an elm in front of the school.",
+              "clip": "clips/3c5d950f723a.mp3"
             },
             {
               "fr": "un orme très ancien",
-              "en": "a very old elm"
+              "en": "a very old elm",
+              "clip": "clips/3f08fbf3a17f.mp3"
             }
           ]
         },
@@ -1745,7 +1768,8 @@
           "examples": [
             {
               "fr": "un olivier de mille ans",
-              "en": "a thousand-year-old olive tree"
+              "en": "a thousand-year-old olive tree",
+              "clip": "clips/5c6e340a07c0.mp3"
             },
             {
               "fr": "L’olivier aime le soleil.",
@@ -1767,7 +1791,8 @@
           "examples": [
             {
               "fr": "un arbuste vert",
-              "en": "a green shrub"
+              "en": "a green shrub",
+              "clip": "clips/4aa452e9eafc.mp3"
             },
             {
               "fr": "Le chat dormait sous l’arbuste.",
@@ -2037,11 +2062,13 @@
           "examples": [
             {
               "fr": "un iris bleu",
-              "en": "a blue iris"
+              "en": "a blue iris",
+              "clip": "clips/26278b79a30e.mp3"
             },
             {
               "fr": "Les iris étaient près de l’eau.",
-              "en": "The irises were near the water."
+              "en": "The irises were near the water.",
+              "clip": "clips/55ff8a284315.mp3"
             }
           ]
         },
@@ -2107,7 +2134,8 @@
             },
             {
               "fr": "Mamie avait trois orchidées.",
-              "en": "Grandma had three orchids."
+              "en": "Grandma had three orchids.",
+              "clip": "clips/26eab7ed58d2.mp3"
             }
           ]
         },
@@ -2277,7 +2305,8 @@
               "fr": "les yeux",
               "ipa": "lez‿jø",
               "say": "lay-ZYUH",
-              "gender": "m."
+              "gender": "m.",
+              "clip": "clips/f1406cd27b06.mp3"
             }
           ],
           "en": "the eyes",
@@ -2285,11 +2314,13 @@
           "examples": [
             {
               "fr": "Il avait les yeux bleus.",
-              "en": "He had blue eyes."
+              "en": "He had blue eyes.",
+              "clip": "clips/f10ecf40e556.mp3"
             },
             {
               "fr": "Ferme les yeux.",
-              "en": "Close your eyes."
+              "en": "Close your eyes.",
+              "clip": "clips/0457cd93c5dc.mp3"
             }
           ]
         },
@@ -2311,7 +2342,8 @@
             },
             {
               "fr": "un œil fermé",
-              "en": "one closed eye"
+              "en": "one closed eye",
+              "clip": "clips/3c79dc5e95d1.mp3"
             }
           ]
         },
@@ -2506,11 +2538,13 @@
           "examples": [
             {
               "fr": "J’ai mal aux oreilles.",
-              "en": "My ears hurt."
+              "en": "My ears hurt.",
+              "clip": "clips/f5c05fa586b5.mp3"
             },
             {
               "fr": "un chien aux longues oreilles",
-              "en": "a dog with long ears"
+              "en": "a dog with long ears",
+              "clip": "clips/f97d3f2f92d4.mp3"
             }
           ]
         },
@@ -2798,11 +2832,13 @@
           "examples": [
             {
               "fr": "des ongles courts",
-              "en": "short nails"
+              "en": "short nails",
+              "clip": "clips/f06754ae5613.mp3"
             },
             {
               "fr": "Elle se coupe les ongles.",
-              "en": "She’s cutting her nails."
+              "en": "She’s cutting her nails.",
+              "clip": "clips/1dc12fe49f97.mp3"
             }
           ]
         },
@@ -2842,7 +2878,8 @@
           "examples": [
             {
               "fr": "un examen des seins",
-              "en": "a breast exam"
+              "en": "a breast exam",
+              "clip": "clips/02ed2b0ced2f.mp3"
             },
             {
               "fr": "Elle a mal aux seins.",
@@ -2912,7 +2949,8 @@
             },
             {
               "fr": "un estomac vide",
-              "en": "an empty stomach"
+              "en": "an empty stomach",
+              "clip": "clips/713adf5cdfae.mp3"
             }
           ]
         },
@@ -3150,7 +3188,8 @@
           "examples": [
             {
               "fr": "le gros orteil",
-              "en": "the big toe"
+              "en": "the big toe",
+              "clip": "clips/707bb09c4a54.mp3"
             },
             {
               "fr": "Je me suis cogné l’orteil.",
@@ -3505,7 +3544,8 @@
           "examples": [
             {
               "fr": "Comment s’appelait ton école ?",
-              "en": "What was your school called?"
+              "en": "What was your school called?",
+              "clip": "clips/6d67600114ac.mp3"
             },
             {
               "fr": "Il s’appelle Olive.",
@@ -3547,7 +3587,8 @@
           "examples": [
             {
               "fr": "Je m’aperçois de mon erreur.",
-              "en": "I notice my mistake."
+              "en": "I notice my mistake.",
+              "clip": "clips/dfb2bc90c35f.mp3"
             },
             {
               "fr": "Il ne s’est aperçu de rien.",
@@ -3589,7 +3630,8 @@
           "examples": [
             {
               "fr": "Je me souviens de mon enfance.",
-              "en": "I remember my childhood."
+              "en": "I remember my childhood.",
+              "clip": "clips/f85f424e2ab9.mp3"
             },
             {
               "fr": "Tu te souviens de moi ?",
@@ -3694,7 +3736,8 @@
           "examples": [
             {
               "fr": "Je m’occupe des enfants.",
-              "en": "I’m taking care of the children."
+              "en": "I’m taking care of the children.",
+              "clip": "clips/4845a16d6902.mp3"
             },
             {
               "fr": "Elle s’occupait du jardin.",
@@ -3863,7 +3906,8 @@
           "examples": [
             {
               "fr": "Nous nous écrivions souvent.",
-              "en": "We used to write to each other often."
+              "en": "We used to write to each other often.",
+              "clip": "clips/708df78abef7.mp3"
             },
             {
               "fr": "On s’écrit ?",
@@ -3924,7 +3968,8 @@
             {
               "fr": "de temps en temps",
               "ipa": "də tɑ̃z‿ɑ̃ tɑ̃",
-              "say": "duh tah(n)-zah(n) TAH(N)"
+              "say": "duh tah(n)-zah(n) TAH(N)",
+              "clip": "clips/a80a6e8c922f.mp3"
             }
           ],
           "en": "from time to time",
@@ -3932,11 +3977,13 @@
           "examples": [
             {
               "fr": "De temps en temps, on allait à la mer.",
-              "en": "From time to time, we went to the sea."
+              "en": "From time to time, we went to the sea.",
+              "clip": "clips/b08562f7a912.mp3"
             },
             {
               "fr": "Je le vois de temps en temps.",
-              "en": "I see him from time to time."
+              "en": "I see him from time to time.",
+              "clip": "clips/f288ecfbe2f9.mp3"
             }
           ]
         },
@@ -4062,7 +4109,8 @@
             },
             {
               "fr": "un an auparavant",
-              "en": "a year earlier"
+              "en": "a year earlier",
+              "clip": "clips/d5a201e102fd.mp3"
             }
           ]
         },
@@ -4127,7 +4175,8 @@
           "examples": [
             {
               "fr": "Les enfants jouaient dehors.",
-              "en": "The children were playing outside."
+              "en": "The children were playing outside.",
+              "clip": "clips/fc10958cef9b.mp3"
             },
             {
               "fr": "Il fait froid dehors.",
@@ -4232,7 +4281,8 @@
           "examples": [
             {
               "fr": "Il y a un oiseau là-haut.",
-              "en": "There’s a bird up there."
+              "en": "There’s a bird up there.",
+              "clip": "clips/8e1a16a8de88.mp3"
             },
             {
               "fr": "Que fais-tu là-haut ?",
@@ -4245,7 +4295,8 @@
             {
               "fr": "en avant",
               "ipa": "ɑ̃n‿avɑ̃",
-              "say": "ah(n)-nah-VAH(N)"
+              "say": "ah(n)-nah-VAH(N)",
+              "clip": "clips/68c7d611b2d9.mp3"
             }
           ],
           "en": "forward, in front",
@@ -4253,11 +4304,13 @@
           "examples": [
             {
               "fr": "En avant !",
-              "en": "Forward!"
+              "en": "Forward!",
+              "clip": "clips/161282678804.mp3"
             },
             {
               "fr": "Il marchait en avant.",
-              "en": "He was walking in front."
+              "en": "He was walking in front.",
+              "clip": "clips/2df275564aed.mp3"
             }
           ]
         },
@@ -4274,7 +4327,8 @@
           "examples": [
             {
               "fr": "Les enfants étaient à l’arrière.",
-              "en": "The children were in back."
+              "en": "The children were in back.",
+              "clip": "clips/37adc433affe.mp3"
             },
             {
               "fr": "un jardin à l’arrière",

@@ -55,7 +55,8 @@
             "font",
             "sont"
           ],
-          "audio": "audio/06.01/06.mp3"
+          "audio": "audio/06.01/06.mp3",
+          "clip": "clips/be54f4fde434.mp3"
         },
         {
           "fr": "Il faut tourner à gauche au coin.",
@@ -114,7 +115,8 @@
           "prompt": "Comment ___ les enfants ?",
           "answer": "vont",
           "hint": "How are the children?",
-          "audio": "audio/06.01/06.mp3"
+          "audio": "audio/06.01/06.mp3",
+          "clip": "clips/be54f4fde434.mp3"
         },
         {
           "fr": "Je vais au parc.",
@@ -200,7 +202,8 @@
           "fr": "Nous allons à pied au supermarché ?",
           "en": "Are we walking to the supermarket?",
           "tip": "Link nous and allons with a z, and let your voice rise.",
-          "audio": "audio/06.09/04.mp3"
+          "audio": "audio/06.09/04.mp3",
+          "clip": "clips/e5d25db5f050.mp3"
         },
         {
           "fr": "Pardon, madame. Où est le métro ?",
@@ -210,7 +213,8 @@
         {
           "fr": "Je vous en prie, monsieur.",
           "en": "You’re welcome, sir.",
-          "tip": "Link vous and en: voo-zah(n)."
+          "tip": "Link vous and en: voo-zah(n).",
+          "clip": "clips/425db660cdc7.mp3"
         }
       ]
     }

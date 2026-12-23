@@ -17,7 +17,8 @@
         },
         {
           "fr": "Elle fait travailler ses élèves.",
-          "en": "She makes her students work."
+          "en": "She makes her students work.",
+          "clip": "clips/2d190d946402.mp3"
         },
         {
           "fr": "Fais entrer le chat.",
@@ -274,7 +275,8 @@
         },
         {
           "fr": "J’emmène les enfants au zoo.",
-          "en": "I’m taking the children to the zoo."
+          "en": "I’m taking the children to the zoo.",
+          "clip": "clips/26836e3652c2.mp3"
         },
         {
           "fr": "Une pizza à emporter !",
@@ -320,11 +322,13 @@
         },
         {
           "fr": "Allez, on y va !",
-          "en": "Come on, let’s go!"
+          "en": "Come on, let’s go!",
+          "clip": "clips/ea19968ec9b5.mp3"
         },
         {
           "fr": "Vas-y, essaie !",
-          "en": "Go on, try!"
+          "en": "Go on, try!",
+          "clip": "clips/4c153a01eed2.mp3"
         },
         {
           "fr": "Je n’y arrive pas.",
@@ -343,7 +347,8 @@
       "examples": [
         {
           "fr": "Où en es-tu ?",
-          "en": "How far have you got?"
+          "en": "How far have you got?",
+          "clip": "clips/7420a0a4202c.mp3"
         },
         {
           "fr": "On n’en sait rien.",

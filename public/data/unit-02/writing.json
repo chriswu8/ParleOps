@@ -27,7 +27,8 @@
         },
         {
           "fr": "Nous avons une voiture bleue.",
-          "en": "We have a blue car."
+          "en": "We have a blue car.",
+          "clip": "clips/334fb2dc844b.mp3"
         }
       ]
     },
@@ -84,13 +85,15 @@
           "from": "Tu as froid.",
           "change": "Start with “Nous”.",
           "fr": "Nous avons froid.",
-          "en": "We are cold."
+          "en": "We are cold.",
+          "clip": "clips/29a7b0f4549b.mp3"
         },
         {
           "from": "C’est un nouveau jardin.",
           "change": "Change “jardin” to “maison”.",
           "fr": "C’est une nouvelle maison.",
-          "en": "It’s a new house."
+          "en": "It’s a new house.",
+          "clip": "clips/182fdce3eecd.mp3"
         },
         {
           "from": "Le chat est gris.",

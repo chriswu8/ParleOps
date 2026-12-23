@@ -136,7 +136,8 @@
         {
           "fr": "C’est elle qui m’a aidé.",
           "en": "She’s the one who helped me. (a man speaking)",
-          "voice": "male"
+          "voice": "male",
+          "clip": "clips/9f82d01d58d9.mp3"
         },
         {
           "fr": "Le film que j’ai vu était long.",
@@ -230,7 +231,8 @@
         },
         {
           "fr": "Il a de beaux enfants.",
-          "en": "He has beautiful children."
+          "en": "He has beautiful children.",
+          "clip": "clips/8a9bf4dfc575.mp3"
         }
       ]
     },
@@ -364,7 +366,8 @@
         },
         {
           "fr": "Il n’a aucun ami ici.",
-          "en": "He has no friends here."
+          "en": "He has no friends here.",
+          "clip": "clips/7af9d029a89d.mp3"
         },
         {
           "fr": "Elle ne dit plus jamais rien.",

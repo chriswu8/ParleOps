@@ -105,7 +105,8 @@
           "examples": [
             {
               "fr": "Je ne sais pas encore.",
-              "en": "I don’t know yet."
+              "en": "I don’t know yet.",
+              "clip": "clips/14eab648b0ab.mp3"
             },
             {
               "fr": "Encore un café ?",
@@ -154,7 +155,8 @@
             },
             {
               "fr": "C’est un bon projet.",
-              "en": "It’s a good plan."
+              "en": "It’s a good plan.",
+              "clip": "clips/7b5b6cbb66bd.mp3"
             }
           ]
         }
@@ -181,7 +183,8 @@
             },
             {
               "fr": "C’est un bon poste.",
-              "en": "It’s a good job."
+              "en": "It’s a good job.",
+              "clip": "clips/e702f9ec0e69.mp3"
             }
           ]
         },
@@ -205,7 +208,8 @@
             {
               "fr": "Robert cherche un emploi.",
               "en": "Robert is looking for a job.",
-              "audio": "audio/03.06/02.mp3"
+              "audio": "audio/03.06/02.mp3",
+              "clip": "clips/ec90962339ea.mp3"
             }
           ]
         },
@@ -247,11 +251,13 @@
             {
               "fr": "Ils ont appris la nouvelle.",
               "en": "They heard the news.",
-              "audio": "audio/13.03/03.mp3"
+              "audio": "audio/13.03/03.mp3",
+              "clip": "clips/1fe3aea3cc9e.mp3"
             },
             {
               "fr": "C’est une bonne nouvelle !",
-              "en": "That’s good news!"
+              "en": "That’s good news!",
+              "clip": "clips/2a37ccba8c8e.mp3"
             }
           ]
         },
@@ -269,7 +275,8 @@
             {
               "fr": "Je vais gagner deux mille dollars, peut-être.",
               "en": "I’m going to earn two thousand dollars, maybe.",
-              "audio": "audio/06.02/03-answer.mp3"
+              "audio": "audio/06.02/03-answer.mp3",
+              "clip": "clips/650cb0cfc7d4.mp3"
             },
             {
               "fr": "Ils gagnent plus d’argent que Pierre.",
@@ -342,7 +349,8 @@
             {
               "fr": "Nous espérons réussir.",
               "en": "We hope to succeed.",
-              "audio": "audio/05.06/01.mp3"
+              "audio": "audio/05.06/01.mp3",
+              "clip": "clips/66ce07d30fe5.mp3"
             },
             {
               "fr": "J’espère que oui.",
@@ -411,7 +419,8 @@
             },
             {
               "fr": "Nous fêtons son anniversaire.",
-              "en": "We’re celebrating her birthday."
+              "en": "We’re celebrating her birthday.",
+              "clip": "clips/45b8311c8524.mp3"
             }
           ]
         },
@@ -469,7 +478,8 @@
             {
               "fr": "peut-être",
               "ipa": "pøtɛtʁ",
-              "say": "puh-TETR"
+              "say": "puh-TETR",
+              "clip": "clips/102a53a0d334.mp3"
             }
           ],
           "en": "maybe",
@@ -477,11 +487,13 @@
           "examples": [
             {
               "fr": "Peut-être demain.",
-              "en": "Maybe tomorrow."
+              "en": "Maybe tomorrow.",
+              "clip": "clips/5c4863582671.mp3"
             },
             {
               "fr": "Il viendra peut-être.",
-              "en": "Maybe he’ll come."
+              "en": "Maybe he’ll come.",
+              "clip": "clips/9fd7784652af.mp3"
             }
           ]
         },
@@ -502,7 +514,8 @@
             },
             {
               "fr": "On y va ensemble ?",
-              "en": "Shall we go together?"
+              "en": "Shall we go together?",
+              "clip": "clips/4007520349e9.mp3"
             }
           ]
         },
@@ -763,7 +776,8 @@
               "fr": "les heures d’ouverture",
               "ipa": "lez‿œʁ duvɛʁtyʁ",
               "say": "lay-zuhr doo-vehr-TEWR",
-              "gender": "f."
+              "gender": "f.",
+              "clip": "clips/cc667b614d16.mp3"
             }
           ],
           "en": "the opening hours",
@@ -771,11 +785,13 @@
           "examples": [
             {
               "fr": "Quelles sont les heures d’ouverture ?",
-              "en": "What are the opening hours?"
+              "en": "What are the opening hours?",
+              "clip": "clips/1241f8567237.mp3"
             },
             {
               "fr": "Les heures d’ouverture changeront.",
-              "en": "The opening hours will change."
+              "en": "The opening hours will change.",
+              "clip": "clips/64522f6cdd11.mp3"
             }
           ]
         },
@@ -835,7 +851,8 @@
               "fr": "les espèces",
               "ipa": "lez‿ɛspɛs",
               "say": "lay-zess-PESS",
-              "gender": "f."
+              "gender": "f.",
+              "clip": "clips/5a1976eb7009.mp3"
             }
           ],
           "en": "cash",
@@ -843,11 +860,13 @@
           "examples": [
             {
               "fr": "Je paierai en espèces.",
-              "en": "I’ll pay in cash."
+              "en": "I’ll pay in cash.",
+              "clip": "clips/ede206046f7a.mp3"
             },
             {
               "fr": "Vous prenez les espèces ?",
-              "en": "Do you take cash?"
+              "en": "Do you take cash?",
+              "clip": "clips/afcdce02de11.mp3"
             }
           ]
         },
@@ -887,7 +906,8 @@
           "examples": [
             {
               "fr": "Vous avez de la monnaie ?",
-              "en": "Do you have change?"
+              "en": "Do you have change?",
+              "clip": "clips/ab327f084cc6.mp3"
             },
             {
               "fr": "Gardez la monnaie.",
@@ -974,7 +994,8 @@
           "examples": [
             {
               "fr": "Vous acceptez la carte de crédit ?",
-              "en": "Do you take credit cards?"
+              "en": "Do you take credit cards?",
+              "clip": "clips/4d58696e7821.mp3"
             },
             {
               "fr": "J’ai perdu ma carte de crédit.",
@@ -1241,7 +1262,8 @@
           "examples": [
             {
               "fr": "un mandat de cent euros",
-              "en": "a hundred-euro money order"
+              "en": "a hundred-euro money order",
+              "clip": "clips/b3cb64217b5b.mp3"
             },
             {
               "fr": "J’enverrai un mandat.",
@@ -1370,7 +1392,8 @@
           "examples": [
             {
               "fr": "un retrait de deux cents euros",
-              "en": "a two-hundred-euro withdrawal"
+              "en": "a two-hundred-euro withdrawal",
+              "clip": "clips/a24ecd982b81.mp3"
             },
             {
               "fr": "Le retrait est gratuit.",
@@ -1550,11 +1573,13 @@
           "examples": [
             {
               "fr": "Il faut verser un acompte.",
-              "en": "You have to make a down payment."
+              "en": "You have to make a down payment.",
+              "clip": "clips/95a63d18c1ee.mp3"
             },
             {
               "fr": "un acompte de dix pour cent",
-              "en": "a ten percent down payment"
+              "en": "a ten percent down payment",
+              "clip": "clips/a865a4c5a6d6.mp3"
             }
           ]
         },
@@ -1575,7 +1600,8 @@
             },
             {
               "fr": "Ils emprunteront à la banque.",
-              "en": "They’ll borrow from the bank."
+              "en": "They’ll borrow from the bank.",
+              "clip": "clips/5911774711eb.mp3"
             }
           ]
         },
@@ -1593,11 +1619,13 @@
           "examples": [
             {
               "fr": "Ils ont une hypothèque.",
-              "en": "They have a mortgage."
+              "en": "They have a mortgage.",
+              "clip": "clips/a2db97fd3ee4.mp3"
             },
             {
               "fr": "L’hypothèque est de vingt ans.",
-              "en": "The mortgage is for twenty years."
+              "en": "The mortgage is for twenty years.",
+              "clip": "clips/7087886575d9.mp3"
             }
           ]
         },
@@ -1629,7 +1657,8 @@
               "fr": "les impôts",
               "ipa": "lez‿ɛ̃po",
               "say": "lay-zeh(n)-POH",
-              "gender": "m."
+              "gender": "m.",
+              "clip": "clips/7e6f5edf1af6.mp3"
             }
           ],
           "en": "the taxes",
@@ -1637,11 +1666,13 @@
           "examples": [
             {
               "fr": "Je paierai mes impôts en avril.",
-              "en": "I’ll pay my taxes in April."
+              "en": "I’ll pay my taxes in April.",
+              "clip": "clips/3dfb8c444d0b.mp3"
             },
             {
               "fr": "Les impôts augmentent.",
-              "en": "Taxes are going up."
+              "en": "Taxes are going up.",
+              "clip": "clips/e9e0b933b269.mp3"
             }
           ]
         }
@@ -1781,7 +1812,8 @@
           "examples": [
             {
               "fr": "J’ai plusieurs idées.",
-              "en": "I have several ideas."
+              "en": "I have several ideas.",
+              "clip": "clips/8dc9a0afaef1.mp3"
             },
             {
               "fr": "Plusieurs viendront.",
@@ -1828,7 +1860,8 @@
           "examples": [
             {
               "fr": "Certains amis partiront.",
-              "en": "Some friends will leave."
+              "en": "Some friends will leave.",
+              "clip": "clips/b41c8de3dc18.mp3"
             },
             {
               "fr": "Certaines villes sont chères.",
@@ -1856,7 +1889,8 @@
           "examples": [
             {
               "fr": "On aura le même professeur.",
-              "en": "We’ll have the same teacher."
+              "en": "We’ll have the same teacher.",
+              "clip": "clips/c7be7504cb2e.mp3"
             },
             {
               "fr": "C’est la même chose.",
@@ -1913,7 +1947,8 @@
             },
             {
               "fr": "Il gère bien son argent.",
-              "en": "He manages his money well."
+              "en": "He manages his money well.",
+              "clip": "clips/d5d78d243808.mp3"
             }
           ]
         },
@@ -1951,7 +1986,8 @@
           "examples": [
             {
               "fr": "Il nous indiquera la route.",
-              "en": "He’ll show us the way."
+              "en": "He’ll show us the way.",
+              "clip": "clips/d422e8b3815c.mp3"
             },
             {
               "fr": "Pourriez-vous m’indiquer la gare ?",
@@ -2035,7 +2071,8 @@
           "examples": [
             {
               "fr": "Nous atteindrons notre but.",
-              "en": "We’ll reach our goal."
+              "en": "We’ll reach our goal.",
+              "clip": "clips/45b12863c22d.mp3"
             },
             {
               "fr": "Elle atteint le sommet.",
@@ -2077,11 +2114,13 @@
           "examples": [
             {
               "fr": "On se réunira avec nos amis.",
-              "en": "We’ll get together with our friends."
+              "en": "We’ll get together with our friends.",
+              "clip": "clips/c7ea47dc1cb0.mp3"
             },
             {
               "fr": "Elle se réunit avec son équipe.",
-              "en": "She’s meeting with her team."
+              "en": "She’s meeting with her team.",
+              "clip": "clips/ec0bf776aa8e.mp3"
             }
           ]
         },
@@ -2144,7 +2183,8 @@
             },
             {
               "fr": "Que penseraient-ils de moi ?",
-              "en": "What would they think of me?"
+              "en": "What would they think of me?",
+              "clip": "clips/7786da84a17b.mp3"
             }
           ]
         },

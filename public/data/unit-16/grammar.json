@@ -42,7 +42,8 @@
         },
         {
           "fr": "Les écoles sont fermées.",
-          "en": "The schools are closed."
+          "en": "The schools are closed.",
+          "clip": "clips/fb4bc72a1217.mp3"
         },
         {
           "fr": "Le voleur sera arrêté.",
@@ -126,7 +127,8 @@
         },
         {
           "fr": "Son arrivée a surpris tout le monde.",
-          "en": "Her arrival surprised everyone."
+          "en": "Her arrival surprised everyone.",
+          "clip": "clips/36539d2a2d33.mp3"
         }
       ]
     },
@@ -139,7 +141,8 @@
       "examples": [
         {
           "fr": "On annule à cause du vent.",
-          "en": "We’re cancelling because of the wind."
+          "en": "We’re cancelling because of the wind.",
+          "clip": "clips/53fae0942145.mp3"
         },
         {
           "fr": "Puisque tu es là, aide-moi.",
@@ -147,7 +150,8 @@
         },
         {
           "fr": "Comme il pleuvait, on est rentrés.",
-          "en": "As it was raining, we went home."
+          "en": "As it was raining, we went home.",
+          "clip": "clips/2df097dd2ccc.mp3"
         },
         {
           "fr": "Étant donné que tout est fermé, restons ici.",
@@ -193,7 +197,8 @@
         },
         {
           "fr": "Il s’agit d’un accident.",
-          "en": "It’s about an accident."
+          "en": "It’s about an accident.",
+          "clip": "clips/469e4f82189a.mp3"
         },
         {
           "fr": "Il paraît qu’il va neiger.",
@@ -220,15 +225,18 @@
         },
         {
           "fr": "Il se lève dès six heures.",
-          "en": "He gets up as early as six."
+          "en": "He gets up as early as six.",
+          "clip": "clips/91f9868ecfed.mp3"
         },
         {
           "fr": "Le musée est ouvert à partir de dix heures.",
-          "en": "The museum is open from ten o’clock on."
+          "en": "The museum is open from ten o’clock on.",
+          "clip": "clips/2a851bc69e21.mp3"
         },
         {
           "fr": "En attendant le bus, je lis.",
-          "en": "While waiting for the bus, I read."
+          "en": "While waiting for the bus, I read.",
+          "clip": "clips/a229df07bf69.mp3"
         }
       ]
     },
@@ -245,7 +253,8 @@
         },
         {
           "fr": "Quand il pleut, je reste.",
-          "en": "When it rains, I stay."
+          "en": "When it rains, I stay.",
+          "clip": "clips/c99e3a483824.mp3"
         },
         {
           "fr": "Je sais que tu es là.",
@@ -263,7 +272,8 @@
       "examples": [
         {
           "fr": "Fermeture de trois écoles.",
-          "en": "Three schools closed."
+          "en": "Three schools closed.",
+          "clip": "clips/5469d145912d.mp3"
         },
         {
           "fr": "Vol de bijoux au musée.",

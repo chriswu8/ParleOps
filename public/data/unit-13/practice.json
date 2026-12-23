@@ -47,7 +47,8 @@
             "allons",
             "irons"
           ],
-          "audio": "audio/16.02/03.mp3"
+          "audio": "audio/16.02/03.mp3",
+          "clip": "clips/169bfde02b07.mp3"
         },
         {
           "fr": "Je doute qu’on sache quoi faire.",
@@ -70,7 +71,8 @@
             "Here is the house we live in."
           ],
           "choiceLang": "en",
-          "audio": "audio/08.10/02.mp3"
+          "audio": "audio/08.10/02.mp3",
+          "clip": "clips/d99fd7703259.mp3"
         },
         {
           "fr": "Nous avons peur que le train soit en retard.",
@@ -82,7 +84,8 @@
             "We’re afraid the train will be late."
           ],
           "choiceLang": "en",
-          "audio": "audio/16.06/04.mp3"
+          "audio": "audio/16.06/04.mp3",
+          "clip": "clips/d14635a6ce52.mp3"
         },
         {
           "fr": "C’est le dictionnaire français dont j’ai besoin.",
@@ -124,7 +127,8 @@
           "prompt": "Il est important que nous ___ au bureau.",
           "answer": "allions",
           "hint": "It is important that we go to the office. (aller)",
-          "audio": "audio/16.02/03.mp3"
+          "audio": "audio/16.02/03.mp3",
+          "clip": "clips/169bfde02b07.mp3"
         },
         {
           "fr": "Je veux que vous veniez.",
@@ -139,7 +143,8 @@
           "prompt": "Je descends à un hôtel ___ a une bonne réputation.",
           "answer": "qui",
           "hint": "I’m staying at a hotel that has a good reputation. (qui, que, où)",
-          "audio": "audio/08.09/06.mp3"
+          "audio": "audio/08.09/06.mp3",
+          "clip": "clips/660909b2311e.mp3"
         },
         {
           "fr": "Ils achètent l’appartement où je vais habiter.",
@@ -147,7 +152,8 @@
           "prompt": "Ils achètent l’appartement ___ je vais habiter.",
           "answer": "où",
           "hint": "They’re buying the apartment where I’m going to live. (qui, que, où)",
-          "audio": "audio/08.08/13.mp3"
+          "audio": "audio/08.08/13.mp3",
+          "clip": "clips/b050b7ae2ab2.mp3"
         },
         {
           "fr": "C’est le dictionnaire français dont j’ai besoin.",
@@ -200,7 +206,8 @@
           "fr": "Nous avons peur que le train soit en retard.",
           "en": "We’re afraid the train will be late.",
           "tip": "Link nous and avons with a z.",
-          "audio": "audio/16.06/04.mp3"
+          "audio": "audio/16.06/04.mp3",
+          "clip": "clips/d14635a6ce52.mp3"
         },
         {
           "fr": "Voici la librairie anglaise dont Liliane parle.",

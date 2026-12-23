@@ -25,7 +25,8 @@
             {
               "fr": "Elle est aux anges !",
               "en": "She’s over the moon!",
-              "literal": "She is at the angels!"
+              "literal": "She is at the angels!",
+              "clip": "clips/3f97e797631e.mp3"
             }
           ]
         },
@@ -146,12 +147,14 @@
             {
               "fr": "Nous avons peur.",
               "en": "We’re afraid.",
-              "literal": "We have fear."
+              "literal": "We have fear.",
+              "clip": "clips/ee7806a41d01.mp3"
             },
             {
               "fr": "Il a vingt ans.",
               "en": "He’s twenty.",
-              "literal": "He has twenty years."
+              "literal": "He has twenty years.",
+              "clip": "clips/c00158019261.mp3"
             }
           ]
         },
@@ -669,7 +672,8 @@
           "examples": [
             {
               "fr": "Elle quitte le bureau à six heures.",
-              "en": "She leaves the office at six."
+              "en": "She leaves the office at six.",
+              "clip": "clips/96fcc0aeb06f.mp3"
             },
             {
               "fr": "J’ai laissé mon sac dans le train.",
@@ -778,7 +782,8 @@
             {
               "fr": "Quel temps fait-il ?",
               "en": "What’s the weather like?",
-              "literal": "What weather makes it?"
+              "literal": "What weather makes it?",
+              "clip": "clips/8c5cf7e88b57.mp3"
             }
           ]
         },
@@ -919,7 +924,8 @@
             {
               "fr": "Elle est aux anges.",
               "en": "She’s over the moon.",
-              "literal": "She is at the angels."
+              "literal": "She is at the angels.",
+              "clip": "clips/ed450ae8bc82.mp3"
             },
             {
               "fr": "C’est la fin des haricots.",
@@ -1361,7 +1367,8 @@
             {
               "fr": "Il y en a trois.",
               "en": "There are three of them.",
-              "literal": "It there of them has three."
+              "literal": "It there of them has three.",
+              "clip": "clips/e7bfe9209477.mp3"
             },
             {
               "fr": "J’y pense.",
@@ -1531,7 +1538,8 @@
             {
               "fr": "C’est une petite maison blanche.",
               "en": "It’s a little white house.",
-              "literal": "It is a little house white."
+              "literal": "It is a little house white.",
+              "clip": "clips/75c3828967ca.mp3"
             }
           ]
         },
@@ -1615,7 +1623,8 @@
             {
               "fr": "J’habite ici depuis deux ans.",
               "en": "I’ve lived here for two years.",
-              "literal": "I live here since two years."
+              "literal": "I live here since two years.",
+              "clip": "clips/ec7776a70d4b.mp3"
             }
           ]
         }
@@ -1998,7 +2007,8 @@
             },
             {
               "fr": "Il est six heures.",
-              "en": "It’s six o’clock."
+              "en": "It’s six o’clock.",
+              "clip": "clips/870be5771b8c.mp3"
             },
             {
               "fr": "Il faut partir.",
@@ -2079,7 +2089,8 @@
             {
               "fr": "On y va ?",
               "en": "Shall we go?",
-              "literal": "One there goes?"
+              "literal": "One there goes?",
+              "clip": "clips/34a1b63388fb.mp3"
             }
           ]
         },

@@ -78,7 +78,8 @@
         {
           "fr": "Comment allez-vous ?",
           "en": "How are you? (polite)",
-          "audio": "audio/03.12/06.mp3"
+          "audio": "audio/03.12/06.mp3",
+          "clip": "clips/2095fe40845b.mp3"
         },
         {
           "fr": "Comment vas-tu ?",
@@ -87,7 +88,8 @@
         },
         {
           "fr": "Rosa et Mario, vous êtes italiens ?",
-          "en": "Rosa and Mario, are you Italian? (a group)"
+          "en": "Rosa and Mario, are you Italian? (a group)",
+          "clip": "clips/c451c1fe91ff.mp3"
         }
       ],
       "articles": [
@@ -125,7 +127,8 @@
       "examples": [
         {
           "fr": "C’est un ami.",
-          "en": "He’s a friend."
+          "en": "He’s a friend.",
+          "clip": "clips/4c0928b5b1af.mp3"
         },
         {
           "fr": "la femme",
@@ -186,7 +189,8 @@
         },
         {
           "fr": "C’est un professeur sympathique.",
-          "en": "He’s a nice teacher."
+          "en": "He’s a nice teacher.",
+          "clip": "clips/8fcaaeef965d.mp3"
         }
       ]
     },
@@ -200,7 +204,8 @@
         {
           "fr": "Vous êtes du Canada ?",
           "en": "Are you from Canada?",
-          "audio": "audio/02.03/08.mp3"
+          "audio": "audio/02.03/08.mp3",
+          "clip": "clips/ab12328c558d.mp3"
         },
         {
           "fr": "Êtes-vous professeur ?",
@@ -253,16 +258,19 @@
         {
           "fr": "Vous êtes en ville ?",
           "en": "Are you in town?",
-          "audio": "audio/02.01/01.mp3"
+          "audio": "audio/02.01/01.mp3",
+          "clip": "clips/5e0c5a3a884d.mp3"
         },
         {
           "fr": "C’est un ami.",
-          "en": "He’s a friend."
+          "en": "He’s a friend.",
+          "clip": "clips/4c0928b5b1af.mp3"
         },
         {
           "fr": "Comment allez-vous ?",
           "en": "How are you?",
-          "audio": "audio/03.12/06.mp3"
+          "audio": "audio/03.12/06.mp3",
+          "clip": "clips/2095fe40845b.mp3"
         }
       ],
       "articles": [
@@ -398,7 +406,8 @@
         },
         {
           "fr": "Les hommes parlent.",
-          "en": "The men are talking."
+          "en": "The men are talking.",
+          "clip": "clips/50ca50a3c117.mp3"
         },
         {
           "fr": "Les haricots sont verts.",
@@ -426,7 +435,8 @@
         },
         {
           "fr": "C’est une image.",
-          "en": "It’s a picture."
+          "en": "It’s a picture.",
+          "clip": "clips/4e4c50a71598.mp3"
         }
       ],
       "articles": [

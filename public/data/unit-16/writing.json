@@ -15,11 +15,13 @@
         },
         {
           "fr": "Deux personnes ont été blessées.",
-          "en": "Two people were injured."
+          "en": "Two people were injured.",
+          "clip": "clips/b3de20a11694.mp3"
         },
         {
           "fr": "Grâce à toi, j’ai trouvé un emploi.",
-          "en": "Thanks to you, I found a job."
+          "en": "Thanks to you, I found a job.",
+          "clip": "clips/2c755aa53191.mp3"
         },
         {
           "fr": "Faute de temps, nous mangeons ici.",
@@ -59,7 +61,8 @@
             "thanks to the",
             "rendre",
             "ouvrir"
-          ]
+          ],
+          "clip": "clips/271b33daba6e.mp3"
         }
       ]
     },
@@ -84,7 +87,8 @@
           "from": "On fermera les écoles.",
           "change": "Start with “Les écoles”.",
           "fr": "Les écoles seront fermées.",
-          "en": "The schools will be closed."
+          "en": "The schools will be closed.",
+          "clip": "clips/d4bb121a52ad.mp3"
         },
         {
           "from": "Il pleut, donc nous restons ici.",

@@ -20,7 +20,8 @@
         },
         {
           "fr": "un arbre",
-          "en": "tree"
+          "en": "tree",
+          "clip": "clips/e537f9a75473.mp3"
         },
         {
           "fr": "une vache",
@@ -32,7 +33,8 @@
         },
         {
           "fr": "un oiseau",
-          "en": "bird"
+          "en": "bird",
+          "clip": "clips/39aa8f4efbbe.mp3"
         },
         {
           "fr": "une main",
@@ -56,7 +58,8 @@
         },
         {
           "fr": "de temps en temps",
-          "en": "from time to time"
+          "en": "from time to time",
+          "clip": "clips/a80a6e8c922f.mp3"
         },
         {
           "fr": "se souvenir de",
@@ -200,7 +203,8 @@
           "en": "Hurry up, we’re late!",
           "prompt": "Dépêche-___, on est en retard !",
           "answer": "toi",
-          "hint": "Hurry up, we’re late!"
+          "hint": "Hurry up, we’re late!",
+          "clip": "clips/3ed097a838f0.mp3"
         },
         {
           "fr": "Il chante en travaillant.",

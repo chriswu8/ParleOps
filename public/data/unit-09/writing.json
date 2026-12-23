@@ -11,7 +11,8 @@
         },
         {
           "fr": "Mon avion arrive à minuit.",
-          "en": "My plane arrives at midnight."
+          "en": "My plane arrives at midnight.",
+          "clip": "clips/e63007c73e9e.mp3"
         },
         {
           "fr": "Je dois acheter un billet.",
@@ -23,7 +24,8 @@
         },
         {
           "fr": "Ils voyagent aux États-Unis.",
-          "en": "They are traveling in the United States."
+          "en": "They are traveling in the United States.",
+          "clip": "clips/5726e045c8b7.mp3"
         },
         {
           "fr": "Vous restez à la montagne ?",
@@ -59,7 +61,8 @@
             "there",
             "savoir or connaître",
             "from, masculine country"
-          ]
+          ],
+          "clip": "clips/f6338a235945.mp3"
         }
       ]
     },

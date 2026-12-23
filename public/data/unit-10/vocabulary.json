@@ -66,7 +66,8 @@
             {
               "fr": "Ils se sont connus il y a un an.",
               "en": "They met a year ago.",
-              "audio": "audio/13.10/08.mp3"
+              "audio": "audio/13.10/08.mp3",
+              "clip": "clips/6ee1b0d4c04e.mp3"
             }
           ]
         },
@@ -105,7 +106,8 @@
           "examples": [
             {
               "fr": "Il a dormi pendant dix heures.",
-              "en": "He slept for ten hours."
+              "en": "He slept for ten hours.",
+              "clip": "clips/8418e2fd6033.mp3"
             },
             {
               "fr": "J’ai étudié pendant le voyage.",
@@ -155,7 +157,8 @@
             {
               "fr": "D’abord, vous avez déjeuné.",
               "en": "First, you had lunch.",
-              "audio": "audio/13.06/01.mp3"
+              "audio": "audio/13.06/01.mp3",
+              "clip": "clips/e1ff4840e6c5.mp3"
             },
             {
               "fr": "D’abord, on mange !",
@@ -177,7 +180,8 @@
             {
               "fr": "Puis, nous avons fait la vaisselle.",
               "en": "Then we did the dishes.",
-              "audio": "audio/13.06/02.mp3"
+              "audio": "audio/13.06/02.mp3",
+              "clip": "clips/55f4c73e7932.mp3"
             },
             {
               "fr": "Puis, elle est partie.",
@@ -198,7 +202,8 @@
           "examples": [
             {
               "fr": "Ensuite, nous avons visité le musée.",
-              "en": "Next, we visited the museum."
+              "en": "Next, we visited the museum.",
+              "clip": "clips/0d66252e6c7f.mp3"
             },
             {
               "fr": "Et ensuite ?",
@@ -246,7 +251,8 @@
             },
             {
               "fr": "Finalement, on est restés ici.",
-              "en": "In the end, we stayed here."
+              "en": "In the end, we stayed here.",
+              "clip": "clips/c6da85b9ac2b.mp3"
             }
           ]
         }
@@ -269,7 +275,8 @@
             {
               "fr": "Nous avons fait le ménage.",
               "en": "We did the housework.",
-              "audio": "audio/13.03/01.mp3"
+              "audio": "audio/13.03/01.mp3",
+              "clip": "clips/38b1734c518b.mp3"
             },
             {
               "fr": "Qu’est-ce que tu as fait ?",
@@ -291,7 +298,8 @@
             {
               "fr": "Avez-vous vu vos amis samedi soir ?",
               "en": "Did you see your friends on Saturday evening?",
-              "audio": "audio/13.05/02-question.mp3"
+              "audio": "audio/13.05/02-question.mp3",
+              "clip": "clips/b94b50a881d4.mp3"
             },
             {
               "fr": "J’ai vu un bon film.",
@@ -312,7 +320,8 @@
           "examples": [
             {
               "fr": "Nous avons pris le train.",
-              "en": "We took the train."
+              "en": "We took the train.",
+              "clip": "clips/18a63a5957d7.mp3"
             },
             {
               "fr": "J’ai pris un café.",
@@ -361,7 +370,8 @@
             {
               "fr": "Nous avons bu de l’eau minérale.",
               "en": "We drank mineral water.",
-              "audio": "audio/13.09/03-question.mp3"
+              "audio": "audio/13.09/03-question.mp3",
+              "clip": "clips/71c6d0acb0a7.mp3"
             }
           ]
         },
@@ -543,7 +553,8 @@
           "examples": [
             {
               "fr": "Elle est restée chez elle.",
-              "en": "She stayed home."
+              "en": "She stayed home.",
+              "clip": "clips/07d3c95cc8a9.mp3"
             },
             {
               "fr": "Nous sommes restés trois jours.",
@@ -591,7 +602,8 @@
             {
               "fr": "avant-hier",
               "ipa": "avɑ̃jɛʁ",
-              "say": "ah-vah(n)-YEHR"
+              "say": "ah-vah(n)-YEHR",
+              "clip": "clips/47d83a4aa257.mp3"
             }
           ],
           "en": "the day before yesterday",
@@ -599,11 +611,13 @@
           "examples": [
             {
               "fr": "Je l’ai vu avant-hier.",
-              "en": "I saw him the day before yesterday."
+              "en": "I saw him the day before yesterday.",
+              "clip": "clips/461c7000af64.mp3"
             },
             {
               "fr": "Avant-hier, il a neigé.",
-              "en": "It snowed the day before yesterday."
+              "en": "It snowed the day before yesterday.",
+              "clip": "clips/ac719d46c36f.mp3"
             }
           ]
         },
@@ -641,7 +655,8 @@
           "examples": [
             {
               "fr": "Hier après-midi, on a joué aux cartes.",
-              "en": "Yesterday afternoon, we played cards."
+              "en": "Yesterday afternoon, we played cards.",
+              "clip": "clips/023c30b1abe5.mp3"
             },
             {
               "fr": "Elle a téléphoné hier après-midi.",
@@ -667,7 +682,8 @@
             },
             {
               "fr": "Ils ont gagné la semaine passée.",
-              "en": "They won last week."
+              "en": "They won last week.",
+              "clip": "clips/f57d0f9cb7e5.mp3"
             }
           ]
         },
@@ -759,7 +775,8 @@
             },
             {
               "fr": "Nous avons assisté à un concert.",
-              "en": "We attended a concert."
+              "en": "We attended a concert.",
+              "clip": "clips/d5de26ee1ad9.mp3"
             }
           ]
         },
@@ -823,7 +840,8 @@
           "examples": [
             {
               "fr": "On a joué au tennis hier.",
-              "en": "We played tennis yesterday."
+              "en": "We played tennis yesterday.",
+              "clip": "clips/b41c2de515b8.mp3"
             },
             {
               "fr": "Tu joues au tennis ?",
@@ -855,7 +873,8 @@
             },
             {
               "fr": "Les enfants jouent au foot.",
-              "en": "The children are playing soccer."
+              "en": "The children are playing soccer.",
+              "clip": "clips/4a3024449712.mp3"
             }
           ]
         },
@@ -895,7 +914,8 @@
           "examples": [
             {
               "fr": "On a vu un match de hockey.",
-              "en": "We saw a hockey game."
+              "en": "We saw a hockey game.",
+              "clip": "clips/adb502c92370.mp3"
             },
             {
               "fr": "Elle joue au hockey.",
@@ -939,7 +959,8 @@
           "examples": [
             {
               "fr": "Ils ont joué au basket.",
-              "en": "They played basketball."
+              "en": "They played basketball.",
+              "clip": "clips/bfcaf50ab03f.mp3"
             },
             {
               "fr": "un joueur de basket",
@@ -961,7 +982,8 @@
           "examples": [
             {
               "fr": "On a fait du volley sur la plage.",
-              "en": "We played volleyball on the beach."
+              "en": "We played volleyball on the beach.",
+              "clip": "clips/7e68e5ec983a.mp3"
             },
             {
               "fr": "J’aime le volley.",
@@ -1027,7 +1049,8 @@
           "examples": [
             {
               "fr": "On a joué au ping-pong.",
-              "en": "We played table tennis."
+              "en": "We played table tennis.",
+              "clip": "clips/7a9b23e07778.mp3"
             },
             {
               "fr": "une table de ping-pong",
@@ -1165,7 +1188,8 @@
           "examples": [
             {
               "fr": "On a fait une longue randonnée.",
-              "en": "We went on a long hike."
+              "en": "We went on a long hike.",
+              "clip": "clips/81926e530ecf.mp3"
             },
             {
               "fr": "J’adore la randonnée.",
@@ -1254,7 +1278,8 @@
           "examples": [
             {
               "fr": "Nous avons fait du ski.",
-              "en": "We went skiing."
+              "en": "We went skiing.",
+              "clip": "clips/c2d9d5dc63af.mp3"
             },
             {
               "fr": "une station de ski",
@@ -1298,7 +1323,8 @@
           "examples": [
             {
               "fr": "On a regardé le patinage.",
-              "en": "We watched the skating."
+              "en": "We watched the skating.",
+              "clip": "clips/f8126c90b883.mp3"
             },
             {
               "fr": "Le patinage artistique est beau.",
@@ -1414,7 +1440,8 @@
           "examples": [
             {
               "fr": "Nous avons fait de la voile.",
-              "en": "We went sailing."
+              "en": "We went sailing.",
+              "clip": "clips/a9bbd36f468a.mp3"
             },
             {
               "fr": "une école de voile",
@@ -1436,7 +1463,8 @@
           "examples": [
             {
               "fr": "On a loué un bateau.",
-              "en": "We rented a boat."
+              "en": "We rented a boat.",
+              "clip": "clips/770a479b6101.mp3"
             },
             {
               "fr": "Le bateau est parti.",
@@ -1462,7 +1490,8 @@
             },
             {
               "fr": "On fait de la planche à voile en été.",
-              "en": "We go windsurfing in summer."
+              "en": "We go windsurfing in summer.",
+              "clip": "clips/f5654f6c2221.mp3"
             }
           ]
         },
@@ -1502,7 +1531,8 @@
           "examples": [
             {
               "fr": "On a fait du canoë-kayak sur le lac.",
-              "en": "We went kayaking on the lake."
+              "en": "We went kayaking on the lake.",
+              "clip": "clips/c4c6eefb0cd0.mp3"
             },
             {
               "fr": "J’aime le canoë-kayak.",
@@ -1596,7 +1626,8 @@
           "examples": [
             {
               "fr": "Ils ont fait de l’escrime.",
-              "en": "They did some fencing."
+              "en": "They did some fencing.",
+              "clip": "clips/e04cfd1eca8c.mp3"
             },
             {
               "fr": "L’escrime est élégante.",
@@ -1610,7 +1641,8 @@
               "fr": "les arts martiaux",
               "ipa": "lez‿aʁ maʁsjo",
               "say": "lay-zar mar-SYOH",
-              "gender": "m."
+              "gender": "m.",
+              "clip": "clips/285698d77d9a.mp3"
             }
           ],
           "en": "martial arts",
@@ -1618,7 +1650,8 @@
           "examples": [
             {
               "fr": "J’ai essayé les arts martiaux.",
-              "en": "I tried martial arts."
+              "en": "I tried martial arts.",
+              "clip": "clips/6997b4255123.mp3"
             },
             {
               "fr": "un film d’arts martiaux",
@@ -1640,7 +1673,8 @@
           "examples": [
             {
               "fr": "Elle a fait du karaté pendant dix ans.",
-              "en": "She did karate for ten years."
+              "en": "She did karate for ten years.",
+              "clip": "clips/e364ec42d05d.mp3"
             },
             {
               "fr": "un cours de karaté",
@@ -1666,7 +1700,8 @@
             },
             {
               "fr": "Le jujitsu est un art martial.",
-              "en": "Jujitsu is a martial art."
+              "en": "Jujitsu is a martial art.",
+              "clip": "clips/d77c94b323a1.mp3"
             }
           ]
         },
@@ -1712,7 +1747,8 @@
           "examples": [
             {
               "fr": "On est allés au cinéma.",
-              "en": "We went to the movies."
+              "en": "We went to the movies.",
+              "clip": "clips/6bc5a039ec9f.mp3"
             },
             {
               "fr": "J’adore le cinéma français.",
@@ -1734,11 +1770,13 @@
           "examples": [
             {
               "fr": "On a manqué la première séance.",
-              "en": "We missed the first showing."
+              "en": "We missed the first showing.",
+              "clip": "clips/f4b012a0db93.mp3"
             },
             {
               "fr": "La séance commence à neuf heures.",
-              "en": "The showing starts at nine."
+              "en": "The showing starts at nine.",
+              "clip": "clips/d4ac40cb8df5.mp3"
             }
           ]
         },
@@ -1756,7 +1794,8 @@
           "examples": [
             {
               "fr": "C’est un beau film d’amour.",
-              "en": "It’s a beautiful love story."
+              "en": "It’s a beautiful love story.",
+              "clip": "clips/2ebd80de10ff.mp3"
             },
             {
               "fr": "Elle a vu un film d’amour.",
@@ -1778,7 +1817,8 @@
           "examples": [
             {
               "fr": "On a regardé un film d’aventures.",
-              "en": "We watched an adventure movie."
+              "en": "We watched an adventure movie.",
+              "clip": "clips/f69ac776ff96.mp3"
             },
             {
               "fr": "J’aime les films d’aventures.",
@@ -1822,7 +1862,8 @@
           "examples": [
             {
               "fr": "Les enfants ont vu un dessin animé.",
-              "en": "The children saw a cartoon."
+              "en": "The children saw a cartoon.",
+              "clip": "clips/f0bbf43c2daf.mp3"
             },
             {
               "fr": "un vieux dessin animé",
@@ -1844,7 +1885,8 @@
           "examples": [
             {
               "fr": "J’ai vu un documentaire sur les ours.",
-              "en": "I saw a documentary about bears."
+              "en": "I saw a documentary about bears.",
+              "clip": "clips/945bffd6cc47.mp3"
             },
             {
               "fr": "Ce documentaire est passionnant.",
@@ -1866,7 +1908,8 @@
           "examples": [
             {
               "fr": "On a vu une pièce de théâtre.",
-              "en": "We saw a play."
+              "en": "We saw a play.",
+              "clip": "clips/396ebd599626.mp3"
             },
             {
               "fr": "Il a écrit une pièce de théâtre.",
@@ -1977,7 +2020,8 @@
           "examples": [
             {
               "fr": "C’est un drame en trois actes.",
-              "en": "It’s a drama in three acts."
+              "en": "It’s a drama in three acts.",
+              "clip": "clips/c188d6589791.mp3"
             },
             {
               "fr": "J’ai préféré le drame.",
@@ -2021,7 +2065,8 @@
           "examples": [
             {
               "fr": "Nous sommes allés au cirque.",
-              "en": "We went to the circus."
+              "en": "We went to the circus.",
+              "clip": "clips/071581f7de51.mp3"
             },
             {
               "fr": "Le cirque arrive en ville.",
@@ -2181,7 +2226,8 @@
           "examples": [
             {
               "fr": "Le concert a duré deux heures.",
-              "en": "The concert lasted two hours."
+              "en": "The concert lasted two hours.",
+              "clip": "clips/7cf2763f0673.mp3"
             },
             {
               "fr": "On va au concert ?",
@@ -2247,7 +2293,8 @@
           "examples": [
             {
               "fr": "On a écouté du jazz.",
-              "en": "We listened to jazz."
+              "en": "We listened to jazz.",
+              "clip": "clips/7432cc1d18e4.mp3"
             },
             {
               "fr": "un club de jazz",
@@ -2273,7 +2320,8 @@
             },
             {
               "fr": "un opéra italien",
-              "en": "an Italian opera"
+              "en": "an Italian opera",
+              "clip": "clips/e5fea57ebfd6.mp3"
             }
           ]
         },
@@ -2295,7 +2343,8 @@
             },
             {
               "fr": "Elle joue dans un orchestre.",
-              "en": "She plays in an orchestra."
+              "en": "She plays in an orchestra.",
+              "clip": "clips/cbeb5c63a59d.mp3"
             }
           ]
         },
@@ -2313,7 +2362,8 @@
           "examples": [
             {
               "fr": "J’ai chanté dans un chœur.",
-              "en": "I sang in a choir."
+              "en": "I sang in a choir.",
+              "clip": "clips/5ae5a24384a6.mp3"
             },
             {
               "fr": "Le chœur est excellent.",
@@ -2467,7 +2517,8 @@
           "examples": [
             {
               "fr": "Ils ont appris la danse de salon.",
-              "en": "They learned ballroom dancing."
+              "en": "They learned ballroom dancing.",
+              "clip": "clips/be98fc9dd631.mp3"
             },
             {
               "fr": "La danse de salon est élégante.",
@@ -2493,7 +2544,8 @@
             },
             {
               "fr": "On a vu une danse folklorique.",
-              "en": "We saw a folk dance."
+              "en": "We saw a folk dance.",
+              "clip": "clips/1a115a50b2de.mp3"
             }
           ]
         },
@@ -2555,7 +2607,8 @@
           "examples": [
             {
               "fr": "Ils ont dansé le tango.",
-              "en": "They danced the tango."
+              "en": "They danced the tango.",
+              "clip": "clips/f7c67d237a31.mp3"
             },
             {
               "fr": "Le tango vient d’Argentine.",
@@ -2605,7 +2658,8 @@
           "examples": [
             {
               "fr": "On a visité une exposition.",
-              "en": "We visited an exhibition."
+              "en": "We visited an exhibition.",
+              "clip": "clips/7bef6090cad3.mp3"
             },
             {
               "fr": "L’exposition finit dimanche.",
@@ -2694,7 +2748,8 @@
           "examples": [
             {
               "fr": "On a vu une sculpture de Rodin.",
-              "en": "We saw a sculpture by Rodin."
+              "en": "We saw a sculpture by Rodin.",
+              "clip": "clips/6615dd452bf5.mp3"
             },
             {
               "fr": "La sculpture est en bois.",
@@ -2852,7 +2907,8 @@
             },
             {
               "fr": "un atelier de menuiserie",
-              "en": "a woodworking shop"
+              "en": "a woodworking shop",
+              "clip": "clips/45f07a1e0c7d.mp3"
             }
           ]
         },
@@ -2980,7 +3036,8 @@
           "examples": [
             {
               "fr": "On a vu une tapisserie ancienne.",
-              "en": "We saw an old tapestry."
+              "en": "We saw an old tapestry.",
+              "clip": "clips/f0b697092970.mp3"
             },
             {
               "fr": "Elle fait de la tapisserie.",
@@ -3006,7 +3063,8 @@
             },
             {
               "fr": "un atelier de tissage",
-              "en": "a weaving workshop"
+              "en": "a weaving workshop",
+              "clip": "clips/224065e52006.mp3"
             }
           ]
         }
@@ -3030,7 +3088,8 @@
           "examples": [
             {
               "fr": "On a joué à un jeu de société.",
-              "en": "We played a board game."
+              "en": "We played a board game.",
+              "clip": "clips/79fa08383399.mp3"
             },
             {
               "fr": "J’adore les jeux de société.",
@@ -3052,7 +3111,8 @@
           "examples": [
             {
               "fr": "Ils ont joué aux cartes.",
-              "en": "They played cards."
+              "en": "They played cards.",
+              "clip": "clips/3090d7c2fb10.mp3"
             },
             {
               "fr": "un jeu de cartes",
@@ -3132,7 +3192,8 @@
               "fr": "les échecs",
               "ipa": "lez‿eʃɛk",
               "say": "lay-zay-SHEK",
-              "gender": "m."
+              "gender": "m.",
+              "clip": "clips/cd3314e5f5fc.mp3"
             }
           ],
           "en": "chess",
@@ -3140,7 +3201,8 @@
           "examples": [
             {
               "fr": "J’ai gagné aux échecs !",
-              "en": "I won at chess!"
+              "en": "I won at chess!",
+              "clip": "clips/2b0736072362.mp3"
             },
             {
               "fr": "une partie d’échecs",
@@ -3162,7 +3224,8 @@
           "examples": [
             {
               "fr": "On a joué aux dames.",
-              "en": "We played checkers."
+              "en": "We played checkers.",
+              "clip": "clips/4fdd8987e64a.mp3"
             },
             {
               "fr": "un jeu de dames",
@@ -3272,7 +3335,8 @@
           "examples": [
             {
               "fr": "On a fait du jardinage.",
-              "en": "We did some gardening."
+              "en": "We did some gardening.",
+              "clip": "clips/f850fa19674d.mp3"
             },
             {
               "fr": "Elle adore le jardinage.",
@@ -3286,7 +3350,8 @@
               "fr": "l’observation des oiseaux",
               "ipa": "lɔbsɛʁvasjɔ̃ dez wazo",
               "say": "lub-sehr-vah-syoh(n) dayz wah-ZOH",
-              "gender": "f."
+              "gender": "f.",
+              "clip": "clips/6462315974fa.mp3"
             }
           ],
           "en": "bird-watching",
@@ -3294,11 +3359,13 @@
           "examples": [
             {
               "fr": "J’ai essayé l’observation des oiseaux.",
-              "en": "I tried bird-watching."
+              "en": "I tried bird-watching.",
+              "clip": "clips/d4837226a519.mp3"
             },
             {
               "fr": "un club d’observation des oiseaux",
-              "en": "a bird-watching club"
+              "en": "a bird-watching club",
+              "clip": "clips/a9006eb835ed.mp3"
             }
           ]
         }
@@ -3542,11 +3609,13 @@
           "examples": [
             {
               "fr": "un essai sur la liberté",
-              "en": "an essay on freedom"
+              "en": "an essay on freedom",
+              "clip": "clips/dc9561ac470e.mp3"
             },
             {
               "fr": "Elle a écrit un essai.",
-              "en": "She wrote an essay."
+              "en": "She wrote an essay.",
+              "clip": "clips/323af0c40615.mp3"
             }
           ]
         },
@@ -3778,7 +3847,8 @@
             },
             {
               "fr": "un petit éditeur",
-              "en": "a small publisher"
+              "en": "a small publisher",
+              "clip": "clips/0d163465ad74.mp3"
             }
           ]
         },
@@ -3860,7 +3930,8 @@
               "fr": "les écrits",
               "ipa": "lez‿ekʁi",
               "say": "lay-zay-KREE",
-              "gender": "m."
+              "gender": "m.",
+              "clip": "clips/64efac0030b4.mp3"
             }
           ],
           "en": "the writings",
@@ -3868,11 +3939,13 @@
           "examples": [
             {
               "fr": "les écrits de Voltaire",
-              "en": "the writings of Voltaire"
+              "en": "the writings of Voltaire",
+              "clip": "clips/48aaef8281d4.mp3"
             },
             {
               "fr": "Ses écrits sont célèbres.",
-              "en": "His writings are famous."
+              "en": "His writings are famous.",
+              "clip": "clips/3b6d21da7738.mp3"
             }
           ]
         }
@@ -3922,7 +3995,8 @@
             },
             {
               "fr": "un article intéressant",
-              "en": "an interesting article"
+              "en": "an interesting article",
+              "clip": "clips/32658553e12a.mp3"
             }
           ]
         },
@@ -3966,7 +4040,8 @@
             },
             {
               "fr": "J’ai lu ça dans une revue.",
-              "en": "I read that in a journal."
+              "en": "I read that in a journal.",
+              "clip": "clips/6aa737c6fc59.mp3"
             }
           ]
         },
@@ -4021,7 +4096,8 @@
               "fr": "les petites annonces",
               "ipa": "le pətit anɔ̃s",
               "say": "lay puh-teet ah-NOH(N)SS",
-              "gender": "f."
+              "gender": "f.",
+              "clip": "clips/f5edb080a07d.mp3"
             }
           ],
           "en": "the classified ads",
@@ -4029,11 +4105,13 @@
           "examples": [
             {
               "fr": "J’ai trouvé un vélo dans les petites annonces.",
-              "en": "I found a bike in the classified ads."
+              "en": "I found a bike in the classified ads.",
+              "clip": "clips/4e61dec4f262.mp3"
             },
             {
               "fr": "Elle a lu les petites annonces.",
-              "en": "She read the classified ads."
+              "en": "She read the classified ads.",
+              "clip": "clips/61a71f5d1f64.mp3"
             }
           ]
         },
@@ -4262,7 +4340,8 @@
             },
             {
               "fr": "un grand écran",
-              "en": "a big screen"
+              "en": "a big screen",
+              "clip": "clips/3166acaa438f.mp3"
             }
           ]
         },
@@ -4623,7 +4702,8 @@
             },
             {
               "fr": "Il a eu un accident.",
-              "en": "He had an accident."
+              "en": "He had an accident.",
+              "clip": "clips/a2b02c9936bc.mp3"
             }
           ]
         },
@@ -4644,7 +4724,8 @@
             },
             {
               "fr": "Tu as été en Italie ?",
-              "en": "Have you been to Italy?"
+              "en": "Have you been to Italy?",
+              "clip": "clips/d5e8fdacfbe0.mp3"
             }
           ]
         },
@@ -4766,7 +4847,8 @@
           "examples": [
             {
               "fr": "J’ai cru son histoire.",
-              "en": "I believed his story."
+              "en": "I believed his story.",
+              "clip": "clips/5a1401350af4.mp3"
             },
             {
               "fr": "Il m’a cru.",
@@ -4854,7 +4936,8 @@
             },
             {
               "fr": "Ils ont vécu ici dix ans.",
-              "en": "They lived here for ten years."
+              "en": "They lived here for ten years.",
+              "clip": "clips/30cead59986b.mp3"
             }
           ]
         },
@@ -5111,7 +5194,8 @@
           "examples": [
             {
               "fr": "Il est entré sans parler.",
-              "en": "He came in without speaking."
+              "en": "He came in without speaking.",
+              "clip": "clips/42984d74f91c.mp3"
             },
             {
               "fr": "Elle est entrée dans le café.",
@@ -5377,7 +5461,8 @@
             },
             {
               "fr": "Il cherche activement un emploi.",
-              "en": "He’s actively looking for a job."
+              "en": "He’s actively looking for a job.",
+              "clip": "clips/bcaa9bff0072.mp3"
             }
           ]
         },
@@ -5506,7 +5591,8 @@
           "examples": [
             {
               "fr": "un air faussement triste",
-              "en": "a falsely sad look"
+              "en": "a falsely sad look",
+              "clip": "clips/76114cb5d591.mp3"
             },
             {
               "fr": "On l’a faussement accusé.",
@@ -5531,7 +5617,8 @@
             },
             {
               "fr": "C’est admirablement écrit.",
-              "en": "It’s admirably written."
+              "en": "It’s admirably written.",
+              "clip": "clips/d2acbfea536a.mp3"
             }
           ]
         },
@@ -5659,7 +5746,8 @@
           "examples": [
             {
               "fr": "On a perdu du temps.",
-              "en": "We wasted time."
+              "en": "We wasted time.",
+              "clip": "clips/83d56ecbf67d.mp3"
             },
             {
               "fr": "Ne perds pas de temps !",

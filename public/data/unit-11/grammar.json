@@ -54,7 +54,8 @@
         {
           "fr": "nous étions à la cuisine",
           "en": "we were in the kitchen",
-          "audio": "audio/14.02/07.mp3"
+          "audio": "audio/14.02/07.mp3",
+          "clip": "clips/d5e54e931248.mp3"
         },
         {
           "fr": "Je jouais dans le jardin.",
@@ -79,11 +80,13 @@
         },
         {
           "fr": "Il y avait un arbre devant la maison.",
-          "en": "There was a tree in front of the house."
+          "en": "There was a tree in front of the house.",
+          "clip": "clips/ba1e7da1ae4c.mp3"
         },
         {
           "fr": "J’avais dix ans.",
-          "en": "I was ten years old."
+          "en": "I was ten years old.",
+          "clip": "clips/1cbc58e250cf.mp3"
         }
       ]
     },
@@ -106,7 +109,8 @@
         },
         {
           "fr": "Un soir, un jeune homme est entré.",
-          "en": "One evening, a young man came in."
+          "en": "One evening, a young man came in.",
+          "clip": "clips/e1a388b38c13.mp3"
         }
       ],
       "articles": [
@@ -165,7 +169,8 @@
         {
           "fr": "Les enfants s’amusent après les cours.",
           "en": "The children have fun after class.",
-          "audio": "audio/12.01/08.mp3"
+          "audio": "audio/12.01/08.mp3",
+          "clip": "clips/93fab0bfaf33.mp3"
         }
       ],
       "articles": [
@@ -182,7 +187,8 @@
         {
           "fr": "Je ne regarde jamais les actualités.",
           "en": "I never watch the news.",
-          "audio": "audio/11.02/04-answer.mp3"
+          "audio": "audio/11.02/04-answer.mp3",
+          "clip": "clips/6b0fd28c81bc.mp3"
         },
         {
           "fr": "Je n’apprends rien dans ce cours-ci.",
@@ -217,11 +223,13 @@
         },
         {
           "fr": "On se voyait en été.",
-          "en": "We used to see each other in summer."
+          "en": "We used to see each other in summer.",
+          "clip": "clips/484088846821.mp3"
         },
         {
           "fr": "Nous nous connaissons depuis dix ans.",
-          "en": "We’ve known each other for ten years."
+          "en": "We’ve known each other for ten years.",
+          "clip": "clips/851f10c43b97.mp3"
         }
       ],
       "articles": [
@@ -265,7 +273,8 @@
         },
         {
           "fr": "On apprend en parlant.",
-          "en": "You learn by speaking."
+          "en": "You learn by speaking.",
+          "clip": "clips/83bdae464fcb.mp3"
         },
         {
           "fr": "Il est tombé en courant.",
@@ -314,7 +323,8 @@
         },
         {
           "fr": "Asseyez-vous, je vous en prie.",
-          "en": "Please have a seat."
+          "en": "Please have a seat.",
+          "clip": "clips/c2842ccdbfed.mp3"
         }
       ]
     },

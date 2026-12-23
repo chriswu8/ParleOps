@@ -23,7 +23,8 @@
         },
         {
           "fr": "Quant à moi, je préfère attendre.",
-          "en": "As for me, I prefer to wait."
+          "en": "As for me, I prefer to wait.",
+          "clip": "clips/a0db77d13f98.mp3"
         },
         {
           "fr": "Cela dépend du salaire.",
@@ -59,7 +60,8 @@
             "who",
             "tout, feminine plural",
             "during"
-          ]
+          ],
+          "clip": "clips/f9f3bd000d6f.mp3"
         }
       ]
     },

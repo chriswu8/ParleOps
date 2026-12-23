@@ -272,7 +272,8 @@
             {
               "fr": "tout à fait",
               "ipa": "tut‿a fɛ",
-              "say": "too-tah FEH"
+              "say": "too-tah FEH",
+              "clip": "clips/f2d3892ae83e.mp3"
             }
           ],
           "en": "absolutely, exactly",
@@ -280,11 +281,13 @@
           "examples": [
             {
               "fr": "Vous avez tout à fait raison.",
-              "en": "You’re absolutely right."
+              "en": "You’re absolutely right.",
+              "clip": "clips/2cebbf3d53cd.mp3"
             },
             {
               "fr": "Tout à fait !",
-              "en": "Absolutely!"
+              "en": "Absolutely!",
+              "clip": "clips/d8ce3045a1d9.mp3"
             }
           ]
         },
@@ -441,7 +444,8 @@
             {
               "fr": "ça m’est égal",
               "ipa": "sa mɛt‿eɡal",
-              "say": "sah meh-tay-GAHL"
+              "say": "sah meh-tay-GAHL",
+              "clip": "clips/93ff6156ed6f.mp3"
             }
           ],
           "en": "I don’t mind, I don’t care",
@@ -449,7 +453,8 @@
           "examples": [
             {
               "fr": "Rouge ou bleu, ça m’est égal.",
-              "en": "Red or blue, I don’t mind."
+              "en": "Red or blue, I don’t mind.",
+              "clip": "clips/dc097d82584c.mp3"
             },
             {
               "fr": "Ça m’est complètement égal.",
@@ -470,11 +475,13 @@
           "examples": [
             {
               "fr": "Où est-il ? Aucune idée.",
-              "en": "Where is he? No idea."
+              "en": "Where is he? No idea.",
+              "clip": "clips/19d2a229b495.mp3"
             },
             {
               "fr": "Je n’en ai aucune idée.",
-              "en": "I have no idea."
+              "en": "I have no idea.",
+              "clip": "clips/87ba062847bd.mp3"
             }
           ]
         }
@@ -517,7 +524,8 @@
             {
               "fr": "toutes mes excuses",
               "ipa": "tut mez‿ɛkskyz",
-              "say": "toot may-zeks-KEWZ"
+              "say": "toot may-zeks-KEWZ",
+              "clip": "clips/caca7c18555b.mp3"
             }
           ],
           "en": "my apologies",
@@ -525,11 +533,13 @@
           "examples": [
             {
               "fr": "Toutes mes excuses pour ce retard.",
-              "en": "My apologies for this delay."
+              "en": "My apologies for this delay.",
+              "clip": "clips/0c5927e707bf.mp3"
             },
             {
               "fr": "Je vous présente toutes mes excuses.",
-              "en": "I offer you my apologies."
+              "en": "I offer you my apologies.",
+              "clip": "clips/6c7da4f45f01.mp3"
             }
           ]
         },
@@ -588,7 +598,8 @@
           "examples": [
             {
               "fr": "Merci mille fois pour ton aide.",
-              "en": "Thanks a million for your help."
+              "en": "Thanks a million for your help.",
+              "clip": "clips/0b28b8f7b9ff.mp3"
             },
             {
               "fr": "Merci mille fois !",
@@ -622,7 +633,8 @@
             {
               "fr": "je vous en prie",
               "ipa": "ʒə vuz‿ɑ̃ pʁi",
-              "say": "zhuh voo-zah(n) PREE"
+              "say": "zhuh voo-zah(n) PREE",
+              "clip": "clips/1c033b33e465.mp3"
             }
           ],
           "en": "you’re welcome, please do",
@@ -630,11 +642,13 @@
           "examples": [
             {
               "fr": "Merci ! Je vous en prie.",
-              "en": "Thank you! You’re welcome."
+              "en": "Thank you! You’re welcome.",
+              "clip": "clips/d37653adb6b7.mp3"
             },
             {
               "fr": "Entrez, je vous en prie.",
-              "en": "Please, come in."
+              "en": "Please, come in.",
+              "clip": "clips/9f509c14da68.mp3"
             }
           ]
         },
@@ -672,7 +686,8 @@
           "examples": [
             {
               "fr": "Félicitations pour ton examen !",
-              "en": "Congratulations on your exam!"
+              "en": "Congratulations on your exam!",
+              "clip": "clips/2dbb2d4577a4.mp3"
             },
             {
               "fr": "Toutes nos félicitations !",
@@ -750,7 +765,8 @@
             },
             {
               "fr": "C’est un mec bien.",
-              "en": "He’s a good guy."
+              "en": "He’s a good guy.",
+              "clip": "clips/a0409cce86c8.mp3"
             }
           ]
         },
@@ -888,7 +904,8 @@
             },
             {
               "fr": "C’est encore une gamine.",
-              "en": "She’s still a kid."
+              "en": "She’s still a kid.",
+              "clip": "clips/80496f75cc56.mp3"
             }
           ]
         },
@@ -981,7 +998,8 @@
             {
               "fr": "en avoir marre de",
               "ipa": "ɑ̃n‿avwaʁ maʁ də",
-              "say": "ah(n)-nah-vwar MAR duh"
+              "say": "ah(n)-nah-vwar MAR duh",
+              "clip": "clips/8f2f68482332.mp3"
             }
           ],
           "en": "to be fed up with",
@@ -989,11 +1007,13 @@
           "examples": [
             {
               "fr": "J’en ai marre de la pluie.",
-              "en": "I’m fed up with the rain."
+              "en": "I’m fed up with the rain.",
+              "clip": "clips/b38afc4f4f50.mp3"
             },
             {
               "fr": "Elle en a marre d’attendre.",
-              "en": "She’s fed up with waiting."
+              "en": "She’s fed up with waiting.",
+              "clip": "clips/ea17255b99da.mp3"
             }
           ]
         }

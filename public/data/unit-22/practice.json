@@ -45,7 +45,8 @@
             "The speaker asks when."
           ],
           "choiceLang": "en",
-          "answer": "The speaker is staying."
+          "answer": "The speaker is staying.",
+          "clip": "clips/2e624d085749.mp3"
         },
         {
           "fr": "Je bois du café.",
@@ -114,7 +115,8 @@
           "en": "As for me, I’m staying.",
           "prompt": "___ à moi, je reste.",
           "answer": "Quant",
-          "hint": "As for me, I’m staying."
+          "hint": "As for me, I’m staying.",
+          "clip": "clips/2e624d085749.mp3"
         }
       ]
     },
@@ -141,12 +143,14 @@
         {
           "fr": "Quant à moi, je reste.",
           "en": "As for me, I’m staying.",
-          "tip": "Link quant and à with a t: kah(n)-tah."
+          "tip": "Link quant and à with a t: kah(n)-tah.",
+          "clip": "clips/2e624d085749.mp3"
         },
         {
           "fr": "Je suis aux anges !",
           "en": "I’m over the moon!",
-          "tip": "Link aux and anges with a z: oh-ZAH(N)ZH."
+          "tip": "Link aux and anges with a z: oh-ZAH(N)ZH.",
+          "clip": "clips/c966e140cd56.mp3"
         }
       ]
     }

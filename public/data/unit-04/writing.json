@@ -27,7 +27,8 @@
         },
         {
           "fr": "Nous allons au restaurant à pied.",
-          "en": "We’re walking to the restaurant."
+          "en": "We’re walking to the restaurant.",
+          "clip": "clips/6c5331cd1ed3.mp3"
         }
       ]
     },
@@ -59,7 +60,8 @@
             "aller",
             "à + le",
             "aller"
-          ]
+          ],
+          "clip": "clips/74df0ffd2949.mp3"
         }
       ]
     },

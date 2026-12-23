@@ -174,7 +174,8 @@
         {
           "fr": "Ils boivent beaucoup d’eau en été.",
           "en": "They drink a lot of water in the summer.",
-          "audio": "audio/09.01/06.mp3"
+          "audio": "audio/09.01/06.mp3",
+          "clip": "clips/fd1a72a32481.mp3"
         }
       ]
     },
@@ -241,11 +242,13 @@
         },
         {
           "fr": "Nous apprenons à cuisiner.",
-          "en": "We’re learning to cook."
+          "en": "We’re learning to cook.",
+          "clip": "clips/52f427e30221.mp3"
         },
         {
           "fr": "Ils apprennent le français.",
-          "en": "They’re learning French."
+          "en": "They’re learning French.",
+          "clip": "clips/75288bf0e642.mp3"
         }
       ]
     }
@@ -306,7 +309,8 @@
         },
         {
           "fr": "Je mange un œuf.",
-          "en": "I’m eating an egg."
+          "en": "I’m eating an egg.",
+          "clip": "clips/8db41f7b5255.mp3"
         },
         {
           "fr": "N’achetez-vous pas d’œufs ?",
@@ -327,7 +331,8 @@
       "examples": [
         {
           "fr": "Bon appétit !",
-          "en": "Enjoy your meal!"
+          "en": "Enjoy your meal!",
+          "clip": "clips/29a5670a3f08.mp3"
         },
         {
           "fr": "Santé !",

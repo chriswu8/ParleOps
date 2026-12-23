@@ -109,7 +109,8 @@
           "examples": [
             {
               "fr": "Les invités arrivent.",
-              "en": "The guests are arriving."
+              "en": "The guests are arriving.",
+              "clip": "clips/ddc5a9a0af34.mp3"
             },
             {
               "fr": "Elle est notre invitée.",
@@ -223,7 +224,8 @@
             },
             {
               "fr": "Tant qu’il pleut, on attend.",
-              "en": "As long as it’s raining, we wait."
+              "en": "As long as it’s raining, we wait.",
+              "clip": "clips/13c278eb85e2.mp3"
             }
           ]
         },
@@ -693,7 +695,8 @@
             },
             {
               "fr": "La citrouille a deux yeux.",
-              "en": "The pumpkin has two eyes."
+              "en": "The pumpkin has two eyes.",
+              "clip": "clips/91ee990228dc.mp3"
             }
           ]
         },
@@ -754,7 +757,8 @@
           "examples": [
             {
               "fr": "un œuf de Pâques",
-              "en": "an Easter egg"
+              "en": "an Easter egg",
+              "clip": "clips/f9ccd3bfb428.mp3"
             },
             {
               "fr": "On part à Pâques.",
@@ -913,7 +917,8 @@
           "examples": [
             {
               "fr": "pendant mon adolescence",
-              "en": "during my teens"
+              "en": "during my teens",
+              "clip": "clips/56a9ef411009.mp3"
             },
             {
               "fr": "L’adolescence est difficile.",
@@ -934,11 +939,13 @@
           "examples": [
             {
               "fr": "deux adultes et un enfant",
-              "en": "two adults and a child"
+              "en": "two adults and a child",
+              "clip": "clips/2d9302ab09aa.mp3"
             },
             {
               "fr": "C’est un livre pour adultes.",
-              "en": "It’s a book for adults."
+              "en": "It’s a book for adults.",
+              "clip": "clips/ae3a25678d2f.mp3"
             }
           ]
         },
@@ -1010,7 +1017,8 @@
             },
             {
               "fr": "J’aime les épices.",
-              "en": "I like spices."
+              "en": "I like spices.",
+              "clip": "clips/87e4aca187e8.mp3"
             }
           ]
         },
@@ -1142,7 +1150,8 @@
             },
             {
               "fr": "des yeux noisette",
-              "en": "hazel eyes"
+              "en": "hazel eyes",
+              "clip": "clips/db8c6acfc790.mp3"
             }
           ]
         },
@@ -1164,7 +1173,8 @@
             },
             {
               "fr": "une tarte aux amandes",
-              "en": "an almond tart"
+              "en": "an almond tart",
+              "clip": "clips/4f3236240799.mp3"
             }
           ]
         },

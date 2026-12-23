@@ -35,14 +35,16 @@
           "speaker": "B",
           "fr": "Oui ! Elle est aux anges !",
           "en": "Yes! She’s over the moon!",
-          "voice": "male"
+          "voice": "male",
+          "clip": "clips/5866f02c3459.mp3"
         }
       ],
       "why": "Getting a dream job is a big, happy moment, so a strong expression fits."
     },
     "example": {
       "fr": "Mes parents sont aux anges : ils vont être grands-parents.",
-      "en": "My parents are over the moon: they’re going to be grandparents."
+      "en": "My parents are over the moon: they’re going to be grandparents.",
+      "clip": "clips/823289b02558.mp3"
     },
     "mistake": "Say *aux*, not *à les*. French always joins *à* + *les* into *aux*. Only *être* changes with the person: *je suis*, *tu es*, *elle est*.",
     "articles": [
@@ -214,7 +216,8 @@
     },
     "example": {
       "fr": "Les étudiants sont souvent fauchés.",
-      "en": "Students are often broke."
+      "en": "Students are often broke.",
+      "clip": "clips/aa3db73d1881.mp3"
     },
     "mistake": "Add an e for a woman: *je suis fauchée*. It sounds the same.",
     "articles": [
@@ -272,7 +275,8 @@
     },
     "example": {
       "fr": "Ils ont vendu la voiture pour une bouchée de pain.",
-      "en": "They sold the car for next to nothing."
+      "en": "They sold the car for next to nothing.",
+      "clip": "clips/b818751ea5c1.mp3"
     },
     "mistake": "It is about price only. For something easy, say *C’est du gâteau*.",
     "articles": [
@@ -491,7 +495,8 @@
           "speaker": "A",
           "fr": "On est perdus ?",
           "en": "Are we lost?",
-          "voice": "female"
+          "voice": "female",
+          "clip": "clips/b3e82d464376.mp3"
         },
         {
           "speaker": "B",
@@ -609,14 +614,16 @@
           "speaker": "B",
           "fr": "Il faut mettre les points sur les i avec lui.",
           "en": "You need to spell it out for him.",
-          "voice": "male"
+          "voice": "male",
+          "clip": "clips/560f779a07d8.mp3"
         }
       ],
       "why": "Hinting did not work, so it is time to be very clear."
     },
     "example": {
       "fr": "La patronne a mis les points sur les i.",
-      "en": "The boss made things very clear."
+      "en": "The boss made things very clear.",
+      "clip": "clips/d0ecf8e5d233.mp3"
     },
     "mistake": "Say the letter i as “ee”.",
     "articles": [
@@ -832,7 +839,8 @@
     },
     "example": {
       "fr": "Ne me pose pas un lapin samedi !",
-      "en": "Don’t stand me up on Saturday!"
+      "en": "Don’t stand me up on Saturday!",
+      "clip": "clips/32fc0db578c4.mp3"
     },
     "mistake": "The person who waits goes with *à*: *poser un lapin à* Marc, *il m’a posé un lapin*.",
     "articles": [
@@ -945,14 +953,16 @@
           "speaker": "B",
           "fr": "Tiens, quand on parle du loup !",
           "en": "Well, speak of the devil!",
-          "voice": "male"
+          "voice": "male",
+          "clip": "clips/bcc5490e0341.mp3"
         }
       ],
       "why": "*Inès* came in at the *exact* moment they mentioned her."
     },
     "example": {
       "fr": "Quand on parle du loup, le voilà !",
-      "en": "Speak of the devil, there he is!"
+      "en": "Speak of the devil, there he is!",
+      "clip": "clips/b3bc8e435ab7.mp3"
     },
     "mistake": "The p in *loup* is silent: LOO.",
     "articles": [
@@ -1296,7 +1306,8 @@
     },
     "example": {
       "fr": "Où en étions-nous ? Revenons à nos moutons.",
-      "en": "Where were we? Let’s get back to the subject."
+      "en": "Where were we? Let’s get back to the subject.",
+      "clip": "clips/18dae8e11091.mp3"
     },
     "mistake": "Say it with *nos*, “our”: the subject belongs to everyone in the talk.",
     "articles": [
@@ -1355,14 +1366,16 @@
           "speaker": "B",
           "fr": "Non, mais il n’y a pas un chat !",
           "en": "No, but there’s not a soul here!",
-          "voice": "male"
+          "voice": "male",
+          "clip": "clips/de9c047f26ee.mp3"
         }
       ],
       "why": "The restaurant is open and completely empty."
     },
     "example": {
       "fr": "À six heures du matin, il n’y a pas un chat.",
-      "en": "At six in the morning there’s not a soul."
+      "en": "At six in the morning there’s not a soul.",
+      "clip": "clips/e03bd6ab1189.mp3"
     },
     "mistake": "Say *pas un chat*, not *pas de chat*. *Pas de chat* would be about real cats.",
     "articles": [
@@ -1529,7 +1542,8 @@
     },
     "example": {
       "fr": "Mon oncle a le cœur sur la main.",
-      "en": "My uncle is very generous."
+      "en": "My uncle is very generous.",
+      "clip": "clips/bc024474d7dc.mp3"
     },
     "mistake": "It does not mean “to wear your heart on your sleeve”. That is about showing feelings.",
     "articles": [
@@ -1632,20 +1646,23 @@
           "speaker": "A",
           "fr": "Il part un an au Japon.",
           "en": "He’s going to Japan for a year.",
-          "voice": "female"
+          "voice": "female",
+          "clip": "clips/81a4c714f2f0.mp3"
         },
         {
           "speaker": "B",
           "fr": "J’espère que ce ne sera pas « loin des yeux, loin du cœur ».",
           "en": "I hope it won’t be “out of sight, out of mind”.",
-          "voice": "male"
+          "voice": "male",
+          "clip": "clips/de5e18d5a2d1.mp3"
         }
       ],
       "why": "He worries that distance will weaken the relationship."
     },
     "example": {
       "fr": "On ne s’écrit plus. Loin des yeux, loin du cœur.",
-      "en": "We don’t write any more. Out of sight, out of mind."
+      "en": "We don’t write any more. Out of sight, out of mind.",
+      "clip": "clips/c6010b6116af.mp3"
     },
     "mistake": "*Des* is *de* + *les*, and *du* is *de* + *le*.",
     "articles": [
@@ -2016,7 +2033,8 @@
           "speaker": "A",
           "fr": "Une souris ! J’en ai une peur bleue !",
           "en": "A mouse! I’m terrified of them!",
-          "voice": "female"
+          "voice": "female",
+          "clip": "clips/9cc9dcad4fc9.mp3"
         }
       ],
       "why": "Standing on a chair shows more than a small fear."
@@ -2056,13 +2074,15 @@
           "speaker": "A",
           "fr": "Vous avez ri ?",
           "en": "Did you laugh?",
-          "voice": "female"
+          "voice": "female",
+          "clip": "clips/e8c7bb14993c.mp3"
         },
         {
           "speaker": "B",
           "fr": "Oui, on a ri jaune.",
           "en": "Yes, but it was a forced laugh.",
-          "voice": "male"
+          "voice": "male",
+          "clip": "clips/3f9873259ec1.mp3"
         }
       ],
       "why": "Nobody found the joke funny, but it was the boss."
@@ -2123,7 +2143,8 @@
     },
     "example": {
       "fr": "Après la course, ils étaient rouges comme des tomates.",
-      "en": "After the race they were as red as tomatoes."
+      "en": "After the race they were as red as tomatoes.",
+      "clip": "clips/7c0a7da0abe7.mp3"
     },
     "mistake": "For several people, both words go plural: *rouges comme des tomates*.",
     "articles": [
@@ -2160,13 +2181,15 @@
           "speaker": "A",
           "fr": "Vous vous êtes rencontrés comment ?",
           "en": "How did you two meet?",
-          "voice": "female"
+          "voice": "female",
+          "clip": "clips/39cc504d800b.mp3"
         },
         {
           "speaker": "B",
           "fr": "Dans un train. Un vrai coup de foudre !",
           "en": "On a train. It was real love at first sight!",
-          "voice": "male"
+          "voice": "male",
+          "clip": "clips/e76e52e6eba8.mp3"
         }
       ],
       "why": "They fell in love the moment they met."
@@ -2466,7 +2489,8 @@
           "speaker": "A",
           "fr": "Vous avez parlé de quoi ?",
           "en": "What did you talk about?",
-          "voice": "female"
+          "voice": "female",
+          "clip": "clips/ecb0a2990645.mp3"
         },
         {
           "speaker": "B",
@@ -2826,7 +2850,8 @@
           "speaker": "A",
           "fr": "On dormait dans la tente. Et tout à coup...",
           "en": "We were sleeping in the tent. And suddenly...",
-          "voice": "female"
+          "voice": "female",
+          "clip": "clips/f6fa2e743f89.mp3"
         },
         {
           "speaker": "B",
@@ -2839,7 +2864,8 @@
     },
     "example": {
       "fr": "Tout à coup, le chien a aboyé.",
-      "en": "Suddenly the dog barked."
+      "en": "Suddenly the dog barked.",
+      "clip": "clips/35e6db4d4254.mp3"
     },
     "mistake": "Do not mix it up with *tout à fait* (absolutely) or *tout à l’heure* (in a moment, a moment ago).",
     "articles": [
@@ -3050,7 +3076,8 @@
     },
     "example": {
       "fr": "Le bébé a pleuré, on a passé une nuit blanche.",
-      "en": "The baby cried, we didn’t sleep all night."
+      "en": "The baby cried, we didn’t sleep all night.",
+      "clip": "clips/c841d1352ab6.mp3"
     },
     "mistake": "For a night when you slept badly, say *une mauvaise nuit*.",
     "articles": [
@@ -3436,14 +3463,16 @@
           "speaker": "B",
           "fr": "Oui, il coûte les yeux de la tête !",
           "en": "Yes, it costs an arm and a leg!",
-          "voice": "male"
+          "voice": "male",
+          "clip": "clips/4fb4c51ee949.mp3"
         }
       ],
       "why": "The bag costs much more than he would ever pay."
     },
     "example": {
       "fr": "Les loyers coûtent les yeux de la tête ici.",
-      "en": "Rents cost a fortune here."
+      "en": "Rents cost a fortune here.",
+      "clip": "clips/4ab0c5832c65.mp3"
     },
     "mistake": "Say it with *coûter*. Do not translate “arm and leg” into French.",
     "articles": [
@@ -3497,7 +3526,8 @@
     },
     "example": {
       "fr": "Avec un oncle ministre, elle a le bras long.",
-      "en": "With an uncle who’s a minister, she has connections."
+      "en": "With an uncle who’s a minister, she has connections.",
+      "clip": "clips/3564c9257512.mp3"
     },
     "mistake": "It says nothing about real arms, and long does not change place: *le bras long*, not *le long bras*.",
     "articles": [
@@ -3539,7 +3569,8 @@
           "speaker": "A",
           "fr": "On arrive quand ? On arrive quand ?",
           "en": "When do we get there? When do we get there?",
-          "voice": "female"
+          "voice": "female",
+          "clip": "clips/ac587f0a183b.mp3"
         },
         {
           "speaker": "B",
@@ -3718,20 +3749,23 @@
           "speaker": "A",
           "fr": "Encore des heures supplémentaires ?",
           "en": "Overtime again?",
-          "voice": "female"
+          "voice": "female",
+          "clip": "clips/3e32edc1c171.mp3"
         },
         {
           "speaker": "B",
           "fr": "Oui, j’en ai plein le dos !",
           "en": "Yes, I’m fed up!",
-          "voice": "male"
+          "voice": "male",
+          "clip": "clips/be10909a6437.mp3"
         }
       ],
       "why": "He has worked late too often and cannot take more."
     },
     "example": {
       "fr": "On en a plein le dos de ce bruit.",
-      "en": "We’re fed up with this noise."
+      "en": "We’re fed up with this noise.",
+      "clip": "clips/d2f617e06245.mp3"
     },
     "mistake": "It is not about back pain. For that, say *j’ai mal au dos*.",
     "articles": [
@@ -3849,7 +3883,8 @@
           "speaker": "B",
           "fr": "On a pris nos jambes à notre cou !",
           "en": "We ran for it!",
-          "voice": "male"
+          "voice": "male",
+          "clip": "clips/e0012f83fc31.mp3"
         }
       ],
       "why": "They were scared of being caught, so they ran."
@@ -3901,13 +3936,15 @@
           "speaker": "A",
           "fr": "Un aigle a pris mon cahier.",
           "en": "An eagle took my notebook.",
-          "voice": "female"
+          "voice": "female",
+          "clip": "clips/3d9040626a89.mp3"
         },
         {
           "speaker": "B",
           "fr": "C’est un peu tiré par les cheveux !",
           "en": "That’s a bit far-fetched!",
-          "voice": "male"
+          "voice": "male",
+          "clip": "clips/a8ce9747e280.mp3"
         }
       ],
       "why": "The excuse is too strange to be true."
@@ -3969,14 +4006,16 @@
           "speaker": "B",
           "fr": "Oui, elle a la tête dans les étoiles.",
           "en": "Yes, she’s a dreamer.",
-          "voice": "male"
+          "voice": "male",
+          "clip": "clips/6e6148f4600e.mp3"
         }
       ],
       "why": "She is always imagining other worlds."
     },
     "example": {
       "fr": "Avec la tête dans les étoiles, il oublie tout.",
-      "en": "With his head in the stars, he forgets everything."
+      "en": "With his head in the stars, he forgets everything.",
+      "clip": "clips/71ea336dc742.mp3"
     },
     "mistake": "French says *la tête*, not *sa tête*, because it is clear whose head it is.",
     "articles": [
@@ -4023,14 +4062,16 @@
           "speaker": "A",
           "fr": "N’en fais pas tout un fromage, c’est une goutte !",
           "en": "Don’t make a big deal of it, it’s one drop!",
-          "voice": "female"
+          "voice": "female",
+          "clip": "clips/a02e95df5ce9.mp3"
         }
       ],
       "why": "The problem is tiny and his reaction is huge."
     },
     "example": {
       "fr": "Elle a fait tout un fromage de cette erreur.",
-      "en": "She made a big fuss about that mistake."
+      "en": "She made a big fuss about that mistake.",
+      "clip": "clips/1469ef5104b6.mp3"
     },
     "mistake": "The *en* stands for “of it”. Keep it when you do not name the thing.",
     "articles": [
@@ -4182,7 +4223,8 @@
           "speaker": "B",
           "fr": "On est dans le pétrin.",
           "en": "We’re in a jam.",
-          "voice": "male"
+          "voice": "male",
+          "clip": "clips/cfdde799fc75.mp3"
         }
       ],
       "why": "They are stuck and cannot call anyone."
@@ -4299,7 +4341,8 @@
           "speaker": "A",
           "fr": "Bon salaire, bons horaires...",
           "en": "Good pay, good hours...",
-          "voice": "female"
+          "voice": "female",
+          "clip": "clips/72e393fa0ac1.mp3"
         },
         {
           "speaker": "B",
@@ -4491,14 +4534,16 @@
           "speaker": "B",
           "fr": "On a du pain sur la planche !",
           "en": "We’ve got our work cut out!",
-          "voice": "male"
+          "voice": "male",
+          "clip": "clips/d40255c4f540.mp3"
         }
       ],
       "why": "There is a lot to do before they can live there."
     },
     "example": {
       "fr": "Avec trois enfants, j’ai du pain sur la planche.",
-      "en": "With three children, I have a lot on my plate."
+      "en": "With three children, I have a lot on my plate.",
+      "clip": "clips/35e4976bd136.mp3"
     },
     "mistake": "It is not a good thing or a stock of food. It means work is waiting.",
     "articles": [
@@ -4655,7 +4700,8 @@
     },
     "example": {
       "fr": "Les enfants ont toujours faim.",
-      "en": "The children are always hungry."
+      "en": "The children are always hungry.",
+      "clip": "clips/1e8540533ae3.mp3"
     },
     "mistake": "Never say *je suis faim*. *Je suis femme* sounds almost the same and means “I am a woman”.",
     "articles": [
@@ -4682,7 +4728,8 @@
     "meaning": "To be thirsty. As with hunger, French “has” thirst.",
     "example": {
       "fr": "Après la course, on avait très soif.",
-      "en": "After the race we were very thirsty."
+      "en": "After the race we were very thirsty.",
+      "clip": "clips/d2aad7d102c3.mp3"
     },
     "mistake": "Say the final f: SWAHF. Do not say *je suis soif*.",
     "articles": [
@@ -5074,7 +5121,8 @@
           "speaker": "B",
           "fr": "Tu as raison. Allons-y.",
           "en": "You’re right. Let’s go.",
-          "voice": "male"
+          "voice": "male",
+          "clip": "clips/d6357d156a0f.mp3"
         }
       ],
       "why": "The person who is correct has raison, and the other person admits it with a short reply."
@@ -5100,7 +5148,8 @@
     "meaning": "To be wrong about something. It is the opposite of *avoir raison*.",
     "example": {
       "fr": "Vous avez tort de vous inquiéter.",
-      "en": "You’re wrong to worry."
+      "en": "You’re wrong to worry.",
+      "clip": "clips/72c0554c9566.mp3"
     },
     "mistake": "It is for people and their opinions. A wrong answer is *fausse*.",
     "articles": [
@@ -5142,7 +5191,8 @@
           "speaker": "B",
           "fr": "Non, j’ai coupé des oignons !",
           "en": "No, I was cutting onions!",
-          "voice": "male"
+          "voice": "male",
+          "clip": "clips/3776b2f9fcc9.mp3"
         }
       ],
       "why": "She is going by how he looks, and she is wrong."
@@ -5224,7 +5274,8 @@
           "speaker": "B",
           "fr": "Je pars deux semaines en Italie !",
           "en": "I’m going to Italy for two weeks!",
-          "voice": "male"
+          "voice": "male",
+          "clip": "clips/1a148203f33c.mp3"
         },
         {
           "speaker": "A",
@@ -5324,7 +5375,8 @@
     "meaning": "To arrive before the time you planned.",
     "example": {
       "fr": "On est en avance, prenons un café.",
-      "en": "We’re early, let’s have a coffee."
+      "en": "We’re early, let’s have a coffee.",
+      "clip": "clips/fca726eb800e.mp3"
     },
     "mistake": "*Tôt* means early in the day. *En avance* means before the agreed time."
   },
@@ -5395,7 +5447,8 @@
     "meaning": "To be back.",
     "example": {
       "fr": "Je serai de retour à six heures.",
-      "en": "I’ll be back at six."
+      "en": "I’ll be back at six.",
+      "clip": "clips/e198bab6d8a2.mp3"
     }
   },
   "etre-en-vacances": {
@@ -5466,7 +5519,8 @@
           "speaker": "B",
           "fr": "On est en train de manger. Je te rappelle ?",
           "en": "We’re in the middle of eating. Can I call you back?",
-          "voice": "male"
+          "voice": "male",
+          "clip": "clips/c97ee7a65072.mp3"
         }
       ],
       "why": "He stresses that the meal is going on at this moment."
@@ -5971,7 +6025,8 @@
     "meaning": "To buy things, to go shopping.",
     "example": {
       "fr": "J’ai fait des achats en ligne.",
-      "en": "I did some shopping online."
+      "en": "I did some shopping online.",
+      "clip": "clips/7c02a952b8a0.mp3"
     },
     "articles": [
       "faire-makes-and-does"
@@ -6314,7 +6369,8 @@
     "meaning": "To save money.",
     "example": {
       "fr": "Je fais des économies pour un voyage.",
-      "en": "I’m saving up for a trip."
+      "en": "I’m saving up for a trip.",
+      "clip": "clips/209bff51f0cc.mp3"
     },
     "mistake": "*Sauver* means to rescue. Never say *sauver de l’argent* for “save money”.",
     "articles": [
@@ -6333,7 +6389,8 @@
           "speaker": "B",
           "fr": "Oui, mais je fais des économies depuis six mois.",
           "en": "Yes, but I’ve been saving money for six months.",
-          "voice": "male"
+          "voice": "male",
+          "clip": "clips/505da8b59820.mp3"
         }
       ],
       "why": "Saving money is building up a little each month, and économies are the savings that result."
@@ -6394,7 +6451,8 @@
     "meaning": "To take a trip. French “makes” a trip.",
     "example": {
       "fr": "Nous avons fait un beau voyage au Maroc.",
-      "en": "We had a lovely trip to Morocco."
+      "en": "We had a lovely trip to Morocco.",
+      "clip": "clips/d65b2942a9ab.mp3"
     },
     "mistake": "Do not say *prendre un voyage*.",
     "articles": [
@@ -6667,7 +6725,8 @@
     "meaning": "To set the table with plates and glasses.",
     "example": {
       "fr": "Les enfants mettent la table.",
-      "en": "The children are setting the table."
+      "en": "The children are setting the table.",
+      "clip": "clips/0bf747a0673a.mp3"
     },
     "mistake": "*La table* in this sense is what goes on it. *Débarrasser la table* is to clear it."
   },
@@ -6818,7 +6877,8 @@
     "meaning": "To get along with someone. *Entendre* is to hear, so picture people who hear and understand each other.",
     "example": {
       "fr": "Mes enfants s’entendent bien.",
-      "en": "My children get along well."
+      "en": "My children get along well.",
+      "clip": "clips/aeb2e157552b.mp3"
     },
     "mistake": "Add *bien* or *mal*. For two people, use the plural: *ils s’entendent bien*.",
     "articles": [
@@ -6884,7 +6944,8 @@
     "meaning": "To make friends.",
     "example": {
       "fr": "On se fait vite des amis au club.",
-      "en": "You make friends quickly at the club."
+      "en": "You make friends quickly at the club.",
+      "clip": "clips/04ca508c26f2.mp3"
     },
     "mistake": "Keep the *se*. In the past: *je me suis fait des amis*.",
     "articles": [
@@ -7060,14 +7121,16 @@
           "speaker": "B",
           "fr": "Oui, je l’ai vu tout à l’heure.",
           "en": "Yes, I saw him a little while ago.",
-          "voice": "male"
+          "voice": "male",
+          "clip": "clips/83b99ee6695b.mp3"
         }
       ],
       "why": "*Ai vu* is in the past, so the phrase means “earlier”."
     },
     "example": {
       "fr": "À tout à l’heure !",
-      "en": "See you later!"
+      "en": "See you later!",
+      "clip": "clips/76a2ff42da4f.mp3"
     },
     "mistake": "*Je l’ai vu tout à l’heure* is the past. *Je le verrai tout à l’heure* is the future."
   },
@@ -7637,7 +7700,8 @@
     "meaning": "Now and then, from time to time.",
     "example": {
       "fr": "On va au cinéma de temps en temps.",
-      "en": "We go to the movies now and then."
+      "en": "We go to the movies now and then.",
+      "clip": "clips/391684136422.mp3"
     }
   },
   "de-temps-a-autre": {
@@ -7995,7 +8059,8 @@
     "meaning": "What do you do for a living? It asks about your job, not about the meaning of life.",
     "example": {
       "fr": "Et ton frère, que fait-il dans la vie ?",
-      "en": "And your brother, what does he do?"
+      "en": "And your brother, what does he do?",
+      "clip": "clips/f6e85bc0d382.mp3"
     },
     "mistake": "With *tu*, say *Tu fais quoi dans la vie ?* Answer without *un* or *une*: *je suis médecin*."
   },
@@ -8329,7 +8394,8 @@
     "meaning": "Absolutely, completely. As an answer, it is a strong yes.",
     "example": {
       "fr": "Ce n’est pas tout à fait prêt.",
-      "en": "It’s not quite ready."
+      "en": "It’s not quite ready.",
+      "clip": "clips/82e6d2b68bf2.mp3"
     },
     "mistake": "With “not”, it becomes “not quite”: *pas tout à fait*."
   },
@@ -8359,7 +8425,8 @@
           "speaker": "A",
           "fr": "Demain, dix heures ?",
           "en": "Tomorrow at ten?",
-          "voice": "female"
+          "voice": "female",
+          "clip": "clips/107c54b7cfcc.mp3"
         },
         {
           "speaker": "B",
@@ -8573,14 +8640,16 @@
           "speaker": "B",
           "fr": "Ça m’est égal, choisis.",
           "en": "I don’t mind, you choose.",
-          "voice": "male"
+          "voice": "male",
+          "clip": "clips/7bbcd24c1701.mp3"
         }
       ],
       "why": "He would be happy with either one."
     },
     "example": {
       "fr": "Le prix leur est égal.",
-      "en": "They don’t care about the price."
+      "en": "They don’t care about the price.",
+      "clip": "clips/9fdf93e55560.mp3"
     },
     "mistake": "The tone matters. Said coldly, it means “I don’t care”."
   },
@@ -8662,7 +8731,8 @@
     "example": {
       "fr": "Toutes mes excuses, madame, je me suis trompé.",
       "en": "My apologies, ma’am, I made a mistake. (a man speaking)",
-      "voice": "male"
+      "voice": "male",
+      "clip": "clips/074e45aa44e2.mp3"
     },
     "mistake": "Do not say *je m’excuse* in formal situations. Some people feel you are forgiving yourself."
   },
@@ -8756,7 +8826,8 @@
     "usage": "It is warm, for people you call *tu*. With *vous*, say *ne vous en faites pas*.",
     "example": {
       "fr": "Ne t’en fais pas, on a le temps.",
-      "en": "Don’t worry, we have time."
+      "en": "Don’t worry, we have time.",
+      "clip": "clips/b952788572da.mp3"
     },
     "mistake": "There is no logic in the separate words. Learn it as one block.",
     "articles": [
@@ -8871,14 +8942,16 @@
           "speaker": "B",
           "fr": "Je vous en prie.",
           "en": "You’re welcome.",
-          "voice": "male"
+          "voice": "male",
+          "clip": "clips/abaa0f2ef0fa.mp3"
         }
       ],
       "why": "They do not know each other, so he uses the polite form."
     },
     "example": {
       "fr": "Asseyez-vous, je vous en prie.",
-      "en": "Please, have a seat."
+      "en": "Please, have a seat.",
+      "clip": "clips/c2842ccdbfed.mp3"
     },
     "mistake": "It is not the “please” of a request. To ask for a coffee, say *s’il vous plaît*.",
     "articles": [
@@ -8925,7 +8998,8 @@
     "meaning": "Don’t mention it. The idea is that there is no reason to thank me.",
     "example": {
       "fr": "Merci de ton aide. Il n’y a pas de quoi.",
-      "en": "Thanks for your help. Don’t mention it."
+      "en": "Thanks for your help. Don’t mention it.",
+      "clip": "clips/19f132a95e2d.mp3"
     },
     "mistake": "People often shorten it to *pas de quoi*.",
     "articles": [
@@ -8972,7 +9046,8 @@
           "speaker": "B",
           "fr": "J’ai encore trois heures de travail.",
           "en": "I still have three hours of work.",
-          "voice": "male"
+          "voice": "male",
+          "clip": "clips/d96402498954.mp3"
         },
         {
           "speaker": "A",
@@ -8985,7 +9060,8 @@
     },
     "example": {
       "fr": "Bon courage pour ton examen !",
-      "en": "Good luck with your exam!"
+      "en": "Good luck with your exam!",
+      "clip": "clips/9cbaed8042e3.mp3"
     },
     "mistake": "Do not say it before a party or a vacation. It suggests that something will be hard."
   },
@@ -9097,7 +9173,8 @@
     "register": "casual",
     "example": {
       "fr": "On en a marre de ce travail.",
-      "en": "We’re fed up with this job."
+      "en": "We’re fed up with this job.",
+      "clip": "clips/388527677e7b.mp3"
     },
     "mistake": "*Marre* is only used in this phrase. Do not use it alone as an adjective.",
     "articles": [
@@ -9208,7 +9285,8 @@
     "meaning": "Thanks to, for something good.",
     "example": {
       "fr": "Grâce à cette carte, on a trouvé la rue.",
-      "en": "Thanks to this map, we found the street."
+      "en": "Thanks to this map, we found the street.",
+      "clip": "clips/d3b109ac087b.mp3"
     },
     "mistake": "Do not use it for bad results. *À* + *le* becomes *au*: *grâce au soleil*."
   },
@@ -9448,7 +9526,8 @@
     "meaning": "To send for someone, to have them come.",
     "example": {
       "fr": "On a fait venir un électricien.",
-      "en": "We called in an electrician."
+      "en": "We called in an electrician.",
+      "clip": "clips/793ecff7d7ae.mp3"
     },
     "articles": [
       "faire-makes-and-does"
@@ -9478,7 +9557,8 @@
     "meaning": "To make fun of someone. It can also mean not to care: *je m’en moque*.",
     "example": {
       "fr": "Ils se moquent de mon accent.",
-      "en": "They make fun of my accent."
+      "en": "They make fun of my accent.",
+      "clip": "clips/980026b39cda.mp3"
     },
     "mistake": "Keep the *de* before the person.",
     "articles": [
@@ -9572,7 +9652,8 @@
     "meaning": "To take care of something. *En* stands for the task.",
     "example": {
       "fr": "Et les billets ? Marc s’en occupe.",
-      "en": "And the tickets? Marc’s taking care of it."
+      "en": "And the tickets? Marc’s taking care of it.",
+      "clip": "clips/39a6bbff095c.mp3"
     },
     "mistake": "With a named thing, use *de* and no *en*: *je m’occupe des billets*.",
     "articles": [
@@ -9688,7 +9769,8 @@
     "meaning": "To know a lot about a subject.",
     "example": {
       "fr": "Tu t’y connais en ordinateurs ?",
-      "en": "Do you know much about computers?"
+      "en": "Do you know much about computers?",
+      "clip": "clips/fa310510d356.mp3"
     },
     "articles": [
       "y-and-en",
@@ -9813,7 +9895,8 @@
     "meaning": "In my opinion.",
     "example": {
       "fr": "À mon avis, il ne viendra pas.",
-      "en": "I don’t think he’ll come."
+      "en": "I don’t think he’ll come.",
+      "clip": "clips/ecb848879a51.mp3"
     },
     "mistake": "*Avis* means opinion, not “advice”. Advice is *un conseil*."
   },
@@ -10011,7 +10094,8 @@
     "meaning": "That is to say, in other words. As a question, it asks someone to explain.",
     "example": {
       "fr": "Il est végétarien, c’est-à-dire qu’il ne mange pas de viande.",
-      "en": "He’s a vegetarian, that is, he doesn’t eat meat."
+      "en": "He’s a vegetarian, that is, he doesn’t eat meat.",
+      "clip": "clips/6fd1f53cfabf.mp3"
     }
   },
   "autrement-dit": {
@@ -10057,7 +10141,8 @@
     "usage": "It suits a talk or an essay. With friends, say *bref*.",
     "example": {
       "fr": "En conclusion, nous avons besoin de temps.",
-      "en": "In conclusion, we need time."
+      "en": "In conclusion, we need time.",
+      "clip": "clips/43f06bb4f5fe.mp3"
     }
   },
   "le-lendemain": {
@@ -10179,7 +10264,8 @@
     "meaning": "As for. It turns the talk to a new person or thing.",
     "example": {
       "fr": "Quant à nous, nous partons demain.",
-      "en": "As for us, we’re leaving tomorrow."
+      "en": "As for us, we’re leaving tomorrow.",
+      "clip": "clips/7b48a58dee2b.mp3"
     },
     "mistake": "*Quant* ends in t. *Quand*, with a *d*, means “when”."
   },
@@ -10277,7 +10363,8 @@
           "speaker": "A",
           "fr": "Oui, il y en a deux !",
           "en": "Yes, there are two!",
-          "voice": "female"
+          "voice": "female",
+          "clip": "clips/183a0fb278e1.mp3"
         }
       ],
       "why": "He asks if one exists nearby. The words do not change for two."

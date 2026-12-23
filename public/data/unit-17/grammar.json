@@ -113,11 +113,13 @@
         },
         {
           "fr": "Une fois qu’on aura mangé, on sortira.",
-          "en": "Once we’ve eaten, we’ll go out."
+          "en": "Once we’ve eaten, we’ll go out.",
+          "clip": "clips/378cfa2dbce5.mp3"
         },
         {
           "fr": "En attendant qu’il revienne, repose-toi.",
-          "en": "Until he comes back, rest."
+          "en": "Until he comes back, rest.",
+          "clip": "clips/63a1f9c5512f.mp3"
         }
       ]
     },
@@ -134,7 +136,8 @@
         },
         {
           "fr": "Après avoir dîné, ils ont dansé.",
-          "en": "After having dinner, they danced."
+          "en": "After having dinner, they danced.",
+          "clip": "clips/39426d0284f7.mp3"
         },
         {
           "fr": "Après être rentrée, elle a dormi.",
@@ -158,7 +161,8 @@
         },
         {
           "fr": "On aurait pu gagner.",
-          "en": "We could have won."
+          "en": "We could have won.",
+          "clip": "clips/d832d800dca4.mp3"
         },
         {
           "fr": "J’aurais voulu te voir.",
@@ -311,7 +315,8 @@
         },
         {
           "fr": "Ils auront oublié.",
-          "en": "They will have forgotten."
+          "en": "They will have forgotten.",
+          "clip": "clips/af758cde3724.mp3"
         }
       ]
     }

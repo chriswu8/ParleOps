@@ -42,7 +42,8 @@
             },
             {
               "fr": "Il a dix ans.",
-              "en": "He’s ten years old."
+              "en": "He’s ten years old.",
+              "clip": "clips/6142efc6e75f.mp3"
             }
           ]
         },
@@ -80,11 +81,13 @@
           "examples": [
             {
               "fr": "J’ai vingt ans.",
-              "en": "I’m twenty years old."
+              "en": "I’m twenty years old.",
+              "clip": "clips/39a3d38d7d43.mp3"
             },
             {
               "fr": "C’est à trente minutes.",
-              "en": "It’s thirty minutes away."
+              "en": "It’s thirty minutes away.",
+              "clip": "clips/8400041c7697.mp3"
             }
           ]
         }
@@ -107,7 +110,8 @@
           "examples": [
             {
               "fr": "Quelle heure est-il ?",
-              "en": "What time is it?"
+              "en": "What time is it?",
+              "clip": "clips/8ed039f5a37e.mp3"
             },
             {
               "fr": "Nous pouvons venir à l’heure aujourd’hui.",
@@ -203,7 +207,8 @@
             {
               "fr": "Il est trois heures et quart.",
               "en": "It’s quarter past three.",
-              "audio": "audio/04.07/05-answer.mp3"
+              "audio": "audio/04.07/05-answer.mp3",
+              "clip": "clips/678524949a71.mp3"
             }
           ]
         },
@@ -221,12 +226,14 @@
             {
               "fr": "Il est six heures moins le quart.",
               "en": "It’s quarter to six.",
-              "audio": "audio/04.07/01-answer.mp3"
+              "audio": "audio/04.07/01-answer.mp3",
+              "clip": "clips/5c933309a36c.mp3"
             },
             {
               "fr": "Il est trois heures moins le quart.",
               "en": "It’s quarter to three.",
-              "audio": "audio/04.07/05-question.mp3"
+              "audio": "audio/04.07/05-question.mp3",
+              "clip": "clips/49baeea062c7.mp3"
             }
           ]
         },
@@ -359,11 +366,13 @@
             {
               "fr": "Il fait froid. Je couvre les enfants.",
               "en": "It’s cold. I’m covering the children.",
-              "audio": "audio/08.05/14.mp3"
+              "audio": "audio/08.05/14.mp3",
+              "clip": "clips/2830edbe03fa.mp3"
             },
             {
               "fr": "Il fait froid en hiver.",
-              "en": "It’s cold in winter."
+              "en": "It’s cold in winter.",
+              "clip": "clips/367983343008.mp3"
             }
           ]
         },
@@ -381,11 +390,13 @@
             {
               "fr": "Quels vêtements portez-vous quand il fait chaud ?",
               "en": "What clothes do you wear when it’s hot?",
-              "audio": "audio/06.14/04-question.mp3"
+              "audio": "audio/06.14/04-question.mp3",
+              "clip": "clips/2cd85c3d7f4e.mp3"
             },
             {
               "fr": "Il fait chaud en été.",
-              "en": "It’s hot in summer."
+              "en": "It’s hot in summer.",
+              "clip": "clips/9ec932fcc49d.mp3"
             }
           ]
         },
@@ -403,7 +414,8 @@
             {
               "fr": "Que mettez-vous quand il pleut ?",
               "en": "What do you wear when it rains?",
-              "audio": "audio/07.04/04.mp3"
+              "audio": "audio/07.04/04.mp3",
+              "clip": "clips/d7617156fbb9.mp3"
             },
             {
               "fr": "Il pleut beaucoup à Paris.",
@@ -425,7 +437,8 @@
             {
               "fr": "Nous conduisons lentement quand il neige.",
               "en": "We drive slowly when it snows.",
-              "audio": "audio/08.06/06.mp3"
+              "audio": "audio/08.06/06.mp3",
+              "clip": "clips/211a94901573.mp3"
             },
             {
               "fr": "Il neige à Montréal.",
@@ -476,7 +489,8 @@
             {
               "fr": "Nous aimons aller à la plage en été.",
               "en": "We like going to the beach in summer.",
-              "audio": "audio/06.04/06.mp3"
+              "audio": "audio/06.04/06.mp3",
+              "clip": "clips/531df23e564f.mp3"
             },
             {
               "fr": "Tu vas en Suisse cet été ?",
@@ -503,7 +517,8 @@
             },
             {
               "fr": "En automne, il fait frais.",
-              "en": "In fall, it’s cool."
+              "en": "In fall, it’s cool.",
+              "clip": "clips/02e59cafa7ee.mp3"
             }
           ]
         },
@@ -522,7 +537,8 @@
             {
               "fr": "Jacqueline ne conduit pas en hiver.",
               "en": "Jacqueline doesn’t drive in winter.",
-              "audio": "audio/08.06/10.mp3"
+              "audio": "audio/08.06/10.mp3",
+              "clip": "clips/17139d914f98.mp3"
             },
             {
               "fr": "L’hiver est froid ici.",
@@ -645,7 +661,8 @@
           "examples": [
             {
               "fr": "Il a soixante-dix ans.",
-              "en": "He’s seventy years old."
+              "en": "He’s seventy years old.",
+              "clip": "clips/f88ef62fa1fc.mp3"
             },
             {
               "fr": "soixante-dix minutes",
@@ -670,7 +687,8 @@
             },
             {
               "fr": "Elle a quatre-vingts ans.",
-              "en": "She’s eighty years old."
+              "en": "She’s eighty years old.",
+              "clip": "clips/148c9942da06.mp3"
             }
           ]
         },
@@ -691,7 +709,8 @@
             },
             {
               "fr": "Il a quatre-vingt-dix ans.",
-              "en": "He’s ninety years old."
+              "en": "He’s ninety years old.",
+              "clip": "clips/b958914b8056.mp3"
             }
           ]
         },
@@ -961,7 +980,8 @@
             {
               "fr": "tout à l’heure",
               "ipa": "tut a lœʁ",
-              "say": "toot ah LUHR"
+              "say": "toot ah LUHR",
+              "clip": "clips/bbda2018f31b.mp3"
             }
           ],
           "en": "in a little while, a while ago",
@@ -969,11 +989,13 @@
           "examples": [
             {
               "fr": "Je vais sortir tout à l’heure.",
-              "en": "I’m going out in a little while."
+              "en": "I’m going out in a little while.",
+              "clip": "clips/b46fc760f745.mp3"
             },
             {
               "fr": "À tout à l’heure !",
-              "en": "See you later!"
+              "en": "See you later!",
+              "clip": "clips/76a2ff42da4f.mp3"
             }
           ]
         },
@@ -1152,7 +1174,8 @@
             },
             {
               "fr": "Les enfants aiment la neige.",
-              "en": "Children like snow."
+              "en": "Children like snow.",
+              "clip": "clips/a362d567c290.mp3"
             }
           ]
         },
@@ -1192,7 +1215,8 @@
           "examples": [
             {
               "fr": "Il va y avoir un orage.",
-              "en": "There’s going to be a storm."
+              "en": "There’s going to be a storm.",
+              "clip": "clips/385035bf8ae1.mp3"
             },
             {
               "fr": "Le chien a peur de l’orage.",
@@ -1350,7 +1374,8 @@
             },
             {
               "fr": "On voit les étoiles ce soir.",
-              "en": "You can see the stars tonight."
+              "en": "You can see the stars tonight.",
+              "clip": "clips/2cede1838842.mp3"
             }
           ]
         },
@@ -1792,7 +1817,8 @@
           "examples": [
             {
               "fr": "Il y a des oiseaux dans le marais.",
-              "en": "There are birds in the marsh."
+              "en": "There are birds in the marsh.",
+              "clip": "clips/0742ce82e3dc.mp3"
             },
             {
               "fr": "Le marais est grand.",
@@ -2000,7 +2026,8 @@
             },
             {
               "fr": "un ouragan dangereux",
-              "en": "a dangerous hurricane"
+              "en": "a dangerous hurricane",
+              "clip": "clips/6b519c8b3c0f.mp3"
             }
           ]
         },
@@ -2040,7 +2067,8 @@
           "examples": [
             {
               "fr": "un incendie de forêt",
-              "en": "a forest fire"
+              "en": "a forest fire",
+              "clip": "clips/4b3bfc3ab348.mp3"
             },
             {
               "fr": "L’incendie commence dans la cuisine.",
@@ -2149,7 +2177,8 @@
             {
               "fr": "faire des achats",
               "ipa": "fɛʁ dez‿aʃa",
-              "say": "fehr day-zah-SHAH"
+              "say": "fehr day-zah-SHAH",
+              "clip": "clips/1c80ddc038b5.mp3"
             }
           ],
           "en": "to go shopping",
@@ -2157,11 +2186,13 @@
           "examples": [
             {
               "fr": "Elle fait des achats en ville.",
-              "en": "She’s shopping in town."
+              "en": "She’s shopping in town.",
+              "clip": "clips/0d97b5a47727.mp3"
             },
             {
               "fr": "J’ai des achats à faire.",
-              "en": "I have some shopping to do."
+              "en": "I have some shopping to do.",
+              "clip": "clips/e98de0537177.mp3"
             }
           ]
         },
@@ -2359,7 +2390,8 @@
             {
               "fr": "faire des économies",
               "ipa": "fɛʁ dez‿ekɔnɔmi",
-              "say": "fehr day-zay-koh-noh-MEE"
+              "say": "fehr day-zay-koh-noh-MEE",
+              "clip": "clips/90eceec45d72.mp3"
             }
           ],
           "en": "to save money",
@@ -2367,11 +2399,13 @@
           "examples": [
             {
               "fr": "Je fais des économies.",
-              "en": "I’m saving money."
+              "en": "I’m saving money.",
+              "clip": "clips/a444de7625be.mp3"
             },
             {
               "fr": "Nous faisons des économies pour le voyage.",
-              "en": "We’re saving money for the trip."
+              "en": "We’re saving money for the trip.",
+              "clip": "clips/4216e6841481.mp3"
             }
           ]
         },
@@ -2439,11 +2473,13 @@
           "examples": [
             {
               "fr": "Nous allons faire un voyage.",
-              "en": "We’re going to take a trip."
+              "en": "We’re going to take a trip.",
+              "clip": "clips/b8919e263fea.mp3"
             },
             {
               "fr": "Ils font un voyage en Italie.",
-              "en": "They’re taking a trip to Italy."
+              "en": "They’re taking a trip to Italy.",
+              "clip": "clips/fcb460d0db45.mp3"
             }
           ]
         },
@@ -2502,7 +2538,8 @@
           "examples": [
             {
               "fr": "On fait du vélo en été.",
-              "en": "We go cycling in summer."
+              "en": "We go cycling in summer.",
+              "clip": "clips/198dd1d78385.mp3"
             },
             {
               "fr": "Elle fait du vélo.",
@@ -2523,7 +2560,8 @@
           "examples": [
             {
               "fr": "Nous faisons du camping en août.",
-              "en": "We go camping in August."
+              "en": "We go camping in August.",
+              "clip": "clips/bf347a68e517.mp3"
             },
             {
               "fr": "Il déteste faire du camping.",
@@ -2557,7 +2595,8 @@
             {
               "fr": "faire des études",
               "ipa": "fɛʁ dez‿etyd",
-              "say": "fehr day-zay-TEWD"
+              "say": "fehr day-zay-TEWD",
+              "clip": "clips/daa8f1b9674e.mp3"
             }
           ],
           "en": "to study, to be in school",
@@ -2565,11 +2604,13 @@
           "examples": [
             {
               "fr": "Elle fait des études de médecine.",
-              "en": "She’s studying medicine."
+              "en": "She’s studying medicine.",
+              "clip": "clips/272396887a0f.mp3"
             },
             {
               "fr": "Il fait des études à Lyon.",
-              "en": "He’s studying in Lyon."
+              "en": "He’s studying in Lyon.",
+              "clip": "clips/22a4869557ab.mp3"
             }
           ]
         },
@@ -2956,7 +2997,8 @@
           "examples": [
             {
               "fr": "Je travaille jusqu’à six heures.",
-              "en": "I work until six."
+              "en": "I work until six.",
+              "clip": "clips/e0786139af0b.mp3"
             },
             {
               "fr": "Il reste jusqu’à dimanche.",
@@ -3138,7 +3180,8 @@
           "examples": [
             {
               "fr": "Nous faisons du ski en hiver.",
-              "en": "We ski in winter."
+              "en": "We ski in winter.",
+              "clip": "clips/2013bf74ebbf.mp3"
             },
             {
               "fr": "Je veux faire du ski.",

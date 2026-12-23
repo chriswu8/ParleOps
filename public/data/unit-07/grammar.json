@@ -61,7 +61,8 @@
         {
           "fr": "ses amis",
           "en": "his friends, her friends",
-          "audio": "audio/10.01/09.mp3"
+          "audio": "audio/10.01/09.mp3",
+          "clip": "clips/89b1f0b39846.mp3"
         },
         {
           "fr": "notre appartement",
@@ -87,16 +88,19 @@
       "examples": [
         {
           "fr": "C’est mon amie Nadia.",
-          "en": "This is my friend Nadia."
+          "en": "This is my friend Nadia.",
+          "clip": "clips/7ff9e282d864.mp3"
         },
         {
           "fr": "Son école est en ville.",
-          "en": "Her school is in town."
+          "en": "Her school is in town.",
+          "clip": "clips/be05d600b4ec.mp3"
         },
         {
           "fr": "son oncle",
           "en": "his uncle, her uncle",
-          "audio": "audio/10.01/02.mp3"
+          "audio": "audio/10.01/02.mp3",
+          "clip": "clips/2785f607729a.mp3"
         }
       ],
       "articles": [
@@ -123,7 +127,8 @@
         {
           "fr": "les livres des enfants",
           "en": "the children’s books",
-          "audio": "audio/06.06/05.mp3"
+          "audio": "audio/06.06/05.mp3",
+          "clip": "clips/310075480369.mp3"
         }
       ],
       "articles": [
@@ -140,7 +145,8 @@
         {
           "fr": "Robert est ingénieur. C’est un ingénieur très créatif. Nous sommes fiers de lui.",
           "en": "Robert is an engineer. He’s a very creative engineer. We’re proud of him.",
-          "audio": "audio/02.05/04.mp3"
+          "audio": "audio/02.05/04.mp3",
+          "clip": "clips/846cd88eb144.mp3"
         },
         {
           "fr": "Jeanne est architecte. Elle est travailleuse.",
@@ -205,7 +211,8 @@
         {
           "fr": "Il revient à deux heures.",
           "en": "He’s coming back at two.",
-          "audio": "audio/07.02/01.mp3"
+          "audio": "audio/07.02/01.mp3",
+          "clip": "clips/e239e1216525.mp3"
         },
         {
           "fr": "Je viens de déjeuner.",
@@ -215,7 +222,8 @@
         {
           "fr": "Ils arrivent du Canada.",
           "en": "They’re arriving from Canada.",
-          "audio": "audio/06.12/09.mp3"
+          "audio": "audio/06.12/09.mp3",
+          "clip": "clips/a298e25213a8.mp3"
         }
       ]
     },
@@ -465,7 +473,8 @@
       "examples": [
         {
           "fr": "Leur fils a dix ans.",
-          "en": "Their son is ten."
+          "en": "Their son is ten.",
+          "clip": "clips/273df2f85dfb.mp3"
         },
         {
           "fr": "Ma fille est jeune.",
@@ -541,7 +550,8 @@
         {
           "fr": "J’ai dix-neuf ans.",
           "en": "I’m nineteen years old.",
-          "audio": "audio/02.12/01-answer.mp3"
+          "audio": "audio/02.12/01-answer.mp3",
+          "clip": "clips/36a1891a5b46.mp3"
         }
       ]
     }

@@ -76,7 +76,8 @@
             },
             {
               "fr": "Le bûcheron coupe un arbre.",
-              "en": "The woodcutter is cutting down a tree."
+              "en": "The woodcutter is cutting down a tree.",
+              "clip": "clips/a71688a2c207.mp3"
             }
           ]
         },
@@ -114,11 +115,13 @@
           "examples": [
             {
               "fr": "Les étoiles brillent.",
-              "en": "The stars are shining."
+              "en": "The stars are shining.",
+              "clip": "clips/471c18031b0b.mp3"
             },
             {
               "fr": "Ses yeux brillent de joie.",
-              "en": "Her eyes are shining with joy."
+              "en": "Her eyes are shining with joy.",
+              "clip": "clips/b0d34a7c2f53.mp3"
             }
           ]
         }
@@ -182,7 +185,8 @@
           "examples": [
             {
               "fr": "Il était à peine six heures.",
-              "en": "It was hardly six o’clock."
+              "en": "It was hardly six o’clock.",
+              "clip": "clips/8ec61bd0a90a.mp3"
             },
             {
               "fr": "Je l’entends à peine.",
@@ -385,11 +389,13 @@
           "examples": [
             {
               "fr": "Tu lis ton horoscope ?",
-              "en": "Do you read your horoscope?"
+              "en": "Do you read your horoscope?",
+              "clip": "clips/222e653eb934.mp3"
             },
             {
               "fr": "un horoscope amusant",
-              "en": "a funny horoscope"
+              "en": "a funny horoscope",
+              "clip": "clips/5eee3381af86.mp3"
             }
           ]
         }
@@ -551,7 +557,8 @@
           "examples": [
             {
               "fr": "Le clown fait rire les enfants.",
-              "en": "The clown makes the children laugh."
+              "en": "The clown makes the children laugh.",
+              "clip": "clips/a764ebf8cf46.mp3"
             },
             {
               "fr": "un nez de clown",
@@ -604,7 +611,8 @@
             },
             {
               "fr": "deux acrobates russes",
-              "en": "two Russian acrobats"
+              "en": "two Russian acrobats",
+              "clip": "clips/f8201ea6a865.mp3"
             }
           ]
         }
@@ -698,7 +706,8 @@
             },
             {
               "fr": "La peur donne des ailes.",
-              "en": "Fear gives you wings."
+              "en": "Fear gives you wings.",
+              "clip": "clips/1fb3313ca74c.mp3"
             }
           ]
         },
@@ -919,7 +928,8 @@
             },
             {
               "fr": "On a d’autres chats à fouetter.",
-              "en": "We have better things to do."
+              "en": "We have better things to do.",
+              "clip": "clips/e20ee8435a3e.mp3"
             }
           ]
         },
@@ -928,7 +938,8 @@
             {
               "fr": "quand on parle du loup",
               "ipa": "kɑ̃t‿ɔ̃ paʁl dy lu",
-              "say": "kah(n)-toh(n) parl dew LOO"
+              "say": "kah(n)-toh(n) parl dew LOO",
+              "clip": "clips/eba548272b6b.mp3"
             }
           ],
           "en": "speak of the devil",
@@ -936,11 +947,13 @@
           "examples": [
             {
               "fr": "Tiens, quand on parle du loup !",
-              "en": "Look, speak of the devil!"
+              "en": "Look, speak of the devil!",
+              "clip": "clips/3c4bbc7173c8.mp3"
             },
             {
               "fr": "Quand on parle du loup... bonjour Marc !",
-              "en": "Speak of the devil... hello Marc!"
+              "en": "Speak of the devil... hello Marc!",
+              "clip": "clips/8ddb55e9a0ac.mp3"
             }
           ]
         },
@@ -982,7 +995,8 @@
             },
             {
               "fr": "Elle a le cafard quand il pleut.",
-              "en": "She feels down when it rains."
+              "en": "She feels down when it rains.",
+              "clip": "clips/40ddaf152543.mp3"
             }
           ]
         },
@@ -1075,7 +1089,8 @@
             {
               "fr": "il n’y a pas un chat",
               "ipa": "il ni a paz‿ɛ̃ ʃa",
-              "say": "eel nee ah pah-zeh(n) SHAH"
+              "say": "eel nee ah pah-zeh(n) SHAH",
+              "clip": "clips/b3f80528e141.mp3"
             }
           ],
           "en": "there’s not a soul",
@@ -1083,11 +1098,13 @@
           "examples": [
             {
               "fr": "Il n’y a pas un chat dans la rue.",
-              "en": "There’s not a soul in the street."
+              "en": "There’s not a soul in the street.",
+              "clip": "clips/275c3538248e.mp3"
             },
             {
               "fr": "Il n’y avait pas un chat au café.",
-              "en": "The café was deserted."
+              "en": "The café was deserted.",
+              "clip": "clips/b4cc261f37f1.mp3"
             }
           ]
         }
@@ -1194,7 +1211,8 @@
             {
               "fr": "loin des yeux, loin du cœur",
               "ipa": "lwɛ̃ dez‿jø lwɛ̃ dy kœʁ",
-              "say": "lweh(n) day-zyuh lweh(n) dew KUHR"
+              "say": "lweh(n) day-zyuh lweh(n) dew KUHR",
+              "clip": "clips/e099fd7112f0.mp3"
             }
           ],
           "en": "out of sight, out of mind",
@@ -1202,11 +1220,13 @@
           "examples": [
             {
               "fr": "Loin des yeux, loin du cœur, dit-on.",
-              "en": "Out of sight, out of mind, they say."
+              "en": "Out of sight, out of mind, they say.",
+              "clip": "clips/bc5cd21478db.mp3"
             },
             {
               "fr": "C’est triste : loin des yeux, loin du cœur.",
-              "en": "It’s sad: out of sight, out of mind."
+              "en": "It’s sad: out of sight, out of mind.",
+              "clip": "clips/d46d8d5b9a40.mp3"
             }
           ]
         },

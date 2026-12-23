@@ -14,7 +14,8 @@
             "du Canada",
             "le Canada"
           ],
-          "audio": "audio/06.12/09.mp3"
+          "audio": "audio/06.12/09.mp3",
+          "clip": "clips/a298e25213a8.mp3"
         },
         {
           "fr": "Cet avion arrive des États-Unis.",
@@ -25,7 +26,8 @@
             "des États-Unis",
             "de France"
           ],
-          "audio": "audio/06.12/13.mp3"
+          "audio": "audio/06.12/13.mp3",
+          "clip": "clips/71f998dd953a.mp3"
         },
         {
           "fr": "Éliane part pour New York.",
@@ -94,7 +96,8 @@
             "I hate traveling in the summer."
           ],
           "choiceLang": "en",
-          "audio": "audio/05.06/03.mp3"
+          "audio": "audio/05.06/03.mp3",
+          "clip": "clips/e33b642aa3a7.mp3"
         }
       ]
     },
@@ -124,7 +127,8 @@
           "prompt": "Ils arrivent ___ Canada.",
           "answer": "du",
           "hint": "They’re arriving from Canada.",
-          "audio": "audio/06.12/09.mp3"
+          "audio": "audio/06.12/09.mp3",
+          "clip": "clips/a298e25213a8.mp3"
         },
         {
           "fr": "Éliane part pour New York.",
@@ -164,7 +168,8 @@
           "prompt": "Nous allons voyager l’année ___.",
           "answer": "prochaine",
           "hint": "We’re going to travel next year.",
-          "audio": "audio/06.03/03.mp3"
+          "audio": "audio/06.03/03.mp3",
+          "clip": "clips/69d6a7f23176.mp3"
         }
       ]
     },
@@ -189,13 +194,15 @@
           "fr": "Ils arrivent du Canada.",
           "en": "They’re arriving from Canada.",
           "tip": "Link ils and arrivent with a z: eel-zah-REEV.",
-          "audio": "audio/06.12/09.mp3"
+          "audio": "audio/06.12/09.mp3",
+          "clip": "clips/a298e25213a8.mp3"
         },
         {
           "fr": "J’espère voyager en été.",
           "en": "I hope to travel in the summer.",
           "tip": "Link en and été: ah(n)-nay-TAY.",
-          "audio": "audio/05.06/03.mp3"
+          "audio": "audio/05.06/03.mp3",
+          "clip": "clips/e33b642aa3a7.mp3"
         },
         {
           "fr": "Dois-tu partir ?",
@@ -212,7 +219,8 @@
         {
           "fr": "La montagne est belle en hiver.",
           "en": "The mountain is beautiful in winter.",
-          "tip": "Use the “ny” sound in montagne."
+          "tip": "Use the “ny” sound in montagne.",
+          "clip": "clips/090a082e35d8.mp3"
         },
         {
           "fr": "Au Québec, tout le monde parle français.",

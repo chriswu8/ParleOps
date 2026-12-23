@@ -11,15 +11,18 @@
         },
         {
           "fr": "Il se lève tous les jours à six heures.",
-          "en": "He gets up at six every day."
+          "en": "He gets up at six every day.",
+          "clip": "clips/21c52e1ba835.mp3"
         },
         {
           "fr": "Les oiseaux chantaient dans l’arbre.",
-          "en": "The birds were singing in the tree."
+          "en": "The birds were singing in the tree.",
+          "clip": "clips/a2e98cb66891.mp3"
         },
         {
           "fr": "Autrefois, nous habitions à la campagne.",
-          "en": "Long ago, we lived in the country."
+          "en": "Long ago, we lived in the country.",
+          "clip": "clips/25c9fcbb27de.mp3"
         },
         {
           "fr": "Elle ne regarde jamais la télé.",
@@ -78,7 +81,8 @@
           "from": "Il y a un arbre ici.",
           "change": "Say how things used to be.",
           "fr": "Il y avait un arbre ici.",
-          "en": "There was a tree here."
+          "en": "There was a tree here.",
+          "clip": "clips/92115cbea0a3.mp3"
         },
         {
           "from": "Je me lave.",

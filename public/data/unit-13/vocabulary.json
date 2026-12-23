@@ -45,7 +45,8 @@
           "examples": [
             {
               "fr": "Une amitié de vingt ans.",
-              "en": "A twenty-year friendship."
+              "en": "A twenty-year friendship.",
+              "clip": "clips/9b31edd090ae.mp3"
             },
             {
               "fr": "L’amitié est importante.",
@@ -58,7 +59,8 @@
             {
               "fr": "se faire des amis",
               "ipa": "sə fɛʁ dez‿ami",
-              "say": "suh fehr day-zah-MEE"
+              "say": "suh fehr day-zah-MEE",
+              "clip": "clips/21f859eafb23.mp3"
             }
           ],
           "en": "to make friends",
@@ -66,11 +68,13 @@
           "examples": [
             {
               "fr": "David se fait des amis facilement.",
-              "en": "David makes friends easily."
+              "en": "David makes friends easily.",
+              "clip": "clips/035d37c6104e.mp3"
             },
             {
               "fr": "Comment se faire des amis ici ?",
-              "en": "How do you make friends here?"
+              "en": "How do you make friends here?",
+              "clip": "clips/2323fee4c2bc.mp3"
             }
           ]
         },
@@ -115,7 +119,8 @@
           "examples": [
             {
               "fr": "C’est un copain de Marc.",
-              "en": "He’s a friend of Marc’s."
+              "en": "He’s a friend of Marc’s.",
+              "clip": "clips/5c860f547ed2.mp3"
             },
             {
               "fr": "Ma copine s’appelle Léa.",
@@ -151,7 +156,8 @@
             },
             {
               "fr": "Il est ravi de son appartement.",
-              "en": "He’s delighted with his apartment."
+              "en": "He’s delighted with his apartment.",
+              "clip": "clips/74a85884654e.mp3"
             }
           ]
         },
@@ -441,11 +447,13 @@
           "examples": [
             {
               "fr": "David a déménagé en août.",
-              "en": "David moved in August."
+              "en": "David moved in August.",
+              "clip": "clips/3d74d0fe970e.mp3"
             },
             {
               "fr": "Nous allons déménager.",
-              "en": "We’re going to move."
+              "en": "We’re going to move.",
+              "clip": "clips/40c685e9c0da.mp3"
             }
           ]
         },
@@ -875,7 +883,8 @@
             },
             {
               "fr": "les couverts en argent",
-              "en": "the silver cutlery"
+              "en": "the silver cutlery",
+              "clip": "clips/a8e8d7dc67be.mp3"
             }
           ]
         },
@@ -1003,7 +1012,8 @@
           "examples": [
             {
               "fr": "Il nous faut un ouvre-boîtes.",
-              "en": "We need a can opener."
+              "en": "We need a can opener.",
+              "clip": "clips/731e07c1e3cc.mp3"
             },
             {
               "fr": "un vieil ouvre-boîtes",
@@ -2042,7 +2052,8 @@
             },
             {
               "fr": "un étau solide",
-              "en": "a sturdy vise"
+              "en": "a sturdy vise",
+              "clip": "clips/35506d1c25e6.mp3"
             }
           ]
         },
@@ -2152,7 +2163,8 @@
             },
             {
               "fr": "un petit escabeau",
-              "en": "a small stepladder"
+              "en": "a small stepladder",
+              "clip": "clips/9468edd5d045.mp3"
             }
           ]
         },
@@ -2262,7 +2274,8 @@
             },
             {
               "fr": "un atelier bien rangé",
-              "en": "a tidy workshop"
+              "en": "a tidy workshop",
+              "clip": "clips/91a3eaa0750c.mp3"
             }
           ]
         }
@@ -2444,7 +2457,8 @@
             },
             {
               "fr": "un arrosoir vert",
-              "en": "a green watering can"
+              "en": "a green watering can",
+              "clip": "clips/a7ac4d26052c.mp3"
             }
           ]
         },
@@ -2489,7 +2503,8 @@
           "examples": [
             {
               "fr": "Je vous présente mon ami David.",
-              "en": "I’d like you to meet my friend David."
+              "en": "I’d like you to meet my friend David.",
+              "clip": "clips/450ed883955d.mp3"
             },
             {
               "fr": "Je te présente ma sœur.",
@@ -2552,7 +2567,8 @@
           "examples": [
             {
               "fr": "À quoi vous intéressez-vous ?",
-              "en": "What are you interested in?"
+              "en": "What are you interested in?",
+              "clip": "clips/c12cbf8ed85e.mp3"
             },
             {
               "fr": "Je m’intéresse à l’art.",
@@ -2596,11 +2612,13 @@
           "examples": [
             {
               "fr": "Quelle est ton adresse ?",
-              "en": "What’s your address?"
+              "en": "What’s your address?",
+              "clip": "clips/4cab01ed60df.mp3"
             },
             {
               "fr": "Donne-moi ton adresse e-mail.",
-              "en": "Give me your e-mail address."
+              "en": "Give me your e-mail address.",
+              "clip": "clips/9eb862d99635.mp3"
             }
           ]
         }
@@ -2854,7 +2872,8 @@
           "examples": [
             {
               "fr": "Je préfère que vous attendiez.",
-              "en": "I’d prefer you to wait."
+              "en": "I’d prefer you to wait.",
+              "clip": "clips/333fe6e91dd7.mp3"
             },
             {
               "fr": "Elle préfère qu’on sorte.",
@@ -2984,7 +3003,8 @@
             },
             {
               "fr": "Il est utile qu’on ait une échelle.",
-              "en": "It’s useful that we have a ladder."
+              "en": "It’s useful that we have a ladder.",
+              "clip": "clips/8ad1a0a25cbb.mp3"
             }
           ]
         },
@@ -3199,7 +3219,8 @@
             },
             {
               "fr": "On attend jusqu’à ce qu’il arrive.",
-              "en": "We’re waiting until he arrives."
+              "en": "We’re waiting until he arrives.",
+              "clip": "clips/7c456fcab249.mp3"
             }
           ]
         },

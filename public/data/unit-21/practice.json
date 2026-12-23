@@ -24,7 +24,8 @@
             "œufs",
             "jeux"
           ],
-          "answer": "yeux"
+          "answer": "yeux",
+          "clip": "clips/da55f123c7cb.mp3"
         },
         {
           "fr": "C’est inutile.",
@@ -34,7 +35,8 @@
             "inutile",
             "illisible"
           ],
-          "answer": "inutile"
+          "answer": "inutile",
+          "clip": "clips/d84421f3b958.mp3"
         },
         {
           "fr": "Il est très sensible.",
@@ -66,7 +68,8 @@
             "He is an antiques teacher."
           ],
           "choiceLang": "en",
-          "answer": "He used to be my teacher."
+          "answer": "He used to be my teacher.",
+          "clip": "clips/640467a03988.mp3"
         }
       ]
     },
@@ -94,14 +97,16 @@
           "en": "There’s no point insisting.",
           "prompt": "C’est ___ d’insister.",
           "answer": "inutile",
-          "hint": "There’s no point insisting. (utile, with a prefix)"
+          "hint": "There’s no point insisting. (utile, with a prefix)",
+          "clip": "clips/448f019697b3.mp3"
         },
         {
           "fr": "C’est un vieil ami.",
           "en": "He’s an old friend.",
           "prompt": "C’est un ___ ami.",
           "answer": "vieil",
-          "hint": "He’s an old friend. (vieux)"
+          "hint": "He’s an old friend. (vieux)",
+          "clip": "clips/8ba31b4ef6b6.mp3"
         },
         {
           "fr": "Elle chante mieux que moi.",
@@ -115,7 +120,8 @@
           "en": "I’m twenty.",
           "prompt": "J’ai vingt ___.",
           "answer": "ans",
-          "hint": "I’m twenty. (ans or années)"
+          "hint": "I’m twenty. (ans or années)",
+          "clip": "clips/39a3d38d7d43.mp3"
         }
       ]
     },
@@ -127,17 +133,20 @@
         {
           "fr": "Elle a de beaux yeux.",
           "en": "She has beautiful eyes.",
-          "tip": "Link beaux and yeux with a z: boh-ZYUH."
+          "tip": "Link beaux and yeux with a z: boh-ZYUH.",
+          "clip": "clips/da55f123c7cb.mp3"
         },
         {
           "fr": "un œuf, des œufs",
           "en": "an egg, eggs",
-          "tip": "You hear the f in one egg only: uh(n)-NUFF, day-ZUH."
+          "tip": "You hear the f in one egg only: uh(n)-NUFF, day-ZUH.",
+          "clip": "clips/e3f61572138d.mp3"
         },
         {
           "fr": "C’est inutile.",
           "en": "It’s useless.",
-          "tip": "The in- is not nasal here: ee-new-TEEL."
+          "tip": "The in- is not nasal here: ee-new-TEEL.",
+          "clip": "clips/d84421f3b958.mp3"
         },
         {
           "fr": "Je suis rouge comme une tomate.",

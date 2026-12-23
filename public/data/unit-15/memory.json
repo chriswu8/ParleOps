@@ -64,7 +64,8 @@
         },
         {
           "fr": "ça m’est égal",
-          "en": "I don’t mind, it’s all the same to me"
+          "en": "I don’t mind, it’s all the same to me",
+          "clip": "clips/93ff6156ed6f.mp3"
         },
         {
           "fr": "Ne t’en fais pas.",
@@ -159,7 +160,8 @@
           "en": "I’m sick of the rain.",
           "prompt": "J’en ai ___ de la pluie.",
           "answer": "marre",
-          "hint": "I’m sick of the rain."
+          "hint": "I’m sick of the rain.",
+          "clip": "clips/b38afc4f4f50.mp3"
         },
         {
           "fr": "Il n’y a pas de quoi, monsieur.",
@@ -173,7 +175,8 @@
           "en": "I have no idea.",
           "prompt": "Je n’en ai aucune ___.",
           "answer": "idée",
-          "hint": "I have no idea."
+          "hint": "I have no idea.",
+          "clip": "clips/87ba062847bd.mp3"
         }
       ]
     }

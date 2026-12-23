@@ -171,7 +171,8 @@
           "en": "You’re welcome, ma’am.",
           "prompt": "Je vous en ___, madame.",
           "answer": "prie",
-          "hint": "You’re welcome, ma’am."
+          "hint": "You’re welcome, ma’am.",
+          "clip": "clips/925a0fd78a94.mp3"
         },
         {
           "fr": "Elle va au travail en métro.",

@@ -32,7 +32,8 @@
         },
         {
           "fr": "un écran",
-          "en": "screen"
+          "en": "screen",
+          "clip": "clips/b80fac7c1ee3.mp3"
         },
         {
           "fr": "une lettre",
@@ -52,7 +53,8 @@
         },
         {
           "fr": "avant-hier",
-          "en": "the day before yesterday"
+          "en": "the day before yesterday",
+          "clip": "clips/47d83a4aa257.mp3"
         },
         {
           "fr": "il y a trois jours",
@@ -202,7 +204,8 @@
           "en": "We danced for two hours.",
           "prompt": "On a dansé ___ deux heures.",
           "answer": "pendant",
-          "hint": "We danced for two hours."
+          "hint": "We danced for two hours.",
+          "clip": "clips/31f8418d2e44.mp3"
         },
         {
           "fr": "Il a déjà lu ce livre.",

@@ -41,7 +41,8 @@
             {
               "fr": "Quand on est en retard on prend le métro.",
               "en": "When you’re late, you take the subway.",
-              "audio": "audio/09.01/05.mp3"
+              "audio": "audio/09.01/05.mp3",
+              "clip": "clips/8b755551d61e.mp3"
             },
             {
               "fr": "Où est le métro ?",
@@ -201,12 +202,14 @@
           "examples": [
             {
               "fr": "Les enfants jouent dans le parc.",
-              "en": "The children are playing in the park."
+              "en": "The children are playing in the park.",
+              "clip": "clips/d1c23c9884d4.mp3"
             },
             {
               "fr": "Richard écoute son iPod dans le parc.",
               "en": "Richard listens to his iPod in the park.",
-              "audio": "audio/03.07/01.mp3"
+              "audio": "audio/03.07/01.mp3",
+              "clip": "clips/6040fe9dba99.mp3"
             }
           ]
         },
@@ -493,7 +496,8 @@
             {
               "fr": "Que cherchent les enfants ?",
               "en": "What are the children looking for?",
-              "audio": "audio/03.11/02.mp3"
+              "audio": "audio/03.11/02.mp3",
+              "clip": "clips/2ff15cca43f2.mp3"
             },
             {
               "fr": "Je cherche la poste.",
@@ -515,11 +519,13 @@
             {
               "fr": "Nous allons à pied au supermarché ?",
               "en": "Are we walking to the supermarket?",
-              "audio": "audio/06.09/04.mp3"
+              "audio": "audio/06.09/04.mp3",
+              "clip": "clips/e5d25db5f050.mp3"
             },
             {
               "fr": "C’est à dix minutes à pied.",
-              "en": "It’s ten minutes on foot."
+              "en": "It’s ten minutes on foot.",
+              "clip": "clips/7413ffd68026.mp3"
             }
           ]
         }
@@ -569,7 +575,8 @@
             {
               "fr": "Comment vont les enfants ?",
               "en": "How are the children?",
-              "audio": "audio/06.01/06.mp3"
+              "audio": "audio/06.01/06.mp3",
+              "clip": "clips/be54f4fde434.mp3"
             }
           ]
         },
@@ -587,7 +594,8 @@
             {
               "fr": "Pourquoi Marie-Laure est-elle contente ?",
               "en": "Why is Marie-Laure happy?",
-              "audio": "audio/03.12/03.mp3"
+              "audio": "audio/03.12/03.mp3",
+              "clip": "clips/58912e7f163e.mp3"
             },
             {
               "fr": "Pourquoi tu es en retard ?",
@@ -642,7 +650,8 @@
             },
             {
               "fr": "Je travaille dans un magasin de vêtements.",
-              "en": "I work in a clothing store."
+              "en": "I work in a clothing store.",
+              "clip": "clips/172ec3d5bbf6.mp3"
             }
           ]
         },
@@ -748,7 +757,8 @@
           "examples": [
             {
               "fr": "Nous allons au supermarché.",
-              "en": "We’re going to the supermarket."
+              "en": "We’re going to the supermarket.",
+              "clip": "clips/69fc8079cdca.mp3"
             },
             {
               "fr": "Le supermarché est loin.",
@@ -880,7 +890,8 @@
           "examples": [
             {
               "fr": "Les enfants aiment la confiserie.",
-              "en": "The children like the candy store."
+              "en": "The children like the candy store.",
+              "clip": "clips/3b6b107c459e.mp3"
             },
             {
               "fr": "La confiserie est en face.",
@@ -980,7 +991,8 @@
           "examples": [
             {
               "fr": "Je cherche un opticien.",
-              "en": "I’m looking for an optician."
+              "en": "I’m looking for an optician.",
+              "clip": "clips/eac560f76365.mp3"
             },
             {
               "fr": "L’opticien est près de la gare.",
@@ -1160,7 +1172,8 @@
             },
             {
               "fr": "Elle travaille dans une agence de voyages.",
-              "en": "She works at a travel agency."
+              "en": "She works at a travel agency.",
+              "clip": "clips/4dbfeef615f1.mp3"
             }
           ]
         },
@@ -1219,7 +1232,8 @@
             {
               "fr": "en autobus",
               "ipa": "ɑ̃n‿otobys",
-              "say": "ah(n)-noh-toh-BEWSS"
+              "say": "ah(n)-noh-toh-BEWSS",
+              "clip": "clips/2261eefbde64.mp3"
             }
           ],
           "en": "by bus",
@@ -1227,11 +1241,13 @@
           "examples": [
             {
               "fr": "Je vais au travail en autobus.",
-              "en": "I go to work by bus."
+              "en": "I go to work by bus.",
+              "clip": "clips/ae2b24a8fb2d.mp3"
             },
             {
               "fr": "On y va en autobus ?",
-              "en": "Shall we go by bus?"
+              "en": "Shall we go by bus?",
+              "clip": "clips/1e0727458f62.mp3"
             }
           ]
         },
@@ -1248,7 +1264,8 @@
           "examples": [
             {
               "fr": "Nous arrivons en voiture.",
-              "en": "We’re arriving by car."
+              "en": "We’re arriving by car.",
+              "clip": "clips/c817de0c1b63.mp3"
             },
             {
               "fr": "En voiture, c’est rapide.",
@@ -1303,7 +1320,8 @@
             {
               "fr": "en avion",
               "ipa": "ɑ̃n‿avjɔ̃",
-              "say": "ah(n)-nah-VYOH(N)"
+              "say": "ah(n)-nah-VYOH(N)",
+              "clip": "clips/51dbab6703a6.mp3"
             }
           ],
           "en": "by plane",
@@ -1311,11 +1329,13 @@
           "examples": [
             {
               "fr": "Il voyage en avion.",
-              "en": "He travels by plane."
+              "en": "He travels by plane.",
+              "clip": "clips/3b0e69917666.mp3"
             },
             {
               "fr": "En avion, c’est une heure.",
-              "en": "By plane, it takes an hour."
+              "en": "By plane, it takes an hour.",
+              "clip": "clips/650061bf9eed.mp3"
             }
           ]
         },
@@ -1366,7 +1386,8 @@
             {
               "fr": "en autocar",
               "ipa": "ɑ̃n‿otokaʁ",
-              "say": "ah(n)-noh-toh-KAR"
+              "say": "ah(n)-noh-toh-KAR",
+              "clip": "clips/d087e3787e03.mp3"
             }
           ],
           "en": "by coach, by intercity bus",
@@ -1374,11 +1395,13 @@
           "examples": [
             {
               "fr": "Nous allons à Québec en autocar.",
-              "en": "We’re going to Québec City by coach."
+              "en": "We’re going to Québec City by coach.",
+              "clip": "clips/fd0ca7524629.mp3"
             },
             {
               "fr": "En autocar, c’est moins cher.",
-              "en": "By coach, it’s cheaper."
+              "en": "By coach, it’s cheaper.",
+              "clip": "clips/b143cf3085a9.mp3"
             }
           ]
         },
@@ -1590,7 +1613,8 @@
           "examples": [
             {
               "fr": "C’est au nord de Paris.",
-              "en": "It’s north of Paris."
+              "en": "It’s north of Paris.",
+              "clip": "clips/2c4b90ba63d6.mp3"
             },
             {
               "fr": "Il habite au nord de la ville.",
@@ -1611,7 +1635,8 @@
           "examples": [
             {
               "fr": "C’est au sud du parc.",
-              "en": "It’s south of the park."
+              "en": "It’s south of the park.",
+              "clip": "clips/6b2f48a7e540.mp3"
             },
             {
               "fr": "une ville au sud de Lyon",
@@ -1632,7 +1657,8 @@
           "examples": [
             {
               "fr": "C’est à l’est de Montréal.",
-              "en": "It’s east of Montréal."
+              "en": "It’s east of Montréal.",
+              "clip": "clips/6308ab2a357f.mp3"
             },
             {
               "fr": "à l’est de la gare",
@@ -1653,7 +1679,8 @@
           "examples": [
             {
               "fr": "C’est à l’ouest du métro.",
-              "en": "It’s west of the subway."
+              "en": "It’s west of the subway.",
+              "clip": "clips/41cd0075040d.mp3"
             },
             {
               "fr": "à l’ouest de la ville",

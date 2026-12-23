@@ -60,7 +60,8 @@
         },
         {
           "fr": "s’en aller",
-          "en": "to go away, to leave"
+          "en": "to go away, to leave",
+          "clip": "clips/8c1ab9d2ce25.mp3"
         },
         {
           "fr": "en vouloir à",
@@ -149,7 +150,8 @@
           "en": "This bag costs an arm and a leg.",
           "prompt": "Ce sac coûte les yeux de la ___.",
           "answer": "tête",
-          "hint": "This bag costs an arm and a leg."
+          "hint": "This bag costs an arm and a leg.",
+          "clip": "clips/0cc670a0972b.mp3"
         },
         {
           "fr": "Je donne ma langue au chat.",

@@ -24,7 +24,8 @@
         },
         {
           "fr": "un avion",
-          "en": "plane"
+          "en": "plane",
+          "clip": "clips/7f705c685316.mp3"
         },
         {
           "fr": "une montagne",
@@ -48,11 +49,13 @@
       "items": [
         {
           "fr": "un aller simple",
-          "en": "a one-way ticket"
+          "en": "a one-way ticket",
+          "clip": "clips/aca102f39fba.mp3"
         },
         {
           "fr": "un aller-retour",
-          "en": "a round-trip ticket"
+          "en": "a round-trip ticket",
+          "clip": "clips/9c3a17f42836.mp3"
         },
         {
           "fr": "Bon voyage !",
@@ -60,7 +63,8 @@
         },
         {
           "fr": "On y va !",
-          "en": "Let’s go!"
+          "en": "Let’s go!",
+          "clip": "clips/ad1afcce06a6.mp3"
         },
         {
           "fr": "à l’étranger",
@@ -209,7 +213,8 @@
           "en": "A round trip to Lyon, please.",
           "prompt": "Un aller-___ pour Lyon, s’il vous plaît.",
           "answer": "retour",
-          "hint": "A round trip to Lyon, please."
+          "hint": "A round trip to Lyon, please.",
+          "clip": "clips/7d08236a2fb9.mp3"
         },
         {
           "fr": "Bon voyage, Emma !",
@@ -237,7 +242,8 @@
           "en": "Let’s go, the train is coming!",
           "prompt": "Allons-___, le train arrive !",
           "answer": "y",
-          "hint": "Let’s go, the train is coming!"
+          "hint": "Let’s go, the train is coming!",
+          "clip": "clips/a89484b043fd.mp3"
         }
       ]
     }

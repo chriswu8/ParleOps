@@ -14,7 +14,8 @@
             "Comment allez-vous ?",
             "D’où êtes-vous ?"
           ],
-          "audio": "audio/03.12/06.mp3"
+          "audio": "audio/03.12/06.mp3",
+          "clip": "clips/2095fe40845b.mp3"
         },
         {
           "fr": "Je suis étudiante.",
@@ -93,7 +94,8 @@
             "I’m from Canada."
           ],
           "choiceLang": "en",
-          "audio": "audio/02.03/08.mp3"
+          "audio": "audio/02.03/08.mp3",
+          "clip": "clips/ab12328c558d.mp3"
         }
       ]
     },
@@ -116,7 +118,8 @@
           "prompt": "Vous ___ du Canada ?",
           "answer": "êtes",
           "hint": "Are you from Canada?",
-          "audio": "audio/02.03/08.mp3"
+          "audio": "audio/02.03/08.mp3",
+          "clip": "clips/ab12328c558d.mp3"
         },
         {
           "fr": "Nous sommes très sympathiques !",
@@ -147,7 +150,8 @@
           "en": "He’s a friend.",
           "prompt": "C’est ___ ami.",
           "answer": "un",
-          "hint": "He’s a friend."
+          "hint": "He’s a friend.",
+          "clip": "clips/4c0928b5b1af.mp3"
         },
         {
           "fr": "Nadia est canadienne.",
@@ -175,7 +179,8 @@
           "fr": "Comment allez-vous ?",
           "en": "How are you?",
           "tip": "Link the t: koh-mah(n)-tah-lay-VOO.",
-          "audio": "audio/03.12/06.mp3"
+          "audio": "audio/03.12/06.mp3",
+          "clip": "clips/2095fe40845b.mp3"
         },
         {
           "fr": "Je vais bien, merci.",
@@ -193,7 +198,8 @@
           "fr": "Vous êtes du Canada ?",
           "en": "Are you from Canada?",
           "tip": "Link the s as z, and let your voice rise at the end.",
-          "audio": "audio/02.03/08.mp3"
+          "audio": "audio/02.03/08.mp3",
+          "clip": "clips/ab12328c558d.mp3"
         },
         {
           "fr": "D’où êtes-vous ?",

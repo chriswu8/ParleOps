@@ -23,7 +23,8 @@
         },
         {
           "fr": "Ils habitent chez Paul.",
-          "en": "They live at Paul’s place."
+          "en": "They live at Paul’s place.",
+          "clip": "clips/efceff1aa6ef.mp3"
         },
         {
           "fr": "Aujourd’hui, on ne travaille pas.",
@@ -59,7 +60,8 @@
             "regarder",
             "écouter",
             "danser"
-          ]
+          ],
+          "clip": "clips/9fb1fc5d465a.mp3"
         }
       ]
     },
@@ -84,7 +86,8 @@
           "from": "Il étudie le soir.",
           "change": "Start with “Nous”.",
           "fr": "Nous étudions le soir.",
-          "en": "We study in the evening."
+          "en": "We study in the evening.",
+          "clip": "clips/c2392bf1601c.mp3"
         },
         {
           "from": "J’aime la musique.",

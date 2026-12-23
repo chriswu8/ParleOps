@@ -15,11 +15,13 @@
         },
         {
           "fr": "Nous avons déjà mangé.",
-          "en": "We have already eaten."
+          "en": "We have already eaten.",
+          "clip": "clips/299527eabc95.mp3"
         },
         {
           "fr": "Ils ont perdu leur chat.",
-          "en": "They lost their cat."
+          "en": "They lost their cat.",
+          "clip": "clips/1f67c32bbfce.mp3"
         },
         {
           "fr": "D’abord, il a mis son manteau.",
@@ -59,7 +61,8 @@
             "manger",
             "être or avoir",
             "rentrer"
-          ]
+          ],
+          "clip": "clips/df69bd69f087.mp3"
         }
       ]
     },
@@ -84,7 +87,8 @@
           "from": "Nous faisons la cuisine.",
           "change": "Put it in the past.",
           "fr": "Nous avons fait la cuisine.",
-          "en": "We cooked."
+          "en": "We cooked.",
+          "clip": "clips/106f4f171045.mp3"
         },
         {
           "from": "J’ai vu Paul.",

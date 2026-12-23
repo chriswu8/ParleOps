@@ -70,7 +70,8 @@
             "My mother’s sister is my aunt."
           ],
           "choiceLang": "en",
-          "audio": "audio/10.12/01.mp3"
+          "audio": "audio/10.12/01.mp3",
+          "clip": "clips/6de771e0bf88.mp3"
         },
         {
           "fr": "Je viens de déjeuner.",
@@ -94,7 +95,8 @@
             "He has two hours."
           ],
           "choiceLang": "en",
-          "audio": "audio/07.02/01.mp3"
+          "audio": "audio/07.02/01.mp3",
+          "clip": "clips/e239e1216525.mp3"
         }
       ]
     },
@@ -116,7 +118,8 @@
           "en": "This is my friend Nadia.",
           "prompt": "C’est ___ amie Nadia.",
           "answer": "mon",
-          "hint": "This is my friend Nadia. (my)"
+          "hint": "This is my friend Nadia. (my)",
+          "clip": "clips/7ff9e282d864.mp3"
         },
         {
           "fr": "Où est votre famille ?",
@@ -140,7 +143,8 @@
           "prompt": "les livres ___ enfants",
           "answer": "des",
           "hint": "the children’s books",
-          "audio": "audio/06.06/05.mp3"
+          "audio": "audio/06.06/05.mp3",
+          "clip": "clips/310075480369.mp3"
         },
         {
           "fr": "Jeanne est architecte. Elle est travailleuse.",
@@ -164,7 +168,8 @@
           "prompt": "Il revient à deux ___.",
           "answer": "heures",
           "hint": "He’s coming back at two.",
-          "audio": "audio/07.02/01.mp3"
+          "audio": "audio/07.02/01.mp3",
+          "clip": "clips/e239e1216525.mp3"
         }
       ]
     },
@@ -189,13 +194,15 @@
           "fr": "Le frère de ma mère est mon oncle.",
           "en": "My mother’s brother is my uncle.",
           "tip": "Link mon and oncle: moh(n)-NOH(N)KL.",
-          "audio": "audio/10.12/01.mp3"
+          "audio": "audio/10.12/01.mp3",
+          "clip": "clips/6de771e0bf88.mp3"
         },
         {
           "fr": "ses amis",
           "en": "his friends, her friends",
           "tip": "Link with a z: say-zah-MEE.",
-          "audio": "audio/10.01/09.mp3"
+          "audio": "audio/10.01/09.mp3",
+          "clip": "clips/89b1f0b39846.mp3"
         },
         {
           "fr": "Elles viennent plus tard.",
@@ -212,7 +219,8 @@
         {
           "fr": "Leur fils a dix ans.",
           "en": "Their son is ten.",
-          "tip": "Sound the s of fils, and link dix ans with a z."
+          "tip": "Sound the s of fils, and link dix ans with a z.",
+          "clip": "clips/273df2f85dfb.mp3"
         },
         {
           "fr": "notre appartement",

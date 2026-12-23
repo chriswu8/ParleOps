@@ -78,7 +78,8 @@
         {
           "fr": "mon amie viendra me voir",
           "en": "my friend will come to see me",
-          "audio": "audio/15.01/04.mp3"
+          "audio": "audio/15.01/04.mp3",
+          "clip": "clips/e11e239eee38.mp3"
         },
         {
           "fr": "tu pourras me prêter la voiture",
@@ -377,7 +378,8 @@
       "examples": [
         {
           "fr": "Ils ont dit oui !",
-          "en": "They said yes!"
+          "en": "They said yes!",
+          "clip": "clips/f8a1613f8a50.mp3"
         },
         {
           "fr": "Il est onze heures.",

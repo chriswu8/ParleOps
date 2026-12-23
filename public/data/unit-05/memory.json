@@ -76,7 +76,8 @@
         },
         {
           "fr": "Bon appétit !",
-          "en": "Enjoy your meal!"
+          "en": "Enjoy your meal!",
+          "clip": "clips/29a5670a3f08.mp3"
         }
       ]
     },
@@ -193,7 +194,8 @@
           "en": "Enjoy your meal, everyone!",
           "prompt": "Bon ___, tout le monde !",
           "answer": "appétit",
-          "hint": "Enjoy your meal, everyone!"
+          "hint": "Enjoy your meal, everyone!",
+          "clip": "clips/561777891906.mp3"
         },
         {
           "fr": "C’est trop cher pour moi.",

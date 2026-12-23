@@ -171,7 +171,8 @@
         },
         {
           "fr": "la ville où l’on habite",
-          "en": "the town where we live"
+          "en": "the town where we live",
+          "clip": "clips/0c1cba6d36bf.mp3"
         },
         {
           "fr": "On m’a appelé.",
@@ -247,7 +248,8 @@
       "examples": [
         {
           "fr": "Je suis tout à fait d’accord.",
-          "en": "I completely agree."
+          "en": "I completely agree.",
+          "clip": "clips/6bda2b7d8cf3.mp3"
         },
         {
           "fr": "Je ne partage pas votre avis.",

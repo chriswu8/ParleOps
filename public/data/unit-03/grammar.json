@@ -53,7 +53,8 @@
         {
           "fr": "Nous étudions après les cours.",
           "en": "We study after class.",
-          "audio": "audio/03.05/02.mp3"
+          "audio": "audio/03.05/02.mp3",
+          "clip": "clips/eff8b77120e5.mp3"
         },
         {
           "fr": "Vous parlez français ?",
@@ -71,7 +72,8 @@
         {
           "fr": "Robert cherche un emploi.",
           "en": "Robert is looking for a job.",
-          "audio": "audio/03.06/02.mp3"
+          "audio": "audio/03.06/02.mp3",
+          "clip": "clips/ec90962339ea.mp3"
         },
         {
           "fr": "Nous sortons vendredi.",
@@ -130,7 +132,8 @@
         {
           "fr": "Nous aimons mieux regarder un film.",
           "en": "We prefer to watch a movie.",
-          "audio": "audio/03.05/09.mp3"
+          "audio": "audio/03.05/09.mp3",
+          "clip": "clips/cbd9638ad77d.mp3"
         }
       ]
     },
@@ -144,11 +147,13 @@
         {
           "fr": "Est-ce que tu travailles dans une librairie ?",
           "en": "Do you work in a bookstore?",
-          "audio": "audio/03.08/06-answer.mp3"
+          "audio": "audio/03.08/06-answer.mp3",
+          "clip": "clips/d7d5fa969b21.mp3"
         },
         {
           "fr": "Quand est-ce que tu travailles ?",
-          "en": "When do you work?"
+          "en": "When do you work?",
+          "clip": "clips/e5a34e976d15.mp3"
         },
         {
           "fr": "Qu’est-ce qu’elle regarde ?",
@@ -234,7 +239,8 @@
         {
           "fr": "Les enfants grandissent.",
           "en": "The children are growing up.",
-          "audio": "audio/04.09/05.mp3"
+          "audio": "audio/04.09/05.mp3",
+          "clip": "clips/c0f4e4764bbc.mp3"
         }
       ]
     },
@@ -279,7 +285,8 @@
       "examples": [
         {
           "fr": "J’attends mes amis.",
-          "en": "I’m waiting for my friends."
+          "en": "I’m waiting for my friends.",
+          "clip": "clips/e671f8daa6ef.mp3"
         },
         {
           "fr": "Il répond au téléphone.",
@@ -353,7 +360,8 @@
         {
           "fr": "nous habitons",
           "en": "we live",
-          "audio": "audio/03.02/06.mp3"
+          "audio": "audio/03.02/06.mp3",
+          "clip": "clips/475f614d2adb.mp3"
         },
         {
           "fr": "Il aime la musique.",
@@ -361,7 +369,8 @@
         },
         {
           "fr": "Ils aiment la musique.",
-          "en": "They like music."
+          "en": "They like music.",
+          "clip": "clips/195298fd9bea.mp3"
         }
       ],
       "articles": [

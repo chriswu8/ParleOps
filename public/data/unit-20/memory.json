@@ -167,7 +167,8 @@
           "en": "Speak of the devil!",
           "prompt": "Quand on parle du ___ !",
           "answer": "loup",
-          "hint": "Speak of the devil!"
+          "hint": "Speak of the devil!",
+          "clip": "clips/65cae06df46e.mp3"
         },
         {
           "fr": "Elle est têtue comme une mule.",
@@ -181,7 +182,8 @@
           "en": "Out of sight, out of mind.",
           "prompt": "Loin des yeux, loin du ___.",
           "answer": "cœur",
-          "hint": "Out of sight, out of mind."
+          "hint": "Out of sight, out of mind.",
+          "clip": "clips/80d3ab4411e9.mp3"
         }
       ]
     }

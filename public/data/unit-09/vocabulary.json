@@ -18,7 +18,8 @@
             {
               "fr": "Les Américains sont en voyage. Ils sont dans le train.",
               "en": "The Americans are on a trip. They’re on the train.",
-              "audio": "audio/02.01/08.mp3"
+              "audio": "audio/02.01/08.mp3",
+              "clip": "clips/31ff62a56e87.mp3"
             },
             {
               "fr": "Bon voyage !",
@@ -64,7 +65,8 @@
             {
               "fr": "Cet avion arrive des États-Unis.",
               "en": "This plane is arriving from the United States.",
-              "audio": "audio/06.12/13.mp3"
+              "audio": "audio/06.12/13.mp3",
+              "clip": "clips/71f998dd953a.mp3"
             },
             {
               "fr": "Je préfère l’avion.",
@@ -157,7 +159,8 @@
             {
               "fr": "Je descends à un hôtel qui a une bonne réputation.",
               "en": "I’m staying at a hotel with a good reputation.",
-              "audio": "audio/08.09/06.mp3"
+              "audio": "audio/08.09/06.mp3",
+              "clip": "clips/660909b2311e.mp3"
             },
             {
               "fr": "L’hôtel est près de la gare.",
@@ -231,7 +234,8 @@
             {
               "fr": "Ils arrivent du Canada.",
               "en": "They’re arriving from Canada.",
-              "audio": "audio/06.12/09.mp3"
+              "audio": "audio/06.12/09.mp3",
+              "clip": "clips/a298e25213a8.mp3"
             },
             {
               "fr": "J’habite au Canada.",
@@ -245,7 +249,8 @@
               "fr": "les États-Unis",
               "ipa": "lez‿etaz‿yni",
               "say": "lay-zay-tah-zew-NEE",
-              "gender": "m."
+              "gender": "m.",
+              "clip": "clips/c80eafcd03af.mp3"
             }
           ],
           "en": "the United States",
@@ -253,11 +258,13 @@
           "examples": [
             {
               "fr": "David vient des États-Unis.",
-              "en": "David comes from the United States."
+              "en": "David comes from the United States.",
+              "clip": "clips/10cc62e0d250.mp3"
             },
             {
               "fr": "Elle travaille aux États-Unis.",
-              "en": "She works in the United States."
+              "en": "She works in the United States.",
+              "clip": "clips/9e91b040d2f0.mp3"
             }
           ]
         },
@@ -302,7 +309,8 @@
             },
             {
               "fr": "La montagne est belle en hiver.",
-              "en": "The mountain is beautiful in winter."
+              "en": "The mountain is beautiful in winter.",
+              "clip": "clips/090a082e35d8.mp3"
             }
           ]
         },
@@ -321,12 +329,14 @@
             {
               "fr": "Nous aimons aller à la plage en été.",
               "en": "We like going to the beach in summer.",
-              "audio": "audio/06.04/06.mp3"
+              "audio": "audio/06.04/06.mp3",
+              "clip": "clips/531df23e564f.mp3"
             },
             {
               "fr": "Ce que je veux, c’est un week-end à la plage.",
               "en": "What I want is a weekend at the beach.",
-              "audio": "audio/08.13/05.mp3"
+              "audio": "audio/08.13/05.mp3",
+              "clip": "clips/b3485ec82f0a.mp3"
             }
           ]
         }
@@ -372,7 +382,8 @@
             {
               "fr": "Nous arrivons toujours à la maison à six heures du soir.",
               "en": "We always get home at six in the evening.",
-              "audio": "audio/03.07/03.mp3"
+              "audio": "audio/03.07/03.mp3",
+              "clip": "clips/3c2dabcc95d6.mp3"
             },
             {
               "fr": "Le train arrive !",
@@ -394,7 +405,8 @@
             {
               "fr": "J’espère voyager en été.",
               "en": "I hope to travel in the summer.",
-              "audio": "audio/05.06/03.mp3"
+              "audio": "audio/05.06/03.mp3",
+              "clip": "clips/e33b642aa3a7.mp3"
             },
             {
               "fr": "Robert n’aime pas voyager.",
@@ -438,7 +450,8 @@
             {
               "fr": "Les enfants vont visiter le musée la semaine prochaine.",
               "en": "The children are going to visit the museum next week.",
-              "audio": "audio/06.03/02.mp3"
+              "audio": "audio/06.03/02.mp3",
+              "clip": "clips/cb72854daf9e.mp3"
             },
             {
               "fr": "C’est la première fois que je visite Paris.",
@@ -518,7 +531,8 @@
             {
               "fr": "Nous allons voyager l’année prochaine.",
               "en": "We’re going to travel next year.",
-              "audio": "audio/06.03/03.mp3"
+              "audio": "audio/06.03/03.mp3",
+              "clip": "clips/69d6a7f23176.mp3"
             },
             {
               "fr": "Le prochain train est à midi.",
@@ -642,7 +656,8 @@
           "examples": [
             {
               "fr": "Ils habitent en Suisse.",
-              "en": "They live in Switzerland."
+              "en": "They live in Switzerland.",
+              "clip": "clips/f860bfb5acd4.mp3"
             },
             {
               "fr": "La Suisse a de belles montagnes.",
@@ -664,7 +679,8 @@
           "examples": [
             {
               "fr": "Il travaille en Allemagne.",
-              "en": "He works in Germany."
+              "en": "He works in Germany.",
+              "clip": "clips/2b9a5aeb5118.mp3"
             },
             {
               "fr": "Nous revenons d’Allemagne.",
@@ -686,11 +702,13 @@
           "examples": [
             {
               "fr": "Elle part en Angleterre.",
-              "en": "She’s leaving for England."
+              "en": "She’s leaving for England.",
+              "clip": "clips/6ad599c194ae.mp3"
             },
             {
               "fr": "Il pleut en Angleterre.",
-              "en": "It’s raining in England."
+              "en": "It’s raining in England.",
+              "clip": "clips/9f6f3ded5a0f.mp3"
             }
           ]
         },
@@ -712,7 +730,8 @@
             },
             {
               "fr": "On voyage en Écosse.",
-              "en": "We’re traveling in Scotland."
+              "en": "We’re traveling in Scotland.",
+              "clip": "clips/8fd8a2e785a5.mp3"
             }
           ]
         },
@@ -752,7 +771,8 @@
           "examples": [
             {
               "fr": "Il fait chaud en Espagne.",
-              "en": "It’s hot in Spain."
+              "en": "It’s hot in Spain.",
+              "clip": "clips/803a40a73d6d.mp3"
             },
             {
               "fr": "Je reviens d’Espagne.",
@@ -774,7 +794,8 @@
           "examples": [
             {
               "fr": "On mange bien en Italie.",
-              "en": "You eat well in Italy."
+              "en": "You eat well in Italy.",
+              "clip": "clips/ffb6375c67be.mp3"
             },
             {
               "fr": "Je veux visiter l’Italie.",
@@ -818,11 +839,13 @@
           "examples": [
             {
               "fr": "Vienne est en Autriche.",
-              "en": "Vienna is in Austria."
+              "en": "Vienna is in Austria.",
+              "clip": "clips/204b4aee94f0.mp3"
             },
             {
               "fr": "Il skie en Autriche.",
-              "en": "He skis in Austria."
+              "en": "He skis in Austria.",
+              "clip": "clips/06e0f77ab658.mp3"
             }
           ]
         },
@@ -888,7 +911,8 @@
             },
             {
               "fr": "La Slovaquie est en Europe.",
-              "en": "Slovakia is in Europe."
+              "en": "Slovakia is in Europe.",
+              "clip": "clips/c2436592ab1d.mp3"
             }
           ]
         },
@@ -928,7 +952,8 @@
           "examples": [
             {
               "fr": "Nous allons en Turquie.",
-              "en": "We’re going to Turkey."
+              "en": "We’re going to Turkey.",
+              "clip": "clips/cadbf7859924.mp3"
             },
             {
               "fr": "La Turquie est belle.",
@@ -982,7 +1007,8 @@
             },
             {
               "fr": "On parle français en Algérie.",
-              "en": "People speak French in Algeria."
+              "en": "People speak French in Algeria.",
+              "clip": "clips/02eee51b21a1.mp3"
             }
           ]
         },
@@ -1048,7 +1074,8 @@
             },
             {
               "fr": "Le Caire est en Égypte.",
-              "en": "Cairo is in Egypt."
+              "en": "Cairo is in Egypt.",
+              "clip": "clips/7355200fb728.mp3"
             }
           ]
         },
@@ -1110,11 +1137,13 @@
           "examples": [
             {
               "fr": "Mon ami vient du Cameroun.",
-              "en": "My friend comes from Cameroon."
+              "en": "My friend comes from Cameroon.",
+              "clip": "clips/d546b00eb57c.mp3"
             },
             {
               "fr": "Nous allons au Cameroun.",
-              "en": "We’re going to Cameroon."
+              "en": "We’re going to Cameroon.",
+              "clip": "clips/620c7d289370.mp3"
             }
           ]
         },
@@ -1132,7 +1161,8 @@
           "examples": [
             {
               "fr": "Elle habite en Israël.",
-              "en": "She lives in Israel."
+              "en": "She lives in Israel.",
+              "clip": "clips/927668824ef6.mp3"
             },
             {
               "fr": "Israël est un petit pays.",
@@ -1224,7 +1254,8 @@
             },
             {
               "fr": "Bagdad est en Irak.",
-              "en": "Baghdad is in Iraq."
+              "en": "Baghdad is in Iraq.",
+              "clip": "clips/32fddb840d99.mp3"
             }
           ]
         },
@@ -1242,11 +1273,13 @@
           "examples": [
             {
               "fr": "Elle est née en Iran.",
-              "en": "She was born in Iran."
+              "en": "She was born in Iran.",
+              "clip": "clips/d048a9b8d759.mp3"
             },
             {
               "fr": "Téhéran est en Iran.",
-              "en": "Tehran is in Iran."
+              "en": "Tehran is in Iran.",
+              "clip": "clips/ff83311505b3.mp3"
             }
           ]
         },
@@ -1264,11 +1297,13 @@
           "examples": [
             {
               "fr": "Il fait chaud en Arabie saoudite.",
-              "en": "It’s hot in Saudi Arabia."
+              "en": "It’s hot in Saudi Arabia.",
+              "clip": "clips/ff8a217a2a72.mp3"
             },
             {
               "fr": "Il travaille en Arabie saoudite.",
-              "en": "He works in Saudi Arabia."
+              "en": "He works in Saudi Arabia.",
+              "clip": "clips/80b4e44b5214.mp3"
             }
           ]
         }
@@ -1384,7 +1419,8 @@
             },
             {
               "fr": "Bali est en Indonésie.",
-              "en": "Bali is in Indonesia."
+              "en": "Bali is in Indonesia.",
+              "clip": "clips/e648fad64890.mp3"
             }
           ]
         },
@@ -1425,7 +1461,8 @@
             {
               "fr": "Kaboul est en Afghanistan.",
               "en": "Kabul is in Afghanistan.",
-              "audio": "audio/06.12/08.mp3"
+              "audio": "audio/06.12/08.mp3",
+              "clip": "clips/df5a7e2e790d.mp3"
             },
             {
               "fr": "Elle vient d’Afghanistan.",
@@ -1447,7 +1484,8 @@
           "examples": [
             {
               "fr": "Nous allons au Mexique en hiver.",
-              "en": "We go to Mexico in winter."
+              "en": "We go to Mexico in winter.",
+              "clip": "clips/fc67e313257c.mp3"
             },
             {
               "fr": "Il revient du Mexique.",
@@ -1473,7 +1511,8 @@
             },
             {
               "fr": "On parle créole en Haïti.",
-              "en": "People speak Creole in Haiti."
+              "en": "People speak Creole in Haiti.",
+              "clip": "clips/136f15793e5f.mp3"
             }
           ]
         }
@@ -1497,7 +1536,8 @@
           "examples": [
             {
               "fr": "Nous voyageons en Europe.",
-              "en": "We’re traveling in Europe."
+              "en": "We’re traveling in Europe.",
+              "clip": "clips/163f5f2bf037.mp3"
             },
             {
               "fr": "L’Europe est un continent.",
@@ -1519,7 +1559,8 @@
           "examples": [
             {
               "fr": "Elle travaille en Afrique.",
-              "en": "She works in Africa."
+              "en": "She works in Africa.",
+              "clip": "clips/fd32f9787ad6.mp3"
             },
             {
               "fr": "L’Afrique est grande.",
@@ -1541,7 +1582,8 @@
           "examples": [
             {
               "fr": "Il voyage en Asie.",
-              "en": "He’s traveling in Asia."
+              "en": "He’s traveling in Asia.",
+              "clip": "clips/35a702418010.mp3"
             },
             {
               "fr": "L’Asie est loin d’ici.",
@@ -1563,11 +1605,13 @@
           "examples": [
             {
               "fr": "Le Canada est en Amérique du Nord.",
-              "en": "Canada is in North America."
+              "en": "Canada is in North America.",
+              "clip": "clips/ea2493268771.mp3"
             },
             {
               "fr": "un voyage en Amérique du Nord",
-              "en": "a trip to North America"
+              "en": "a trip to North America",
+              "clip": "clips/cf82942b1a2e.mp3"
             }
           ]
         },
@@ -1589,7 +1633,8 @@
             },
             {
               "fr": "Ils vont en Amérique du Sud.",
-              "en": "They’re going to South America."
+              "en": "They’re going to South America.",
+              "clip": "clips/7352ac1cd013.mp3"
             }
           ]
         },
@@ -1607,7 +1652,8 @@
           "examples": [
             {
               "fr": "Ma cousine vit en Australie.",
-              "en": "My cousin lives in Australia."
+              "en": "My cousin lives in Australia.",
+              "clip": "clips/8fa6b7bfd8f3.mp3"
             },
             {
               "fr": "L’Australie a de belles plages.",
@@ -1629,11 +1675,13 @@
           "examples": [
             {
               "fr": "Il fait très froid en Antarctique.",
-              "en": "It’s very cold in Antarctica."
+              "en": "It’s very cold in Antarctica.",
+              "clip": "clips/8aa5e8c1b159.mp3"
             },
             {
               "fr": "un voyage en Antarctique",
-              "en": "a trip to Antarctica"
+              "en": "a trip to Antarctica",
+              "clip": "clips/ef9752db9797.mp3"
             }
           ]
         },
@@ -1673,11 +1721,13 @@
           "examples": [
             {
               "fr": "L’Australie est en Océanie.",
-              "en": "Australia is in Oceania."
+              "en": "Australia is in Oceania.",
+              "clip": "clips/3fa4fe9437c0.mp3"
             },
             {
               "fr": "les îles d’Océanie",
-              "en": "the islands of Oceania"
+              "en": "the islands of Oceania",
+              "clip": "clips/e0809a41136b.mp3"
             }
           ]
         }
@@ -1723,7 +1773,8 @@
           "examples": [
             {
               "fr": "Toronto est en Ontario.",
-              "en": "Toronto is in Ontario."
+              "en": "Toronto is in Ontario.",
+              "clip": "clips/a3ee7dd938a3.mp3"
             },
             {
               "fr": "Je reviens de l’Ontario.",
@@ -1767,7 +1818,8 @@
           "examples": [
             {
               "fr": "Calgary est en Alberta.",
-              "en": "Calgary is in Alberta."
+              "en": "Calgary is in Alberta.",
+              "clip": "clips/2c78816ba501.mp3"
             },
             {
               "fr": "L’Alberta a de grandes montagnes.",
@@ -2063,7 +2115,8 @@
             },
             {
               "fr": "Vous avez une carte d’identité ?",
-              "en": "Do you have an identity card?"
+              "en": "Do you have an identity card?",
+              "clip": "clips/fafa4ed0d1b4.mp3"
             }
           ]
         },
@@ -2314,7 +2367,8 @@
               "fr": "un aller-retour",
               "ipa": "ɛ̃n‿ale ʁətuʁ",
               "say": "eh(n)-nah-lay ruh-TOOR",
-              "gender": "m."
+              "gender": "m.",
+              "clip": "clips/9c3a17f42836.mp3"
             }
           ],
           "en": "a round-trip ticket",
@@ -2322,7 +2376,8 @@
           "examples": [
             {
               "fr": "Un aller-retour pour Nice, s’il vous plaît.",
-              "en": "A round trip to Nice, please."
+              "en": "A round trip to Nice, please.",
+              "clip": "clips/16589ec78884.mp3"
             },
             {
               "fr": "L’aller-retour est moins cher.",
@@ -2392,7 +2447,8 @@
             },
             {
               "fr": "L’horaire change en été.",
-              "en": "The schedule changes in summer."
+              "en": "The schedule changes in summer.",
+              "clip": "clips/47d73a4c8c7e.mp3"
             }
           ]
         },
@@ -2458,7 +2514,8 @@
             },
             {
               "fr": "Il y a un autocar pour Québec.",
-              "en": "There’s a coach to Québec City."
+              "en": "There’s a coach to Québec City.",
+              "clip": "clips/201b693a8bca.mp3"
             }
           ]
         },
@@ -2524,7 +2581,8 @@
             },
             {
               "fr": "On est où sur le plan ?",
-              "en": "Where are we on the map?"
+              "en": "Where are we on the map?",
+              "clip": "clips/bb2eb5d9fe84.mp3"
             }
           ]
         },
@@ -2754,7 +2812,8 @@
             },
             {
               "fr": "C’est avec douche ou avec baignoire ?",
-              "en": "Is it with a shower or with a bathtub?"
+              "en": "Is it with a shower or with a bathtub?",
+              "clip": "clips/a7f97f0e0e81.mp3"
             }
           ]
         },
@@ -2794,7 +2853,8 @@
           "examples": [
             {
               "fr": "C’est au bout du couloir.",
-              "en": "It’s at the end of the hallway."
+              "en": "It’s at the end of the hallway.",
+              "clip": "clips/cf1b37843b16.mp3"
             },
             {
               "fr": "Le couloir est long.",
@@ -2816,7 +2876,8 @@
           "examples": [
             {
               "fr": "Je voudrais un autre oreiller.",
-              "en": "I’d like another pillow."
+              "en": "I’d like another pillow.",
+              "clip": "clips/920cea167765.mp3"
             },
             {
               "fr": "L’oreiller est trop dur.",
@@ -2948,7 +3009,8 @@
           "examples": [
             {
               "fr": "C’est cent euros, le petit déjeuner compris.",
-              "en": "It’s a hundred euros, breakfast included."
+              "en": "It’s a hundred euros, breakfast included.",
+              "clip": "clips/ce8e0722f796.mp3"
             },
             {
               "fr": "Le petit déjeuner est compris ?",
@@ -2991,7 +3053,8 @@
           "examples": [
             {
               "fr": "un hôtel en demi-pension",
-              "en": "a hotel with half board"
+              "en": "a hotel with half board",
+              "clip": "clips/5481b70670ea.mp3"
             },
             {
               "fr": "On prend la demi-pension.",
@@ -3171,7 +3234,8 @@
             },
             {
               "fr": "Ils reçoivent des amis.",
-              "en": "They’re having friends over."
+              "en": "They’re having friends over.",
+              "clip": "clips/b76b83e96b8e.mp3"
             }
           ]
         },
@@ -3192,7 +3256,8 @@
             },
             {
               "fr": "On aperçoit la tour.",
-              "en": "You can just see the tower."
+              "en": "You can just see the tower.",
+              "clip": "clips/5c71a3cf4294.mp3"
             }
           ]
         },
@@ -3579,7 +3644,8 @@
             },
             {
               "fr": "Elle nous invite à rester.",
-              "en": "She’s inviting us to stay."
+              "en": "She’s inviting us to stay.",
+              "clip": "clips/f6bbca48b531.mp3"
             }
           ]
         },
@@ -3596,7 +3662,8 @@
           "examples": [
             {
               "fr": "David enseigne l’anglais à ses élèves.",
-              "en": "David teaches his students English."
+              "en": "David teaches his students English.",
+              "clip": "clips/1e60cc417b9d.mp3"
             },
             {
               "fr": "Il enseigne à Montréal.",
@@ -3722,7 +3789,8 @@
           "examples": [
             {
               "fr": "J’évite de voyager en août.",
-              "en": "I avoid traveling in August."
+              "en": "I avoid traveling in August.",
+              "clip": "clips/170701dfff0c.mp3"
             },
             {
               "fr": "Évitez de conduire la nuit.",
@@ -3898,7 +3966,8 @@
           "examples": [
             {
               "fr": "Nous allons au Yukon.",
-              "en": "We’re going to Yukon."
+              "en": "We’re going to Yukon.",
+              "clip": "clips/a017d31f5b9b.mp3"
             },
             {
               "fr": "Le Yukon est magnifique.",
@@ -3988,7 +4057,8 @@
           "examples": [
             {
               "fr": "Les enfants accourent.",
-              "en": "The children come running."
+              "en": "The children come running.",
+              "clip": "clips/6b6f96838dc4.mp3"
             },
             {
               "fr": "Le chien accourt.",
@@ -4013,7 +4083,8 @@
             },
             {
               "fr": "Dix équipes concourent.",
-              "en": "Ten teams are competing."
+              "en": "Ten teams are competing.",
+              "clip": "clips/dc7ce268bd13.mp3"
             }
           ]
         },

@@ -28,7 +28,8 @@
         },
         {
           "fr": "un ordinateur",
-          "en": "computer"
+          "en": "computer",
+          "clip": "clips/71567a5633dc.mp3"
         },
         {
           "fr": "une voiture",
@@ -156,7 +157,8 @@
           "en": "You’re right, it’s here.",
           "prompt": "Tu as ___, c’est ici.",
           "answer": "raison",
-          "hint": "You’re right, it’s here."
+          "hint": "You’re right, it’s here.",
+          "clip": "clips/c487287b5021.mp3"
         },
         {
           "fr": "Il a peur du chien.",
@@ -177,7 +179,8 @@
           "en": "She is ten years old.",
           "prompt": "Elle a dix ___.",
           "answer": "ans",
-          "hint": "She is ten years old."
+          "hint": "She is ten years old.",
+          "clip": "clips/53d0465c9c56.mp3"
         }
       ]
     }

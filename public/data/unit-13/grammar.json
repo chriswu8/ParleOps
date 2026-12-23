@@ -255,7 +255,8 @@
         },
         {
           "fr": "Voilà ce dont on a besoin.",
-          "en": "That’s what we need."
+          "en": "That’s what we need.",
+          "clip": "clips/c9bbf668e2ca.mp3"
         }
       ]
     },
@@ -330,7 +331,8 @@
         },
         {
           "fr": "À quoi vous intéressez-vous ?",
-          "en": "What are you interested in?"
+          "en": "What are you interested in?",
+          "clip": "clips/c12cbf8ed85e.mp3"
         }
       ]
     },
@@ -372,7 +374,8 @@
         },
         {
           "fr": "Nous vous attendrons à huit heures.",
-          "en": "We’ll expect you at eight."
+          "en": "We’ll expect you at eight.",
+          "clip": "clips/186f6d077a7b.mp3"
         }
       ]
     },
@@ -393,7 +396,8 @@
         },
         {
           "fr": "Il faut que j’aille chez Inès.",
-          "en": "I have to go to Inès’s place."
+          "en": "I have to go to Inès’s place.",
+          "clip": "clips/d79b0a827f32.mp3"
         }
       ]
     }

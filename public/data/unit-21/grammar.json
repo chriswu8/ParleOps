@@ -48,7 +48,8 @@
       "examples": [
         {
           "fr": "C’est inutile d’insister.",
-          "en": "There’s no point insisting."
+          "en": "There’s no point insisting.",
+          "clip": "clips/448f019697b3.mp3"
         },
         {
           "fr": "Il est mécontent.",
@@ -177,7 +178,8 @@
         },
         {
           "fr": "Elle a de beaux yeux.",
-          "en": "She has beautiful eyes."
+          "en": "She has beautiful eyes.",
+          "clip": "clips/da55f123c7cb.mp3"
         },
         {
           "fr": "Mes genoux me font mal.",
@@ -237,7 +239,8 @@
       "examples": [
         {
           "fr": "C’est mon ancien quartier.",
-          "en": "It’s my old neighborhood. (I moved)"
+          "en": "It’s my old neighborhood. (I moved)",
+          "clip": "clips/cae22109e4de.mp3"
         },
         {
           "fr": "un meuble ancien",
@@ -249,7 +252,8 @@
         },
         {
           "fr": "un homme pauvre",
-          "en": "a poor man (no money)"
+          "en": "a poor man (no money)",
+          "clip": "clips/7f3a88f9e086.mp3"
         }
       ],
       "articles": [
@@ -265,7 +269,8 @@
       "examples": [
         {
           "fr": "Elle a les yeux bleu clair.",
-          "en": "She has light blue eyes."
+          "en": "She has light blue eyes.",
+          "clip": "clips/a3ee94c8e67b.mp3"
         },
         {
           "fr": "un vieil ami et une vieille amie",
@@ -343,7 +348,8 @@
       "examples": [
         {
           "fr": "J’ai vingt ans.",
-          "en": "I’m twenty."
+          "en": "I’m twenty.",
+          "clip": "clips/39a3d38d7d43.mp3"
         },
         {
           "fr": "Toute l’année, il pleut.",
@@ -355,7 +361,8 @@
         },
         {
           "fr": "Il y a sept jours dans une semaine.",
-          "en": "There are seven days in a week."
+          "en": "There are seven days in a week.",
+          "clip": "clips/4fff82761b53.mp3"
         }
       ],
       "articles": [

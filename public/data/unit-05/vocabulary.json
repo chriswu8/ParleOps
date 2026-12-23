@@ -209,7 +209,8 @@
             {
               "fr": "Ils boivent beaucoup d’eau en été.",
               "en": "They drink a lot of water in the summer.",
-              "audio": "audio/09.01/06.mp3"
+              "audio": "audio/09.01/06.mp3",
+              "clip": "clips/fd1a72a32481.mp3"
             },
             {
               "fr": "Bois de l’eau !",
@@ -360,7 +361,8 @@
             {
               "fr": "Nous allons payer l’addition que le serveur prépare.",
               "en": "We’re going to pay the check the server is preparing.",
-              "audio": "audio/08.09/12.mp3"
+              "audio": "audio/08.09/12.mp3",
+              "clip": "clips/bbf1180b8e52.mp3"
             }
           ]
         },
@@ -590,7 +592,8 @@
             {
               "fr": "Nous avons assez de légumes ?",
               "en": "Do we have enough vegetables?",
-              "audio": "audio/09.10/06-question.mp3"
+              "audio": "audio/09.10/06-question.mp3",
+              "clip": "clips/00e56b960a52.mp3"
             },
             {
               "fr": "Il y a assez de pain.",
@@ -685,7 +688,8 @@
           "examples": [
             {
               "fr": "Les enfants prennent un goûter.",
-              "en": "The children have an afternoon snack."
+              "en": "The children have an afternoon snack.",
+              "clip": "clips/060ba990320d.mp3"
             },
             {
               "fr": "Le goûter est à quatre heures.",
@@ -733,7 +737,8 @@
             },
             {
               "fr": "Un apéritif, madame ?",
-              "en": "A drink before dinner, ma’am?"
+              "en": "A drink before dinner, ma’am?",
+              "clip": "clips/570c3cf7d601.mp3"
             }
           ]
         },
@@ -932,7 +937,8 @@
           "examples": [
             {
               "fr": "C’est vingt euros, service compris.",
-              "en": "It’s twenty euros, tip included."
+              "en": "It’s twenty euros, tip included.",
+              "clip": "clips/9f1443a1b38c.mp3"
             },
             {
               "fr": "Service compris ?",
@@ -964,7 +970,8 @@
             },
             {
               "fr": "Il finit son assiette.",
-              "en": "He finishes his plate."
+              "en": "He finishes his plate.",
+              "clip": "clips/aa23c94d29a4.mp3"
             }
           ]
         },
@@ -1142,11 +1149,13 @@
           "examples": [
             {
               "fr": "un abricot mûr",
-              "en": "a ripe apricot"
+              "en": "a ripe apricot",
+              "clip": "clips/fb875b4bb334.mp3"
             },
             {
               "fr": "J’aime les abricots.",
-              "en": "I like apricots."
+              "en": "I like apricots.",
+              "clip": "clips/dc0c5e70b91f.mp3"
             }
           ]
         },
@@ -1274,7 +1283,8 @@
           "examples": [
             {
               "fr": "Le melon est bon en été.",
-              "en": "Melon is good in summer."
+              "en": "Melon is good in summer.",
+              "clip": "clips/14eb4dd807f2.mp3"
             },
             {
               "fr": "une tranche de melon",
@@ -1632,7 +1642,8 @@
           "examples": [
             {
               "fr": "des olives noires",
-              "en": "black olives"
+              "en": "black olives",
+              "clip": "clips/b731f8277b92.mp3"
             },
             {
               "fr": "Tu veux une olive ?",
@@ -1924,7 +1935,8 @@
           "examples": [
             {
               "fr": "Je mange un œuf.",
-              "en": "I’m eating an egg."
+              "en": "I’m eating an egg.",
+              "clip": "clips/8db41f7b5255.mp3"
             },
             {
               "fr": "une douzaine d’œufs",
@@ -2391,7 +2403,8 @@
               "fr": "les herbes",
               "ipa": "lez‿ɛʁb",
               "say": "lay-ZEHRB",
-              "gender": "f."
+              "gender": "f.",
+              "clip": "clips/d055e1d941e2.mp3"
             }
           ],
           "en": "herbs",
@@ -2399,11 +2412,13 @@
           "examples": [
             {
               "fr": "une omelette aux herbes",
-              "en": "an herb omelet"
+              "en": "an herb omelet",
+              "clip": "clips/38307320fdee.mp3"
             },
             {
               "fr": "J’ajoute des herbes.",
-              "en": "I’m adding herbs."
+              "en": "I’m adding herbs.",
+              "clip": "clips/ad172ae4bc77.mp3"
             }
           ]
         },
@@ -2413,7 +2428,8 @@
               "fr": "les épices",
               "ipa": "lez‿epis",
               "say": "lay-zay-PEESS",
-              "gender": "f."
+              "gender": "f.",
+              "clip": "clips/71ecb36429de.mp3"
             }
           ],
           "en": "spices",
@@ -2421,11 +2437,13 @@
           "examples": [
             {
               "fr": "un plat avec des épices",
-              "en": "a dish with spices"
+              "en": "a dish with spices",
+              "clip": "clips/b4811583dc8c.mp3"
             },
             {
               "fr": "J’aime les épices.",
-              "en": "I like spices."
+              "en": "I like spices.",
+              "clip": "clips/87e4aca187e8.mp3"
             }
           ]
         },
@@ -2491,7 +2509,8 @@
             },
             {
               "fr": "Les enfants boivent de la limonade.",
-              "en": "The children are drinking lemon soda."
+              "en": "The children are drinking lemon soda.",
+              "clip": "clips/2bd49fc0e268.mp3"
             }
           ]
         }

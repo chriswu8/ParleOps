@@ -20,7 +20,8 @@
         {
           "fr": "Il est dix heures moins dix.",
           "en": "It’s ten to ten.",
-          "audio": "audio/04.07/06-answer.mp3"
+          "audio": "audio/04.07/06-answer.mp3",
+          "clip": "clips/010215eaf6f7.mp3"
         },
         {
           "fr": "Il est huit heures dix.",
@@ -42,17 +43,20 @@
         {
           "fr": "Nous avons dîné à huit heures.",
           "en": "We had dinner at eight.",
-          "audio": "audio/13.02/02.mp3"
+          "audio": "audio/13.02/02.mp3",
+          "clip": "clips/5dea7316a638.mp3"
         },
         {
           "fr": "Il est dix heures du matin.",
           "en": "It’s ten in the morning.",
-          "audio": "audio/04.08/02-answer.mp3"
+          "audio": "audio/04.08/02-answer.mp3",
+          "clip": "clips/d2b1569ab805.mp3"
         },
         {
           "fr": "On projette le film à vingt-deux heures.",
           "en": "They’re showing the movie at 10 PM.",
-          "audio": "audio/05.09/03.mp3"
+          "audio": "audio/05.09/03.mp3",
+          "clip": "clips/5bedf1ee4d30.mp3"
         }
       ]
     },
@@ -66,7 +70,8 @@
         {
           "fr": "Quel temps fait-il aujourd’hui ?",
           "en": "What’s the weather like today?",
-          "audio": "audio/06.14/03-question.mp3"
+          "audio": "audio/06.14/03-question.mp3",
+          "clip": "clips/b99e3c29af53.mp3"
         },
         {
           "fr": "Aujourd’hui, il fait beau, mais il fait frais.",
@@ -154,7 +159,8 @@
         {
           "fr": "Marguerite fait la cuisine et les enfants font la vaisselle.",
           "en": "Marguerite is cooking and the children are doing the dishes.",
-          "audio": "audio/06.13/03.mp3"
+          "audio": "audio/06.13/03.mp3",
+          "clip": "clips/d084300ebf49.mp3"
         },
         {
           "fr": "Tu veux faire une promenade avec nous ?",
@@ -238,7 +244,8 @@
         },
         {
           "fr": "Elle a quatre-vingt-deux ans.",
-          "en": "She’s eighty-two years old."
+          "en": "She’s eighty-two years old.",
+          "clip": "clips/5f2d35315c71.mp3"
         },
         {
           "fr": "trois mille étudiants",
@@ -258,11 +265,13 @@
       "examples": [
         {
           "fr": "J’étudie le français depuis un an.",
-          "en": "I’ve been studying French for a year."
+          "en": "I’ve been studying French for a year.",
+          "clip": "clips/872a1cf7bc8d.mp3"
         },
         {
           "fr": "Depuis quand est-ce que tu habites ici ?",
-          "en": "How long have you lived here?"
+          "en": "How long have you lived here?",
+          "clip": "clips/7edce7e0ea3c.mp3"
         },
         {
           "fr": "Il pleut depuis ce matin.",
@@ -282,7 +291,8 @@
       "examples": [
         {
           "fr": "Je pars dans une heure.",
-          "en": "I’m leaving in an hour."
+          "en": "I’m leaving in an hour.",
+          "clip": "clips/d61a85ff78df.mp3"
         },
         {
           "fr": "Je lis le journal en dix minutes.",
@@ -306,17 +316,20 @@
         {
           "fr": "Il est deux heures.",
           "en": "It’s two o’clock.",
-          "audio": "audio/04.07/04-answer.mp3"
+          "audio": "audio/04.07/04-answer.mp3",
+          "clip": "clips/5df04f4771c3.mp3"
         },
         {
           "fr": "Il est neuf heures vingt.",
           "en": "It’s twenty past nine.",
-          "audio": "audio/04.07/06-question.mp3"
+          "audio": "audio/04.07/06-question.mp3",
+          "clip": "clips/a839db751575.mp3"
         },
         {
           "fr": "Il est six heures du soir.",
           "en": "It’s six in the evening.",
-          "audio": "audio/04.08/03-answer.mp3"
+          "audio": "audio/04.08/03-answer.mp3",
+          "clip": "clips/d8e00fe6b350.mp3"
         }
       ],
       "articles": [
@@ -333,11 +346,13 @@
         {
           "fr": "Quel temps fait-il aujourd’hui ?",
           "en": "What’s the weather like today?",
-          "audio": "audio/06.14/03-question.mp3"
+          "audio": "audio/06.14/03-question.mp3",
+          "clip": "clips/b99e3c29af53.mp3"
         },
         {
           "fr": "J’ai vingt ans.",
-          "en": "I’m twenty years old."
+          "en": "I’m twenty years old.",
+          "clip": "clips/39a3d38d7d43.mp3"
         },
         {
           "fr": "vingt-deux",
@@ -358,12 +373,14 @@
         {
           "fr": "Que mettez-vous quand il pleut ?",
           "en": "What do you wear when it rains?",
-          "audio": "audio/07.04/04.mp3"
+          "audio": "audio/07.04/04.mp3",
+          "clip": "clips/d7617156fbb9.mp3"
         },
         {
           "fr": "Il est deux heures.",
           "en": "It’s two o’clock.",
-          "audio": "audio/04.07/04-answer.mp3"
+          "audio": "audio/04.07/04-answer.mp3",
+          "clip": "clips/5df04f4771c3.mp3"
         },
         {
           "fr": "Tu veux un café ?",

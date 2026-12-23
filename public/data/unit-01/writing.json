@@ -57,7 +57,8 @@
             "un or une",
             "être",
             "être"
-          ]
+          ],
+          "clip": "clips/75d3f4671483.mp3"
         }
       ]
     },
@@ -82,7 +83,8 @@
           "from": "Comment vas-tu, Paul ?",
           "change": "Say it to “monsieur”, politely.",
           "fr": "Comment allez-vous, monsieur ?",
-          "en": "How are you, sir?"
+          "en": "How are you, sir?",
+          "clip": "clips/dac092c58fea.mp3"
         },
         {
           "from": "L’étudiant est anglais.",

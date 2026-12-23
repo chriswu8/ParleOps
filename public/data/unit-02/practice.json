@@ -23,7 +23,8 @@
             "sont",
             "ont"
           ],
-          "audio": "audio/02.11/07.mp3"
+          "audio": "audio/02.11/07.mp3",
+          "clip": "clips/c5a5b2098dda.mp3"
         },
         {
           "fr": "les chats gris",
@@ -120,7 +121,8 @@
           "prompt": "Les enfants ___ soif.",
           "answer": "ont",
           "hint": "The children are thirsty.",
-          "audio": "audio/02.11/07.mp3"
+          "audio": "audio/02.11/07.mp3",
+          "clip": "clips/c5a5b2098dda.mp3"
         },
         {
           "fr": "Elles n’ont pas de jardin.",
@@ -196,7 +198,8 @@
           "fr": "Les enfants ont soif.",
           "en": "The children are thirsty.",
           "tip": "Link les and enfants: lay-zah(n)-FAH(N).",
-          "audio": "audio/02.11/07.mp3"
+          "audio": "audio/02.11/07.mp3",
+          "clip": "clips/c5a5b2098dda.mp3"
         },
         {
           "fr": "J’ai froid et j’ai sommeil.",

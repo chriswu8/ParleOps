@@ -58,7 +58,8 @@
           "examples": [
             {
               "fr": "On a fait venir un médecin.",
-              "en": "We sent for a doctor."
+              "en": "We sent for a doctor.",
+              "clip": "clips/5471dcf0ce53.mp3"
             },
             {
               "fr": "Fais venir le plombier.",
@@ -83,7 +84,8 @@
             },
             {
               "fr": "Il laisse faire les enfants.",
-              "en": "He lets the children do as they like."
+              "en": "He lets the children do as they like.",
+              "clip": "clips/2cf44e7d19ff.mp3"
             }
           ]
         },
@@ -164,7 +166,8 @@
             {
               "fr": "s’en aller",
               "ipa": "sɑ̃n‿ale",
-              "say": "sah(n)-nah-LAY"
+              "say": "sah(n)-nah-LAY",
+              "clip": "clips/8c1ab9d2ce25.mp3"
             }
           ],
           "en": "to go away, to leave",
@@ -227,7 +230,8 @@
             {
               "fr": "s’en occuper",
               "ipa": "sɑ̃n‿ɔkype",
-              "say": "sah(n)-noh-kew-PAY"
+              "say": "sah(n)-noh-kew-PAY",
+              "clip": "clips/04ebb6467d0b.mp3"
             }
           ],
           "en": "to take care of it",
@@ -235,11 +239,13 @@
           "examples": [
             {
               "fr": "Je m’en occupe.",
-              "en": "I’ll take care of it."
+              "en": "I’ll take care of it.",
+              "clip": "clips/fe1c652385aa.mp3"
             },
             {
               "fr": "Qui s’en occupe ?",
-              "en": "Who’s taking care of it?"
+              "en": "Who’s taking care of it?",
+              "clip": "clips/9bf0953e93e2.mp3"
             }
           ]
         },
@@ -513,7 +519,8 @@
               "fr": "les urgences",
               "ipa": "lez‿yʁʒɑ̃s",
               "say": "lay-zewr-ZHAH(N)SS",
-              "gender": "f."
+              "gender": "f.",
+              "clip": "clips/f462e40cc231.mp3"
             }
           ],
           "en": "the emergency room",
@@ -521,11 +528,13 @@
           "examples": [
             {
               "fr": "On va aux urgences.",
-              "en": "We’re going to the emergency room."
+              "en": "We’re going to the emergency room.",
+              "clip": "clips/9b5396e04896.mp3"
             },
             {
               "fr": "Où sont les urgences ?",
-              "en": "Where is the emergency room?"
+              "en": "Where is the emergency room?",
+              "clip": "clips/e53f730b9f32.mp3"
             }
           ]
         },
@@ -1016,7 +1025,8 @@
           "examples": [
             {
               "fr": "arracher les mauvaises herbes",
-              "en": "to pull up the weeds"
+              "en": "to pull up the weeds",
+              "clip": "clips/0bdae1c1fb42.mp3"
             },
             {
               "fr": "Cette mauvaise herbe pousse partout.",
@@ -1205,7 +1215,8 @@
             },
             {
               "fr": "un air de trompette",
-              "en": "a trumpet tune"
+              "en": "a trumpet tune",
+              "clip": "clips/dc3000f9ba81.mp3"
             }
           ]
         },
@@ -1267,7 +1278,8 @@
           "examples": [
             {
               "fr": "un air d’accordéon",
-              "en": "an accordion tune"
+              "en": "an accordion tune",
+              "clip": "clips/0eb03bb25713.mp3"
             },
             {
               "fr": "Mamie joue de l’accordéon.",
@@ -1333,7 +1345,8 @@
           "examples": [
             {
               "fr": "Il dort avec son ours en peluche.",
-              "en": "He sleeps with his teddy bear."
+              "en": "He sleeps with his teddy bear.",
+              "clip": "clips/922b3f04d901.mp3"
             },
             {
               "fr": "un vieil ours en peluche",
@@ -1377,7 +1390,8 @@
             {
               "fr": "coûter les yeux de la tête",
               "ipa": "kute lez‿jø də la tɛt",
-              "say": "koo-tay lay-zyuh duh lah TET"
+              "say": "koo-tay lay-zyuh duh lah TET",
+              "clip": "clips/9c9a96d42254.mp3"
             }
           ],
           "en": "to cost an arm and a leg",
@@ -1385,11 +1399,13 @@
           "examples": [
             {
               "fr": "Ça coûte les yeux de la tête !",
-              "en": "It costs an arm and a leg!"
+              "en": "It costs an arm and a leg!",
+              "clip": "clips/97089cdab012.mp3"
             },
             {
               "fr": "Son sac a coûté les yeux de la tête.",
-              "en": "Her bag cost a fortune."
+              "en": "Her bag cost a fortune.",
+              "clip": "clips/17fa4c21b0ef.mp3"
             }
           ]
         },
@@ -1406,7 +1422,8 @@
           "examples": [
             {
               "fr": "Son oncle a le bras long.",
-              "en": "Her uncle has connections."
+              "en": "Her uncle has connections.",
+              "clip": "clips/f87ec08ee106.mp3"
             },
             {
               "fr": "Il faut avoir le bras long.",
@@ -1482,7 +1499,8 @@
             {
               "fr": "en avoir plein le dos",
               "ipa": "ɑ̃n‿avwaʁ plɛ̃ lə do",
-              "say": "ah(n)-nah-vwar pleh(n) luh DOH"
+              "say": "ah(n)-nah-vwar pleh(n) luh DOH",
+              "clip": "clips/7540e651f67a.mp3"
             }
           ],
           "en": "to be fed up",
@@ -1490,11 +1508,13 @@
           "examples": [
             {
               "fr": "J’en ai plein le dos !",
-              "en": "I’m fed up!"
+              "en": "I’m fed up!",
+              "clip": "clips/817f32200318.mp3"
             },
             {
               "fr": "Elle en a plein le dos de ce travail.",
-              "en": "She’s fed up with this job."
+              "en": "She’s fed up with this job.",
+              "clip": "clips/e42645d0e304.mp3"
             }
           ]
         },
@@ -1557,7 +1577,8 @@
             },
             {
               "fr": "C’est un peu tiré par les cheveux.",
-              "en": "It’s a bit far-fetched."
+              "en": "It’s a bit far-fetched.",
+              "clip": "clips/9f2f4dfc974e.mp3"
             }
           ]
         },
@@ -1566,7 +1587,8 @@
             {
               "fr": "avoir la tête dans les étoiles",
               "ipa": "avwaʁ la tɛt dɑ̃ lez‿etwal",
-              "say": "ah-vwar lah tet dah(n) lay-zay-TWAHL"
+              "say": "ah-vwar lah tet dah(n) lay-zay-TWAHL",
+              "clip": "clips/b32d049bf2b6.mp3"
             }
           ],
           "en": "to be a dreamer",
@@ -1574,11 +1596,13 @@
           "examples": [
             {
               "fr": "Elle a la tête dans les étoiles.",
-              "en": "She’s a dreamer."
+              "en": "She’s a dreamer.",
+              "clip": "clips/b3e7aa015706.mp3"
             },
             {
               "fr": "J’avais la tête dans les étoiles.",
-              "en": "I was in a dream."
+              "en": "I was in a dream.",
+              "clip": "clips/a8d6fa3c0c39.mp3"
             }
           ]
         }

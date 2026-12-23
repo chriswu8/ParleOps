@@ -48,12 +48,14 @@
         {
           "fr": "Ils arrivent du Canada.",
           "en": "They’re arriving from Canada.",
-          "audio": "audio/06.12/09.mp3"
+          "audio": "audio/06.12/09.mp3",
+          "clip": "clips/a298e25213a8.mp3"
         },
         {
           "fr": "Cet avion arrive des États-Unis.",
           "en": "This plane is arriving from the United States.",
-          "audio": "audio/06.12/13.mp3"
+          "audio": "audio/06.12/13.mp3",
+          "clip": "clips/71f998dd953a.mp3"
         }
       ]
     },
@@ -198,11 +200,13 @@
         {
           "fr": "Ils y travaillent.",
           "en": "They work there.",
-          "audio": "audio/09.11/14-answer.mp3"
+          "audio": "audio/09.11/14-answer.mp3",
+          "clip": "clips/4a4314f599ae.mp3"
         },
         {
           "fr": "On y va !",
-          "en": "Let’s go!"
+          "en": "Let’s go!",
+          "clip": "clips/ad1afcce06a6.mp3"
         }
       ],
       "articles": [
@@ -386,7 +390,8 @@
         },
         {
           "fr": "Nous espérons revenir.",
-          "en": "We hope to come back."
+          "en": "We hope to come back.",
+          "clip": "clips/c6c84ae4b49b.mp3"
         }
       ],
       "articles": [
@@ -462,7 +467,8 @@
         {
           "fr": "Nous allons voyager l’année prochaine.",
           "en": "We’re going to travel next year.",
-          "audio": "audio/06.03/03.mp3"
+          "audio": "audio/06.03/03.mp3",
+          "clip": "clips/69d6a7f23176.mp3"
         }
       ],
       "articles": [
@@ -478,11 +484,13 @@
       "examples": [
         {
           "fr": "La montagne est belle en hiver.",
-          "en": "The mountain is beautiful in winter."
+          "en": "The mountain is beautiful in winter.",
+          "clip": "clips/090a082e35d8.mp3"
         },
         {
           "fr": "Je vais en Espagne.",
-          "en": "I’m going to Spain."
+          "en": "I’m going to Spain.",
+          "clip": "clips/a63f6438551a.mp3"
         }
       ]
     },
@@ -516,7 +524,8 @@
         },
         {
           "fr": "On y va !",
-          "en": "Let’s go!"
+          "en": "Let’s go!",
+          "clip": "clips/ad1afcce06a6.mp3"
         },
         {
           "fr": "Au Québec, tout le monde parle français.",

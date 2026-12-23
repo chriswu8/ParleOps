@@ -117,7 +117,8 @@
           "prompt": "Nous avons ___ à huit heures.",
           "answer": "dîné",
           "hint": "We had dinner at eight. (dîner)",
-          "audio": "audio/13.02/02.mp3"
+          "audio": "audio/13.02/02.mp3",
+          "clip": "clips/5dea7316a638.mp3"
         },
         {
           "fr": "Elle a perdu ses clés.",
@@ -133,7 +134,8 @@
           "prompt": "Nous avons ___ le ménage.",
           "answer": "fait",
           "hint": "We did the housework. (faire)",
-          "audio": "audio/13.03/01.mp3"
+          "audio": "audio/13.03/01.mp3",
+          "clip": "clips/38b1734c518b.mp3"
         },
         {
           "fr": "Puis, les voisins sont venus leur dire au revoir.",
@@ -157,7 +159,8 @@
           "prompt": "Non, je n’ai ___ vu mes amis.",
           "answer": "pas",
           "hint": "No, I didn’t see my friends.",
-          "audio": "audio/13.05/02-answer.mp3"
+          "audio": "audio/13.05/02-answer.mp3",
+          "clip": "clips/ec2bf9d50e43.mp3"
         },
         {
           "fr": "Ils se sont connus il y a un an.",
@@ -165,7 +168,8 @@
           "prompt": "Ils se sont connus il y ___ un an.",
           "answer": "a",
           "hint": "They met a year ago.",
-          "audio": "audio/13.10/08.mp3"
+          "audio": "audio/13.10/08.mp3",
+          "clip": "clips/6ee1b0d4c04e.mp3"
         }
       ]
     },
@@ -184,7 +188,8 @@
           "fr": "Nous avons dîné à huit heures.",
           "en": "We had dinner at eight.",
           "tip": "Link nous avons with a z, and huit heures with a t.",
-          "audio": "audio/13.02/02.mp3"
+          "audio": "audio/13.02/02.mp3",
+          "clip": "clips/5dea7316a638.mp3"
         },
         {
           "fr": "Elle a perdu ses clés.",

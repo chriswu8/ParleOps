@@ -25,7 +25,8 @@
             "sommes",
             "avions"
           ],
-          "audio": "audio/14.02/07.mp3"
+          "audio": "audio/14.02/07.mp3",
+          "clip": "clips/d5e54e931248.mp3"
         },
         {
           "fr": "Papa prenait un bain",
@@ -57,7 +58,8 @@
             "pas",
             "plus"
           ],
-          "audio": "audio/11.02/04-answer.mp3"
+          "audio": "audio/11.02/04-answer.mp3",
+          "clip": "clips/6b0fd28c81bc.mp3"
         },
         {
           "fr": "Nous nous couchons assez tard.",
@@ -108,14 +110,16 @@
           "prompt": "Nous ___ à la cuisine.",
           "answer": "étions",
           "hint": "We were in the kitchen. (être)",
-          "audio": "audio/14.02/07.mp3"
+          "audio": "audio/14.02/07.mp3",
+          "clip": "clips/c15427f46e7c.mp3"
         },
         {
           "fr": "J’avais dix ans.",
           "en": "I was ten years old.",
           "prompt": "J’___ dix ans.",
           "answer": "avais",
-          "hint": "I was ten years old. (avoir)"
+          "hint": "I was ten years old. (avoir)",
+          "clip": "clips/1cbc58e250cf.mp3"
         },
         {
           "fr": "Quand je suis arrivée à Paris, il faisait beau.",
@@ -147,7 +151,8 @@
           "prompt": "Je ne regarde ___ les actualités.",
           "answer": "jamais",
           "hint": "I never watch the news.",
-          "audio": "audio/11.02/04-answer.mp3"
+          "audio": "audio/11.02/04-answer.mp3",
+          "clip": "clips/6b0fd28c81bc.mp3"
         },
         {
           "fr": "Il n’y a personne au téléphone.",
@@ -182,7 +187,8 @@
           "fr": "nous étions à la cuisine",
           "en": "we were in the kitchen",
           "tip": "Étions is ay-TYOH(N). Link it to nous with a z.",
-          "audio": "audio/14.02/07.mp3"
+          "audio": "audio/14.02/07.mp3",
+          "clip": "clips/d5e54e931248.mp3"
         },
         {
           "fr": "C’était vraiment une école spéciale.",
@@ -200,13 +206,15 @@
           "fr": "Les enfants s’amusent après les cours.",
           "en": "The children have fun after class.",
           "tip": "The -ent of s’amusent is silent: sah-MEWZ.",
-          "audio": "audio/12.01/08.mp3"
+          "audio": "audio/12.01/08.mp3",
+          "clip": "clips/93fab0bfaf33.mp3"
         },
         {
           "fr": "Je ne regarde jamais les actualités.",
           "en": "I never watch the news.",
           "tip": "Jamais ends in an open eh.",
-          "audio": "audio/11.02/04-answer.mp3"
+          "audio": "audio/11.02/04-answer.mp3",
+          "clip": "clips/6b0fd28c81bc.mp3"
         },
         {
           "fr": "Lave-toi les mains !",

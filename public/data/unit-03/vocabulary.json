@@ -281,7 +281,8 @@
             {
               "fr": "Les élèves sont en classe toute la semaine.",
               "en": "The pupils are in class all week.",
-              "audio": "audio/06.04/03.mp3"
+              "audio": "audio/06.04/03.mp3",
+              "clip": "clips/2a3a1df58270.mp3"
             },
             {
               "fr": "Bonne semaine !",
@@ -303,7 +304,8 @@
             {
               "fr": "Nous avons un rendez-vous aujourd’hui.",
               "en": "We have an appointment today.",
-              "audio": "audio/02.10/02-answer.mp3"
+              "audio": "audio/02.10/02-answer.mp3",
+              "clip": "clips/6aa183eed30c.mp3"
             },
             {
               "fr": "Aujourd’hui, je ne travaille pas.",
@@ -357,7 +359,8 @@
             {
               "fr": "Nous étudions après les cours.",
               "en": "We study after class.",
-              "audio": "audio/03.05/02.mp3"
+              "audio": "audio/03.05/02.mp3",
+              "clip": "clips/eff8b77120e5.mp3"
             },
             {
               "fr": "Quand étudies-tu ?",
@@ -380,7 +383,8 @@
             {
               "fr": "nous habitons",
               "en": "we live",
-              "audio": "audio/03.02/06.mp3"
+              "audio": "audio/03.02/06.mp3",
+              "clip": "clips/475f614d2adb.mp3"
             },
             {
               "fr": "J’habite à Montréal.",
@@ -529,7 +533,8 @@
             {
               "fr": "Nous aimons mieux regarder un film.",
               "en": "We prefer to watch a movie.",
-              "audio": "audio/03.05/09.mp3"
+              "audio": "audio/03.05/09.mp3",
+              "clip": "clips/cbd9638ad77d.mp3"
             },
             {
               "fr": "J’aime Montréal.",
@@ -551,7 +556,8 @@
             {
               "fr": "Les enfants adorent manger des bonbons.",
               "en": "Children love eating candy.",
-              "audio": "audio/05.09/12.mp3"
+              "audio": "audio/05.09/12.mp3",
+              "clip": "clips/00ea20a0ef8c.mp3"
             },
             {
               "fr": "J’adore la musique !",
@@ -601,7 +607,8 @@
             {
               "fr": "Pourquoi les étudiants aiment-ils la musique ?",
               "en": "Why do the students like music?",
-              "audio": "audio/03.12/07.mp3"
+              "audio": "audio/03.12/07.mp3",
+              "clip": "clips/b1e35500750d.mp3"
             },
             {
               "fr": "J’écoute la musique le soir.",
@@ -695,7 +702,8 @@
             {
               "fr": "Est-ce que tu travailles dans une librairie ?",
               "en": "Do you work in a bookstore?",
-              "audio": "audio/03.08/06-answer.mp3"
+              "audio": "audio/03.08/06-answer.mp3",
+              "clip": "clips/d7d5fa969b21.mp3"
             },
             {
               "fr": "Est-ce que tu aimes le café ?",
@@ -721,7 +729,8 @@
             },
             {
               "fr": "Quand est-ce que tu travailles ?",
-              "en": "When do you work?"
+              "en": "When do you work?",
+              "clip": "clips/e5a34e976d15.mp3"
             }
           ]
         },
@@ -874,7 +883,8 @@
           "examples": [
             {
               "fr": "Mon anniversaire est en mars.",
-              "en": "My birthday is in March."
+              "en": "My birthday is in March.",
+              "clip": "clips/0afbe0953ffb.mp3"
             },
             {
               "fr": "C’est le deux mars.",
@@ -895,11 +905,13 @@
           "examples": [
             {
               "fr": "Il pleut souvent en avril.",
-              "en": "It often rains in April."
+              "en": "It often rains in April.",
+              "clip": "clips/82d7db58a596.mp3"
             },
             {
               "fr": "Nous arrivons en avril.",
-              "en": "We arrive in April."
+              "en": "We arrive in April.",
+              "clip": "clips/7734b4eef9f6.mp3"
             }
           ]
         },
@@ -979,11 +991,13 @@
           "examples": [
             {
               "fr": "Il fait chaud en août.",
-              "en": "It’s hot in August."
+              "en": "It’s hot in August.",
+              "clip": "clips/c53882733347.mp3"
             },
             {
               "fr": "Paris est calme en août.",
-              "en": "Paris is quiet in August."
+              "en": "Paris is quiet in August.",
+              "clip": "clips/57217672f899.mp3"
             }
           ]
         },
@@ -1021,11 +1035,13 @@
           "examples": [
             {
               "fr": "Les arbres sont rouges en octobre.",
-              "en": "The trees are red in October."
+              "en": "The trees are red in October.",
+              "clip": "clips/2da411be54b2.mp3"
             },
             {
               "fr": "C’est le trois octobre.",
-              "en": "It’s October third."
+              "en": "It’s October third.",
+              "clip": "clips/284f62cafe75.mp3"
             }
           ]
         },
@@ -1135,11 +1151,13 @@
           "examples": [
             {
               "fr": "Bon anniversaire !",
-              "en": "Happy birthday!"
+              "en": "Happy birthday!",
+              "clip": "clips/a4d5cfdb32de.mp3"
             },
             {
               "fr": "C’est son anniversaire samedi.",
-              "en": "It’s her birthday on Saturday."
+              "en": "It’s her birthday on Saturday.",
+              "clip": "clips/bb47d0225a0b.mp3"
             }
           ]
         },
@@ -1227,7 +1245,8 @@
             },
             {
               "fr": "C’est une bonne question.",
-              "en": "That’s a good question."
+              "en": "That’s a good question.",
+              "clip": "clips/be63fc5d8065.mp3"
             }
           ]
         },
@@ -1289,7 +1308,8 @@
           "examples": [
             {
               "fr": "C’est à la page dix.",
-              "en": "It’s on page ten."
+              "en": "It’s on page ten.",
+              "clip": "clips/25a244b52cac.mp3"
             },
             {
               "fr": "Tournez la page.",
@@ -1403,7 +1423,8 @@
             },
             {
               "fr": "C’est un mail de Marc.",
-              "en": "It’s an e-mail from Marc."
+              "en": "It’s an e-mail from Marc.",
+              "clip": "clips/1419ecc3cc10.mp3"
             }
           ]
         },
@@ -1469,7 +1490,8 @@
             },
             {
               "fr": "C’est une carte postale de Nice.",
-              "en": "It’s a postcard from Nice."
+              "en": "It’s a postcard from Nice.",
+              "clip": "clips/4dce0a8a1c53.mp3"
             }
           ]
         },
@@ -1557,7 +1579,8 @@
             },
             {
               "fr": "C’est un nouveau médicament.",
-              "en": "It’s a new medicine."
+              "en": "It’s a new medicine.",
+              "clip": "clips/6fd98b8d9a2d.mp3"
             }
           ]
         },
@@ -1663,7 +1686,8 @@
           "examples": [
             {
               "fr": "un appartement de trois pièces",
-              "en": "a three-room apartment"
+              "en": "a three-room apartment",
+              "clip": "clips/030bbab4fbe9.mp3"
             },
             {
               "fr": "La pièce commence à huit heures.",
@@ -1691,7 +1715,8 @@
           "examples": [
             {
               "fr": "C’est un lieu tranquille.",
-              "en": "It’s a quiet place."
+              "en": "It’s a quiet place.",
+              "clip": "clips/b10fd8d2c858.mp3"
             },
             {
               "fr": "un lieu public",
@@ -1713,7 +1738,8 @@
           "examples": [
             {
               "fr": "C’est un grand pays.",
-              "en": "It’s a big country."
+              "en": "It’s a big country.",
+              "clip": "clips/a32f0ee09551.mp3"
             },
             {
               "fr": "J’adore ce pays.",
@@ -1757,11 +1783,13 @@
           "examples": [
             {
               "fr": "J’habite au premier étage.",
-              "en": "I live on the second floor."
+              "en": "I live on the second floor.",
+              "clip": "clips/bc359eb46284.mp3"
             },
             {
               "fr": "Il y a dix étages.",
-              "en": "There are ten floors."
+              "en": "There are ten floors.",
+              "clip": "clips/fb3381f99510.mp3"
             }
           ]
         },
@@ -1911,7 +1939,8 @@
           "examples": [
             {
               "fr": "Le musée ferme à six heures.",
-              "en": "The museum closes at six."
+              "en": "The museum closes at six.",
+              "clip": "clips/09a9a79ad256.mp3"
             },
             {
               "fr": "J’adore ce musée.",
@@ -2004,7 +2033,8 @@
           "examples": [
             {
               "fr": "Vous êtes très aimable.",
-              "en": "You’re very kind."
+              "en": "You’re very kind.",
+              "clip": "clips/02cdc6bb0662.mp3"
             },
             {
               "fr": "une voisine aimable",
@@ -2077,7 +2107,8 @@
           "examples": [
             {
               "fr": "un ami fidèle",
-              "en": "a faithful friend"
+              "en": "a faithful friend",
+              "clip": "clips/edabf00256ff.mp3"
             },
             {
               "fr": "Le chien est fidèle.",
@@ -2323,7 +2354,8 @@
             {
               "fr": "un escalier étroit",
               "en": "a narrow staircase",
-              "audio": "audio/03.14/08.mp3"
+              "audio": "audio/03.14/08.mp3",
+              "clip": "clips/c8c1cbe0a71b.mp3"
             },
             {
               "fr": "une rue étroite",
@@ -2526,7 +2558,8 @@
             },
             {
               "fr": "C’est étrange.",
-              "en": "That’s strange."
+              "en": "That’s strange.",
+              "clip": "clips/0967e1270c51.mp3"
             }
           ]
         },
@@ -2763,7 +2796,8 @@
             },
             {
               "fr": "Le magasin ferme à six heures.",
-              "en": "The store closes at six."
+              "en": "The store closes at six.",
+              "clip": "clips/7c1ba89c5a5a.mp3"
             }
           ]
         },
@@ -2780,7 +2814,8 @@
           "examples": [
             {
               "fr": "Nous louons un appartement.",
-              "en": "We’re renting an apartment."
+              "en": "We’re renting an apartment.",
+              "clip": "clips/3b8e3822f8cb.mp3"
             },
             {
               "fr": "Il loue une voiture.",
@@ -2980,7 +3015,8 @@
             },
             {
               "fr": "Tu agis comme un enfant.",
-              "en": "You’re acting like a child."
+              "en": "You’re acting like a child.",
+              "clip": "clips/c40fdcd4be90.mp3"
             }
           ]
         },
@@ -2997,7 +3033,8 @@
           "examples": [
             {
               "fr": "Les enfants grandissent vite.",
-              "en": "Children grow up fast."
+              "en": "Children grow up fast.",
+              "clip": "clips/7b481c8b4d57.mp3"
             },
             {
               "fr": "Il grandit !",
@@ -3022,7 +3059,8 @@
             },
             {
               "fr": "Je grossis en hiver.",
-              "en": "I gain weight in winter."
+              "en": "I gain weight in winter.",
+              "clip": "clips/69716c26399b.mp3"
             }
           ]
         },
@@ -3209,7 +3247,8 @@
             {
               "fr": "On élargit la rue.",
               "en": "They’re widening the street.",
-              "audio": "audio/04.09/06.mp3"
+              "audio": "audio/04.09/06.mp3",
+              "clip": "clips/827a02f3d3e1.mp3"
             },
             {
               "fr": "Il élargit la porte.",
@@ -3429,7 +3468,8 @@
             },
             {
               "fr": "Nous rendons visite à nos amis.",
-              "en": "We’re visiting our friends."
+              "en": "We’re visiting our friends.",
+              "clip": "clips/2d2461f7703f.mp3"
             }
           ]
         },
@@ -3539,7 +3579,8 @@
           "examples": [
             {
               "fr": "C’est un jour de fête.",
-              "en": "It’s a holiday."
+              "en": "It’s a holiday.",
+              "clip": "clips/051a7bb7bd72.mp3"
             },
             {
               "fr": "Les magasins ferment les jours de fête.",

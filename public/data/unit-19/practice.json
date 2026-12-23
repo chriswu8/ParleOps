@@ -80,7 +80,8 @@
           "en": "In my opinion, it’s too expensive.",
           "prompt": "À mon ___, c’est trop cher.",
           "answer": "avis",
-          "hint": "In my opinion, it’s too expensive."
+          "hint": "In my opinion, it’s too expensive.",
+          "clip": "clips/21b497c3ecbe.mp3"
         },
         {
           "fr": "Bien qu’il soit tard, je travaille.",

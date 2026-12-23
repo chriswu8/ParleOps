@@ -24,7 +24,8 @@
             "The trees stopped the wind."
           ],
           "choiceLang": "en",
-          "answer": "The wind tore up the trees."
+          "answer": "The wind tore up the trees.",
+          "clip": "clips/925f7fc54aeb.mp3"
         },
         {
           "fr": "J’ai réussi grâce à toi.",
@@ -87,14 +88,16 @@
           "en": "The schools are closed.",
           "prompt": "Les écoles sont ___.",
           "answer": "fermées",
-          "hint": "The schools are closed. (fermer)"
+          "hint": "The schools are closed. (fermer)",
+          "clip": "clips/fb4bc72a1217.mp3"
         },
         {
           "fr": "On est en retard à cause de la neige.",
           "en": "We’re late because of the snow.",
           "prompt": "On est en retard à ___ de la neige.",
           "answer": "cause",
-          "hint": "We’re late because of the snow."
+          "hint": "We’re late because of the snow.",
+          "clip": "clips/5d59edc5fcd5.mp3"
         },
         {
           "fr": "J’ai réussi grâce à toi.",
@@ -132,7 +135,8 @@
         {
           "fr": "Il s’agit d’un accident.",
           "en": "It’s about an accident.",
-          "tip": "Link un and accident with an n."
+          "tip": "Link un and accident with an n.",
+          "clip": "clips/469e4f82189a.mp3"
         },
         {
           "fr": "Quel coup de chance !",

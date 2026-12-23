@@ -23,7 +23,8 @@
         },
         {
           "fr": "Où est-ce qu’on achète du maïs ?",
-          "en": "Where do you buy corn?"
+          "en": "Where do you buy corn?",
+          "clip": "clips/0c6a37e62fdc.mp3"
         },
         {
           "fr": "Quel est votre mot de passe ?",
@@ -60,7 +61,8 @@
             "ou or où",
             "ces or c’est"
           ],
-          "accents": true
+          "accents": true,
+          "clip": "clips/505b196f4951.mp3"
         }
       ]
     },
@@ -93,7 +95,8 @@
           "from": "Le mot a un accent.",
           "change": "Make “accent” plural, with “des”.",
           "fr": "Le mot a des accents.",
-          "en": "The word has accents."
+          "en": "The word has accents.",
+          "clip": "clips/22dd3c88c26a.mp3"
         },
         {
           "from": "Votre nom s’écrit comment ?",
