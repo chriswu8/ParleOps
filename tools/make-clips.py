@@ -42,7 +42,7 @@ SOUND = {"N": "n", "r": "ʁ"}
 KEEP = {"est", "c’est", "n’est", "s’est", "qu’est", "sont", "dont", "quand", "vingt", "après", "puis"}
 LIAISON_SOUNDS = {"z", "t", "n"}
 # Words that the phonetic converter reads wrongly.
-RESPELL = {"allons-y": "allons-zi", "allez-y": "allez-zi", "vas-y": "vas-zi", "le dos": "le dau", "jouent-ils": "joute-ils"}
+RESPELL = {"allons-y": "allons-zi", "allez-y": "allez-zi", "vas-y": "vas-zi", "le dos": "le dau", "jouent-ils": "joute-ils", "méfie-toi": "méfi toi", "roy": "roi"}
 
 
 def respell(text):
