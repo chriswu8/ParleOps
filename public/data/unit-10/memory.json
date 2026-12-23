@@ -1,0 +1,231 @@
+{
+  "exercises": [
+    {
+      "type": "cards",
+      "ask": "gender",
+      "title": "Un or une?",
+      "instructions": "Choose the word that goes before each noun. Words you know come back after a few days, and words you miss come back sooner.",
+      "items": [
+        {
+          "fr": "un film",
+          "en": "movie"
+        },
+        {
+          "fr": "une chanson",
+          "en": "song"
+        },
+        {
+          "fr": "un jeu",
+          "en": "game"
+        },
+        {
+          "fr": "une course",
+          "en": "race"
+        },
+        {
+          "fr": "un roman",
+          "en": "novel"
+        },
+        {
+          "fr": "une pièce",
+          "en": "play (theater)"
+        },
+        {
+          "fr": "un écran",
+          "en": "screen"
+        },
+        {
+          "fr": "une lettre",
+          "en": "letter"
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "ask": "phrase",
+      "title": "Say it in French",
+      "instructions": "Say or write the French before you turn the card. Then tell the app if you knew it.",
+      "items": [
+        {
+          "fr": "hier soir",
+          "en": "last night"
+        },
+        {
+          "fr": "avant-hier",
+          "en": "the day before yesterday"
+        },
+        {
+          "fr": "il y a trois jours",
+          "en": "three days ago"
+        },
+        {
+          "fr": "la semaine passée",
+          "en": "last week"
+        },
+        {
+          "fr": "tout le monde",
+          "en": "everyone"
+        },
+        {
+          "fr": "perdre du temps",
+          "en": "to waste time"
+        },
+        {
+          "fr": "heureusement",
+          "en": "fortunately"
+        },
+        {
+          "fr": "presque",
+          "en": "almost"
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Fill in the table",
+      "instructions": "Fill in each table from memory, without looking at the grammar notes.",
+      "items": [
+        {
+          "title": "manger in the past",
+          "en": "I ate, you ate...",
+          "rows": [
+            [
+              "j’",
+              "ai mangé"
+            ],
+            [
+              "tu",
+              "as mangé"
+            ],
+            [
+              "il, elle, on",
+              "a mangé"
+            ],
+            [
+              "nous",
+              "avons mangé"
+            ],
+            [
+              "vous",
+              "avez mangé"
+            ],
+            [
+              "ils, elles",
+              "ont mangé"
+            ]
+          ]
+        },
+        {
+          "title": "Past forms",
+          "en": "write the form used after “j’ai”",
+          "rows": [
+            [
+              "faire",
+              "fait"
+            ],
+            [
+              "voir",
+              "vu"
+            ],
+            [
+              "prendre",
+              "pris"
+            ],
+            [
+              "mettre",
+              "mis"
+            ],
+            [
+              "boire",
+              "bu"
+            ],
+            [
+              "lire",
+              "lu"
+            ],
+            [
+              "écrire",
+              "écrit"
+            ],
+            [
+              "avoir",
+              "eu"
+            ]
+          ]
+        },
+        {
+          "title": "être or avoir?",
+          "en": "write the missing word",
+          "rows": [
+            [
+              "il ... allé",
+              "est"
+            ],
+            [
+              "il ... mangé",
+              "a"
+            ],
+            [
+              "il ... venu",
+              "est"
+            ],
+            [
+              "il ... dormi",
+              "a"
+            ],
+            [
+              "il ... tombé",
+              "est"
+            ],
+            [
+              "il ... fini",
+              "a"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "type": "fill",
+      "title": "Finish the expression",
+      "instructions": "Type the missing word of each expression.",
+      "items": [
+        {
+          "fr": "Je suis arrivé il y a une heure.",
+          "en": "I arrived an hour ago.",
+          "prompt": "Je suis arrivé il y ___ une heure.",
+          "answer": "a",
+          "hint": "I arrived an hour ago."
+        },
+        {
+          "fr": "On a dansé pendant deux heures.",
+          "en": "We danced for two hours.",
+          "prompt": "On a dansé ___ deux heures.",
+          "answer": "pendant",
+          "hint": "We danced for two hours."
+        },
+        {
+          "fr": "Il a déjà lu ce livre.",
+          "en": "He has already read this book.",
+          "prompt": "Il a ___ lu ce livre.",
+          "answer": "déjà",
+          "hint": "He has already read this book."
+        },
+        {
+          "fr": "Tu as bien dormi ?",
+          "en": "Did you sleep well?",
+          "prompt": "Tu as ___ dormi ?",
+          "answer": "bien",
+          "hint": "Did you sleep well?"
+        },
+        {
+          "fr": "Ils se sont bien amusés.",
+          "en": "They had a good time.",
+          "prompt": "Ils se ___ bien amusés.",
+          "answer": "sont",
+          "hint": "They had a good time."
+        }
+      ]
+    }
+  ]
+}
