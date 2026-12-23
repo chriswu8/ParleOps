@@ -1,0 +1,215 @@
+{
+  "exercises": [
+    {
+      "type": "cards",
+      "ask": "gender",
+      "title": "Un or une?",
+      "instructions": "Choose the word that goes before each noun. Words you know come back after a few days, and words you miss come back sooner.",
+      "items": [
+        {
+          "fr": "un fromage",
+          "en": "cheese"
+        },
+        {
+          "fr": "une pomme",
+          "en": "apple"
+        },
+        {
+          "fr": "un gâteau",
+          "en": "cake"
+        },
+        {
+          "fr": "une tasse",
+          "en": "cup"
+        },
+        {
+          "fr": "un verre",
+          "en": "glass"
+        },
+        {
+          "fr": "une fourchette",
+          "en": "fork"
+        },
+        {
+          "fr": "un couteau",
+          "en": "knife"
+        },
+        {
+          "fr": "une assiette",
+          "en": "plate"
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "ask": "phrase",
+      "title": "Say it in French",
+      "instructions": "Say or write the French before you turn the card. Then tell the app if you knew it.",
+      "items": [
+        {
+          "fr": "s’il vous plaît",
+          "en": "please (polite)"
+        },
+        {
+          "fr": "s’il te plaît",
+          "en": "please (informal)"
+        },
+        {
+          "fr": "un peu de",
+          "en": "a little"
+        },
+        {
+          "fr": "trop de",
+          "en": "too much, too many"
+        },
+        {
+          "fr": "une tasse de café",
+          "en": "a cup of coffee"
+        },
+        {
+          "fr": "l’addition",
+          "en": "the check, the bill"
+        },
+        {
+          "fr": "Je voudrais...",
+          "en": "I would like..."
+        },
+        {
+          "fr": "Bon appétit !",
+          "en": "Enjoy your meal!"
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Fill in the table",
+      "instructions": "Fill in each table from memory, without looking at the grammar notes.",
+      "items": [
+        {
+          "title": "prendre",
+          "en": "to take",
+          "rows": [
+            [
+              "je",
+              "prends"
+            ],
+            [
+              "tu",
+              "prends"
+            ],
+            [
+              "il, elle, on",
+              "prend"
+            ],
+            [
+              "nous",
+              "prenons"
+            ],
+            [
+              "vous",
+              "prenez"
+            ],
+            [
+              "ils, elles",
+              "prennent"
+            ]
+          ]
+        },
+        {
+          "title": "boire",
+          "en": "to drink",
+          "rows": [
+            [
+              "je",
+              "bois"
+            ],
+            [
+              "tu",
+              "bois"
+            ],
+            [
+              "il, elle, on",
+              "boit"
+            ],
+            [
+              "nous",
+              "buvons"
+            ],
+            [
+              "vous",
+              "buvez"
+            ],
+            [
+              "ils, elles",
+              "boivent"
+            ]
+          ]
+        },
+        {
+          "title": "some",
+          "en": "the word before each food",
+          "rows": [
+            [
+              "... pain (m.)",
+              "du"
+            ],
+            [
+              "... viande (f.)",
+              "de la"
+            ],
+            [
+              "... eau (vowel sound)",
+              "de l’"
+            ],
+            [
+              "... légumes (plural)",
+              "des"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "type": "fill",
+      "title": "Finish the expression",
+      "instructions": "Type the missing word of each expression.",
+      "items": [
+        {
+          "fr": "Une bouteille d’eau, s’il vous plaît.",
+          "en": "A bottle of water, please.",
+          "prompt": "Une bouteille ___eau, s’il vous plaît.",
+          "answer": "d’",
+          "hint": "A bottle of water, please."
+        },
+        {
+          "fr": "Je prends le petit déjeuner à huit heures.",
+          "en": "I have breakfast at eight o’clock.",
+          "prompt": "Je prends le ___ déjeuner à huit heures.",
+          "answer": "petit",
+          "hint": "I have breakfast at eight o’clock."
+        },
+        {
+          "fr": "Bon appétit, tout le monde !",
+          "en": "Enjoy your meal, everyone!",
+          "prompt": "Bon ___, tout le monde !",
+          "answer": "appétit",
+          "hint": "Enjoy your meal, everyone!"
+        },
+        {
+          "fr": "C’est trop cher pour moi.",
+          "en": "It’s too expensive for me.",
+          "prompt": "C’est ___ cher pour moi.",
+          "answer": "trop",
+          "hint": "It’s too expensive for me."
+        },
+        {
+          "fr": "Deux cafés, s’il vous plaît.",
+          "en": "Two coffees, please.",
+          "prompt": "Deux cafés, s’il vous ___.",
+          "answer": "plaît",
+          "hint": "Two coffees, please."
+        }
+      ]
+    }
+  ]
+}
