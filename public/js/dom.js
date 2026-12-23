@@ -1,3 +1,5 @@
+import { splitLiaisons } from './liaison.js';
+
 // Creates an element. Text is always set as text, never as HTML.
 export function h(tag, props = {}, ...children) {
   const node = document.createElement(tag);
@@ -13,6 +15,13 @@ export function h(tag, props = {}, ...children) {
 
 export function french(text, className) {
   return h('span', { lang: 'fr', class: className }, text);
+}
+
+// French with a curve under the letters that join two words.
+export function tiedFrench(text, ipa) {
+  return splitLiaisons(text, ipa).map((part) =>
+    part.tied ? h('span', { class: 'tie' }, part.text) : part.text,
+  );
 }
 
 // Explanations mark French words with asterisks: "Say *aux*, not *à les*."
