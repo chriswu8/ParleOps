@@ -5,38 +5,36 @@
   border: 0;
   background: none;
   text-align: inherit;
-  text-decoration: underline dotted var(--accent) 2px;
+  text-decoration: underline dotted var(--sound) 2px;
   text-underline-offset: 0.25em;
 }
 
 .expression:hover {
-  background: var(--tint);
+  color: var(--sound);
 }
 
 .tip-box {
   position: absolute;
   inset: auto;
-  width: min(26rem, calc(100vw - 1rem));
-  max-height: min(34rem, 70vh);
+  width: min(28rem, calc(100vw - 1rem));
+  max-height: min(36rem, 70vh);
   overflow-y: auto;
   margin: 0;
-  padding: 0.9rem 1rem;
+  padding: 1.25rem 1.4rem;
   border: 1px solid var(--line);
-  border-radius: 0.5rem;
-  background: var(--surface);
+  border-radius: 1.25rem;
+  background: var(--bg);
   color: var(--text);
-  box-shadow: 0 0.5rem 1.5rem rgb(0 0 0 / 0.2);
+  font-size: 1.0625rem;
+  box-shadow: 0 0.5rem 1.75rem rgb(29 30 24 / 0.18);
 }
 
 .tip-title {
-  margin: 0;
-  font-size: 1.15rem;
-  font-weight: 600;
-}
-
-.tip-box .meaning,
-.tip-box .examples {
-  margin-left: 0;
+  margin: 0 0 0.5rem;
+  font-family: var(--serif);
+  font-size: 1.625rem;
+  font-weight: 500;
+  line-height: 1.2;
 }
 
 .tip-link {
@@ -44,9 +42,127 @@
   margin-top: 0.75rem;
 }
 
-/* The word or note that a link points to. The margin clears the sticky header. */
+/* The word or note that a link points to */
 .is-target {
-  scroll-margin-top: 7rem;
+  scroll-margin-top: 1.5rem;
+  border-radius: 0.375rem;
   background: var(--tint);
-  box-shadow: 0 0 0 0.6rem var(--tint);
+  box-shadow: 0 0 0 0.75rem var(--tint);
+}
+
+.is-target .play:not(:hover, .is-playing) {
+  background: var(--surface);
+}
+
+/* The list of expressions */
+.search {
+  display: block;
+  max-width: 30rem;
+  margin: 1.5rem 0 0.75rem;
+}
+
+.search input {
+  display: block;
+  width: 100%;
+  height: 3rem;
+  margin-top: 0.4rem;
+  padding: 0 0.9rem;
+  border: 1px solid var(--control);
+  border-radius: 0.625rem;
+  background: var(--surface);
+}
+
+.expression-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(22rem, 100%), 1fr));
+  column-gap: 3.5rem;
+}
+
+.expression-row {
+  display: block;
+  height: 100%;
+  padding: 0.9rem 0;
+  border-top: 1px solid var(--line);
+  text-decoration: none;
+}
+
+.expression-row .fr {
+  display: block;
+  font-family: var(--serif);
+  font-size: 1.375rem;
+  font-weight: 500;
+}
+
+/* One expression */
+.expression-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.25rem;
+  margin: 1rem 0 1.5rem;
+}
+
+.expression-head h1 {
+  font-size: clamp(2.375rem, 6vw, 3.75rem);
+}
+
+.expression-head p {
+  margin: 1.25rem 0 0;
+  font-size: 1.25rem;
+}
+
+.expression-head .say {
+  margin-left: 0.9rem;
+}
+
+.play.is-large:not(.button) {
+  width: 4rem;
+  height: 4rem;
+}
+
+.expression-page > .meaning .side {
+  padding: 1.5rem 1.75rem;
+}
+
+.expression-page > .meaning .side-text {
+  font-size: 1.75rem;
+}
+
+.expression-layout {
+  display: grid;
+  gap: 1rem 4rem;
+  margin-top: 2rem;
+}
+
+.expression-layout h2 {
+  margin: 0 0 0.75rem;
+  font-size: 1.625rem;
+}
+
+.expression-layout section {
+  margin-bottom: 2.25rem;
+}
+
+.expression-layout aside h2 {
+  font-size: 1.25rem;
+}
+
+.expression-layout .mistake {
+  margin: 0 0 2.25rem;
+}
+
+@media (min-width: 60rem) {
+  .expression-layout {
+    grid-template-columns: minmax(0, 1fr) 21rem;
+  }
+}
+
+@media (max-width: 40rem) {
+  .expression-page > .meaning .side {
+    padding: 1.1rem 1.25rem;
+  }
+
+  .expression-page > .meaning .side-text {
+    font-size: 1.375rem;
+  }
 }
