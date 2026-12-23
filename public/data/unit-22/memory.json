@@ -1,0 +1,185 @@
+{
+  "exercises": [
+    {
+      "type": "cards",
+      "ask": "gender",
+      "title": "Un or une?",
+      "instructions": "Choose the word that goes before each noun. Words you know come back after a few days, and words you miss come back sooner.",
+      "items": [
+        {
+          "fr": "un salaire",
+          "en": "salary"
+        },
+        {
+          "fr": "un contrat",
+          "en": "contract"
+        },
+        {
+          "fr": "une entreprise",
+          "en": "company"
+        },
+        {
+          "fr": "une réunion",
+          "en": "meeting"
+        },
+        {
+          "fr": "un stage",
+          "en": "internship"
+        },
+        {
+          "fr": "une retraite",
+          "en": "retirement"
+        },
+        {
+          "fr": "un formulaire",
+          "en": "form"
+        },
+        {
+          "fr": "un permis",
+          "en": "permit, license"
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "ask": "phrase",
+      "title": "Say it in French",
+      "instructions": "Say or write the French before you turn the card. Then tell the app if you knew it.",
+      "items": [
+        {
+          "fr": "un entretien d’embauche",
+          "en": "a job interview"
+        },
+        {
+          "fr": "quant à",
+          "en": "as for"
+        },
+        {
+          "fr": "en tant que",
+          "en": "as, in the role of"
+        },
+        {
+          "fr": "au cours de",
+          "en": "during"
+        },
+        {
+          "fr": "à temps partiel",
+          "en": "part-time"
+        },
+        {
+          "fr": "les heures supplémentaires",
+          "en": "overtime"
+        },
+        {
+          "fr": "la date limite",
+          "en": "the deadline"
+        },
+        {
+          "fr": "être aux anges",
+          "en": "to be over the moon"
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Fill in the table",
+      "instructions": "Fill in each table from memory, without looking at the grammar notes.",
+      "items": [
+        {
+          "title": "à + lequel",
+          "en": "“to which”, for each noun",
+          "rows": [
+            [
+              "le projet ...",
+              "auquel"
+            ],
+            [
+              "la lettre ...",
+              "à laquelle"
+            ],
+            [
+              "les cours ...",
+              "auxquels"
+            ],
+            [
+              "les questions ...",
+              "auxquelles"
+            ]
+          ]
+        },
+        {
+          "title": "Every way to say no",
+          "en": "write the word after “ne”",
+          "rows": [
+            [
+              "no longer",
+              "plus"
+            ],
+            [
+              "never",
+              "jamais"
+            ],
+            [
+              "nothing",
+              "rien"
+            ],
+            [
+              "nobody",
+              "personne"
+            ],
+            [
+              "nowhere",
+              "nulle part"
+            ],
+            [
+              "only",
+              "que"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "type": "fill",
+      "title": "Finish the expression",
+      "instructions": "Type the missing word of each expression.",
+      "items": [
+        {
+          "fr": "Elle met la main à la pâte.",
+          "en": "She pitches in.",
+          "prompt": "Elle met la main à la ___.",
+          "answer": "pâte",
+          "hint": "She pitches in."
+        },
+        {
+          "fr": "Il jette l’argent par les fenêtres.",
+          "en": "He throws money down the drain.",
+          "prompt": "Il jette l’argent par les ___.",
+          "answer": "fenêtres",
+          "hint": "He throws money down the drain."
+        },
+        {
+          "fr": "Je suis fauché ce mois-ci.",
+          "en": "I’m broke this month. (a man speaking)",
+          "prompt": "Je suis ___ ce mois-ci.",
+          "answer": "fauché",
+          "hint": "I’m broke this month. (a man speaking)"
+        },
+        {
+          "fr": "Vendredi, on fait le pont.",
+          "en": "On Friday, we’re taking the extra day off.",
+          "prompt": "Vendredi, on fait le ___.",
+          "answer": "pont",
+          "hint": "On Friday, we’re taking the extra day off."
+        },
+        {
+          "fr": "L’argent ne fait pas le bonheur.",
+          "en": "Money can’t buy happiness.",
+          "prompt": "L’argent ne fait pas le ___.",
+          "answer": "bonheur",
+          "hint": "Money can’t buy happiness."
+        }
+      ]
+    }
+  ]
+}
