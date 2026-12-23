@@ -1,0 +1,110 @@
+{
+  "exercises": [
+    {
+      "type": "copy",
+      "title": "Copy: getting things done",
+      "instructions": "Copy each sentence, then write it again from memory. You can type it or use pen and paper.",
+      "items": [
+        {
+          "fr": "Je fais réparer mon vélo.",
+          "en": "I’m having my bike repaired."
+        },
+        {
+          "fr": "Ne te moque pas de lui !",
+          "en": "Don’t make fun of him!"
+        },
+        {
+          "fr": "Laisse-le dormir encore un peu.",
+          "en": "Let him sleep a little longer."
+        },
+        {
+          "fr": "Elle s’y connaît en musique.",
+          "en": "She knows a lot about music."
+        },
+        {
+          "fr": "Il m’en veut depuis hier.",
+          "en": "He has been angry with me since yesterday."
+        },
+        {
+          "fr": "Nous avons fait venir le médecin.",
+          "en": "We sent for the doctor."
+        }
+      ]
+    },
+    {
+      "type": "gaps",
+      "title": "Complete the text: A bad day for the car",
+      "instructions": "Write the missing words. The hint after each gap gives the word to change, or its meaning.",
+      "items": [
+        {
+          "fr": "La voiture de Paul ne marche plus. Il la fait réparer. Le garage est cher, mais il n’en parle pas. Il y pense tout le temps. Il a du mal à dormir et il a mal au dos. Sa sœur veut l’emmener à la mer. « Laisse-moi conduire, dit-elle. Ne t’en fais pas ! »",
+          "en": "Paul’s car no longer works. He is having it repaired. The garage is expensive, but he doesn’t talk about it. He thinks about it all the time. He has trouble sleeping and his back hurts. His sister wants to take him to the sea. “Let me drive,” she says. “Don’t worry!”",
+          "prompt": "La voiture de Paul ne marche plus. Il la ___ réparer. Le garage est cher, mais il n’___ parle pas. Il ___ pense tout le temps. Il a ___ mal à dormir et il a mal ___ dos. Sa sœur veut l’___ à la mer. « ___-moi conduire, dit-elle. Ne t’___ fais pas ! »",
+          "answers": [
+            "fait",
+            "en",
+            "y",
+            "du",
+            "au",
+            "emmener",
+            "Laisse",
+            "en"
+          ],
+          "hints": [
+            "has it repaired",
+            "of it",
+            "about it",
+            "he has trouble sleeping",
+            "his back hurts",
+            "take (a person) along",
+            "let, a command to a friend",
+            "don’t worry"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "rewrite",
+      "title": "Rewrite the sentence",
+      "instructions": "Write the whole sentence again with the change. Then compare it with the answer.",
+      "items": [
+        {
+          "from": "Je répare la porte.",
+          "change": "Say someone else does it for you: use “faire”.",
+          "fr": "Je fais réparer la porte.",
+          "en": "I’m having the door repaired."
+        },
+        {
+          "from": "Il se coupe les cheveux.",
+          "change": "Say someone else does it for him: use “se faire”.",
+          "fr": "Il se fait couper les cheveux.",
+          "en": "He is getting his hair cut."
+        },
+        {
+          "from": "Je pense à mon travail.",
+          "change": "Replace “à mon travail” with a pronoun.",
+          "fr": "J’y pense.",
+          "en": "I’m thinking about it."
+        },
+        {
+          "from": "Elle parle de ses vacances.",
+          "change": "Replace “de ses vacances” with a pronoun.",
+          "fr": "Elle en parle.",
+          "en": "She is talking about it."
+        },
+        {
+          "from": "Je m’en vais.",
+          "change": "Start with “Nous”.",
+          "fr": "Nous nous en allons.",
+          "en": "We are leaving."
+        },
+        {
+          "from": "Je fais entrer les invités.",
+          "change": "Replace “les invités” with a pronoun.",
+          "fr": "Je les fais entrer.",
+          "en": "I’m having them come in."
+        }
+      ]
+    }
+  ]
+}
