@@ -1,0 +1,193 @@
+{
+  "exercises": [
+    {
+      "type": "cards",
+      "ask": "gender",
+      "title": "Un or une?",
+      "instructions": "Choose the word that goes before each noun. Words you know come back after a few days, and words you miss come back sooner.",
+      "items": [
+        {
+          "fr": "une librairie",
+          "en": "bookstore"
+        },
+        {
+          "fr": "un collège",
+          "en": "middle school"
+        },
+        {
+          "fr": "une journée",
+          "en": "day (its whole length)"
+        },
+        {
+          "fr": "une tour",
+          "en": "tower"
+        },
+        {
+          "fr": "un tour",
+          "en": "turn, trip around"
+        },
+        {
+          "fr": "une livre",
+          "en": "pound"
+        },
+        {
+          "fr": "un poste",
+          "en": "job, position"
+        },
+        {
+          "fr": "une déception",
+          "en": "disappointment"
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "ask": "phrase",
+      "title": "Say it in French",
+      "instructions": "Say or write the French before you turn the card. Then tell the app if you knew it.",
+      "items": [
+        {
+          "fr": "un faux ami",
+          "en": "a false friend"
+        },
+        {
+          "fr": "se tromper",
+          "en": "to make a mistake"
+        },
+        {
+          "fr": "se méfier de",
+          "en": "to be wary of"
+        },
+        {
+          "fr": "rendre visite à",
+          "en": "to visit (a person)"
+        },
+        {
+          "fr": "de bonne humeur",
+          "en": "in a good mood"
+        },
+        {
+          "fr": "de mauvaise humeur",
+          "en": "in a bad mood"
+        },
+        {
+          "fr": "actuellement",
+          "en": "currently (not “actually”)"
+        },
+        {
+          "fr": "avoir la main verte",
+          "en": "to have a green thumb"
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Fill in the table",
+      "instructions": "Fill in each table from memory, without looking at the grammar notes.",
+      "items": [
+        {
+          "title": "Unusual plurals",
+          "en": "write the plural noun",
+          "rows": [
+            [
+              "un cheval",
+              "chevaux"
+            ],
+            [
+              "un journal",
+              "journaux"
+            ],
+            [
+              "un travail",
+              "travaux"
+            ],
+            [
+              "un œil",
+              "yeux"
+            ],
+            [
+              "un genou",
+              "genoux"
+            ],
+            [
+              "monsieur",
+              "messieurs"
+            ]
+          ]
+        },
+        {
+          "title": "Add a prefix",
+          "en": "write the opposite",
+          "rows": [
+            [
+              "possible",
+              "impossible"
+            ],
+            [
+              "utile",
+              "inutile"
+            ],
+            [
+              "heureux",
+              "malheureux"
+            ],
+            [
+              "agréable",
+              "désagréable"
+            ],
+            [
+              "honnête",
+              "malhonnête"
+            ],
+            [
+              "faire",
+              "défaire"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "type": "fill",
+      "title": "Finish the expression",
+      "instructions": "Type the missing word of each expression.",
+      "items": [
+        {
+          "fr": "Il est rouge comme une tomate.",
+          "en": "He is red as a beet.",
+          "prompt": "Il est rouge comme une ___.",
+          "answer": "tomate",
+          "hint": "He is red as a beet."
+        },
+        {
+          "fr": "Elle voit la vie en rose.",
+          "en": "She sees life through rose-colored glasses.",
+          "prompt": "Elle voit la vie en ___.",
+          "answer": "rose",
+          "hint": "She sees life through rose-colored glasses."
+        },
+        {
+          "fr": "Il est de mauvaise humeur.",
+          "en": "He is in a bad mood.",
+          "prompt": "Il est de mauvaise ___.",
+          "answer": "humeur",
+          "hint": "He is in a bad mood."
+        },
+        {
+          "fr": "J’ai une peur bleue des araignées.",
+          "en": "I’m scared to death of spiders.",
+          "prompt": "J’ai une peur ___ des araignées.",
+          "answer": "bleue",
+          "hint": "I’m scared to death of spiders."
+        },
+        {
+          "fr": "Il est vert de jalousie.",
+          "en": "He is green with envy.",
+          "prompt": "Il est ___ de jalousie.",
+          "answer": "vert",
+          "hint": "He is green with envy."
+        }
+      ]
+    }
+  ]
+}
