@@ -226,9 +226,13 @@ td {
 
 @media (max-width: 30rem) {
   .tabs {
-    justify-content: space-between;
-    gap: 0.5rem;
-    font-size: 0.95rem;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 0 0.5rem;
+  }
+
+  .tabs a {
+    text-align: center;
   }
 
   .examples,
