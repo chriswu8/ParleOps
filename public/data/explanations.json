@@ -5349,7 +5349,25 @@
       "fr": "Le train est à l’heure, pour une fois !",
       "en": "The train is on time, for once!"
     },
-    "mistake": "Early is *en avance* and late is *en retard*."
+    "mistake": "Early is *en avance* and late is *en retard*.",
+    "scene": {
+      "situation": "A train platform, five minutes before departure.",
+      "lines": [
+        {
+          "speaker": "A",
+          "fr": "Le train arrive à l’heure ?",
+          "en": "Is the train on time?",
+          "voice": "female"
+        },
+        {
+          "speaker": "B",
+          "fr": "Oui, il est à l’heure pour une fois !",
+          "en": "Yes, it’s on time for once!",
+          "voice": "male"
+        }
+      ],
+      "why": "The train arrives at the time on the timetable, so the phrase describes a punctual train or person."
+    }
   },
   "etre-en-avance": {
     "headword": "être en avance",
@@ -5378,7 +5396,25 @@
       "en": "We’re early, let’s have a coffee.",
       "clip": "clips/fca726eb800e.mp3"
     },
-    "mistake": "*Tôt* means early in the day. *En avance* means before the agreed time."
+    "mistake": "*Tôt* means early in the day. *En avance* means before the agreed time.",
+    "scene": {
+      "situation": "Two friends are waiting outside a cinema, well before the film.",
+      "lines": [
+        {
+          "speaker": "A",
+          "fr": "Tu es là depuis longtemps ?",
+          "en": "Have you been here long?",
+          "voice": "female"
+        },
+        {
+          "speaker": "B",
+          "fr": "Non, je suis arrivé tôt. Le film commence bientôt.",
+          "en": "No, I came early. The film starts soon.",
+          "voice": "male"
+        }
+      ],
+      "why": "Arriving before the agreed time is being en avance, with the time as the reference point."
+    }
   },
   "en-retard": {
     "headword": "en retard",
@@ -5449,6 +5485,24 @@
       "fr": "Je serai de retour à six heures.",
       "en": "I’ll be back at six.",
       "clip": "clips/e198bab6d8a2.mp3"
+    },
+    "scene": {
+      "situation": "A mother calls her son’s friend after a trip to the shops.",
+      "lines": [
+        {
+          "speaker": "A",
+          "fr": "Ton père est là ?",
+          "en": "Is your dad home?",
+          "voice": "female"
+        },
+        {
+          "speaker": "B",
+          "fr": "Non, il sera de retour après le dîner.",
+          "en": "No, he’ll be back after dinner.",
+          "voice": "male"
+        }
+      ],
+      "why": "Someone who has come back to the place they left is de retour, and the time they return follows."
     }
   },
   "etre-en-vacances": {
@@ -5477,7 +5531,25 @@
       "fr": "Mes voisins sont en vacances jusqu’à lundi.",
       "en": "My neighbors are on vacation until Monday."
     },
-    "mistake": "*Vacances* is always plural in this sense, even for one day."
+    "mistake": "*Vacances* is always plural in this sense, even for one day.",
+    "scene": {
+      "situation": "Two colleagues talk on the last day before the holidays.",
+      "lines": [
+        {
+          "speaker": "A",
+          "fr": "Tu pars quand ?",
+          "en": "When are you leaving?",
+          "voice": "female"
+        },
+        {
+          "speaker": "B",
+          "fr": "Demain ! Je suis en vacances à partir de ce soir.",
+          "en": "Tomorrow! I’m on vacation from tonight.",
+          "voice": "male"
+        }
+      ],
+      "why": "Being on vacation means you are in a holiday period, so en is the normal word for a time away."
+    }
   },
   "etre-en-train-de": {
     "headword": "être en train de",
@@ -5559,7 +5631,25 @@
       "fr": "Tu es prête à partir ?",
       "en": "Are you ready to leave?"
     },
-    "mistake": "*Prêt à* (ready to) is not *près de* (near). A woman is *prête*, and then you hear the t."
+    "mistake": "*Prêt à* (ready to) is not *près de* (near). A woman is *prête*, and then you hear the t.",
+    "scene": {
+      "situation": "A friend asks for help at the end of a long week.",
+      "lines": [
+        {
+          "speaker": "A",
+          "fr": "Tu veux venir au marché avec moi ?",
+          "en": "Do you want to come to the market with me?",
+          "voice": "female"
+        },
+        {
+          "speaker": "B",
+          "fr": "Oui, je suis prêt à y aller. Attends-moi cinq minutes.",
+          "en": "Yes, I’m ready to go. Wait for me five minutes.",
+          "voice": "male"
+        }
+      ],
+      "why": "Being ready to do something is être prêt à, and the verb after it stays in its basic form."
+    }
   },
   "etre-sur-le-point-de": {
     "headword": "être sur le point de",
@@ -5729,7 +5819,25 @@
     "mistake": "*Partie* has no *la* in front of it here. *Prendre part à* means to take part in an event.",
     "articles": [
       "faire-makes-and-does"
-    ]
+    ],
+    "scene": {
+      "situation": "A visitor asks about a club at a community center.",
+      "lines": [
+        {
+          "speaker": "A",
+          "fr": "Tu fais partie de cette équipe ?",
+          "en": "Are you on this team?",
+          "voice": "female"
+        },
+        {
+          "speaker": "B",
+          "fr": "Oui, je fais partie de la chorale depuis longtemps.",
+          "en": "Yes, I’ve been in the choir for a long time.",
+          "voice": "male"
+        }
+      ],
+      "why": "Being a member of a group is being one part of it, so faire partie is the usual way to say it."
+    }
   },
   "faire-plaisir-a": {
     "headword": "faire plaisir à",
@@ -5809,7 +5917,25 @@
     "mistake": "*Avoir peur* is to be scared. *Faire peur* is to scare someone else.",
     "articles": [
       "faire-makes-and-does"
-    ]
+    ],
+    "scene": {
+      "situation": "A little girl sees a dog barking at the gate.",
+      "lines": [
+        {
+          "speaker": "A",
+          "fr": "Il va me manger !",
+          "en": "He’s going to eat me!",
+          "voice": "female"
+        },
+        {
+          "speaker": "B",
+          "fr": "Non, il ne me fait pas peur. Il est gentil.",
+          "en": "No, he doesn’t scare me. He’s nice.",
+          "voice": "male"
+        }
+      ],
+      "why": "The dog causes the fear in the child, so the thing that frightens is the subject of faire peur, and the person scared goes with à."
+    }
   },
   "faire-du-bien-a": {
     "headword": "faire du bien à",
@@ -5844,7 +5970,25 @@
     "mistake": "*Faire du bien* is about feeling better. *Bien faire quelque chose* is to do something well.",
     "articles": [
       "faire-makes-and-does"
-    ]
+    ],
+    "scene": {
+      "situation": "A man comes in from the garden after a long time outdoors.",
+      "lines": [
+        {
+          "speaker": "A",
+          "fr": "Ça va mieux ?",
+          "en": "Are you feeling better?",
+          "voice": "female"
+        },
+        {
+          "speaker": "B",
+          "fr": "Oui, le soleil me fait du bien.",
+          "en": "Yes, the sun does me good.",
+          "voice": "male"
+        }
+      ],
+      "why": "Something that helps your health or mood does you good, and the person who is helped goes with à."
+    }
   },
   "faire-mal-a": {
     "headword": "faire mal à",
@@ -5875,7 +6019,25 @@
     "mistake": "*Avoir mal* is what you feel. *Faire mal* is what causes it.",
     "articles": [
       "faire-makes-and-does"
-    ]
+    ],
+    "scene": {
+      "situation": "A child falls off a bicycle and calls for her mother.",
+      "lines": [
+        {
+          "speaker": "A",
+          "fr": "Tu as mal ?",
+          "en": "Does it hurt?",
+          "voice": "female"
+        },
+        {
+          "speaker": "B",
+          "fr": "Oui, ça me fait mal au genou.",
+          "en": "Yes, it hurts my knee.",
+          "voice": "male"
+        }
+      ],
+      "why": "A fall causes pain, so the thing that hurts is the subject of faire mal, and the person hurt goes with à."
+    }
   },
   "faire-de-la-peine-a": {
     "headword": "faire de la peine à",
