@@ -27,6 +27,7 @@ export function renderReview(files) {
       ? [
           h('p', { class: 'lead' }, 'Cards from all your units. Say each answer out loud before you look.'),
           renderCards({ items }),
+          h('p', { class: 'actions' }, h('a', { class: 'button', href: '#/' }, 'Continue the lesson')),
         ]
       : [
           h(
@@ -34,7 +35,7 @@ export function renderReview(files) {
             { class: 'lead' },
             'Nothing is due today. Cards you answer in a Remember step come back here, just before you forget them.',
           ),
-          h('p', {}, h('a', { class: 'button', href: '#/course' }, 'Go to the course')),
+          h('p', {}, h('a', { class: 'button', href: '#/' }, 'Continue the lesson')),
         ]),
   ];
 }
