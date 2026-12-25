@@ -6,9 +6,10 @@ import { closeTip } from './expression-tip.js';
 import { prepareExplanations } from './explanations.js';
 import { prepareExpressions } from './french-sentence.js';
 import { stop } from './player.js';
-import { hasStarted, savePlace } from './progress.js';
+import { isDone, nextStep, savePlace } from './progress.js';
 import { cancelRecording } from './recorder.js';
 import { slug } from './slug.js';
+import { findSpot, getSpot, saveSpot, scrollToSpot } from './spots.js';
 import { renderArticle, renderArticleList } from './views/articles.js';
 import { renderCourse } from './views/course.js';
 import { renderDialogue } from './views/dialogue.js';
@@ -16,7 +17,6 @@ import { renderEar } from './views/ear.js';
 import { renderExpression, renderExpressionList } from './views/expressions.js';
 import { renderGrammar } from './views/grammar.js';
 import { renderLab } from './views/lab.js';
-import { renderLanding } from './views/landing.js';
 import { renderPractice } from './views/practice.js';
 import { renderReview } from './views/review.js';
 import { renderNextStep, renderUnitHeader } from './views/unit-header.js';
@@ -38,6 +38,8 @@ const barSlot = document.querySelector('#audio-slot');
 const siteLinks = [...document.querySelectorAll('#site-links a')];
 const ready = Promise.all([prepareExpressions(), prepareExplanations(), prepareArticles()]);
 let navigation = 0;
+// The step on screen, while it is one that counts as the learner's place.
+let place = null;
 
 const NOT_FOUND = { title: 'Not found', content: [h('p', {}, 'That page does not exist yet.')] };
 const titled = (title) => `${title} | ParleOps`;
@@ -85,7 +87,9 @@ async function buildUnitPage(units, unitId, sectionId = 'dialogue', item) {
   const [data] = await Promise.all([loadSection(unitId, sectionId), ready]);
   const targetId = item && `item-${item}`;
   const nextUnit = units.find(({ number, ready: open }) => open && number === unit.number + 1);
-  const rendered = section.render(data, targetId);
+  // A finished step opens at the top, because it is there to be read again.
+  const spot = item || isDone(unitId, sectionId) ? undefined : getSpot(unitId, sectionId);
+  const rendered = section.render(data, targetId, spot);
   const { content, bar: barContent } = Array.isArray(rendered) ? { content: rendered } : rendered;
   return {
     title: titled(`${section.title}, Unit ${unit.number}`),
@@ -99,11 +103,10 @@ async function buildUnitPage(units, unitId, sectionId = 'dialogue', item) {
     targetId,
     // A link to one word opens in a new tab, so it does not move the learner's place.
     place: item ? null : [unitId, sectionId],
+    spot,
   };
 }
 
-// The front page is for new visitors. Once a lesson has been opened, home is the course.
-// #/welcome always shows the front page.
 async function buildPage(hash) {
   const [page, ...rest] = hash.replace(/^#\/?/, '').split('/');
   if (page === 'articles') return buildArticlePage(rest[0]);
@@ -112,15 +115,24 @@ async function buildPage(hash) {
     return { title: titled('Tu or tout?'), content: renderEar(await loadEar()), hasAudio: true, nav: 'course' };
   }
   if (page === 'lab') return { title: titled('Scorer test'), content: renderLab(await loadEar()) };
-  if (page === 'welcome' || (!page && !hasStarted())) {
-    return { title: 'ParleOps: a French course you do out loud', content: renderLanding(), layout: 'landing' };
-  }
   const { units } = await loadUnits();
-  if (!page || page === 'course') {
+  if (page === 'course') {
     return { title: titled('Course'), content: renderCourse(units, SECTIONS), nav: 'course' };
   }
   if (page === 'review') return buildReviewPage(units);
   return { nav: 'course', ...(await buildUnitPage(units, page, ...rest)) };
+}
+
+// Home is the lesson: the first one for a new learner, and otherwise wherever they stopped.
+async function lessonAddress() {
+  const { units } = await loadUnits();
+  const { unit, sectionId } = nextStep(units, Object.keys(SECTIONS));
+  return `#/${unit.id}/${sectionId}`;
+}
+
+function rememberSpot() {
+  if (!place) return;
+  saveSpot(...place, isDone(...place) ? null : findSpot(view, window.scrollY));
 }
 
 function showNavigation(name) {
@@ -131,14 +143,22 @@ function showNavigation(name) {
 }
 
 async function navigate() {
+  rememberSpot();
+  place = null;
   stop();
   cancelRecording();
   closeTip();
   navigation += 1;
   const mine = navigation;
-  const { hash } = window.location;
+  let { hash } = window.location;
   let page;
   try {
+    if (/^#?\/?$/.test(hash)) {
+      hash = await lessonAddress();
+      if (mine !== navigation) return;
+      // The real address keeps the back button and reload working.
+      window.history.replaceState(null, '', hash);
+    }
     page = await buildPage(hash);
   } catch (error) {
     page = { title: 'ParleOps', content: [h('p', { role: 'alert' }, error.message)] };
@@ -149,14 +169,28 @@ async function navigate() {
   showNavigation(page.nav ?? hash.split('/')[1]);
   bar.hidden = !page.hasAudio;
   barSlot.replaceChildren(...[page.bar].filter(Boolean));
-  view.className = page.layout ?? '';
   view.replaceChildren(...page.content);
   const target = page.targetId && document.getElementById(page.targetId);
   target?.classList.add('is-target');
   if (target) target.scrollIntoView();
-  else window.scrollTo(0, 0);
+  else {
+    window.scrollTo(0, 0);
+    window.scrollTo(0, scrollToSpot(view, page.spot));
+  }
+  place = page.place ?? null;
 }
 
 renderAudioControls(document.querySelector('#audio-controls'));
+window.history.scrollRestoration = 'manual';
 window.addEventListener('hashchange', navigate);
+// Phones can close a page in the background without warning, so save as soon as it is hidden.
+window.addEventListener('pagehide', rememberSpot);
+document.addEventListener('visibilitychange', () => {
+  if (document.hidden) rememberSpot();
+});
+let resting;
+window.addEventListener('scroll', () => {
+  clearTimeout(resting);
+  resting = setTimeout(rememberSpot, 250);
+}, { passive: true });
 navigate();
