@@ -32,7 +32,7 @@ function linePanel(line) {
   ].filter(Boolean);
 }
 
-export function renderDialogue({ setting, speakers = {}, lines: script }) {
+export function renderDialogue({ setting, speakers = {}, lines: script }, targetId, spot) {
   const lines = script.map((line) => ({ ...line, voice: speakers[line.speaker] }));
   const panel = h('aside', { class: 'line-panel card', 'aria-label': 'About this line' });
   const position = h('span', { class: 'count' }, `${lines.length} lines`);
@@ -105,7 +105,7 @@ export function renderDialogue({ setting, speakers = {}, lines: script }) {
   );
 
   const layout = h('div', { class: 'dialogue-layout' }, h('ol', { class: 'dialogue' }, rows));
-  choose(0);
+  choose(rows[spot?.line] ? spot.line : 0);
   const onResize = () => {
     if (panel.isConnected) placePanel();
     else WIDE.removeEventListener('change', onResize);
