@@ -120,7 +120,7 @@ async function buildPage(hash) {
     return { title: titled('Course'), content: renderCourse(units, SECTIONS), nav: 'course' };
   }
   if (page === 'review') return buildReviewPage(units);
-  return { nav: 'course', ...(await buildUnitPage(units, page, ...rest)) };
+  return { nav: '', ...(await buildUnitPage(units, page, ...rest)) };
 }
 
 // Home is the lesson: the first one for a new learner, and otherwise wherever they stopped.
