@@ -41,7 +41,7 @@ Follow "Explain a word or expression" in the README. Skip words with nothing to 
 - [x] Every fixed expression and idiom
 - [x] False friends, compound names and words that trick beginners
 - [ ] A third example for explained words that only have two
-- [ ] A real-life scene for the set phrases that do not have one (19 done, about 149 to go)
+- [ ] A real-life scene for the set phrases that do not have one (28 done, about 140 to go)
 - [ ] The remaining phrases in "More words" groups
 - [ ] Ask a French speaker to check the explanations
 
