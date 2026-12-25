@@ -1,5 +1,5 @@
 import assert from 'node:assert/strict';
-import { access, readdir, readFile } from 'node:fs/promises';
+import { readdir, readFile } from 'node:fs/promises';
 import { test } from 'node:test';
 import { clipKey, readClips, withVoices } from '../tools/clips.mjs';
 import { readLessonFiles } from '../tools/lesson-files.mjs';
