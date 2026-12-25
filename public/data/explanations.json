@@ -5031,7 +5031,25 @@
     "mistake": "For a small, funny embarrassment, people also say *être gêné*.",
     "articles": [
       "avoir-where-english-says-to-be"
-    ]
+    ],
+    "scene": {
+      "situation": "A woman realizes she forgot her friend’s party.",
+      "lines": [
+        {
+          "speaker": "A",
+          "fr": "Tu as oublié ma fête ?",
+          "en": "Did you forget my party?",
+          "voice": "female"
+        },
+        {
+          "speaker": "B",
+          "fr": "Oui, et j’ai honte. Pardon.",
+          "en": "Yes, and I’m ashamed. Sorry.",
+          "voice": "male"
+        }
+      ],
+      "why": "Shame about something you did is a feeling you have, so the reason follows de."
+    }
   },
   "avoir-mal-a": {
     "headword": "avoir mal à",
@@ -5154,7 +5172,25 @@
     "mistake": "It is for people and their opinions. A wrong answer is *fausse*.",
     "articles": [
       "avoir-where-english-says-to-be"
-    ]
+    ],
+    "scene": {
+      "situation": "A friend is sure that the café closes at midnight.",
+      "lines": [
+        {
+          "speaker": "A",
+          "fr": "Le café ferme à minuit, non ?",
+          "en": "The café closes at midnight, right?",
+          "voice": "female"
+        },
+        {
+          "speaker": "B",
+          "fr": "Non, tu as tort. Il ferme à une heure.",
+          "en": "No, you’re wrong. It closes at one.",
+          "voice": "male"
+        }
+      ],
+      "why": "When a person’s idea is not correct, they have tort, and the person who is right has raison."
+    }
   },
   "avoir-l-air": {
     "headword": "avoir l’air",
@@ -5239,7 +5275,25 @@
     "mistake": "Do not translate “used to” in “I used to live here”. That needs the imperfect: *j’habitais ici*.",
     "articles": [
       "avoir-where-english-says-to-be"
-    ]
+    ],
+    "scene": {
+      "situation": "A visitor asks why a neighbor is up so early.",
+      "lines": [
+        {
+          "speaker": "A",
+          "fr": "Tu te lèves tôt, toi ?",
+          "en": "Do you get up early?",
+          "voice": "female"
+        },
+        {
+          "speaker": "B",
+          "fr": "Oui, j’ai l’habitude de me lever tôt.",
+          "en": "Yes, I’m used to getting up early.",
+          "voice": "male"
+        }
+      ],
+      "why": "When something happens so often that it feels normal, you have the habit of it, so avoir l’habitude de is the phrase."
+    }
   },
   "avoir-de-la-chance": {
     "headword": "avoir de la chance",
@@ -6111,7 +6165,25 @@
     "mistake": "Change the small word with the person: *je fais de mon mieux*, *tu fais de ton mieux*.",
     "articles": [
       "faire-makes-and-does"
-    ]
+    ],
+    "scene": {
+      "situation": "A colleague is asked to finish a report tonight.",
+      "lines": [
+        {
+          "speaker": "A",
+          "fr": "Tu peux finir le rapport ce soir ?",
+          "en": "Can you finish the report tonight?",
+          "voice": "female"
+        },
+        {
+          "speaker": "B",
+          "fr": "Je fais de mon mieux. Donne-moi le reste.",
+          "en": "I’ll do my best. Give me the rest.",
+          "voice": "male"
+        }
+      ],
+      "why": "To try as hard as you can is faire de son mieux, and the small word changes with the person."
+    }
   },
   "faire-les-courses": {
     "headword": "faire les courses",
@@ -6334,7 +6406,25 @@
     },
     "articles": [
       "faire-makes-and-does"
-    ]
+    ],
+    "scene": {
+      "situation": "A couple plans a visit from their parents.",
+      "lines": [
+        {
+          "speaker": "A",
+          "fr": "Tu as fait le ménage ?",
+          "en": "Did you clean the house?",
+          "voice": "female"
+        },
+        {
+          "speaker": "B",
+          "fr": "Pas maintenant. Je fais ça demain.",
+          "en": "Not now. I’ll do it tomorrow.",
+          "voice": "male"
+        }
+      ],
+      "why": "Cleaning the whole house is faire le ménage, and the house is the object that gets the le."
+    }
   },
   "faire-la-lessive": {
     "headword": "faire la lessive",
@@ -6394,7 +6484,25 @@
     },
     "articles": [
       "faire-makes-and-does"
-    ]
+    ],
+    "scene": {
+      "situation": "A mother looks at a messy bedroom.",
+      "lines": [
+        {
+          "speaker": "A",
+          "fr": "Ta chambre est toujours en désordre.",
+          "en": "Your room is always a mess.",
+          "voice": "female"
+        },
+        {
+          "speaker": "B",
+          "fr": "Je fais le lit ce matin, promis.",
+          "en": "I’ll make the bed this morning, I promise.",
+          "voice": "male"
+        }
+      ],
+      "why": "Making a bed is a daily chore, and faire is the verb for it."
+    }
   },
   "faire-les-valises": {
     "headword": "faire les valises",
@@ -6425,7 +6533,25 @@
     "mistake": "To unpack is *défaire sa valise*, “to unmake” it.",
     "articles": [
       "faire-makes-and-does"
-    ]
+    ],
+    "scene": {
+      "situation": "Two friends are packing for a trip the next morning.",
+      "lines": [
+        {
+          "speaker": "A",
+          "fr": "Le train part bientôt !",
+          "en": "The train leaves soon!",
+          "voice": "female"
+        },
+        {
+          "speaker": "B",
+          "fr": "Je sais. Je fais mes valises.",
+          "en": "I know. I’m packing my suitcases.",
+          "voice": "male"
+        }
+      ],
+      "why": "Packing for a trip is making the suitcases, so faire is the verb even though you are filling them."
+    }
   },
   "faire-sa-toilette": {
     "headword": "faire sa toilette",
@@ -6587,7 +6713,25 @@
     "mistake": "It is a walk for pleasure. For walking to work, say *aller à pied*.",
     "articles": [
       "faire-makes-and-does"
-    ]
+    ],
+    "scene": {
+      "situation": "Two friends look out the window on a warm afternoon.",
+      "lines": [
+        {
+          "speaker": "A",
+          "fr": "On sort ? Il fait beau !",
+          "en": "Shall we go out? It’s nice!",
+          "voice": "female"
+        },
+        {
+          "speaker": "B",
+          "fr": "Bonne idée, on fait une promenade au parc.",
+          "en": "Good idea, let’s go for a walk in the park.",
+          "voice": "male"
+        }
+      ],
+      "why": "A walk for pleasure is une promenade, and faire shows you are making it, not just passing by."
+    }
   },
   "faire-un-voyage": {
     "headword": "faire un voyage",
@@ -6650,7 +6794,25 @@
     "mistake": "Do not say *prendre une sieste*. It comes from English.",
     "articles": [
       "faire-makes-and-does"
-    ]
+    ],
+    "scene": {
+      "situation": "A sunny Sunday, and a friend is asked to go for a walk.",
+      "lines": [
+        {
+          "speaker": "A",
+          "fr": "Tu viens te promener ?",
+          "en": "Are you coming for a walk?",
+          "voice": "female"
+        },
+        {
+          "speaker": "B",
+          "fr": "Non, je fais la sieste après le déjeuner.",
+          "en": "No, I’m taking a nap after lunch.",
+          "voice": "male"
+        }
+      ],
+      "why": "A short sleep in the afternoon is a sieste that you make, so faire is used."
+    }
   },
   "faire-de-la-monnaie": {
     "headword": "faire de la monnaie",
