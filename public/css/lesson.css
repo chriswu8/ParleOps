@@ -365,8 +365,14 @@ th {
 }
 
 @media (max-width: 40rem) {
+  /* The course page has the summary. Here the first line to say matters more. */
+  .unit-header .lead {
+    display: none;
+  }
+
   .steps {
     grid-template-columns: repeat(3, 1fr);
+    margin: 1rem 0 1.25rem;
   }
 
   .fr {

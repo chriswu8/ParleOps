@@ -334,3 +334,18 @@ a.button:hover {
   color: var(--muted);
   font-size: 1rem;
 }
+
+/* On a phone the menu stays on one row, so the lesson starts higher up. */
+@media (max-width: 40rem) {
+  .site-links {
+    flex-wrap: nowrap;
+    justify-content: space-between;
+    gap: 0.5rem;
+    width: 100%;
+    font-size: 0.9rem;
+  }
+
+  .site-links .count {
+    font-size: inherit;
+  }
+}
