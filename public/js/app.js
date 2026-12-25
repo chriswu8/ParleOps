@@ -5,6 +5,7 @@ import { h } from './dom.js';
 import { closeTip } from './expression-tip.js';
 import { prepareExplanations } from './explanations.js';
 import { prepareExpressions } from './french-sentence.js';
+import { countDue } from './memory-progress.js';
 import { stop } from './player.js';
 import { isDone, nextStep, savePlace } from './progress.js';
 import { cancelRecording } from './recorder.js';
@@ -35,6 +36,7 @@ const SECTIONS = {
 const view = document.querySelector('#view');
 const bar = document.querySelector('#audio-bar');
 const barSlot = document.querySelector('#audio-slot');
+const dueLabel = document.querySelector('#due');
 const siteLinks = [...document.querySelectorAll('#site-links a')];
 const ready = Promise.all([prepareExpressions(), prepareExplanations(), prepareArticles()]);
 let navigation = 0;
@@ -136,6 +138,8 @@ function rememberSpot() {
 }
 
 function showNavigation(name) {
+  // The app opens on a lesson, so this is where a learner sees that cards are waiting.
+  dueLabel.textContent = countDue() || '';
   for (const link of siteLinks) {
     if (link.hash === `#/${name}`) link.setAttribute('aria-current', 'page');
     else link.removeAttribute('aria-current');

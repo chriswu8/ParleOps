@@ -1,7 +1,6 @@
 import { french, h } from '../dom.js';
-import { savedCards } from '../memory-progress.js';
+import { countDue, savedCards } from '../memory-progress.js';
 import { hasStarted, isDone, isUnitDone, nextStep } from '../progress.js';
-import { dayNumber, isDue } from '../schedule.js';
 
 const link = (href, text, className = 'button') => h('a', { class: className, href }, text);
 
@@ -18,8 +17,7 @@ function continueCard(unit, step) {
 
 function reviewCard() {
   const cards = savedCards();
-  const today = dayNumber();
-  const due = cards.filter((card) => isDue(card, today)).length;
+  const due = countDue();
   const [title, text] =
     due > 0
       ? [`${due} to review`, 'Words you missed come first. Words you know wait up to 30 days.']

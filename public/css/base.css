@@ -185,6 +185,10 @@ button {
   text-decoration: none;
 }
 
+.site-links .count:not(:empty) {
+  margin-left: 0.35rem;
+}
+
 .site-links a[aria-current] {
   font-weight: 500;
   box-shadow: inset 0 -2px 0 var(--main);

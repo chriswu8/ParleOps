@@ -1,4 +1,6 @@
 // When each memory card is due again, remembered in this browser.
+import { dayNumber, isDue } from './schedule.js';
+
 const KEY = 'parleops.memory';
 
 function read() {
@@ -17,6 +19,8 @@ export const cardId = (ask, fr) => `${ask}:${fr}`;
 export const getCard = (id) => cards[id];
 
 export const savedCards = () => Object.values(cards);
+
+export const countDue = (today = dayNumber()) => savedCards().filter((card) => isDue(card, today)).length;
 
 export function saveCard(id, card) {
   cards[id] = card;
