@@ -28,6 +28,8 @@ export function saveSpot(unitId, sectionId, spot) {
   }
 }
 
+export const isItem = (node) => Boolean(node.closest(ANCHORS));
+
 // A group under "More words" is closed when the page opens, so the group stands for its words.
 const anchorsIn = (view) =>
   [...view.querySelectorAll(ANCHORS)].filter((node) => !node.parentElement.closest('.more-words'));

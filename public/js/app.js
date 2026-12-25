@@ -10,7 +10,7 @@ import { stop } from './player.js';
 import { isDone, nextStep, savePlace } from './progress.js';
 import { cancelRecording } from './recorder.js';
 import { slug } from './slug.js';
-import { findSpot, getSpot, saveSpot, scrollToSpot } from './spots.js';
+import { findSpot, getSpot, isItem, saveSpot, scrollToSpot } from './spots.js';
 import { renderArticle, renderArticleList } from './views/articles.js';
 import { renderCourse } from './views/course.js';
 import { renderDialogue } from './views/dialogue.js';
@@ -42,6 +42,7 @@ const ready = Promise.all([prepareExpressions(), prepareExplanations(), prepareA
 let navigation = 0;
 // The step on screen, while it is one that counts as the learner's place.
 let place = null;
+let reached = 0;
 
 const NOT_FOUND = { title: 'Not found', content: [h('p', {}, 'That page does not exist yet.')] };
 const titled = (title) => `${title} | ParleOps`;
@@ -132,9 +133,17 @@ async function lessonAddress() {
   return `#/${unit.id}/${sectionId}`;
 }
 
-function rememberSpot() {
+// The menu is at the top of the page, so scrolling up to it must not move the learner's spot.
+// Going further down moves it, and so does using an item higher up.
+function rememberSpot({ used = false } = {}) {
   if (!place) return;
-  saveSpot(...place, isDone(...place) ? null : findSpot(view, window.scrollY));
+  if (isDone(...place)) {
+    saveSpot(...place, null);
+    return;
+  }
+  if (!used && window.scrollY < reached) return;
+  reached = window.scrollY;
+  saveSpot(...place, findSpot(view, reached));
 }
 
 function showNavigation(name) {
@@ -182,15 +191,19 @@ async function navigate() {
     window.scrollTo(0, scrollToSpot(view, page.spot));
   }
   place = page.place ?? null;
+  reached = window.scrollY;
 }
 
 renderAudioControls(document.querySelector('#audio-controls'));
 window.history.scrollRestoration = 'manual';
 window.addEventListener('hashchange', navigate);
 // Phones can close a page in the background without warning, so save as soon as it is hidden.
-window.addEventListener('pagehide', rememberSpot);
+window.addEventListener('pagehide', () => rememberSpot());
 document.addEventListener('visibilitychange', () => {
   if (document.hidden) rememberSpot();
+});
+view.addEventListener('click', (event) => {
+  if (isItem(event.target)) rememberSpot({ used: true });
 });
 let resting;
 window.addEventListener('scroll', () => {
