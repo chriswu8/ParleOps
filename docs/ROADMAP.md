@@ -49,6 +49,7 @@ Follow "Explain a word or expression" in the README. Skip words with nothing to 
 
 - [x] Record your own voice and compare it with the example
 - [x] Remember which steps are finished, and continue from there
+- [x] Open on the lesson, at the line or exercise where the learner stopped
 - [x] Review the cards that are due from every unit on one page
 - [ ] Remember which exercises are finished inside a step
 - [ ] Rate a recording, and bring back the lines that need more work

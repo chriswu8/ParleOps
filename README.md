@@ -103,10 +103,9 @@ too short. The example and the learner's voice are drawn on one time scale.
 
 | Address | Page |
 | --- | --- |
-| `#/` | The front page, or the course once a lesson has been opened |
+| `#/` | Goes to the lesson: Unit 1 for a new learner, and otherwise the exact place where they stopped |
 | `#/ear` | The ear drill: *tu* or *tout*? |
 | `#/lab` | The scorer test page, which nothing links to |
-| `#/welcome` | Always the front page |
 | `#/course` | Where to continue, cards to review and all the units |
 | `#/review` | Memory cards that are due, from every unit |
 | `#/expressions` | Every fixed expression, with a page for each |
@@ -116,6 +115,8 @@ too short. The example and the learner's voice are drawn on one time scale.
 The six steps of a unit are called Listen, Words, Grammar, Speak, Write and Remember.
 Their files and addresses are `dialogue`, `vocabulary`, `grammar`, `practice`,
 `writing` and `memory`.
+
+There is no front page and no promotional text. The app opens on a lesson.
 
 ## Design
 
@@ -140,7 +141,8 @@ at 32 px and below, and it turns light when the computer is in dark mode.
 | `public/clips/` | Sound files for the lines that need a liaison |
 | `public/js/player.js` | Plays a clip or a recording, or falls back to text to speech |
 | `public/js/recorder.js`, `say-it.js` | Record a line and compare it |
-| `public/js/progress.js` | Remembers finished steps and where you stopped |
+| `public/js/progress.js` | Remembers finished steps and the step you were on |
+| `public/js/spots.js` | Remembers the line or exercise you were at inside a step |
 | `public/js/liaison.js` | Finds the letters that join two words |
 | `public/js/voices.js` | Picks a French voice by gender and accent |
 | `public/js/views/` | One file for each page |
