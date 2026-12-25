@@ -6,14 +6,13 @@ import { dayNumber, isDue } from '../schedule.js';
 const link = (href, text, className = 'button') => h('a', { class: className, href }, text);
 
 function continueCard(unit, step) {
-  const started = hasStarted();
   return h(
     'section',
     { class: 'card is-panel course-card' },
     h('p', { class: 'course-note' }, `Unit ${unit.number}, ${step.title}`),
     h('h1', {}, french(unit.title)),
     h('p', { class: 'lead' }, unit.summary),
-    link(step.href, started ? 'Continue' : 'Start speaking', 'button is-main'),
+    link(step.href, hasStarted() ? 'Continue' : 'Start', 'button is-main'),
   );
 }
 
