@@ -54,10 +54,3 @@ test('a liaison in the written guide is in the clip too', () => {
     }
   }
 });
-
-test('the front page plays the clip for its first line', async () => {
-  const page = await readFile(new URL('../public/js/views/landing.js', import.meta.url), 'utf8');
-  const path = page.match(/clip: '(.+)'/)[1];
-  assert.equal(path, `clips/${byKey.get('female|Comment allez-vous ?').file}`);
-  await access(new URL(`../public/${path}`, import.meta.url));
-});

@@ -11,13 +11,13 @@ const PRIVATE = 'Your voice stays on this device. The recording is gone when you
 const row = (button, name, detail) =>
   h('div', { class: 'voice-row' }, button, h('div', {}, h('span', { class: 'voice-name' }, name), detail));
 
-// The two voices show once there is something to compare, or from the start with `open`.
-export function sayIt(line, { name = 'Example', open = false, note = true } = {}) {
+// The two voices show once there is something to compare.
+export function sayIt(line, { name = 'Example', note = true } = {}) {
   let address = null;
   let recording = false;
   const example = row(readAloud(line), name, null);
   const you = h('div', { class: 'voice-you' });
-  const rows = h('div', { class: 'voice-rows', hidden: !open }, example, you);
+  const rows = h('div', { class: 'voice-rows', hidden: true }, example, you);
   const status = h('p', { class: 'voice-status', role: 'status' });
   const label = h('span', {}, 'Record yourself');
   const button = h(
