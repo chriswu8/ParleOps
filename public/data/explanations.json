@@ -5371,7 +5371,25 @@
       "fr": "Le mariage aura lieu en juin.",
       "en": "The wedding will take place in June."
     },
-    "mistake": "It is for planned events and accidents. For “What’s happening?”, say *Qu’est-ce qui se passe ?*"
+    "mistake": "It is for planned events and accidents. For “What’s happening?”, say *Qu’est-ce qui se passe ?*",
+    "scene": {
+      "situation": "A friend asks where a concert will take place.",
+      "lines": [
+        {
+          "speaker": "A",
+          "fr": "On sait où le concert a lieu ?",
+          "en": "Do we know where the concert is taking place?",
+          "voice": "female"
+        },
+        {
+          "speaker": "B",
+          "fr": "Il aura lieu au parc, samedi soir.",
+          "en": "It will take place in the park, Saturday evening.",
+          "voice": "male"
+        }
+      ],
+      "why": "A planned event takes place somewhere, so the verb is avoir lieu, and the event is the subject."
+    }
   },
   "etre-a-l-heure": {
     "headword": "être à l’heure",
@@ -6264,7 +6282,25 @@
     },
     "articles": [
       "faire-makes-and-does"
-    ]
+    ],
+    "scene": {
+      "situation": "A woman comes out of a department store with two bags.",
+      "lines": [
+        {
+          "speaker": "A",
+          "fr": "Tu as fait du shopping ?",
+          "en": "Did you go shopping?",
+          "voice": "female"
+        },
+        {
+          "speaker": "B",
+          "fr": "Oui, j’ai fait du shopping pour la fête.",
+          "en": "Yes, I did some shopping for the party.",
+          "voice": "male"
+        }
+      ],
+      "why": "Buying things is faire des achats. In casual speech people also say faire du shopping, which is a close match."
+    }
   },
   "faire-le-marche": {
     "headword": "faire le marché",
@@ -6296,7 +6332,25 @@
     "articles": [
       "faire-makes-and-does",
       "france-and-quebec"
-    ]
+    ],
+    "scene": {
+      "situation": "A woman meets her neighbor at the morning market.",
+      "lines": [
+        {
+          "speaker": "A",
+          "fr": "Tu fais le marché aujourd’hui ?",
+          "en": "Are you shopping at the market today?",
+          "voice": "female"
+        },
+        {
+          "speaker": "B",
+          "fr": "Oui, je prends des tomates et du fromage.",
+          "en": "Yes, I’m getting tomatoes and some cheese.",
+          "voice": "male"
+        }
+      ],
+      "why": "Buying food at an outdoor market is faire le marché, and it is different from a supermarket trip."
+    }
   },
   "faire-la-cuisine": {
     "headword": "faire la cuisine",
@@ -6327,7 +6381,25 @@
     "mistake": "To cook a certain dish, use *préparer* or *faire*: *je fais une soupe*. *Cuire* is what the food does in the oven.",
     "articles": [
       "faire-makes-and-does"
-    ]
+    ],
+    "scene": {
+      "situation": "A friend comes into the kitchen, where dinner is already on the stove.",
+      "lines": [
+        {
+          "speaker": "A",
+          "fr": "Qu’est-ce que tu fais ?",
+          "en": "What are you doing?",
+          "voice": "female"
+        },
+        {
+          "speaker": "B",
+          "fr": "Je fais la cuisine pour nous tous ce soir.",
+          "en": "I’m cooking for all of us tonight.",
+          "voice": "male"
+        }
+      ],
+      "why": "Cooking a meal is faire la cuisine, and la cuisine can also mean the room."
+    }
   },
   "faire-la-vaisselle": {
     "headword": "faire la vaisselle",
@@ -6763,7 +6835,25 @@
     "mistake": "Do not say *prendre un voyage*.",
     "articles": [
       "faire-makes-and-does"
-    ]
+    ],
+    "scene": {
+      "situation": "Two colleagues talk about their summer plans.",
+      "lines": [
+        {
+          "speaker": "A",
+          "fr": "Tu fais un voyage cet été ?",
+          "en": "Are you taking a trip this summer?",
+          "voice": "female"
+        },
+        {
+          "speaker": "B",
+          "fr": "Oui, je fais un voyage au Québec avec ma sœur.",
+          "en": "Yes, I’m taking a trip to Québec with my sister.",
+          "voice": "male"
+        }
+      ],
+      "why": "A journey you go on is a trip, and faire is the verb for it, so un voyage follows faire."
+    }
   },
   "faire-la-sieste": {
     "headword": "faire la sieste",
@@ -6847,7 +6937,25 @@
     "mistake": "*Monnaie* is change or currency. Money in general is *l’argent*.",
     "articles": [
       "faire-makes-and-does"
-    ]
+    ],
+    "scene": {
+      "situation": "A customer pays for a coffee with a large bill.",
+      "lines": [
+        {
+          "speaker": "A",
+          "fr": "Tu as de la monnaie ?",
+          "en": "Do you have any change?",
+          "voice": "female"
+        },
+        {
+          "speaker": "B",
+          "fr": "Oui, je peux te faire de la monnaie.",
+          "en": "Yes, I can give you some change.",
+          "voice": "male"
+        }
+      ],
+      "why": "Giving coins or small bills back for a larger bill is faire de la monnaie."
+    }
   },
   "il-fait-beau": {
     "headword": "il fait beau",
