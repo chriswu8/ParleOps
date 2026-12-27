@@ -75,7 +75,7 @@ export function renderDialogue({ setting, speakers = {}, lines: script }, target
           { class: 'line-body' },
           h('span', { class: 'speaker' }, line.speaker),
           h('p', { lang: 'fr', class: 'fr' }, frenchSentence(line.fr)),
-          h('p', { class: 'en', hidden: true }, line.en),
+          h('p', { class: 'en' }, line.en),
         ),
       ),
     ),
@@ -88,20 +88,19 @@ export function renderDialogue({ setting, speakers = {}, lines: script }, target
     if (active >= 0 && WIDE.matches) choose(active);
   };
 
-  let english = false;
+  let english = true;
   const toggleEnglish = h(
     'button',
     {
       type: 'button',
       class: 'button',
-      'aria-pressed': 'false',
       onclick: () => {
         english = !english;
         for (const row of rows) row.querySelector('.en').hidden = !english;
-        toggleEnglish.setAttribute('aria-pressed', String(english));
+        toggleEnglish.textContent = english ? 'Hide English' : 'Show English';
       },
     },
-    'Show English',
+    'Hide English',
   );
 
   const layout = h('div', { class: 'dialogue-layout' }, h('ol', { class: 'dialogue' }, rows));
