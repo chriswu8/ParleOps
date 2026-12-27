@@ -6527,7 +6527,25 @@
     "mistake": "*La lessive* is also the washing powder itself.",
     "articles": [
       "faire-makes-and-does"
-    ]
+    ],
+    "scene": {
+      "situation": "A roommate finds a pile of dirty clothes by the washing machine.",
+      "lines": [
+        {
+          "speaker": "A",
+          "fr": "Tu fais la lessive aujourd’hui ?",
+          "en": "Are you doing the laundry today?",
+          "voice": "female"
+        },
+        {
+          "speaker": "B",
+          "fr": "Oui, je la fais après le déjeuner.",
+          "en": "Yes, I’ll do it after lunch.",
+          "voice": "male"
+        }
+      ],
+      "why": "Washing clothes is faire la lessive. The la refers to the laundry itself."
+    }
   },
   "faire-le-lit": {
     "headword": "faire le lit",
@@ -6654,7 +6672,25 @@
     "mistake": "It is not about going to the toilet. That is *aller aux toilettes*, always plural.",
     "articles": [
       "faire-makes-and-does"
-    ]
+    ],
+    "scene": {
+      "situation": "A child is asked to get ready for school.",
+      "lines": [
+        {
+          "speaker": "A",
+          "fr": "Tu as fini ?",
+          "en": "Are you finished?",
+          "voice": "female"
+        },
+        {
+          "speaker": "B",
+          "fr": "Non, je fais ma toilette. Donne-moi cinq minutes.",
+          "en": "No, I’m washing up and getting ready. Give me five minutes.",
+          "voice": "male"
+        }
+      ],
+      "why": "Washing and getting ready in the morning is faire sa toilette, with the small word sa matching the person."
+    }
   },
   "faire-le-plein": {
     "headword": "faire le plein",
@@ -7432,7 +7468,25 @@
       "fr": "Toute la classe est tombée malade.",
       "en": "The whole class got sick."
     },
-    "mistake": "*Tomber* takes *être* in the past: *il est tombé malade*."
+    "mistake": "*Tomber* takes *être* in the past: *il est tombé malade*.",
+    "scene": {
+      "situation": "A friend cancels plans on the phone.",
+      "lines": [
+        {
+          "speaker": "A",
+          "fr": "Tu viens toujours ce soir ?",
+          "en": "Are you still coming tonight?",
+          "voice": "female"
+        },
+        {
+          "speaker": "B",
+          "fr": "Non, je suis tombé malade. J’ai de la fièvre.",
+          "en": "No, I got sick. I have a fever.",
+          "voice": "male"
+        }
+      ],
+      "why": "Falling ill is tomber malade, and the verb takes être in the past."
+    }
   },
   "tomber-en-panne": {
     "headword": "tomber en panne",
@@ -7460,7 +7514,25 @@
       "fr": "L’ascenseur est tombé en panne.",
       "en": "The elevator broke down."
     },
-    "mistake": "*Être en panne* describes the state now: *la voiture est en panne*. *Casser* is for things that break into pieces."
+    "mistake": "*Être en panne* describes the state now: *la voiture est en panne*. *Casser* is for things that break into pieces.",
+    "scene": {
+      "situation": "A driver calls a friend from the side of the road.",
+      "lines": [
+        {
+          "speaker": "A",
+          "fr": "Tu arrives bientôt ?",
+          "en": "Are you arriving soon?",
+          "voice": "female"
+        },
+        {
+          "speaker": "B",
+          "fr": "Non, la voiture est tombée en panne.",
+          "en": "No, the car broke down.",
+          "voice": "male"
+        }
+      ],
+      "why": "A machine or a car that stops working has broken down, so tomber en panne is the phrase."
+    }
   },
   "des-que": {
     "headword": "dès que",
@@ -7934,7 +8006,25 @@
       "fr": "Mes parents ne sont pas d’accord entre eux.",
       "en": "My parents don’t agree with each other."
     },
-    "mistake": "Never say *je suis agréé* or *j’accorde*. *D’accord* does not change for women or groups."
+    "mistake": "Never say *je suis agréé* or *j’accorde*. *D’accord* does not change for women or groups.",
+    "scene": {
+      "situation": "Two colleagues discuss a plan for the week.",
+      "lines": [
+        {
+          "speaker": "A",
+          "fr": "On commence lundi, c’est bien ?",
+          "en": "We start Monday, is that okay?",
+          "voice": "female"
+        },
+        {
+          "speaker": "B",
+          "fr": "Oui, je suis d’accord avec toi.",
+          "en": "Yes, I agree with you.",
+          "voice": "male"
+        }
+      ],
+      "why": "Agreeing with someone is être d’accord, and avec the person comes after it."
+    }
   },
   "en-general": {
     "headword": "en général",
