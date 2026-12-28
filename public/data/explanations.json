@@ -7143,7 +7143,25 @@
       "fr": "Le dimanche, on rend visite à ma grand-mère.",
       "en": "On Sundays we visit my grandmother."
     },
-    "mistake": "*Visiter* is for places: *je visite un musée*. For friends, people often just say *aller voir*."
+    "mistake": "*Visiter* is for places: *je visite un musée*. For friends, people often just say *aller voir*.",
+    "scene": {
+      "situation": "Two friends talk about their weekend.",
+      "lines": [
+        {
+          "speaker": "A",
+          "fr": "Tu fais quoi dimanche ?",
+          "en": "What are you doing on Sunday?",
+          "voice": "female"
+        },
+        {
+          "speaker": "B",
+          "fr": "Je rends visite à ma grand-mère à la campagne.",
+          "en": "I’m visiting my grandmother in the countryside.",
+          "voice": "male"
+        }
+      ],
+      "why": "Going to see a person at their home is rendre visite à, and the person visited goes with à."
+    }
   },
   "aimer-mieux": {
     "headword": "aimer mieux",
@@ -7196,7 +7214,25 @@
       "en": "The children are setting the table.",
       "clip": "clips/0bf747a0673a.mp3"
     },
-    "mistake": "*La table* in this sense is what goes on it. *Débarrasser la table* is to clear it."
+    "mistake": "*La table* in this sense is what goes on it. *Débarrasser la table* is to clear it.",
+    "scene": {
+      "situation": "A child helps before a family dinner.",
+      "lines": [
+        {
+          "speaker": "A",
+          "fr": "Tu peux m’aider ?",
+          "en": "Can you help me?",
+          "voice": "female"
+        },
+        {
+          "speaker": "B",
+          "fr": "Oui, je mets la table et tu prépares la soupe.",
+          "en": "Yes, I’ll set the table and you make the soup.",
+          "voice": "male"
+        }
+      ],
+      "why": "Setting out plates and glasses for a meal is mettre la table."
+    }
   },
   "venir-chercher": {
     "headword": "venir chercher",
@@ -7266,7 +7302,25 @@
       "fr": "Ne perds pas de temps, le train part.",
       "en": "Don’t waste time, the train is leaving."
     },
-    "mistake": "*Gaspiller* is to waste things like food or money."
+    "mistake": "*Gaspiller* is to waste things like food or money.",
+    "scene": {
+      "situation": "A friend is trying to hurry a colleague.",
+      "lines": [
+        {
+          "speaker": "A",
+          "fr": "Dépêche-toi, il faut partir.",
+          "en": "Hurry up, we have to leave.",
+          "voice": "female"
+        },
+        {
+          "speaker": "B",
+          "fr": "Je ne veux plus perdre du temps.",
+          "en": "I don’t want to waste any more time.",
+          "voice": "male"
+        }
+      ],
+      "why": "Wasting time is perdre du temps, and du comes from de + le."
+    }
   },
   "se-rendre-compte-de": {
     "headword": "se rendre compte de",
@@ -7382,7 +7436,25 @@
     "mistake": "*Commencer à* means the same. After *se mettre à*, the verb stays in its basic form.",
     "articles": [
       "verbs-with-se"
-    ]
+    ],
+    "scene": {
+      "situation": "A man decides to get fit after a long winter.",
+      "lines": [
+        {
+          "speaker": "A",
+          "fr": "Tu fais quoi maintenant ?",
+          "en": "What are you doing now?",
+          "voice": "female"
+        },
+        {
+          "speaker": "B",
+          "fr": "Je me mets à courir tous les matins.",
+          "en": "I’m starting to run every morning.",
+          "voice": "male"
+        }
+      ],
+      "why": "To start doing something is se mettre à, and the verb after it stays in its basic form."
+    }
   },
   "se-faire-des-amis": {
     "headword": "se faire des amis",
