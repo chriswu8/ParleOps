@@ -4779,7 +4779,25 @@
     "mistake": "Do not say *je suis chaud*. It can sound sexual. For weather, use *il fait chaud*. For a thing, use *être*: *la soupe est chaude*.",
     "articles": [
       "avoir-where-english-says-to-be"
-    ]
+    ],
+    "scene": {
+      "situation": "Two friends walk in the summer sun.",
+      "lines": [
+        {
+          "speaker": "A",
+          "fr": "Tu as chaud ?",
+          "en": "Are you hot?",
+          "voice": "female"
+        },
+        {
+          "speaker": "B",
+          "fr": "Oui, j’ai très chaud. Allons à l’ombre.",
+          "en": "Yes, I’m very hot. Let’s go into the shade.",
+          "voice": "male"
+        }
+      ],
+      "why": "Feeling hot is avoir chaud. People have heat, they do not “be” hot."
+    }
   },
   "avoir-froid": {
     "headword": "avoir froid",
@@ -4901,7 +4919,25 @@
     "mistake": "Do not drop *de*. And after it, drop *du*, *de la* and *des*: *j’ai besoin de pain*, not *de du pain*.",
     "articles": [
       "avoir-where-english-says-to-be"
-    ]
+    ],
+    "scene": {
+      "situation": "A parent asks a child what they need for school.",
+      "lines": [
+        {
+          "speaker": "A",
+          "fr": "Tu as besoin de quelque chose ?",
+          "en": "Do you need anything?",
+          "voice": "female"
+        },
+        {
+          "speaker": "B",
+          "fr": "Oui, j’ai besoin d’un crayon.",
+          "en": "Yes, I need a pencil.",
+          "voice": "male"
+        }
+      ],
+      "why": "Needing something is avoir besoin de, and the thing needed comes after de."
+    }
   },
   "avoir-envie-de": {
     "headword": "avoir envie de",
@@ -5757,7 +5793,25 @@
       "fr": "Le film est sur le point de commencer.",
       "en": "The movie is about to start."
     },
-    "mistake": "The next verb stays in its basic form: *de partir*, *de commencer*."
+    "mistake": "The next verb stays in its basic form: *de partir*, *de commencer*.",
+    "scene": {
+      "situation": "A friend is about to leave the house.",
+      "lines": [
+        {
+          "speaker": "A",
+          "fr": "Tu es prêt ?",
+          "en": "Are you ready?",
+          "voice": "female"
+        },
+        {
+          "speaker": "B",
+          "fr": "Presque. Je suis sur le point de partir.",
+          "en": "Almost. I’m just about to leave.",
+          "voice": "male"
+        }
+      ],
+      "why": "Being just about to do something is être sur le point de, followed by the basic verb."
+    }
   },
   "faire-attention-a": {
     "headword": "faire attention à",
@@ -7022,7 +7076,25 @@
     "mistake": "*Il est beau* means “he is handsome”.",
     "articles": [
       "faire-makes-and-does"
-    ]
+    ],
+    "scene": {
+      "situation": "Two neighbors look out of the window in the morning.",
+      "lines": [
+        {
+          "speaker": "A",
+          "fr": "Il fait beau aujourd’hui !",
+          "en": "The weather is nice today!",
+          "voice": "female"
+        },
+        {
+          "speaker": "B",
+          "fr": "Oui, allons au parc !",
+          "en": "Yes, let’s go to the park!",
+          "voice": "male"
+        }
+      ],
+      "why": "Talking about nice weather is il fait beau. The subject il stays the same."
+    }
   },
   "il-fait-mauvais": {
     "headword": "il fait mauvais",
@@ -7084,7 +7156,25 @@
     "mistake": "For how you feel, say *j’ai froid*. *Il est froid* is about a thing or an unfriendly person.",
     "articles": [
       "faire-makes-and-does"
-    ]
+    ],
+    "scene": {
+      "situation": "A person comes inside wearing a coat in winter.",
+      "lines": [
+        {
+          "speaker": "A",
+          "fr": "Brrr, il fait froid dehors !",
+          "en": "Brrr, it’s cold outside!",
+          "voice": "female"
+        },
+        {
+          "speaker": "B",
+          "fr": "Mets ton manteau et ton foulard.",
+          "en": "Put on your coat and your scarf.",
+          "voice": "male"
+        }
+      ],
+      "why": "Talking about cold weather is il fait froid, with the same pattern as il fait beau."
+    }
   },
   "il-fait-chaud": {
     "headword": "il fait chaud",
@@ -7185,7 +7275,25 @@
       "fr": "J’aime mieux le thé que le café.",
       "en": "I like tea better than coffee."
     },
-    "mistake": "*Préférer* means the same: *je préfère le thé*."
+    "mistake": "*Préférer* means the same: *je préfère le thé*.",
+    "scene": {
+      "situation": "Two friends choose a film for the evening.",
+      "lines": [
+        {
+          "speaker": "A",
+          "fr": "Tu veux voir un film d’action ?",
+          "en": "Do you want to see an action film?",
+          "voice": "female"
+        },
+        {
+          "speaker": "B",
+          "fr": "Non, j’aime mieux une comédie.",
+          "en": "No, I prefer a comedy.",
+          "voice": "male"
+        }
+      ],
+      "why": "Saying you prefer one thing is aimer mieux, and the thing preferred comes straight after it."
+    }
   },
   "mettre-la-table": {
     "headword": "mettre la table",
