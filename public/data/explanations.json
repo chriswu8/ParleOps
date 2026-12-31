@@ -7764,7 +7764,25 @@
       "fr": "Venez tout de suite !",
       "en": "Come right away!"
     },
-    "mistake": "In casual speech you will hear it as one word: toot-SWEET."
+    "mistake": "In casual speech you will hear it as one word: toot-SWEET.",
+    "scene": {
+      "situation": "A customer asks a waiter about the food.",
+      "lines": [
+        {
+          "speaker": "A",
+          "fr": "Votre commande arrive ?",
+          "en": "Is your order coming?",
+          "voice": "female"
+        },
+        {
+          "speaker": "B",
+          "fr": "Oui, s’il vous plaît. Pouvez-vous le servir tout de suite ?",
+          "en": "Yes, please. Can you serve it right away?",
+          "voice": "male"
+        }
+      ],
+      "why": "Right away is tout de suite. It is about speed, not about a time on the clock."
+    }
   },
   "tout-a-l-heure": {
     "headword": "tout à l’heure",
@@ -7847,7 +7865,25 @@
     "mistake": "*À ce moment-là* means “at that time”, in the past or in a story.",
     "articles": [
       "false-friends"
-    ]
+    ],
+    "scene": {
+      "situation": "Two friends catch up at a café.",
+      "lines": [
+        {
+          "speaker": "A",
+          "fr": "Tu travailles toujours beaucoup ?",
+          "en": "Are you still working a lot?",
+          "voice": "female"
+        },
+        {
+          "speaker": "B",
+          "fr": "Oui, en ce moment, j’ai beaucoup de réunions.",
+          "en": "Yes, at the moment I have a lot of meetings.",
+          "voice": "male"
+        }
+      ],
+      "why": "For now, or these days, is en ce moment. It describes the present period."
+    }
   },
   "dans-huit-jours": {
     "headword": "dans huit jours",
@@ -7985,7 +8021,25 @@
     "mistake": "The e in *revoir* almost disappears: ohr-VWAR.",
     "articles": [
       "tu-or-vous"
-    ]
+    ],
+    "scene": {
+      "situation": "A guest leaves a shop after buying bread.",
+      "lines": [
+        {
+          "speaker": "A",
+          "fr": "Au revoir, bonne journée !",
+          "en": "Goodbye, have a good day!",
+          "voice": "female"
+        },
+        {
+          "speaker": "B",
+          "fr": "Merci, au revoir !",
+          "en": "Thanks, goodbye!",
+          "voice": "male"
+        }
+      ],
+      "why": "Saying goodbye when you leave is au revoir. For a short time away, you can also say à bientôt."
+    }
   },
   "a-bientot": {
     "headword": "à bientôt",
@@ -8033,7 +8087,25 @@
       "fr": "Bonne nuit, dors bien !",
       "en": "Good night, sleep well!"
     },
-    "mistake": "When you leave a restaurant or a party in the evening, say *bonne soirée* or *bonsoir*."
+    "mistake": "When you leave a restaurant or a party in the evening, say *bonne soirée* or *bonsoir*.",
+    "scene": {
+      "situation": "A parent says goodnight to a child in bed.",
+      "lines": [
+        {
+          "speaker": "A",
+          "fr": "Bonne nuit, mon grand.",
+          "en": "Goodnight, sweetheart.",
+          "voice": "female"
+        },
+        {
+          "speaker": "B",
+          "fr": "Bonne nuit, maman. Fais de beaux rêves.",
+          "en": "Goodnight, Mum. Sweet dreams.",
+          "voice": "male"
+        }
+      ],
+      "why": "Saying goodnight at bedtime is bonne nuit. Bonne means good, and nuit means night."
+    }
   },
   "de-rien": {
     "headword": "de rien",
@@ -8227,6 +8299,24 @@
     "example": {
       "fr": "En général, je me couche à onze heures.",
       "en": "I usually go to bed at eleven."
+    },
+    "scene": {
+      "situation": "Two colleagues talk about their office.",
+      "lines": [
+        {
+          "speaker": "A",
+          "fr": "Comment sont les réunions ici ?",
+          "en": "How are the meetings here?",
+          "voice": "female"
+        },
+        {
+          "speaker": "B",
+          "fr": "En général, elles sont courtes.",
+          "en": "In general, they are short.",
+          "voice": "male"
+        }
+      ],
+      "why": "Speaking about most cases is en général. Use it when you are not talking about one case only."
     }
   },
   "en-solde": {
@@ -8275,7 +8365,25 @@
       "fr": "D’habitude, il prend le bus.",
       "en": "He usually takes the bus."
     },
-    "mistake": "*Comme d’habitude* means “as usual”."
+    "mistake": "*Comme d’habitude* means “as usual”.",
+    "scene": {
+      "situation": "A friend asks about a daily routine.",
+      "lines": [
+        {
+          "speaker": "A",
+          "fr": "Tu te lèves à quelle heure ?",
+          "en": "What time do you get up?",
+          "voice": "female"
+        },
+        {
+          "speaker": "B",
+          "fr": "D’habitude, je me lève à sept heures.",
+          "en": "I usually get up at seven.",
+          "voice": "male"
+        }
+      ],
+      "why": "Something done as a routine is d’habitude. It means usually."
+    }
   },
   "tous-les-jours": {
     "headword": "tous les jours",
