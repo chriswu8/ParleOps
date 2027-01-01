@@ -7125,7 +7125,25 @@
     "mistake": "*Il est mauvais* would mean “he is bad” or “it tastes bad”.",
     "articles": [
       "faire-makes-and-does"
-    ]
+    ],
+    "scene": {
+      "situation": "Two colleagues look out of the office window.",
+      "lines": [
+        {
+          "speaker": "A",
+          "fr": "Il fait mauvais aujourd’hui.",
+          "en": "The weather is bad today.",
+          "voice": "female"
+        },
+        {
+          "speaker": "B",
+          "fr": "Oui, il pleut depuis ce matin.",
+          "en": "Yes, it has been raining since this morning.",
+          "voice": "male"
+        }
+      ],
+      "why": "Talking about bad weather is il fait mauvais. Use it with the same pattern as il fait beau."
+    }
   },
   "il-fait-froid": {
     "headword": "il fait froid",
@@ -7205,7 +7223,25 @@
     "mistake": "For how you feel, say *j’ai chaud*.",
     "articles": [
       "faire-makes-and-does"
-    ]
+    ],
+    "scene": {
+      "situation": "Two friends sit in the shade of a tree on a summer day.",
+      "lines": [
+        {
+          "speaker": "A",
+          "fr": "Il fait chaud, non ?",
+          "en": "It’s hot, isn’t it?",
+          "voice": "female"
+        },
+        {
+          "speaker": "B",
+          "fr": "Oui, on va chercher une glace.",
+          "en": "Yes, let’s go get an ice cream.",
+          "voice": "male"
+        }
+      ],
+      "why": "Talking about hot weather is il fait chaud. It is the opposite of il fait froid."
+    }
   },
   "rendre-visite-a": {
     "headword": "rendre visite à",
@@ -8064,7 +8100,25 @@
       "fr": "Bon voyage et à bientôt !",
       "en": "Have a good trip and see you soon!"
     },
-    "mistake": "With a day or time, use *à* + the time: *à demain*, *à lundi*, *à ce soir*."
+    "mistake": "With a day or time, use *à* + the time: *à demain*, *à lundi*, *à ce soir*.",
+    "scene": {
+      "situation": "A customer leaves a bakery.",
+      "lines": [
+        {
+          "speaker": "A",
+          "fr": "Au revoir, à bientôt !",
+          "en": "Goodbye, see you soon!",
+          "voice": "female"
+        },
+        {
+          "speaker": "B",
+          "fr": "À bientôt, bonne journée !",
+          "en": "See you soon, have a good day!",
+          "voice": "male"
+        }
+      ],
+      "why": "Saying you will see someone soon is à bientôt."
+    }
   },
   "bonne-nuit": {
     "headword": "bonne nuit",
@@ -8133,7 +8187,25 @@
     "mistake": "Do not translate “you’re welcome” as *bienvenue* in France. In Québec, people do say *bienvenue*.",
     "articles": [
       "france-and-quebec"
-    ]
+    ],
+    "scene": {
+      "situation": "A neighbor brings back a ladder.",
+      "lines": [
+        {
+          "speaker": "A",
+          "fr": "Merci beaucoup pour le prêt !",
+          "en": "Thanks a lot for lending it!",
+          "voice": "female"
+        },
+        {
+          "speaker": "B",
+          "fr": "De rien, c’était avec plaisir.",
+          "en": "You’re welcome, it was a pleasure.",
+          "voice": "male"
+        }
+      ],
+      "why": "Answering thanks is de rien. Its meaning is “it’s nothing”."
+    }
   },
   "pas-mal": {
     "headword": "pas mal",
@@ -8411,7 +8483,25 @@
       "fr": "Je bois du café tous les jours.",
       "en": "I drink coffee every day."
     },
-    "mistake": "Do not say the s in *tous* here. *Toute la journée* means “all day long”."
+    "mistake": "Do not say the s in *tous* here. *Toute la journée* means “all day long”.",
+    "scene": {
+      "situation": "A child asks about a morning routine.",
+      "lines": [
+        {
+          "speaker": "A",
+          "fr": "Tu te brosses les dents ?",
+          "en": "Do you brush your teeth?",
+          "voice": "female"
+        },
+        {
+          "speaker": "B",
+          "fr": "Oui, tous les jours, matin et soir.",
+          "en": "Yes, every day, morning and night.",
+          "voice": "male"
+        }
+      ],
+      "why": "Every day is tous les jours. The word jours is plural because it is repeated."
+    }
   },
   "tout-le-monde": {
     "headword": "tout le monde",
@@ -8512,6 +8602,24 @@
       "fr": "On va au cinéma de temps en temps.",
       "en": "We go to the movies now and then.",
       "clip": "clips/391684136422.mp3"
+    },
+    "scene": {
+      "situation": "Two friends talk about a hobby.",
+      "lines": [
+        {
+          "speaker": "A",
+          "fr": "Tu joues encore au tennis ?",
+          "en": "Do you still play tennis?",
+          "voice": "female"
+        },
+        {
+          "speaker": "B",
+          "fr": "Oui, mais seulement parfois.",
+          "en": "Yes, but only sometimes.",
+          "voice": "male"
+        }
+      ],
+      "why": "Now and then is de temps en temps. Use it when something happens sometimes, not often."
     }
   },
   "de-temps-a-autre": {
