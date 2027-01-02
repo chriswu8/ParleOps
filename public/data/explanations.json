@@ -7947,7 +7947,25 @@
       "fr": "Les vacances commencent dans huit jours.",
       "en": "The holidays start in a week."
     },
-    "mistake": "It is not eight days on the calendar. You can also say *dans une semaine*."
+    "mistake": "It is not eight days on the calendar. You can also say *dans une semaine*.",
+    "scene": {
+      "situation": "A student asks about a test.",
+      "lines": [
+        {
+          "speaker": "A",
+          "fr": "Quand est l’examen ?",
+          "en": "When is the exam?",
+          "voice": "female"
+        },
+        {
+          "speaker": "B",
+          "fr": "Il est dans huit jours, le onze.",
+          "en": "It’s in a week, on the eleventh.",
+          "voice": "male"
+        }
+      ],
+      "why": "Dans huit jours means in a week from now, not in eight days exactly."
+    }
   },
   "dans-quinze-jours": {
     "headword": "dans quinze jours",
@@ -8228,7 +8246,25 @@
       "fr": "Pas mal, ton dessin !",
       "en": "Your drawing is pretty good!"
     },
-    "mistake": "*Pas mal de* + a noun means “quite a lot of”: *pas mal de gens*."
+    "mistake": "*Pas mal de* + a noun means “quite a lot of”: *pas mal de gens*.",
+    "scene": {
+      "situation": "Two friends talk about a new job.",
+      "lines": [
+        {
+          "speaker": "A",
+          "fr": "Alors, ton nouveau travail ?",
+          "en": "So, how is the new job?",
+          "voice": "female"
+        },
+        {
+          "speaker": "B",
+          "fr": "Pas mal, l’équipe est sympa.",
+          "en": "Not bad, the team is nice.",
+          "voice": "male"
+        }
+      ],
+      "why": "Saying something is fairly good is pas mal. It is a gentle, modest answer."
+    }
   },
   "comme-ci-comme-ca": {
     "headword": "comme ci comme ça",
@@ -9286,7 +9322,25 @@
       "fr": "Bien sûr que je viens !",
       "en": "Of course I’m coming!"
     },
-    "mistake": "*Bien sûr que non* means “of course not”."
+    "mistake": "*Bien sûr que non* means “of course not”.",
+    "scene": {
+      "situation": "A friend asks if they can borrow a book.",
+      "lines": [
+        {
+          "speaker": "A",
+          "fr": "Je peux emprunter ton livre ?",
+          "en": "Can I borrow your book?",
+          "voice": "female"
+        },
+        {
+          "speaker": "B",
+          "fr": "Bien sûr, prends-le !",
+          "en": "Of course, take it!",
+          "voice": "male"
+        }
+      ],
+      "why": "Of course is bien sûr. Use it for a friendly yes."
+    }
   },
   "tout-a-fait": {
     "headword": "tout à fait",
@@ -9408,7 +9462,25 @@
       "fr": "Tu peux dormir ici, sans problème.",
       "en": "You can sleep here, no problem."
     },
-    "mistake": "French has no article here: *sans problème*, not *sans un problème*."
+    "mistake": "French has no article here: *sans problème*, not *sans un problème*.",
+    "scene": {
+      "situation": "A friend asks for a small favor.",
+      "lines": [
+        {
+          "speaker": "A",
+          "fr": "Tu peux passer me prendre demain ?",
+          "en": "Can you pick me up tomorrow?",
+          "voice": "female"
+        },
+        {
+          "speaker": "B",
+          "fr": "Sans problème, à demain !",
+          "en": "No problem, see you tomorrow!",
+          "voice": "male"
+        }
+      ],
+      "why": "No problem, or that’s fine is sans problème. It is a relaxed yes."
+    }
   },
   "pas-du-tout": {
     "headword": "pas du tout",
@@ -9435,6 +9507,24 @@
     "example": {
       "fr": "Il ne parle pas du tout anglais.",
       "en": "He doesn’t speak English at all."
+    },
+    "scene": {
+      "situation": "A friend asks if you mind a delay.",
+      "lines": [
+        {
+          "speaker": "A",
+          "fr": "Ça ne te dérange pas d’attendre ?",
+          "en": "Does it bother you to wait?",
+          "voice": "female"
+        },
+        {
+          "speaker": "B",
+          "fr": "Pas du tout, prends ton temps.",
+          "en": "Not at all, take your time.",
+          "voice": "male"
+        }
+      ],
+      "why": "Not at all is pas du tout. It is a strong no."
     }
   },
   "pas-question": {
@@ -9459,7 +9549,25 @@
       "fr": "Sortir avec cette fièvre ? Pas question !",
       "en": "Go out with that fever? No way!"
     },
-    "mistake": "It is strong. Say it to family and friends, not to your boss."
+    "mistake": "It is strong. Say it to family and friends, not to your boss.",
+    "scene": {
+      "situation": "A child asks to stay up late.",
+      "lines": [
+        {
+          "speaker": "A",
+          "fr": "Je peux rester debout jusqu’à minuit ?",
+          "en": "Can I stay up until midnight?",
+          "voice": "female"
+        },
+        {
+          "speaker": "B",
+          "fr": "Pas question, il est déjà tard.",
+          "en": "Absolutely not, it’s already late.",
+          "voice": "male"
+        }
+      ],
+      "why": "Saying a firm no is pas question. It shuts down the idea."
+    }
   },
   "jamais-de-la-vie": {
     "headword": "jamais de la vie",
